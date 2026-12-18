@@ -68,6 +68,7 @@
   td a { text-decoration: none; } td a:hover { text-decoration: underline; }
   .chip { font-size: 12px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); }
   .muted { color: var(--text-2); }
+  .nw { white-space: nowrap; }
   .empty { color: var(--text-2); padding: 28px; text-align: center; }
   footer { color: var(--text-2); font-size: 12px; margin-top: 20px; text-align: center; }
 </style>
@@ -124,8 +125,9 @@ function stamp() {
   const live = document.getElementById("live"), age = Date.now() - new Date(D.checked);
   const u = document.getElementById("updated");
   u.replaceChildren(document.createTextNode("Updated " + ago(D.checked)));
-  live.classList.toggle("stale", age > 45 * 60e3);
-  if (age > 45 * 60e3) { u.append(el("br"), el("span", "note", "Numbers pause while the stats PC is off.")); }
+  const stale = D.stale.length > 0 || age > 45 * 60e3;
+  live.classList.toggle("stale", stale);
+  if (stale) u.append(el("br"), el("span", "note", (D.stale.length ? D.stale.join(", ") + ": " : "") + "numbers pause while that PC is off."));
 }
 
 function tiles() {
@@ -143,7 +145,9 @@ function tiles() {
 
   for (const p of P) {
     const x = D.platforms[p], c = el("div", "card tile");
-    const k = el("div", "k"); k.append(sw(p), document.createTextNode(NAME[p] + (x?.account ? " · " + x.account : "")));
+    const who = !x ? "" : x.accounts.length === 1 ? " · " + x.accounts[0] : ` · ${x.accounts.length} accounts`;
+    const k = el("div", "k"); k.append(sw(p), document.createTextNode(NAME[p] + who));
+    if (x && x.accounts.length > 1) k.title = x.accounts.join(", ");
     c.append(k);
     if (!x) { c.append(el("div", "v muted", "–"), el("div", "s", "not connected")); box.append(c); continue; }
     const v = sum(x.videos, y => y.views);
@@ -211,7 +215,7 @@ function chart() {
   hit.addEventListener("pointerleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dots.forEach(d => d.setAttribute("visibility", "hidden")); });
 }
 
-const COLS = [["title", "Video"], ["p", "Where"], ["posted", "Posted"], ["views", "Views", 1], ["since_yesterday", "Since yesterday", 1], ["likes", "Likes", 1], ["comments", "Comments", 1]];
+const COLS = [["title", "Video"], ["p", "Where"], ["channel", "Channel"], ["posted", "Posted"], ["views", "Views", 1], ["since_yesterday", "Since yesterday", 1], ["likes", "Likes", 1], ["comments", "Comments", 1]];
 let sortKey = "views", desc = true, only = null;
 function table() {
   const rows = P.flatMap(p => (D.platforms[p]?.videos || []).map(v => ({ ...v, p })));
@@ -231,26 +235,62 @@ function table() {
     return (A > B2 ? 1 : A < B2 ? -1 : 0) * (desc ? -1 : 1);
   });
   const body = document.getElementById("rows"); body.replaceChildren();
-  if (!list.length) { const tr = el("tr"), td = el("td", "empty", "No videos yet."); td.colSpan = 7; tr.append(td); body.append(tr); return; }
+  if (!list.length) { const tr = el("tr"), td = el("td", "empty", "No videos yet."); td.colSpan = 8; tr.append(td); body.append(tr); return; }
   for (const r of list) {
     const tr = el("tr");
     const t = el("td", "t"), a = el("a", null, r.title || "(no title)"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; a.title = r.title; t.append(a);
     const w = el("td"), chip = el("span", "chip"); chip.append(sw(r.p), document.createTextNode(NAME[r.p])); w.append(chip);
     const sy = r.since_yesterday;
-    tr.append(t, w, el("td", "muted", r.posted || ""), el("td", "n", fmt(r.views)),
+    tr.append(t, w, el("td", "muted", r.channel || ""), el("td", "muted nw", r.posted || ""), el("td", "n", fmt(r.views)),
       el("td", "n " + (sy > 0 ? "up" : "muted"), sy == null ? "–" : (sy > 0 ? "+" : "") + fmt(sy)),
       el("td", "n", fmt(r.likes)), el("td", "n", fmt(r.comments)));
     body.append(tr);
   }
 }
 
+// sources.json lists every data file to add up: [{"file": "stats.json", "label": "Squirtle Clips"}, ...]
+async function getJSON(name) {
+  const r = await fetch(name + "?ts=" + Date.now(), { cache: "no-store" });
+  if (!r.ok) throw new Error(name + " " + r.status);
+  return r.json();
+}
+
+function merge(files) {
+  const out = { checked: null, stale: [], platforms: {}, days: [] };
+  const byDate = {};
+  for (const { label, d } of files) {
+    if (!out.checked || d.checked > out.checked) out.checked = d.checked;
+    if (Date.now() - new Date(d.checked) > 45 * 60e3) out.stale.push(label);
+    for (const p of P) {
+      const x = d.platforms?.[p];
+      if (!x) continue;
+      const m = out.platforms[p] ||= { followers: 0, accounts: [], failing: false, videos: [] };
+      m.followers += x.followers || 0;
+      m.accounts.push(x.account || label);
+      m.failing ||= !!x.failing;
+      for (const v of x.videos) m.videos.push({ ...v, channel: x.account || label });
+    }
+    for (const day of d.days || []) {
+      const row = byDate[day.date] ||= { date: day.date };
+      for (const p of P) if (day[p]) {
+        const r = row[p] ||= { views: 0, followers: 0 };
+        r.views += day[p].views || 0; r.followers += day[p].followers || 0;
+      }
+    }
+  }
+  out.days = Object.keys(byDate).sort().map(k => byDate[k]);
+  return out;
+}
+
 async function load() {
   try {
-    const r = await fetch("stats.json?ts=" + Date.now(), { cache: "no-store" });
-    if (!r.ok) throw new Error(r.status);
-    const d = await r.json();
-    if (!d.platforms) throw new Error("old format");
-    D = d; stamp(); tiles(); chart(); table();
+    let sources;
+    try { sources = await getJSON("sources.json"); } catch { sources = [{ file: "stats.json", label: "Squirtle Clips" }]; }
+    const files = (await Promise.all(sources.map(s => getJSON(s.file)
+      .then(d => ({ label: s.label || d.label || s.file, d }))
+      .catch(() => null)))).filter(x => x && x.d.platforms);
+    if (!files.length) throw new Error("no data");
+    D = merge(files); stamp(); tiles(); chart(); table();
   } catch (e) {
     if (!D) document.getElementById("updated").textContent = "Waiting for the first update";
   }

@@ -2,11 +2,15 @@
 
 Reads the history.json that `stats.py fetch` keeps (YouTube, TikTok, Instagram,
 Facebook), keeps only public numbers (no tokens, no error text), writes
-stats.json next to index.html, and commits + pushes it if any number changed.
+a data file next to index.html, and commits + pushes it if any number changed.
 
-    pythonw publish.py "<path to dashboard\\data\\history.json>"
+    pythonw publish.py "<path to fetcher\\data\\history.json>"
+    pythonw publish.py "<history.json>" --out stats-NAME.json --label "Shown name"
 
-Run by the Windows task "Squirtle stats publish" every 15 minutes.
+Default file is stats.json (the Squirtle Clips channels). Anyone adding more
+channels uses their own --out file and lists it in sources.json, so two PCs
+never write the same file. Run by the Windows task "Squirtle stats publish"
+every 10 minutes.
 """
 import datetime
 import json
@@ -16,7 +20,7 @@ import sys
 import urllib.parse
 
 SITE = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUT = os.path.join(SITE, "stats.json")
+OUT = os.path.join(SITE, "stats.json")   # changed by --out
 LOG = os.path.join(os.path.dirname(__file__), "publish.log")
 PLATFORMS = ["youtube", "tiktok", "instagram", "facebook"]
 
@@ -49,10 +53,10 @@ def clean_url(url):
     return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, "", ""))
 
 
-def build(h):
+def build(h, label=""):
     days = sorted(h.get("days", {}))
     status = h.get("status", {})
-    out = {"checked": iso(h.get("checked") or h.get("updated")), "platforms": {}, "days": []}
+    out = {"label": label, "checked": iso(h.get("checked") or h.get("updated")), "platforms": {}, "days": []}
 
     for d in days:
         row = {"date": d}
@@ -96,10 +100,22 @@ def git(*args):
 
 
 def main():
-    if len(sys.argv) < 2:
-        sys.exit("usage: publish.py <history.json>")
-    with open(sys.argv[1], encoding="utf-8") as f:
-        new = build(json.load(f))
+    global OUT
+    args, opts = [], {}
+    it = iter(sys.argv[1:])
+    for a in it:
+        if a in ("--out", "--label"):
+            opts[a] = next(it, "")
+        else:
+            args.append(a)
+    if not args:
+        sys.exit("usage: publish.py <history.json> [--out stats-NAME.json] [--label NAME]")
+    name = os.path.basename(opts.get("--out", "stats.json"))
+    if not (name.startswith("stats") and name.endswith(".json")):
+        sys.exit("--out must be a file name like stats-NAME.json")
+    OUT = os.path.join(SITE, name)
+    with open(args[0], encoding="utf-8") as f:
+        new = build(json.load(f), opts.get("--label", ""))
 
     old = {}
     if os.path.exists(OUT):
@@ -118,8 +134,8 @@ def main():
         f.write("\n")
 
     git("pull", "-q", "--rebase", "--autostash")
-    git("add", "stats.json")
-    r = git("commit", "-q", "-m", "Update stats")
+    git("add", name)
+    r = git("commit", "-q", "-m", f"Update {name}")
     if r.returncode != 0:
         log("commit: " + (r.stdout + r.stderr).strip()[:300])
         return
