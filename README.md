@@ -1,6 +1,6 @@
 ﻿# Squirtle Clips live stats
 
-Live YouTube stats page: https://squirtleclip.github.io
+Page: https://squirtleclip.github.io
 
-An hourly GitHub Action (`.github/workflows/update-stats.yml`) fetches public channel numbers and writes `stats.json`; `index.html` draws them.
+The stats PC fetches YouTube, TikTok, Instagram and Facebook numbers with each platform's official API, and `scripts/publish.py` pushes only the public numbers to `stats.json` here. No keys or tokens are stored in this repo.
 
