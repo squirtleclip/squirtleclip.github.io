@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Squirtle Clips · Live stats</title>
-<meta name="description" content="Live stats for Squirtle Clips Minecraft Shorts on YouTube, TikTok, Instagram and Facebook.">
+<meta name="description" content="Live stats for Squirtle Clips and Lantern Legends on YouTube, TikTok, Instagram and Facebook.">
 <style>
   :root {
     --bg: #f6f6f6; --surface: #ffffff; --line: #e6e6e6; --track: #efefef;
@@ -55,6 +55,10 @@
   .tip .r { display: flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
   .tip .r b { margin-left: auto; padding-left: 12px; }
   section + section { margin-top: 12px; }
+  #jump { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+  #jump a { color: var(--text-2); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: 13px; text-decoration: none; }
+  #jump a:hover { color: var(--text); border-color: var(--text-2); }
+  .channel + .channel { margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); }
   .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
   .filters button { background: transparent; color: var(--text-2); border: 1px solid var(--line); border-radius: 999px;
                     padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
@@ -75,30 +79,38 @@
 </head>
 <body>
 <main>
-  <header>
-    <div>
-      <h1>Squirtle Clips</h1>
-      <div class="sub">Minecraft Shorts · YouTube, TikTok, Instagram, Facebook</div>
-    </div>
-    <div class="live" id="live"><span class="dot"></span><span id="updated">Loading…</span></div>
-  </header>
-
-  <section class="tiles" id="tiles"></section>
-
-  <section class="card">
-    <h2>Total views per day</h2>
-    <div class="legend" id="legend"></div>
-    <div class="chart" id="chart"></div>
-  </section>
-
-  <section class="card">
-    <h2>Every video</h2>
-    <div class="filters" id="filters"></div>
-    <div class="scroll"><table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
-  </section>
+  <nav id="jump" aria-label="Channels"></nav>
+  <div id="channels"><p class="empty" id="status">Loading…</p></div>
 
   <footer>Views, likes and comments come from each platform's official API and refresh about every 15 minutes.</footer>
 </main>
+
+<!-- one of these per entry in sources.json -->
+<template id="channel">
+  <section class="channel">
+    <header>
+      <div>
+        <h1 data-el="name"></h1>
+        <div class="sub" data-el="sub"></div>
+      </div>
+      <div class="live" data-el="live"><span class="dot"></span><span data-el="updated"></span></div>
+    </header>
+
+    <section class="tiles" data-el="tiles"></section>
+
+    <section class="card">
+      <h2>Total views per day</h2>
+      <div class="legend" data-el="legend"></div>
+      <div class="chart" data-el="chart"></div>
+    </section>
+
+    <section class="card">
+      <h2>Every video</h2>
+      <div class="filters" data-el="filters"></div>
+      <div class="scroll"><table><thead><tr data-el="head"></tr></thead><tbody data-el="rows"></tbody></table></div>
+    </section>
+  </section>
+</template>
 
 <script>
 const P = ["youtube", "tiktok", "instagram", "facebook"];
@@ -118,20 +130,22 @@ function ago(iso) {
   return Math.round(s / 86400) + " days ago";
 }
 
-let D = null;
+// one entry per channel section: { el(name), D, sortKey, desc, only }
+const sections = new Map();
+let jumped = false;   // a link like /#lantern-legends scrolls there once, after the first load
 
-function stamp() {
-  if (!D) return;
-  const live = document.getElementById("live"), age = Date.now() - new Date(D.checked);
-  const u = document.getElementById("updated");
+function stamp(S) {
+  const D = S.D;
+  const live = S.el("live"), age = Date.now() - new Date(D.checked);
+  const u = S.el("updated");
   u.replaceChildren(document.createTextNode("Updated " + ago(D.checked)));
   const stale = D.stale.length > 0 || age > 45 * 60e3;
   live.classList.toggle("stale", stale);
-  if (stale) u.append(el("br"), el("span", "note", (D.stale.length ? D.stale.join(", ") + ": " : "") + "numbers pause while that PC is off."));
+  if (stale) u.append(el("br"), el("span", "note", "Numbers pause while that PC is off."));
 }
 
-function tiles() {
-  const box = document.getElementById("tiles"); box.replaceChildren();
+function tiles(S) {
+  const D = S.D, box = S.el("tiles"); box.replaceChildren();
   const days = D.days, last = days.at(-1), prev = days.at(-2);
   const dayViews = (d, p) => d?.[p]?.views ?? null;
   const total = d => d ? sum(P, p => dayViews(d, p)) : null;
@@ -161,9 +175,9 @@ function tiles() {
   }
 }
 
-function chart() {
-  const box = document.getElementById("chart"); box.replaceChildren();
-  const leg = document.getElementById("legend"); leg.replaceChildren();
+function chart(S) {
+  const D = S.D, box = S.el("chart"); box.replaceChildren();
+  const leg = S.el("legend"); leg.replaceChildren();
   const days = D.days, live = P.filter(p => days.some(d => d[p]));
   for (const p of live) { const s = el("span"); s.append(sw(p), document.createTextNode(NAME[p])); leg.append(s); }
   if (days.length < 2) { box.append(el("div", "empty", "The lines appear after two days of numbers.")); return; }
@@ -215,40 +229,41 @@ function chart() {
   hit.addEventListener("pointerleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dots.forEach(d => d.setAttribute("visibility", "hidden")); });
 }
 
-const COLS = [["title", "Video"], ["p", "Where"], ["channel", "Channel"], ["posted", "Posted"], ["views", "Views", 1], ["since_yesterday", "Since yesterday", 1], ["likes", "Likes", 1], ["comments", "Comments", 1]];
-let sortKey = "views", desc = true, only = null;
-function table() {
+const COLS = [["title", "Video"], ["p", "Where"], ["posted", "Posted"], ["views", "Views", 1], ["since_yesterday", "Since yesterday", 1], ["likes", "Likes", 1], ["comments", "Comments", 1]];
+function table(S) {
+  const { D, sortKey, desc, only } = S;
   const rows = P.flatMap(p => (D.platforms[p]?.videos || []).map(v => ({ ...v, p })));
-  const f = document.getElementById("filters"); f.replaceChildren();
+  const f = S.el("filters"); f.replaceChildren();
   for (const p of [null, ...P]) {
     if (p && !D.platforms[p]) continue;
     const b = el("button", only === p ? "on" : ""); if (p) b.append(sw(p)); b.append(document.createTextNode(p ? NAME[p] : "All"));
-    b.onclick = () => { only = p; table(); }; f.append(b);
+    b.onclick = () => { S.only = p; table(S); }; f.append(b);
   }
-  const head = document.getElementById("head"); head.replaceChildren();
+  const head = S.el("head"); head.replaceChildren();
   for (const [k, n, num] of COLS) {
     const th = el("th", num ? "n" : "", n + (sortKey === k ? (desc ? " ↓" : " ↑") : ""));
-    th.onclick = () => { desc = sortKey === k ? !desc : true; sortKey = k; table(); }; head.append(th);
+    th.onclick = () => { S.desc = sortKey === k ? !desc : true; S.sortKey = k; table(S); }; head.append(th);
   }
   const list = rows.filter(r => !only || r.p === only).sort((a, b) => {
     const A = a[sortKey] ?? -1, B2 = b[sortKey] ?? -1;
     return (A > B2 ? 1 : A < B2 ? -1 : 0) * (desc ? -1 : 1);
   });
-  const body = document.getElementById("rows"); body.replaceChildren();
-  if (!list.length) { const tr = el("tr"), td = el("td", "empty", "No videos yet."); td.colSpan = 8; tr.append(td); body.append(tr); return; }
+  const body = S.el("rows"); body.replaceChildren();
+  if (!list.length) { const tr = el("tr"), td = el("td", "empty", "No videos yet."); td.colSpan = COLS.length; tr.append(td); body.append(tr); return; }
   for (const r of list) {
     const tr = el("tr");
     const t = el("td", "t"), a = el("a", null, r.title || "(no title)"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; a.title = r.title; t.append(a);
     const w = el("td"), chip = el("span", "chip"); chip.append(sw(r.p), document.createTextNode(NAME[r.p])); w.append(chip);
     const sy = r.since_yesterday;
-    tr.append(t, w, el("td", "muted", r.channel || ""), el("td", "muted nw", r.posted || ""), el("td", "n", fmt(r.views)),
+    tr.append(t, w, el("td", "muted nw", r.posted || ""), el("td", "n", fmt(r.views)),
       el("td", "n " + (sy > 0 ? "up" : "muted"), sy == null ? "–" : (sy > 0 ? "+" : "") + fmt(sy)),
       el("td", "n", fmt(r.likes)), el("td", "n", fmt(r.comments)));
     body.append(tr);
   }
 }
 
-// sources.json lists every data file to add up: [{"file": "stats.json", "label": "Squirtle Clips"}, ...]
+// sources.json lists the channels, in page order; each one gets its own section:
+// [{"file": "stats.json", "label": "Squirtle Clips", "sub": "Minecraft Shorts"}, ...]
 async function getJSON(name) {
   const r = await fetch(name + "?ts=" + Date.now(), { cache: "no-store" });
   if (!r.ok) throw new Error(name + " " + r.status);
@@ -282,22 +297,46 @@ function merge(files) {
   return out;
 }
 
-async function load() {
-  try {
-    let sources;
-    try { sources = await getJSON("sources.json"); } catch { sources = [{ file: "stats.json", label: "Squirtle Clips" }]; }
-    const files = (await Promise.all(sources.map(s => getJSON(s.file)
-      .then(d => ({ label: s.label || d.label || s.file, d }))
-      .catch(() => null)))).filter(x => x && x.d.platforms);
-    if (!files.length) throw new Error("no data");
-    D = merge(files); stamp(); tiles(); chart(); table();
-  } catch (e) {
-    if (!D) document.getElementById("updated").textContent = "Waiting for the first update";
+function section(label, sub) {
+  if (!sections.has(label)) {
+    const root = document.getElementById("channel").content.cloneNode(true).firstElementChild;
+    root.id = label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    sections.set(label, { root, el: n => root.querySelector(`[data-el="${n}"]`), D: null, sortKey: "views", desc: true, only: null });
   }
+  const S = sections.get(label);
+  S.el("name").textContent = label;
+  S.el("sub").textContent = (sub ? sub + " · " : "") + P.map(p => NAME[p]).join(", ");
+  return S;
+}
+
+async function load() {
+  let sources;
+  try { sources = await getJSON("sources.json"); } catch { sources = [{ file: "stats.json", label: "Squirtle Clips", sub: "Minecraft Shorts" }]; }
+  const files = await Promise.all(sources.map(s => getJSON(s.file).catch(() => null)));
+  const box = document.getElementById("channels");
+  sources.forEach((s, i) => {
+    const d = files[i], label = s.label || d?.label || s.file;
+    if (!d?.platforms) return;   // keep whatever that section showed last
+    const S = section(label, s.sub);
+    S.D = merge([{ label, d }]);
+    document.getElementById("status")?.remove();
+    if (!S.root.isConnected) {   // keep page order even if an earlier channel loads later
+      const next = sources.slice(i + 1).map(x => sections.get(x.label)?.root).find(x => x?.isConnected);
+      box.insertBefore(S.root, next || null);
+    }
+    stamp(S); tiles(S); chart(S); table(S);
+  });
+  const shown = [...box.querySelectorAll(".channel")];
+  document.getElementById("jump").replaceChildren(...(shown.length < 2 ? [] : shown.map(c => {
+    const a = el("a", "", c.querySelector("h1").textContent); a.href = "#" + c.id; return a;
+  })));
+  if (!jumped && shown.length) { jumped = true; if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView(); }
+  const status = document.getElementById("status");
+  if (status) status.textContent = "Waiting for the first update";
 }
 load();
 setInterval(load, 5 * 60 * 1000);
-setInterval(stamp, 60 * 1000);
+setInterval(() => sections.forEach(stamp), 60 * 1000);
 </script>
 </body>
 </html>
