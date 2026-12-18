@@ -1,10 +1,11 @@
 {
- "checked": "2026-12-18T21:46:46Z",
+ "label": "",
+ "checked": "2026-12-18T21:50:02Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-18T21:45:01Z",
+   "updated": "2026-12-18T21:50:02Z",
    "failing": false,
    "videos": [
     {
@@ -20,7 +21,7 @@
      "title": "Your Friend Can't Hide From These Game Rules",
      "posted": "2026-12-18",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 1361,
+     "views": 1367,
      "likes": 12,
      "comments": 1,
      "since_yesterday": null
@@ -47,17 +48,17 @@
      "title": "You Don't Get Your XP Back When You Die",
      "posted": "2026-12-17",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2110,
+     "views": 2116,
      "likes": 12,
      "comments": 1,
-     "since_yesterday": 342
+     "since_yesterday": 348
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 2,
-   "updated": "2026-12-18T21:45:01Z",
+   "updated": "2026-12-18T21:50:02Z",
    "failing": false,
    "videos": [
     {
@@ -73,7 +74,7 @@
      "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t",
      "posted": "2026-12-18",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
-     "views": 202,
+     "views": 205,
      "likes": 12,
      "comments": 0,
      "since_yesterday": null
@@ -91,33 +92,33 @@
      "title": "this new ice drops your friend in 3.6 seconds 🧊 (tested on Java 26.4)",
      "posted": "2026-12-17",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 726,
+     "views": 727,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 505
+     "since_yesterday": 506
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-17",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3748,
+     "views": 3749,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 3082
+     "since_yesterday": 3083
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-18T21:45:01Z",
+   "updated": "2026-12-18T21:50:02Z",
    "failing": false,
    "videos": [
     {
      "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility… and phan",
      "posted": "2026-12-18",
      "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
-     "views": 150,
+     "views": 167,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -126,16 +127,16 @@
      "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t",
      "posted": "2026-12-18",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 540,
-     "likes": 7,
-     "comments": 0,
+     "views": 1050,
+     "likes": 9,
+     "comments": 1,
      "since_yesterday": null
     },
     {
      "title": "Throwing snowballs at the Warden can get you killed. One snowball sends it to check the no",
      "posted": "2026-12-18",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7227,
+     "views": 7229,
      "likes": 54,
      "comments": 0,
      "since_yesterday": null
@@ -153,24 +154,24 @@
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-18",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 20659,
+     "views": 20676,
      "likes": 241,
      "comments": 1,
-     "since_yesterday": 18308
+     "since_yesterday": 18325
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 5,
-   "updated": "2026-12-18T21:45:01Z",
+   "updated": "2026-12-18T21:50:02Z",
    "failing": false,
    "videos": [
     {
      "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility… and phan",
      "posted": "2026-12-18",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 61,
+     "views": 83,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -179,7 +180,7 @@
      "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t",
      "posted": "2026-12-18",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 161,
+     "views": 252,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -188,7 +189,7 @@
      "title": "Throwing snowballs at the Warden can get you killed. One snowball sends it to check the no",
      "posted": "2026-12-18",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4792,
+     "views": 4795,
      "likes": 27,
      "comments": 0,
      "since_yesterday": null
@@ -237,19 +238,19 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 6821,
+    "views": 6833,
     "followers": 3
    },
    "tiktok": {
-    "views": 5079,
+    "views": 5084,
     "followers": 2
    },
    "instagram": {
-    "views": 32211,
+    "views": 32757,
     "followers": 3
    },
    "facebook": {
-    "views": 10207,
+    "views": 10323,
     "followers": 5
    }
   }
