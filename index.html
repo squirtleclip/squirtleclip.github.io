@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squirtle Clips · Live stats</title>
+<meta name="description" content="Live YouTube stats for Squirtle Clips Minecraft Shorts.">
+<style>
+  :root {
+    --bg: #f6f6f6; --surface: #ffffff; --line: #e6e6e6; --track: #efefef;
+    --text: #191919; --text-2: #666666;
+    --series: #257de0; --good: #006c10; --bad: #b3261e;
+    --shadow: 0 1px 2px rgba(0,0,0,.06), 0 2px 8px rgba(0,0,0,.04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111111; --surface: #191919; --line: #2c2c2c; --track: #262626;
+      --text: #efefef; --text-2: #9c9c9c;
+      --series: #338ced; --good: #53c556; --bad: #ff7b72;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 28px 20px 48px; }
+  a { color: inherit; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+  header img { width: 64px; height: 64px; border-radius: 50%; background: var(--track); }
+  header h1 { margin: 0; font-size: 26px; }
+  header .sub { color: var(--text-2); font-size: 14px; }
+  header .sub a { color: var(--text-2); }
+  .live { margin-left: auto; color: var(--text-2); font-size: 13px; text-align: right; }
+  .live .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+               background: var(--good); margin-right: 6px; vertical-align: 1px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+          box-shadow: var(--shadow); padding: 18px 20px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 12px; }
+  .tile .label { color: var(--text-2); font-size: 13px; }
+  .tile .value { font-size: 34px; font-weight: 700; letter-spacing: -.5px; margin-top: 2px; }
+  .tile .delta { font-size: 13px; color: var(--text-2); margin-top: 2px; }
+  .tile .delta.up { color: var(--good); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } header { flex-wrap: wrap; } .live { margin-left: 0; text-align: left; width: 100%; } }
+  h2 { font-size: 15px; margin: 0 0 12px; }
+  .muted { color: var(--text-2); font-size: 14px; }
+  .chart { position: relative; }
+  .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .axis { fill: var(--text-2); font-size: 11px; }
+  .grid-line { stroke: var(--line); stroke-width: 1; }
+  .tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--text);
+         border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px;
+         box-shadow: 0 4px 14px rgba(0,0,0,.15); white-space: nowrap; display: none; z-index: 2; }
+  .tip b { display: block; }
+  .bars { display: grid; gap: 10px; }
+  .bar-row { display: grid; grid-template-columns: minmax(0, 1.4fr) 1.4fr 48px; gap: 10px; align-items: center;
+             text-decoration: none; padding: 2px 0; border-radius: 6px; }
+  .bar-row:hover .bar-fill, .bar-row:focus .bar-fill { filter: brightness(1.12); }
+  .bar-row .name { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bar-track { height: 14px; background: var(--track); border-radius: 4px; }
+  .bar-fill { height: 14px; background: var(--series); border-radius: 0 4px 4px 0; min-width: 4px; }
+  .bar-row .num { font-size: 13px; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+  .videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+  .vid { text-decoration: none; display: block; }
+  .vid .thumb { aspect-ratio: 9/16; width: 100%; object-fit: cover; border-radius: 10px; background: var(--track); display: block; }
+  .vid .t { font-size: 14px; font-weight: 600; margin: 8px 0 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .vid .m { font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+  .vid:hover .t { text-decoration: underline; }
+  details { margin-top: 14px; }
+  summary { cursor: pointer; color: var(--text-2); font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  th, td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  footer { color: var(--text-2); font-size: 12px; margin-top: 20px; text-align: center; }
+  .empty { padding: 28px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img id="avatar" alt="">
+    <div>
+      <h1 id="title">Squirtle Clips</h1>
+      <div class="sub"><a id="handle" href="https://www.youtube.com/@squirtleclips" target="_blank" rel="noopener">@squirtleclips</a> · Minecraft Shorts</div>
+    </div>
+    <div class="live"><span class="dot"></span><span id="updated">Loading…</span></div>
+  </header>
+
+  <section class="tiles" id="tiles"></section>
+
+  <section class="grid2">
+    <div class="card">
+      <h2>Total views over time</h2>
+      <div class="chart" id="trend"></div>
+    </div>
+    <div class="card">
+      <h2>Views per Short</h2>
+      <div class="bars" id="bars"></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Shorts</h2>
+    <div class="videos" id="videos"></div>
+    <details id="table-wrap"><summary>Show as a table</summary><div id="table"></div></details>
+  </section>
+
+  <footer>Numbers come from YouTube and refresh every hour. YouTube rounds subscriber counts.</footer>
+</main>
+
+<script>
+const nf = new Intl.NumberFormat('en');
+const fmt = n => nf.format(n);
+const compact = n => new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 }).format(n);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const ytUrl = id => 'https://www.youtube.com/shorts/' + encodeURIComponent(id);
+
+function ago(iso) {
+  const s = (Date.now() - new Date(iso)) / 1000;
+  if (s < 90) return 'just now';
+  if (s < 3600) return Math.round(s / 60) + ' min ago';
+  if (s < 86400) return Math.round(s / 3600) + ' h ago';
+  return Math.round(s / 86400) + ' days ago';
+}
+
+function gainSince(history, key, hours) {
+  if (!history || history.length < 2) return null;
+  const last = history[history.length - 1];
+  const cutoff = new Date(last.t) - hours * 3600e3;
+  let base = null;
+  for (const h of history) { if (new Date(h.t) <= cutoff) base = h; }
+  if (!base) base = history[0];
+  if (base === last) return null;
+  return last[key] - base[key];
+}
+
+function tiles(d) {
+  const box = document.getElementById('tiles'); box.replaceChildren();
+  const h = d.history || [];
+  const items = [
+    ['Subscribers', d.channel.subs, gainSince(h, 'subs', 24)],
+    ['Total views', d.channel.views, gainSince(h, 'views', 24)],
+    ['Videos posted', d.channel.videos, null],
+    ['Likes on Shorts', d.videos.reduce((a, v) => a + v.likes, 0), null],
+  ];
+  for (const [label, val, gain] of items) {
+    const t = el('div', 'card tile');
+    t.append(el('div', 'label', label), el('div', 'value', fmt(val)));
+    if (gain != null) {
+      const up = gain > 0;
+      t.append(el('div', 'delta' + (up ? ' up' : ''), (up ? '▲ +' + fmt(gain) : '— no change') + ' in last 24 h'));
+    }
+    box.append(t);
+  }
+}
+
+function trend(d) {
+  const box = document.getElementById('trend'); box.replaceChildren();
+  const h = (d.history || []).map(p => ({ t: new Date(p.t), v: p.views }));
+  if (h.length < 2) { box.append(el('div', 'muted empty', 'The line fills in as the hourly checks come in.')); return; }
+  const W = 480, H = 220, L = 48, R = 12, T = 10, B = 26;
+  const t0 = h[0].t, t1 = h[h.length - 1].t;
+  let vMin = Math.min(...h.map(p => p.v)), vMax = Math.max(...h.map(p => p.v));
+  if (vMax === vMin) { vMax += 1; vMin = Math.max(0, vMin - 1); }
+  const x = t => L + (W - L - R) * (t - t0) / ((t1 - t0) || 1);
+  const y = v => T + (H - T - B) * (1 - (v - vMin) / (vMax - vMin));
+  const ns = 'http://www.w3.org/2000/svg';
+  const s = document.createElementNS(ns, 'svg'); s.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  s.setAttribute('role', 'img'); s.setAttribute('aria-label', 'Total channel views over time');
+  const add = (tag, attrs, text) => { const n = document.createElementNS(ns, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (text != null) n.textContent = text; s.append(n); return n; };
+  for (let i = 0; i <= 3; i++) {
+    const v = vMin + (vMax - vMin) * i / 3, yy = y(v);
+    add('line', { x1: L, x2: W - R, y1: yy, y2: yy, class: 'grid-line' });
+    add('text', { x: L - 8, y: yy + 4, 'text-anchor': 'end', class: 'axis' }, compact(Math.round(v)));
+  }
+  const df = new Intl.DateTimeFormat('en', { month: 'short', day: 'numeric' });
+  add('text', { x: L, y: H - 6, class: 'axis' }, df.format(t0));
+  add('text', { x: W - R, y: H - 6, 'text-anchor': 'end', class: 'axis' }, df.format(t1));
+  const pts = h.map(p => `${x(p.t).toFixed(1)},${y(p.v).toFixed(1)}`).join(' ');
+  add('polyline', { points: pts, fill: 'none', stroke: 'var(--series)', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
+  const cross = add('line', { y1: T, y2: H - B, stroke: 'var(--text-2)', 'stroke-width': 1, 'stroke-dasharray': '3 3', visibility: 'hidden' });
+  const dot = add('circle', { r: 5, fill: 'var(--series)', stroke: 'var(--surface)', 'stroke-width': 2, visibility: 'hidden' });
+  const hit = add('rect', { x: L, y: T, width: W - L - R, height: H - T - B, fill: 'transparent' });
+  box.append(s);
+  const tip = el('div', 'tip'); box.append(tip);
+  const dtf = new Intl.DateTimeFormat('en', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  hit.addEventListener('pointermove', e => {
+    const r = s.getBoundingClientRect(), mx = (e.clientX - r.left) * W / r.width;
+    let best = h[0]; for (const p of h) if (Math.abs(x(p.t) - mx) < Math.abs(x(best.t) - mx)) best = p;
+    const px = x(best.t), py = y(best.v);
+    cross.setAttribute('x1', px); cross.setAttribute('x2', px); cross.setAttribute('visibility', 'visible');
+    dot.setAttribute('cx', px); dot.setAttribute('cy', py); dot.setAttribute('visibility', 'visible');
+    tip.replaceChildren(el('b', null, fmt(best.v) + ' views'), document.createTextNode(dtf.format(best.t)));
+    tip.style.display = 'block';
+    const left = px * r.width / W, w = tip.offsetWidth;
+    tip.style.left = Math.min(Math.max(left - w / 2, 0), r.width - w) + 'px';
+    tip.style.top = Math.max(py * r.height / H - tip.offsetHeight - 12, 0) + 'px';
+  });
+  hit.addEventListener('pointerleave', () => { tip.style.display = 'none'; cross.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); });
+}
+
+function bars(d) {
+  const box = document.getElementById('bars'); box.replaceChildren();
+  const vids = d.videos.slice(0, 10);
+  if (!vids.length) { box.append(el('div', 'muted empty', 'No Shorts posted yet. They show up here automatically.')); return; }
+  const max = Math.max(...vids.map(v => v.views), 1);
+  for (const v of vids) {
+    const a = el('a', 'bar-row'); a.href = ytUrl(v.id); a.target = '_blank'; a.rel = 'noopener';
+    a.title = `${v.title}\n${fmt(v.views)} views · ${fmt(v.likes)} likes · ${fmt(v.comments)} comments`;
+    const track = el('div', 'bar-track'), fill = el('div', 'bar-fill');
+    fill.style.width = (100 * v.views / max) + '%'; track.append(fill);
+    a.append(el('span', 'name', v.title), track, el('span', 'num', compact(v.views)));
+    box.append(a);
+  }
+}
+
+function videos(d) {
+  const box = document.getElementById('videos'); box.replaceChildren();
+  const wrap = document.getElementById('table-wrap');
+  if (!d.videos.length) { box.append(el('div', 'muted', 'No Shorts posted yet.')); wrap.hidden = true; return; }
+  wrap.hidden = false;
+  const df = new Intl.DateTimeFormat('en', { month: 'short', day: 'numeric', year: 'numeric' });
+  for (const v of d.videos) {
+    const a = el('a', 'vid'); a.href = ytUrl(v.id); a.target = '_blank'; a.rel = 'noopener';
+    const img = el('img', 'thumb'); img.loading = 'lazy'; img.alt = ''; if (v.thumb) img.src = v.thumb;
+    a.append(img, el('div', 't', v.title),
+      el('div', 'm', `👁 ${compact(v.views)} · 👍 ${compact(v.likes)} · 💬 ${compact(v.comments)}`),
+      el('div', 'm', df.format(new Date(v.published))));
+    box.append(a);
+  }
+  const tbl = el('table'); const hr = el('tr');
+  for (const [h, n] of [['Short'], ['Posted'], ['Views', 1], ['Likes', 1], ['Comments', 1]]) hr.append(el('th', n ? 'n' : '', h));
+  tbl.append(hr);
+  for (const v of d.videos) {
+    const r = el('tr');
+    r.append(el('td', '', v.title), el('td', '', df.format(new Date(v.published))),
+      el('td', 'n', fmt(v.views)), el('td', 'n', fmt(v.likes)), el('td', 'n', fmt(v.comments)));
+    tbl.append(r);
+  }
+  document.getElementById('table').replaceChildren(tbl);
+}
+
+let data = null;
+function render() {
+  if (!data) return;
+  document.getElementById('updated').textContent = 'Updated ' + ago(data.checked);
+  document.getElementById('title').textContent = data.channel.title || 'Squirtle Clips';
+  if (data.channel.avatar) document.getElementById('avatar').src = data.channel.avatar;
+  tiles(data); trend(data); bars(data); videos(data);
+}
+
+async function load() {
+  try {
+    const r = await fetch('stats.json?ts=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    if (!d.channel) throw new Error('no data yet');
+    data = d; render();
+  } catch (e) {
+    if (!data) {
+      document.getElementById('updated').textContent = 'Waiting for the first check';
+      document.getElementById('bars').replaceChildren(el('div', 'muted empty', 'Stats appear here after the first hourly check.'));
+    }
+  }
+}
+load();
+setInterval(load, 10 * 60 * 1000);                                  // fetch fresh numbers every 10 min
+setInterval(() => data && (document.getElementById('updated').textContent = 'Updated ' + ago(data.checked)), 60 * 1000);
+</script>
+</body>
+</html>
