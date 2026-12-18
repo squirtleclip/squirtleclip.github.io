@@ -1,19 +1,257 @@
 {
- "channel": {
-  "title": "squirtleclips",
-  "handle": "squirtleclips",
-  "avatar": "https://yt3.ggpht.com/-jHScv4lF6GnzhUShjMqO_yvkmqpgDOxkHdlC3wOv0Zy5yyoOgye5kxfDoVDIkQnYCuNBTDpcw=s240-c-k-c0x00ffffff-no-rj",
-  "subs": 0,
-  "views": 0,
-  "videos": 0
+ "checked": "2026-12-18T21:40:02Z",
+ "platforms": {
+  "youtube": {
+   "account": "squirtleclips",
+   "followers": 3,
+   "updated": "2026-12-18T21:40:02Z",
+   "failing": false,
+   "videos": [
+    {
+     "title": "How To Catch The Friend Stealing Your Diamonds",
+     "posted": "2026-12-18",
+     "url": "https://youtube.com/shorts/hxnRp-1SdDI",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Your Friend Can't Hide From These Game Rules",
+     "posted": "2026-12-18",
+     "url": "https://youtube.com/shorts/Vke5yCMb_V8",
+     "views": 1356,
+     "likes": 12,
+     "comments": 1,
+     "since_yesterday": null
+    },
+    {
+     "title": "Throwing Snowballs at the Warden Can Get You Killed",
+     "posted": "2026-12-18",
+     "url": "https://youtube.com/shorts/0rHq9XP39fk",
+     "views": 1140,
+     "likes": 14,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "This New Ice Drops Your Friend in 3.6 Seconds",
+     "posted": "2026-12-18",
+     "url": "https://youtube.com/shorts/T6sC3duHYjQ",
+     "views": 2208,
+     "likes": 20,
+     "comments": 0,
+     "since_yesterday": 1668
+    },
+    {
+     "title": "You Don't Get Your XP Back When You Die",
+     "posted": "2026-12-17",
+     "url": "https://youtube.com/shorts/ElfdwZhSiok",
+     "views": 2116,
+     "likes": 12,
+     "comments": 1,
+     "since_yesterday": 348
+    }
+   ]
+  },
+  "tiktok": {
+   "account": "Squirtle Clips",
+   "followers": 2,
+   "updated": "2026-12-18T21:40:02Z",
+   "failing": false,
+   "videos": [
+    {
+     "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility… and phan",
+     "posted": "2026-12-18",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
+     "views": 195,
+     "likes": 11,
+     "comments": 1,
+     "since_yesterday": null
+    },
+    {
+     "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t",
+     "posted": "2026-12-18",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
+     "views": 201,
+     "likes": 12,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Throwing snowballs at the Warden can get you killed",
+     "posted": "2026-12-18",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7720615195571244318",
+     "views": 208,
+     "likes": 10,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "this new ice drops your friend in 3.6 seconds 🧊 (tested on Java 26.4)",
+     "posted": "2026-12-17",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
+     "views": 726,
+     "likes": 22,
+     "comments": 0,
+     "since_yesterday": 505
+    },
+    {
+     "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
+     "posted": "2026-12-17",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
+     "views": 3748,
+     "likes": 71,
+     "comments": 1,
+     "since_yesterday": 3082
+    }
+   ]
+  },
+  "instagram": {
+   "account": "@squirtleclip",
+   "followers": 3,
+   "updated": "2026-12-18T21:40:02Z",
+   "failing": false,
+   "videos": [
+    {
+     "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility… and phan",
+     "posted": "2026-12-18",
+     "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
+     "views": 112,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t",
+     "posted": "2026-12-18",
+     "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
+     "views": 157,
+     "likes": 2,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Throwing snowballs at the Warden can get you killed. One snowball sends it to check the no",
+     "posted": "2026-12-18",
+     "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
+     "views": 7224,
+     "likes": 54,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "This new ice drops your friend in 3.6 seconds 🧊",
+     "posted": "2026-12-18",
+     "url": "https://www.instagram.com/reel/DhEqxi7BfZj/",
+     "views": 3635,
+     "likes": 52,
+     "comments": 0,
+     "since_yesterday": 1258
+    },
+    {
+     "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
+     "posted": "2026-12-18",
+     "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
+     "views": 20642,
+     "likes": 241,
+     "comments": 1,
+     "since_yesterday": 18291
+    }
+   ]
+  },
+  "facebook": {
+   "account": "Squirtle Clips",
+   "followers": 5,
+   "updated": "2026-12-18T21:40:02Z",
+   "failing": false,
+   "videos": [
+    {
+     "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility… and phan",
+     "posted": "2026-12-18",
+     "url": "https://www.facebook.com/reel/1718379273341293/",
+     "views": 45,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t",
+     "posted": "2026-12-18",
+     "url": "https://www.facebook.com/reel/995451550020449/",
+     "views": 94,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Throwing snowballs at the Warden can get you killed. One snowball sends it to check the no",
+     "posted": "2026-12-18",
+     "url": "https://www.facebook.com/reel/40880871664891621/",
+     "views": 4791,
+     "likes": 27,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
+     "posted": "2026-12-18",
+     "url": "https://www.facebook.com/reel/985555661101157/",
+     "views": 4888,
+     "likes": 19,
+     "comments": 0,
+     "since_yesterday": 4205
+    },
+    {
+     "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
+     "posted": "2026-12-18",
+     "url": "https://www.facebook.com/reel/1513512300685319/",
+     "views": 303,
+     "likes": 3,
+     "comments": 0,
+     "since_yesterday": 36
+    }
+   ]
+  }
  },
- "videos": [],
- "checked": "2026-12-18T21:36:51Z",
- "history": [
+ "days": [
   {
-   "t": "2026-12-18T21:36:51Z",
-   "subs": 0,
-   "views": 0
+   "date": "2026-12-17",
+   "youtube": {
+    "views": 2308,
+    "followers": 1
+   },
+   "tiktok": {
+    "views": 887,
+    "followers": 0
+   },
+   "instagram": {
+    "views": 4728,
+    "followers": 1
+   },
+   "facebook": {
+    "views": 950,
+    "followers": 0
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "youtube": {
+    "views": 6822,
+    "followers": 3
+   },
+   "tiktok": {
+    "views": 5078,
+    "followers": 2
+   },
+   "instagram": {
+    "views": 31770,
+    "followers": 3
+   },
+   "facebook": {
+    "views": 10121,
+    "followers": 5
+   }
   }
  ]
 }
