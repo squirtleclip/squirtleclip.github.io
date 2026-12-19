@@ -181,7 +181,7 @@ def main():
         f.write("\n")
 
     git("pull", "-q", "--rebase", "--autostash")
-    git("add", name)
+    git("add", name, *[x for x in os.environ.get("PUBLISH_ALSO", "").split() if os.path.exists(os.path.join(SITE, x))])
     r = git("commit", "-q", "-m", f"Update {name}")
     if r.returncode != 0:
         log("commit: " + (r.stdout + r.stderr).strip()[:300])

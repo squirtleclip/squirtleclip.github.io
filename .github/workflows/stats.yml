@@ -1,7 +1,7 @@
 # Updates the page from GitHub's computers every 10 minutes (no PC needed).
 # 1. unlock the saved state (sign-in tokens + number history), kept encrypted on the cloud-state branch
 # 2. fetch YouTube, TikTok, Instagram and Facebook numbers   (cloud/stats.py)
-# 3. publish the public numbers to stats.json                (scripts/publish.py)
+# 3. build the page (index.html + img/) and publish it with stats.json   (cloud/template.html, scripts/publish.py)
 # 4. lock the state again and save it (TikTok gives a new token on every refresh, so this always runs)
 name: Update stats
 on:
@@ -35,20 +35,26 @@ jobs:
           tar -xzf "$RUNNER_TEMP/state.tgz" -C "$RUNNER_TEMP/s"
           mkdir -p ~/.squirtle-dashboard cloud/data
           cp "$RUNNER_TEMP"/s/private/* ~/.squirtle-dashboard/
-          cp "$RUNNER_TEMP"/s/data/* cloud/data/
+          cp -r "$RUNNER_TEMP"/s/data/. cloud/data/
           test -s ~/.squirtle-dashboard/tokens.json
           echo "ready=yes" >> "$GITHUB_OUTPUT"
 
       - name: Fetch numbers
         if: steps.load.outputs.ready == 'yes'
-        run: python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_fetch()"
+        run: |
+          pip install -q pillow || true    # shrinks the Short pictures; without it they are kept as they come
+          python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_fetch()"
+
+      - name: Build the page
+        if: steps.load.outputs.ready == 'yes'
+        run: python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_build_site('.')"
 
       - name: Publish stats.json
         if: steps.load.outputs.ready == 'yes'
         run: |
           git config user.name squirtleclip
           git config user.email 370880991+squirtleclip@users.noreply.github.com
-          python3 scripts/publish.py cloud/data/history.json
+          PUBLISH_ALSO="index.html img" python3 scripts/publish.py cloud/data/history.json
           tail -n 2 scripts/publish.log
 
       - name: Lock and save state
@@ -61,6 +67,8 @@ jobs:
           cp ~/.squirtle-dashboard/config.json ~/.squirtle-dashboard/tokens.json "$o/private/"
           cp cloud/data/history.json "$o/data/"
           [ -f cloud/data/recent-stats.json ] && cp cloud/data/recent-stats.json "$o/data/"
+          [ -f cloud/data/live.json ] && cp cloud/data/live.json "$o/data/"
+          [ -d cloud/data/img ] && cp -r cloud/data/img "$o/data/"
           tar -czf "$RUNNER_TEMP/new.tgz" -C "$o" .
           mkdir "$RUNNER_TEMP/st" && cd "$RUNNER_TEMP/st"
           openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/new.tgz" -out state.enc

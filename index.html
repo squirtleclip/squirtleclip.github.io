@@ -3,867 +3,736 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Squirtle Clips · Live stats</title>
-<meta name="description" content="Live stats for Squirtle Clips and Lantern Legends on YouTube, TikTok, Instagram and Facebook.">
+<title>Squirtle Clips stats</title>
+<link rel="icon" href="img/avatar_youtube.jpg">
 <style>
   :root {
-    --bg: #f4f5f7; --surface: #ffffff; --surface-2: #f8f9fa; --line: #e4e6ea; --track: #eef0f2;
-    --text: #191919; --text-2: #626770; --good: #006c10; --warn: #8a5a00;
-    /* fixed series order: YouTube, TikTok, Instagram, Facebook */
-    --youtube: #257de0; --tiktok: #f47230; --instagram: #00b894; --facebook: #f2a600;
-    --shadow: 0 1px 2px rgba(16,24,40,.05), 0 4px 16px rgba(16,24,40,.05);
-    --radius: 16px;
+    color-scheme: dark;
+    --bg:#0d1014; --surface:#161a20; --surface-2:#1d222a; --line:#272d36; --line-2:#343b46;
+    --text:#eef1f4; --text-2:#a3abb6; --text-3:#78818d;
+    /* platform colors: validated as a set on --surface (dark, adjacent pairs, in this order) */
+    --youtube:#ef5350; --instagram:#c46ae0; --tiktok:#10a3a0; --facebook:#4c8ef0;
+    --heat:92,211,138;            /* calendar: one hue, more views = stronger */
+    --up:#5cd38a; --warn:#f3c95b; --accent:#7fb8ff;
+    --r:14px;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #0e0f11; --surface: #17181b; --surface-2: #1d1f23; --line: #2a2d32; --track: #25282d;
-      --text: #f0f1f3; --text-2: #9ca1a9; --good: #53c556; --warn: #f3c95b;
-      --youtube: #338ced; --tiktok: #e76624; --instagram: #00a888; --facebook: #d28e05;
-      --shadow: none;
-    }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text);
-         font: 15px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
-  main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 56px; }
-  a { color: inherit; }
-  .num, .v, td.n { font-variant-numeric: tabular-nums; }
-  .muted { color: var(--text-2); }
-  .up { color: var(--good); }
-  .warn { color: var(--warn); }
-  .nw { white-space: nowrap; }
-  .empty { color: var(--text-2); padding: 28px; text-align: center; }
-  .sw { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; }
-  h2 { font-size: 16px; margin: 0; }
-  .card-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-  .card-head .hint { color: var(--text-2); font-size: 13px; }
+  * { box-sizing:border-box; }
+  html { background:var(--bg); }
+  body { margin:0; color:var(--text); font:14.5px/1.45 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif; }
+  button { font:inherit; color:inherit; }
+  main { max-width:1240px; margin:0 auto; padding:22px 20px 70px; }
+  a { color:inherit; }
+  .mute { color:var(--text-2); } .faint { color:var(--text-3); }
+  .num { font-variant-numeric:tabular-nums; }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:18px; min-width:0; }
+  h2 { font-size:15px; font-weight:600; margin:0; }
+  .card-h { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; flex-wrap:wrap; }
+  .sub { font-size:12.5px; color:var(--text-2); }
 
-  /* top bar */
-  .topbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
-  .brand { font-weight: 800; font-size: 18px; letter-spacing: -.2px; display: flex; align-items: center; gap: 10px; }
-  .brand .stripe { display: inline-flex; gap: 3px; }
-  .brand .stripe i { width: 6px; height: 18px; border-radius: 3px; display: block; }
-  #jump { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; }
-  #jump a { color: var(--text-2); border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; font-size: 13px; text-decoration: none; }
-  #jump a:hover { color: var(--text); border-color: var(--text-2); }
+  /* header */
+  header { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
+  .me { width:52px; height:52px; border-radius:50%; object-fit:cover; background:var(--surface-2); border:2px solid var(--line-2); }
+  header h1 { font-size:22px; margin:0; letter-spacing:-.01em; }
+  .accts { display:flex; gap:6px; margin-top:4px; flex-wrap:wrap; }
+  .acct { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-2); background:var(--surface);
+          border:1px solid var(--line); border-radius:999px; padding:3px 9px 3px 3px; }
+  .acct img, .acct .ph { width:20px; height:20px; border-radius:50%; object-fit:cover; display:grid; place-items:center; }
+  .live { margin-left:auto; text-align:right; font-size:12.5px; color:var(--text-2); }
+  .pulse { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--up); margin-right:6px;
+           box-shadow:0 0 0 0 rgba(92,211,138,.6); animation:pulse 2s infinite; vertical-align:1px; }
+  .pulse.off { background:var(--warn); animation:none; }
+  @keyframes pulse { 70% { box-shadow:0 0 0 8px rgba(92,211,138,0); } 100% { box-shadow:0 0 0 0 rgba(92,211,138,0); } }
+  .warnline { color:var(--warn); }
+  .other { display:inline-block; margin-top:6px; font-size:12.5px; color:var(--accent); text-decoration:none; }
+  .other:hover { text-decoration:underline; }
 
-  /* all-channels overview */
-  .overview { margin-bottom: 36px; }
-  .overview .rows { display: grid; gap: 0; margin-top: 14px; }
-  .overview .row { display: grid; grid-template-columns: minmax(160px, 1.4fr) repeat(5, minmax(100px, 1fr)); gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); align-items: baseline; font-size: 14px; }
-  .overview .row.hd { font-size: 12px; color: var(--text-2); font-weight: 600; border-top: 0; padding-top: 0; }
-  .overview .row > :not(:first-child) { text-align: right; }
-  .overview .row a { text-decoration: none; font-weight: 600; } .overview .row a:hover { text-decoration: underline; }
+  /* platform icons */
+  .ico { width:16px; height:16px; flex:none; display:inline-block; vertical-align:-3px; }
+  .badge { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:7px; flex:none; }
+  .badge .ico { width:13px; height:13px; color:#fff; }
 
-  /* channel header */
-  .channel + .channel { margin-top: 52px; }
-  .ch-head { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; }
-  .ch-head h1 { margin: 0; font-size: 30px; letter-spacing: -.6px; line-height: 1.1; }
-  .ch-head .sub { color: var(--text-2); font-size: 14px; margin-top: 4px; }
-  .live { margin-left: auto; color: var(--text-2); font-size: 13px; text-align: right; }
-  .live .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--good); margin-right: 6px; vertical-align: 1px;
-               box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 60%, transparent); animation: pulse 2.4s infinite; }
-  .live.stale .dot { background: var(--warn); animation: none; }
-  .live .note { color: var(--warn); }
-  @keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 55%, transparent); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+  /* layout */
+  .top { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr); gap:14px; }
+  .grid2 { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:14px; margin-top:14px; }
+  .grid2.wide { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); }
+  @media (max-width:900px) { .top, .grid2, .grid2.wide { grid-template-columns:1fr; } .live { margin-left:0; text-align:left; width:100%; } }
 
-  /* hero: totals across all platforms */
-  .hero { position: relative; overflow: hidden; padding: 22px 22px 18px; margin-bottom: 12px; }
-  .hero::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
-                  background: linear-gradient(90deg, var(--youtube) 0 25%, var(--tiktok) 25% 50%, var(--instagram) 50% 75%, var(--facebook) 75%); }
-  .hero-grid { display: grid; grid-template-columns: 1.5fr repeat(5, 1fr); gap: 18px 22px; align-items: end; }
-  .stat .k { color: var(--text-2); font-size: 13px; white-space: nowrap; }
-  .stat .v { font-size: 26px; font-weight: 750; letter-spacing: -.5px; margin-top: 2px; white-space: nowrap; }
-  .stat .s { color: var(--text-2); font-size: 12px; margin-top: 1px; white-space: nowrap; }
-  .stat.big .v { font-size: 48px; letter-spacing: -1.4px; line-height: 1.05; }
-  .stat .v.time { font-size: 22px; }
+  /* hero */
+  .hero-k { font-size:13px; color:var(--text-2); display:flex; align-items:center; gap:8px; }
+  .hero-v { font-size:56px; font-weight:700; letter-spacing:-.02em; line-height:1.05; margin:6px 0 4px; }
+  .hero-s { font-size:13px; color:var(--text-2); }
+  .up { color:var(--up); } .down { color:var(--text-2); }
+  .minis { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:16px; }
+  .mini { background:var(--surface-2); border-radius:10px; padding:10px 12px; }
+  .mini .k { font-size:12px; color:var(--text-2); } .mini .v { font-size:20px; font-weight:650; margin-top:2px; }
+  .spark { width:100%; height:64px; display:block; margin-top:12px; }
+  .insights { display:flex; flex-direction:column; gap:7px; margin-top:16px; }
+  .insight { display:flex; gap:9px; align-items:flex-start; font-size:13.5px; background:var(--surface-2); border-radius:10px; padding:9px 11px; }
+  .insight b { font-weight:600; }
+  .insight .dot { margin-top:6px; }
+  .insight.warn { border:1px solid #5a4a1c; background:#241f12; }
 
-  /* platform cards */
-  .plats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; }
-  .plat { border-top: 4px solid var(--c); padding-top: 14px; display: flex; flex-direction: column; gap: 10px; transition: transform .15s, box-shadow .15s; }
-  .plat:hover { transform: translateY(-2px); }
-  .plat .name { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; min-width: 0; }
-  .plat .name .acct { color: var(--text-2); font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .plat .views { font-size: 34px; font-weight: 750; letter-spacing: -.8px; line-height: 1.05; }
-  .plat .views small { font-size: 13px; font-weight: 400; color: var(--text-2); letter-spacing: 0; margin-left: 4px; }
-  .plat .spark { height: 36px; }
-  .plat .spark svg { display: block; width: 100%; height: 36px; overflow: visible; }
-  .plat dl { display: grid; grid-template-columns: 1fr auto; gap: 5px 10px; margin: 0; font-size: 13px; }
-  .plat dt { color: var(--text-2); }
-  .plat dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .plat.off { opacity: .6; }
+  /* calendar */
+  .cal-nav { display:flex; align-items:center; gap:4px; }
+  .icon-btn { background:transparent; border:1px solid var(--line); border-radius:8px; width:30px; height:30px; cursor:pointer; color:var(--text-2); }
+  .icon-btn:hover { background:var(--surface-2); color:var(--text); }
+  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+  .cal .dow { font-size:11px; color:var(--text-3); text-align:center; padding-bottom:2px; }
+  .day { aspect-ratio:1/1; border-radius:9px; border:1px solid transparent; background:var(--surface-2); cursor:pointer; position:relative;
+         display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:0; min-height:34px; }
+  .day .n { font-size:13px; font-variant-numeric:tabular-nums; }
+  .day .dots { display:flex; gap:3px; height:5px; }
+  .day .dots i { width:5px; height:5px; border-radius:50%; background:var(--text); }
+  .day.today .n { font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+  .day.sel { border-color:var(--text); box-shadow:0 0 0 1px var(--text) inset; }
+  .day.out { visibility:hidden; }
+  .day.future { opacity:.35; cursor:default; }
+  .day:hover:not(.future) { border-color:var(--line-2); }
+  .cal-legend { display:flex; align-items:center; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--text-2); margin-top:12px; }
+  .ramp { display:inline-flex; gap:2px; vertical-align:-2px; margin:0 4px; } .ramp i { width:12px; height:12px; border-radius:3px; }
+  .posted-list { margin-top:14px; display:flex; flex-direction:column; gap:8px; }
+
+  /* short rows (top 5, posted that day) */
+  .srow { display:grid; grid-template-columns:auto 40px minmax(0,1fr) auto; gap:12px; align-items:center; padding:8px; border-radius:11px;
+          cursor:pointer; border:1px solid transparent; background:none; text-align:left; width:100%; }
+  .srow:hover { background:var(--surface-2); border-color:var(--line); }
+  .srow .rank { font-size:13px; color:var(--text-3); width:16px; text-align:center; font-variant-numeric:tabular-nums; }
+  .thumb { width:40px; height:62px; border-radius:7px; object-fit:cover; background:var(--surface-2); display:block; }
+  .srow .t { font-size:13.5px; font-weight:550; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .srow .meta { display:flex; align-items:center; gap:5px; margin-top:5px; font-size:12px; color:var(--text-3); white-space:nowrap; }
+  .srow .val { text-align:right; font-weight:650; font-variant-numeric:tabular-nums; font-size:15px; white-space:nowrap; min-width:58px; }
+  .srow .val small { display:block; font-weight:400; font-size:11.5px; color:var(--text-3); }
+  .stack { display:flex; gap:2px; height:6px; margin-top:7px; border-radius:3px; overflow:hidden; }
+  .stack i { display:block; height:100%; min-width:2px; }
+  .seg { display:inline-flex; flex-wrap:wrap; background:var(--surface-2); border-radius:10px; padding:3px; gap:2px; }
+  .seg button { background:transparent; border:0; border-radius:8px; padding:5px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer; }
+  .seg button.on { background:var(--line-2); color:var(--text); }
 
   /* chart */
-  .seg { display: inline-flex; background: var(--track); border-radius: 999px; padding: 3px; margin-left: auto; }
-  .seg button { border: 0; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
-  .seg button.on { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); font-weight: 600; }
-  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin-bottom: 8px; }
-  .legend span { display: flex; align-items: center; gap: 6px; }
-  .chart { position: relative; }
-  .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
-  .axis { fill: var(--text-2); font-size: 11px; }
-  .endlabel { fill: var(--text); font-size: 12px; font-weight: 600; }
-  .grid-line { stroke: var(--line); stroke-width: 1; }
-  .baseline { stroke: var(--text-2); stroke-width: 1; opacity: .5; }
-  .bar-hit { fill: transparent; cursor: default; }
-  .bar-hit:hover, .bar-hit.on { fill: var(--text); fill-opacity: .05; }
-  .tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--text); border: 1px solid var(--line);
-         border-radius: 10px; padding: 8px 11px; font-size: 13px; box-shadow: 0 6px 20px rgba(0,0,0,.16); white-space: nowrap; display: none; z-index: 3; }
-  .tip .h { font-weight: 600; margin-bottom: 3px; }
-  .tip .r { display: flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
-  .tip .r b { margin-left: auto; padding-left: 14px; }
-  .tip .r.t { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 4px; font-weight: 600; }
-  .chart-foot { color: var(--text-2); font-size: 13px; margin-top: 8px; display: flex; gap: 18px; flex-wrap: wrap; }
-  .chart-foot b { color: var(--text); }
-  .chart-table { margin-top: 8px; font-size: 13px; }
-  .chart-table summary { color: var(--text-2); cursor: pointer; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:var(--text-2); margin-bottom:8px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .dot { width:9px; height:9px; border-radius:50%; display:inline-block; flex:none; }
+  svg.chart { width:100%; display:block; overflow:visible; }
+  svg text { fill:var(--text-3); font-size:11px; font-family:inherit; }
+  .share { display:flex; gap:2px; height:14px; border-radius:7px; overflow:hidden; margin:8px 0 12px; }
+  .share i { display:block; height:100%; }
+  .share-rows { display:flex; flex-direction:column; gap:9px; }
+  .share-row { display:grid; grid-template-columns:22px minmax(0,1fr) auto; gap:10px; align-items:center; font-size:13px; }
+  .share-row .bar { height:6px; background:var(--surface-2); border-radius:3px; margin-top:4px; overflow:hidden; }
+  .share-row .bar i { display:block; height:100%; border-radius:3px; }
 
-  section.card + section.card { margin-top: 12px; }
+  /* platform cards */
+  .plats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:14px; }
+  @media (max-width:1000px) { .plats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:520px) { .plats { grid-template-columns:1fr; } .minis { grid-template-columns:1fr 1fr; } .hero-v { font-size:48px; } }
+  .plat { position:relative; overflow:hidden; }
+  .plat::before { content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--c); }
+  .plat-h { display:flex; align-items:center; gap:10px; }
+  .plat-h .av { width:36px; height:36px; border-radius:50%; object-fit:cover; background:var(--surface-2); flex:none; display:grid; place-items:center; }
+  .plat-h .nm { font-size:13px; font-weight:600; display:flex; align-items:center; gap:6px; }
+  .plat-h .ac { font-size:12px; color:var(--text-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .plat .big { font-size:28px; font-weight:700; margin-top:12px; }
+  .plat .row { display:flex; justify-content:space-between; font-size:12.5px; color:var(--text-2); margin-top:4px; }
+  .plat .row b { color:var(--text); font-weight:600; font-variant-numeric:tabular-nums; }
+  .plat .note { font-size:12px; color:var(--warn); margin-top:8px; }
 
-  /* compare + table */
-  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-  .filters button { background: transparent; color: var(--text-2); border: 1px solid var(--line); border-radius: 999px;
-                    padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
-  .filters button.on { color: var(--text); border-color: var(--text-2); background: var(--surface-2); }
-  .scroll { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
-  th, td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; }
-  th { font-size: 12px; color: var(--text-2); font-weight: 600; cursor: pointer; user-select: none; white-space: nowrap; }
-  td.n, th.n { text-align: right; }
-  td.t { max-width: 420px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  td a { text-decoration: none; } td a:hover { text-decoration: underline; }
-  tbody tr:hover td { background: var(--surface-2); }
-  .chip { font-size: 12px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); }
-  .cmp-wrap { position: relative; }
-  .tally { display: flex; gap: 8px 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin-bottom: 8px; }
-  .tally span { display: flex; align-items: center; gap: 6px; }
-  .tally b { color: var(--text); }
-  .cmp { display: grid; grid-template-columns: minmax(230px, 2.2fr) repeat(4, minmax(112px, 1fr)) 84px; min-width: 820px; font-size: 14px; }
-  .cmp > div { padding: 9px 8px; border-bottom: 1px solid var(--line); min-width: 0; }
-  .cmp .hd { font-size: 12px; color: var(--text-2); font-weight: 600; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
-  .cmp .hd.n, .cmp .tot { justify-content: flex-end; text-align: right; }
-  .cmp .name a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
-  .cmp .name a:hover { text-decoration: underline; }
-  .cmp .name .muted { font-size: 12px; }
-  .cmp .cell { cursor: default; }
-  .cmp .num { display: flex; justify-content: space-between; gap: 6px; font-variant-numeric: tabular-nums; }
-  .cmp .num a { text-decoration: none; } .cmp .num a:hover { text-decoration: underline; }
-  .cmp .best .num a { font-weight: 700; }
-  .cmp .tag { font-size: 11px; font-weight: 700; color: var(--text); white-space: nowrap; }
-  .cmp .bar { height: 8px; background: var(--track); border-radius: 4px; margin-top: 6px; overflow: hidden; }
-  .cmp .bar i { display: block; height: 100%; border-radius: 4px; }
-  .cmp .tot { font-weight: 700; font-variant-numeric: tabular-nums; display: flex; align-items: flex-start; }
-  footer { color: var(--text-2); font-size: 12px; margin-top: 28px; text-align: center; }
+  /* all shorts */
+  .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { background:transparent; border:1px solid var(--line); border-radius:999px; padding:4px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer;
+          display:inline-flex; align-items:center; gap:6px; }
+  .chip.on { color:var(--text); border-color:var(--line-2); background:var(--surface-2); }
+  select { background:var(--surface-2); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:5px 8px; font:inherit; font-size:12.5px; }
+  .shorts { display:grid; grid-template-columns:repeat(auto-fill,minmax(178px,1fr)); gap:14px; }
+  .sc { background:var(--surface-2); border:1px solid var(--line); border-radius:13px; overflow:hidden; cursor:pointer; text-align:left; padding:0;
+        display:flex; flex-direction:column; transition:transform .15s, border-color .15s; }
+  .sc:hover { transform:translateY(-2px); border-color:var(--line-2); }
+  .sc .pic { position:relative; aspect-ratio:9/13; background:#0b0d10; }
+  .sc .pic img { width:100%; height:100%; object-fit:cover; display:block; }
+  .sc .pic .ov { position:absolute; inset:auto 0 0 0; padding:26px 10px 8px; background:linear-gradient(transparent, rgba(0,0,0,.85));
+                 display:flex; align-items:flex-end; justify-content:space-between; }
+  .sc .pic .ov b { font-size:20px; font-weight:700; }
+  .sc .pic .new { position:absolute; top:8px; left:8px; font-size:11px; font-weight:700; background:var(--up); color:#06210f; border-radius:6px; padding:2px 7px; }
+  .sc .body { padding:10px 11px 12px; display:flex; flex-direction:column; gap:7px; flex:1; }
+  .sc .t { font-size:13px; font-weight:550; line-height:1.3; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .sc .pp { display:flex; flex-wrap:wrap; gap:4px 9px; font-size:12px; color:var(--text-2); }
+  .sc .pp span { display:inline-flex; align-items:center; gap:4px; font-variant-numeric:tabular-nums; }
+  .sc .foot { display:flex; justify-content:space-between; font-size:12px; color:var(--text-3); margin-top:auto; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:13px; }
+  th, td { text-align:left; padding:8px 7px; border-bottom:1px solid var(--line); }
+  th { font-size:12px; color:var(--text-2); font-weight:600; white-space:nowrap; }
+  td.n, th.n { text-align:right; }
+  tbody tr { cursor:pointer; } tbody tr:hover { background:var(--surface-2); }
+  .empty { color:var(--text-2); padding:22px 0; text-align:center; font-size:13px; }
 
-  @media (max-width: 980px) {
-    .hero-grid { grid-template-columns: repeat(3, 1fr); }
-    .stat.big { grid-column: 1 / -1; }
-    .plats { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 560px) {
-    .hero-grid { grid-template-columns: repeat(2, 1fr); }
-    .plats { grid-template-columns: 1fr; }
-    .overview .row { grid-template-columns: minmax(120px, 1.4fr) repeat(3, 1fr); }
-    .overview .row > :nth-child(5), .overview .row > :nth-child(6) { display: none; }
-    .ch-head h1 { font-size: 24px; }
-  }
-  @media (prefers-reduced-motion: reduce) { .live .dot { animation: none; } .plat { transition: none; } }
+  /* detail */
+  dialog { background:var(--surface); color:var(--text); border:1px solid var(--line-2); border-radius:18px; padding:0; width:min(940px, 96vw);
+           max-height:92vh; }
+  dialog::backdrop { background:rgba(4,6,9,.72); backdrop-filter:blur(3px); }
+  .dl { display:grid; grid-template-columns:200px minmax(0,1fr); gap:20px; padding:20px; }
+  @media (max-width:700px) { .dl { grid-template-columns:1fr; } .dl .bigpic { max-width:180px; } }
+  .bigpic { width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:12px; background:#0b0d10; display:block; }
+  .dl h3 { font-size:19px; margin:0 26px 4px 0; line-height:1.3; }
+  .close { position:absolute; top:12px; right:12px; }
+  .prow { display:grid; grid-template-columns:22px minmax(0,1fr) repeat(3, minmax(56px,auto)) auto; gap:10px; align-items:center;
+          padding:8px 0; border-bottom:1px solid var(--line); font-size:13px; }
+  .prow .n { text-align:right; font-variant-numeric:tabular-nums; }
+  .prow a { font-size:12px; color:var(--accent); text-decoration:none; white-space:nowrap; } .prow a:hover { text-decoration:underline; }
+  .prow.head { color:var(--text-3); font-size:11.5px; padding-top:0; }
+  .dsec { margin-top:18px; }
+  .dsec h4 { font-size:13px; margin:0 0 10px; font-weight:600; }
+  .twocol { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(240px,1fr); gap:18px; }
+  @media (max-width:760px) { .twocol { grid-template-columns:1fr; } }
+  .daynote { font-size:12.5px; color:var(--text-2); margin-top:10px; min-height:18px; }
+
+  #tip { position:fixed; pointer-events:none; z-index:50; background:#090b0e; border:1px solid var(--line-2); border-radius:9px;
+         padding:8px 10px; font-size:12.5px; display:none; max-width:280px; box-shadow:0 8px 24px rgba(0,0,0,.4); }
+  #tip .r { display:flex; align-items:center; gap:7px; justify-content:space-between; } #tip .r span:first-child { display:flex; align-items:center; gap:6px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  @media (prefers-reduced-motion:reduce) { .pulse { animation:none; } .sc { transition:none; } }
 </style>
 </head>
 <body>
 <main>
-  <div class="topbar">
-    <div class="brand"><span class="stripe" aria-hidden="true"><i style="background:var(--youtube)"></i><i style="background:var(--tiktok)"></i><i style="background:var(--instagram)"></i><i style="background:var(--facebook)"></i></span>Live Shorts stats</div>
-    <nav id="jump" aria-label="Channels"></nav>
-  </div>
+  <header>
+    <img class="me" id="me" alt="">
+    <div>
+      <h1>Squirtle Clips</h1>
+      <div class="accts" id="accts"></div>
+    </div>
+    <div class="live"><div id="live"></div><a class="other" href="classic.html">Lantern Legends and all channels →</a></div>
+  </header>
 
-  <section class="card overview" id="overview" hidden>
-    <div class="card-head"><h2>All channels</h2><span class="hint" data-el="ov-hint"></span></div>
-    <div class="hero-grid" data-el="ov-stats"></div>
-    <div class="rows" data-el="ov-rows" role="table" aria-label="Totals for each channel"></div>
+  <section class="top">
+    <div class="card" id="hero"></div>
+    <div class="card">
+      <div class="card-h">
+        <h2 id="cal-title"></h2>
+        <div class="cal-nav">
+          <button class="icon-btn" id="cal-prev" aria-label="Previous month">‹</button>
+          <button class="icon-btn" id="cal-today" style="width:auto;padding:0 10px;font-size:12.5px">Today</button>
+          <button class="icon-btn" id="cal-next" aria-label="Next month">›</button>
+        </div>
+      </div>
+      <div class="cal" id="cal"></div>
+      <div class="cal-legend"><span>Fewer<span class="ramp" id="ramp"></span>more views that day</span><span><span class="dot" style="background:var(--text);width:6px;height:6px"></span> a Short went up</span></div>
+      <div class="posted-list" id="posted"></div>
+    </div>
   </section>
 
-  <div id="channels"><p class="empty" id="status">Loading…</p></div>
+  <section class="plats" id="plats"></section>
 
-  <footer>Views, likes, comments and followers come from each platform's official API. The page refreshes itself every few minutes.</footer>
+  <section class="grid2 wide">
+    <div class="card">
+      <div class="card-h">
+        <div><h2>Views over time</h2><div class="sub" id="chart-sub"></div></div>
+        <div class="seg" id="range"></div>
+      </div>
+      <div class="legend" id="legend"></div>
+      <svg class="chart" id="chart" height="300"></svg>
+    </div>
+    <div class="card">
+      <div class="card-h">
+        <div><h2>Top 5 Shorts</h2><div class="sub" id="top-sub"></div></div>
+        <div class="seg" id="top-range"></div>
+      </div>
+      <div id="top"></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card">
+      <div class="card-h"><div><h2>Where your views come from</h2><div class="sub">All time, every Short</div></div></div>
+      <div class="share" id="share"></div>
+      <div class="share-rows" id="share-rows"></div>
+    </div>
+    <div class="card">
+      <div class="card-h"><div><h2>Engagement</h2><div class="sub">Likes and comments per 100 views, all time</div></div></div>
+      <div class="share-rows" id="eng"></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:14px">
+    <div class="card-h">
+      <div><h2>Every Short</h2><div class="sub">The same Short on every platform counts as one. Click one for its own calendar and numbers.</div></div>
+      <div class="toolbar">
+        <div class="chips" id="pf"></div>
+        <select id="sort" aria-label="Sort Shorts">
+          <option value="posted">Newest first</option>
+          <option value="views">Most views</option>
+          <option value="day">Most views on the selected day</option>
+          <option value="eng">Best engagement</option>
+        </select>
+        <div class="seg" id="view"><button data-v="grid" class="on">Cards</button><button data-v="table">Table</button></div>
+      </div>
+    </div>
+    <div id="shorts"></div>
+  </section>
 </main>
 
-<!-- one of these per entry in sources.json -->
-<template id="channel">
-  <section class="channel">
-    <div class="ch-head">
-      <div>
-        <h1 data-el="name"></h1>
-        <div class="sub" data-el="sub"></div>
-      </div>
-      <div class="live" data-el="live"><span class="dot"></span><span data-el="updated"></span></div>
-    </div>
-
-    <section class="card hero"><div class="hero-grid" data-el="hero"></div></section>
-
-    <section class="plats" data-el="plats"></section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2 data-el="chart-title">Views gained</h2>
-        <div class="seg" data-el="modes" role="tablist" aria-label="Chart range"></div>
-      </div>
-      <div class="legend" data-el="legend"></div>
-      <div class="chart" data-el="chart"></div>
-      <div class="chart-foot" data-el="chart-foot"></div>
-      <details class="chart-table"><summary>Show the numbers as a table</summary><div class="scroll" data-el="chart-table"></div></details>
-    </section>
-
-    <section class="card">
-      <div class="card-head"><h2>Same Short, four platforms</h2></div>
-      <div class="tally" data-el="tally"></div>
-      <div class="cmp-wrap"><div class="scroll"><div class="cmp" data-el="cmp" role="table" aria-label="Views of each Short on every platform"></div></div></div>
-    </section>
-
-    <section class="card">
-      <div class="card-head"><h2>Every video</h2></div>
-      <div class="filters" data-el="filters"></div>
-      <div class="scroll"><table><thead><tr data-el="head"></tr></thead><tbody data-el="rows"></tbody></table></div>
-    </section>
-  </section>
-</template>
+<dialog id="dlg"></dialog>
+<div id="tip"></div>
 
 <script>
-const P = ["youtube", "tiktok", "instagram", "facebook"];
-const NAME = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" };
-const FOLLOW = { youtube: "Subscribers", tiktok: "Followers", instagram: "Followers", facebook: "Followers" };
-const H1 = 3600e3, D1 = 864e5;
-const nf = new Intl.NumberFormat("en");
-const fmt = n => nf.format(Math.round(n));
-const compact = n => new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(n);
-const signed = n => n == null ? "–" : (n > 0 ? "+" : "") + fmt(n);
-const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-const sw = p => { const s = el("i", "sw"); s.style.background = `var(--${p})`; return s; };
-const sum = (a, f) => a.reduce((s, x) => s + (f(x) || 0), 0);
-const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const D = {"days": {"2026-12-17": {"youtube": {"account": "squirtleclips", "followers": 1, "videos": [{"id": "T6sC3duHYjQ", "title": "This New Ice Drops Your Friend in 3.6 Seconds", "posted": "2026-12-18", "url": "https://youtube.com/shorts/T6sC3duHYjQ", "views": 540, "likes": 8, "comments": 0}, {"id": "ElfdwZhSiok", "title": "You Don't Get Your XP Back When You Die", "posted": "2026-12-17", "url": "https://youtube.com/shorts/ElfdwZhSiok", "views": 1768, "likes": 12, "comments": 1}]}, "instagram": {"account": "@squirtleclip", "followers": 1, "videos": [{"id": "18123078586998275", "title": "This new ice drops your friend in 3.6 seconds \ud83e\uddca\nSneaking doesn't help. Sprinting does. And", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhEqxi7BfZj/", "views": 2377, "likes": 36, "comments": 0}, {"id": "17968579560210335", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhEiGjLBL2b/", "views": 2351, "likes": 63, "comments": 0}]}, "facebook": {"account": "Squirtle Clips", "followers": 0, "videos": [{"id": "985555661101157", "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/985555661101157/", "views": 683, "likes": 3, "comments": 0}, {"id": "1513512300685319", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/1513512300685319/", "views": 267, "likes": 0, "comments": 0}]}, "tiktok": {"account": "Squirtle Clips", "followers": 0, "videos": [{"id": "7720464207568784670", "title": "this new ice drops your friend in 3.6 seconds \ud83e\uddca (tested on Java 26.4)", "posted": "2026-12-17", "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 221, "likes": 7, "comments": 0}, {"id": "7720443905052871966", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-17", "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 666, "likes": 4, "comments": 0}]}}, "2026-12-18": {"youtube": {"account": "squirtleclips", "followers": 3, "videos": [{"id": "hxnRp-1SdDI", "title": "How To Catch The Friend Stealing Your Diamonds", "posted": "2026-12-18", "url": "https://youtube.com/shorts/hxnRp-1SdDI", "views": 2, "likes": 0, "comments": 0}, {"id": "Vke5yCMb_V8", "title": "Your Friend Can't Hide From These Game Rules", "posted": "2026-12-18", "url": "https://youtube.com/shorts/Vke5yCMb_V8", "views": 1361, "likes": 12, "comments": 1}, {"id": "0rHq9XP39fk", "title": "Throwing Snowballs at the Warden Can Get You Killed", "posted": "2026-12-18", "url": "https://youtube.com/shorts/0rHq9XP39fk", "views": 1140, "likes": 14, "comments": 0}, {"id": "T6sC3duHYjQ", "title": "This New Ice Drops Your Friend in 3.6 Seconds", "posted": "2026-12-18", "url": "https://youtube.com/shorts/T6sC3duHYjQ", "views": 2208, "likes": 20, "comments": 0}, {"id": "ElfdwZhSiok", "title": "You Don't Get Your XP Back When You Die", "posted": "2026-12-17", "url": "https://youtube.com/shorts/ElfdwZhSiok", "views": 2110, "likes": 12, "comments": 1}]}, "tiktok": {"account": "Squirtle Clips", "followers": 2, "videos": [{"id": "7720753392221424927", "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility\u2026 and phan", "posted": "2026-12-18", "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 195, "likes": 11, "comments": 1}, {"id": "7720750807796256031", "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t", "posted": "2026-12-18", "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 202, "likes": 12, "comments": 0}, {"id": "7720615195571244318", "title": "Throwing snowballs at the Warden can get you killed", "posted": "2026-12-18", "url": "https://www.tiktok.com/@squirtle.clip/video/7720615195571244318?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 208, "likes": 10, "comments": 0}, {"id": "7720464207568784670", "title": "this new ice drops your friend in 3.6 seconds \ud83e\uddca (tested on Java 26.4)", "posted": "2026-12-17", "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 726, "likes": 22, "comments": 0}, {"id": "7720443905052871966", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-17", "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 3748, "likes": 71, "comments": 1}]}, "instagram": {"account": "@squirtleclip", "followers": 3, "videos": [{"id": "18081589031462471", "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility\u2026 and phan", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhGrrCMhvvO/", "views": 150, "likes": 1, "comments": 0}, {"id": "18118636511231329", "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhGqyGnhUUT/", "views": 540, "likes": 7, "comments": 0}, {"id": "18118854491161322", "title": "Throwing snowballs at the Warden can get you killed. One snowball sends it to check the no", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhFuSiIhr4X/", "views": 7227, "likes": 54, "comments": 0}, {"id": "18123078586998275", "title": "This new ice drops your friend in 3.6 seconds \ud83e\uddca\nSneaking doesn't help. Sprinting does. And", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhEqxi7BfZj/", "views": 3635, "likes": 52, "comments": 0}, {"id": "17968579560210335", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhEiGjLBL2b/", "views": 20659, "likes": 241, "comments": 1}]}, "facebook": {"account": "Squirtle Clips", "followers": 5, "videos": [{"id": "1718379273341293", "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility\u2026 and phan", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/1718379273341293/", "views": 61, "likes": 1, "comments": 0}, {"id": "995451550020449", "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/995451550020449/", "views": 161, "likes": 3, "comments": 0}, {"id": "40880871664891621", "title": "Throwing snowballs at the Warden can get you killed. One snowball sends it to check the no", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/40880871664891621/", "views": 4792, "likes": 27, "comments": 0}, {"id": "985555661101157", "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/985555661101157/", "views": 4889, "likes": 19, "comments": 0}, {"id": "1513512300685319", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/1513512300685319/", "views": 304, "likes": 3, "comments": 0}]}}, "2026-12-19": {"youtube": {"account": "Squirtle Clips", "followers": 5, "videos": [{"id": "b3ryN1g50lM", "title": "It Takes 1,000 Shots to Kill a Warden With This Gun", "posted": "2026-12-19", "url": "https://youtube.com/shorts/b3ryN1g50lM", "views": 262, "likes": 2, "comments": 0}, {"id": "3Z7tDiKXyx8", "title": "Your Items Stop Despawning If You Run 250 Blocks Away", "posted": "2026-12-19", "url": "https://youtube.com/shorts/3Z7tDiKXyx8", "views": 712, "likes": 12, "comments": 0}, {"id": "SjZi1v7xJ_Q", "title": "I Trapped My Friend\u2026 But He's a Wizard", "posted": "2026-12-19", "url": "https://youtube.com/shorts/SjZi1v7xJ_Q", "views": 1560, "likes": 10, "comments": 0}, {"id": "cMejrGN9Miw", "title": "I Gave Piglins 1,000 Gold\u2026 They Gave Me 925 Gravel", "posted": "2026-12-18", "url": "https://youtube.com/shorts/cMejrGN9Miw", "views": 41, "likes": 0, "comments": 1}, {"id": "bagg8N9fFlA", "title": "I Crashed a Plane Into the Ender Dragon", "posted": "2026-12-18", "url": "https://youtube.com/shorts/bagg8N9fFlA", "views": 33, "likes": 0, "comments": 1}, {"id": "hxnRp-1SdDI", "title": "The Chest Trap Your Friend Can't Escape", "posted": "2026-12-18", "url": "https://youtube.com/shorts/hxnRp-1SdDI", "views": 10, "likes": 0, "comments": 1}, {"id": "Vke5yCMb_V8", "title": "Your Friend Can't Hide From These Game Rules", "posted": "2026-12-18", "url": "https://youtube.com/shorts/Vke5yCMb_V8", "views": 9433, "likes": 20, "comments": 5}, {"id": "0rHq9XP39fk", "title": "Never Throw Snowballs at the Warden", "posted": "2026-12-18", "url": "https://youtube.com/shorts/0rHq9XP39fk", "views": 1647, "likes": 15, "comments": 1}, {"id": "T6sC3duHYjQ", "title": "Brittle Ice Drops Your Friend in 3.6 Seconds", "posted": "2026-12-18", "url": "https://youtube.com/shorts/T6sC3duHYjQ", "views": 2970, "likes": 22, "comments": 1}, {"id": "ElfdwZhSiok", "title": "You Don't Get Your XP Back When You Die", "posted": "2026-12-17", "url": "https://youtube.com/shorts/ElfdwZhSiok", "views": 2466, "likes": 12, "comments": 2}]}, "tiktok": {"account": "Squirtle Clips", "followers": 2, "videos": [{"id": "7720753392221424927", "title": "Your Friend Can't Hide From These Game Rules. Name tags, subtitles, invisibility\u2026 and phan", "posted": "2026-12-18", "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 195, "likes": 11, "comments": 1}, {"id": "7720750807796256031", "title": "How To Catch The Friend Stealing Your Diamonds. Your friend can beat the copper bulb and t", "posted": "2026-12-18", "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 202, "likes": 12, "comments": 0}, {"id": "7720615195571244318", "title": "Throwing snowballs at the Warden can get you killed", "posted": "2026-12-18", "url": "https://www.tiktok.com/@squirtle.clip/video/7720615195571244318?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 208, "likes": 10, "comments": 0}, {"id": "7720464207568784670", "title": "this new ice drops your friend in 3.6 seconds \ud83e\uddca (tested on Java 26.4)", "posted": "2026-12-17", "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 726, "likes": 22, "comments": 0}, {"id": "7720443905052871966", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-17", "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966?utm_campaign=tt4d_open_api&utm_source=sbawi7g3ktu65y42v2", "views": 3748, "likes": 71, "comments": 1}], "stale_from": "2026-12-18"}, "instagram": {"account": "@squirtleclip", "followers": 4, "videos": [{"id": "18661666516053363", "title": "It takes 1,000 shots to kill a Warden with this gun \ud83d\udd2b Which gun would you pick?", "posted": "2026-12-19", "url": "https://www.instagram.com/reel/DhIyToRhRHo/", "views": 30, "likes": 1, "comments": 0}, {"id": "18038360528675080", "title": "Your items stop despawning if you run 250 blocks away \ud83d\udc8e", "posted": "2026-12-19", "url": "https://www.instagram.com/reel/DhIhdSfBN7m/", "views": 2597, "likes": 39, "comments": 0}, {"id": "18111524000307109", "title": "I trapped my friend\u2026 but he's a wizard \ud83e\ude84\nA hidden pit, arrows, a room full of zombies. Mag", "posted": "2026-12-19", "url": "https://www.instagram.com/reel/DhHfwTWBQcE/", "views": 2217, "likes": 14, "comments": 0}, {"id": "18224395516345332", "title": "I gave piglins 1,000 gold\u2026 they gave me 925 gravel \ud83d\udc80\nOnly 90 ender pearls, about one for e", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhG7TR-B2mG/", "views": 1715, "likes": 18, "comments": 1}, {"id": "17876525496645355", "title": "I crashed a plane into the Ender Dragon \u2708\ufe0f\ud83d\udc09\nThe scarier the mob, the less it cares. Only b", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhG4cxkhkro/", "views": 1625, "likes": 19, "comments": 1}, {"id": "18081589031462471", "title": "Your friend can't hide from these game rules \ud83d\udc40\nName tags, subtitles, invisibility\u2026 and pha", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhGrrCMhvvO/", "views": 2013, "likes": 26, "comments": 1}, {"id": "18118636511231329", "title": "The chest trap your friend can't escape \ud83d\udc8e\nThey can beat the copper bulb and the comparator", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhGqyGnhUUT/", "views": 2314, "likes": 26, "comments": 2}, {"id": "18118854491161322", "title": "Never throw snowballs at the Warden \u2744\ufe0f\nOne snowball sends it to check the noise. But every", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhFuSiIhr4X/", "views": 7447, "likes": 55, "comments": 1}, {"id": "18123078586998275", "title": "Brittle ice drops your friend in 3.6 seconds \ud83e\uddca\nSneaking doesn't save you. Sprinting does. ", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhEqxi7BfZj/", "views": 3663, "likes": 52, "comments": 1}, {"id": "17968579560210335", "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ", "posted": "2026-12-18", "url": "https://www.instagram.com/reel/DhEiGjLBL2b/", "views": 21850, "likes": 254, "comments": 2}]}, "facebook": {"account": "Squirtle Clips", "followers": 20, "videos": [{"id": "1709991110632177", "title": "I tested over 40 guns from the Guns++ mod on a Warden. One needs 1,000 shots, the AWP need", "posted": "2026-12-19", "url": "https://www.facebook.com/reel/1709991110632177/", "views": 20, "likes": 0, "comments": 0}, {"id": "2068510427146011", "title": "Your dropped items vanish after 5 minutes... unless you run 250 blocks away. The timer onl", "posted": "2026-12-19", "url": "https://www.facebook.com/reel/2068510427146011/", "views": 234, "likes": 2, "comments": 0}, {"id": "4554455881491847", "title": "I trapped my friend\u2026 but he's a wizard \ud83e\ude84 Every trap failed until I emptied his rune chest.", "posted": "2026-12-19", "url": "https://www.facebook.com/reel/4554455881491847/", "views": 3971, "likes": 49, "comments": 0}, {"id": "1686264216282917", "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/1686264216282917/", "views": 479, "likes": 4, "comments": 1}, {"id": "3338639152995152", "title": "I crashed a plane into the Ender Dragon. Buildings wreck the plane, but the pillagers, the", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/3338639152995152/", "views": 337, "likes": 4, "comments": 2}, {"id": "1718379273341293", "title": "Your friend can't hide from these game rules: name tags, subtitles, invisibility\u2026 and phan", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/1718379273341293/", "views": 5401, "likes": 54, "comments": 1}, {"id": "995451550020449", "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/995451550020449/", "views": 4925, "likes": 45, "comments": 2}, {"id": "40880871664891621", "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/40880871664891621/", "views": 4870, "likes": 27, "comments": 1}, {"id": "985555661101157", "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/985555661101157/", "views": 4918, "likes": 19, "comments": 1}, {"id": "1513512300685319", "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le", "posted": "2026-12-18", "url": "https://www.facebook.com/reel/1513512300685319/", "views": 312, "likes": 3, "comments": 1}]}}}, "updated": "2026-12-19T12:07", "status": {"youtube": {"tried": "2026-12-19T12:07:28", "ok": "2026-12-19T12:07:28", "ok_ts": 1797700048.7082214, "error": null}, "tiktok": {"tried": "2026-12-19T12:07:28", "ok": "2026-12-18T16:45:01", "ok_ts": 1797630301.263739, "error": "failed"}, "instagram": {"tried": "2026-12-19T12:07:28", "ok": "2026-12-19T12:07:28", "ok_ts": 1797700048.7082214, "error": null}, "facebook": {"tried": "2026-12-19T12:07:28", "ok": "2026-12-19T12:07:28", "ok_ts": 1797700048.7082214, "error": null}}, "checked": "2026-12-19T12:07:28", "shorts": [{"title": "It Takes 1,000 Shots to Kill a Warden With This Gun", "posted": "2026-12-19", "pic": "instagram_18661666516053363", "on": {"youtube": "b3ryN1g50lM", "instagram": "18661666516053363", "facebook": "1709991110632177"}}, {"title": "Your Items Stop Despawning If You Run 250 Blocks Away", "posted": "2026-12-19", "pic": "instagram_18038360528675080", "on": {"youtube": "3Z7tDiKXyx8", "instagram": "18038360528675080", "facebook": "2068510427146011"}}, {"title": "I Trapped My Friend\u2026 But He's a Wizard", "posted": "2026-12-19", "pic": "instagram_18111524000307109", "on": {"youtube": "SjZi1v7xJ_Q", "instagram": "18111524000307109", "facebook": "4554455881491847"}}, {"title": "I Gave Piglins 1,000 Gold\u2026 They Gave Me 925 Gravel", "posted": "2026-12-18", "pic": "instagram_18224395516345332", "on": {"youtube": "cMejrGN9Miw", "instagram": "18224395516345332", "facebook": "1686264216282917"}}, {"title": "I Crashed a Plane Into the Ender Dragon", "posted": "2026-12-18", "pic": "instagram_17876525496645355", "on": {"youtube": "bagg8N9fFlA", "instagram": "17876525496645355", "facebook": "3338639152995152"}}, {"title": "The Chest Trap Your Friend Can't Escape", "posted": "2026-12-18", "pic": "instagram_18118636511231329", "on": {"youtube": "hxnRp-1SdDI", "tiktok": "7720750807796256031", "instagram": "18118636511231329", "facebook": "995451550020449"}}, {"title": "Your Friend Can't Hide From These Game Rules", "posted": "2026-12-18", "pic": "instagram_18081589031462471", "on": {"youtube": "Vke5yCMb_V8", "tiktok": "7720753392221424927", "instagram": "18081589031462471", "facebook": "1718379273341293"}}, {"title": "Never Throw Snowballs at the Warden", "posted": "2026-12-18", "pic": "instagram_18118854491161322", "on": {"youtube": "0rHq9XP39fk", "tiktok": "7720615195571244318", "instagram": "18118854491161322", "facebook": "40880871664891621"}}, {"title": "Brittle Ice Drops Your Friend in 3.6 Seconds", "posted": "2026-12-17", "pic": "instagram_18123078586998275", "on": {"youtube": "T6sC3duHYjQ", "tiktok": "7720464207568784670", "instagram": "18123078586998275", "facebook": "985555661101157"}}, {"title": "You Don't Get Your XP Back When You Die", "posted": "2026-12-17", "pic": "instagram_17968579560210335", "on": {"youtube": "ElfdwZhSiok", "tiktok": "7720443905052871966", "instagram": "17968579560210335", "facebook": "1513512300685319"}}], "live": [{"t": "2026-12-19T12:07:28", "youtube": [19134, 5], "tiktok": [5079, 2], "instagram": [45471, 4], "facebook": [25467, 20]}], "pics": {"avatar_facebook": "img/avatar_facebook.jpg?v=1797700733", "avatar_instagram": "img/avatar_instagram.jpg?v=1797700733", "avatar_youtube": "img/avatar_youtube.jpg?v=1797700733", "facebook_1513512300685319": "img/facebook_1513512300685319.jpg", "facebook_1686264216282917": "img/facebook_1686264216282917.jpg", "facebook_1709991110632177": "img/facebook_1709991110632177.jpg", "facebook_1718379273341293": "img/facebook_1718379273341293.jpg", "facebook_2068510427146011": "img/facebook_2068510427146011.jpg", "facebook_3338639152995152": "img/facebook_3338639152995152.jpg", "facebook_40880871664891621": "img/facebook_40880871664891621.jpg", "facebook_4554455881491847": "img/facebook_4554455881491847.jpg", "facebook_985555661101157": "img/facebook_985555661101157.jpg", "facebook_995451550020449": "img/facebook_995451550020449.jpg", "instagram_17876525496645355": "img/instagram_17876525496645355.jpg", "instagram_17968579560210335": "img/instagram_17968579560210335.jpg", "instagram_18038360528675080": "img/instagram_18038360528675080.jpg", "instagram_18081589031462471": "img/instagram_18081589031462471.jpg", "instagram_18111524000307109": "img/instagram_18111524000307109.jpg", "instagram_18118636511231329": "img/instagram_18118636511231329.jpg", "instagram_18118854491161322": "img/instagram_18118854491161322.jpg", "instagram_18123078586998275": "img/instagram_18123078586998275.jpg", "instagram_18224395516345332": "img/instagram_18224395516345332.jpg", "instagram_18661666516053363": "img/instagram_18661666516053363.jpg", "youtube_0rHq9XP39fk": "img/youtube_0rHq9XP39fk.jpg", "youtube_3Z7tDiKXyx8": "img/youtube_3Z7tDiKXyx8.jpg", "youtube_b3ryN1g50lM": "img/youtube_b3ryN1g50lM.jpg", "youtube_bagg8N9fFlA": "img/youtube_bagg8N9fFlA.jpg", "youtube_cMejrGN9Miw": "img/youtube_cMejrGN9Miw.jpg", "youtube_ElfdwZhSiok": "img/youtube_ElfdwZhSiok.jpg", "youtube_hxnRp-1SdDI": "img/youtube_hxnRp-1SdDI.jpg", "youtube_SjZi1v7xJ_Q": "img/youtube_SjZi1v7xJ_Q.jpg", "youtube_T6sC3duHYjQ": "img/youtube_T6sC3duHYjQ.jpg", "youtube_Vke5yCMb_V8": "img/youtube_Vke5yCMb_V8.jpg"}} || {days:{}};
+const P = ["youtube", "instagram", "tiktok", "facebook"];          // fixed order: colors were validated in this order
+const NAME = {youtube:"YouTube", instagram:"Instagram", tiktok:"TikTok", facebook:"Facebook"};
+const ICON = {
+  youtube: '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>',
+  instagram: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>',
+  tiktok: '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.8 1.6V6.8a4.8 4.8 0 0 1-4.8-4.8z"/></svg>',
+  facebook: '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.1h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.7V4.2c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.4v3.2h2.8V22h3.3z"/></svg>',
+};
+const badge = p => `<span class="badge" style="background:var(--${p})" title="${NAME[p]}">${ICON[p]}</span>`;
+const col = p => `var(--${p})`;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => n == null ? "–" : Math.abs(n) >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,"") + "M" : Math.abs(n) >= 1e4 ? (n/1e3).toFixed(1).replace(/\.0$/,"") + "K" : Math.round(n).toLocaleString();
+const full = n => n == null ? "–" : Math.round(n).toLocaleString();
+const plus = n => n == null ? "–" : (n > 0 ? "+" : "") + fmt(n);
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const addDays = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return iso(d); };
+const nice = (s, opt = {month:"short", day:"numeric"}) => parse(s).toLocaleDateString([], opt);
+const TODAY = iso(new Date());
+const pic = k => k && D.pics?.[k] ? D.pics[k] : "";
+const PH = p => `<span class="ph" style="background:${col(p)}">${ICON[p]}</span>`;
 
-// "just now", "12 m ago", "2 h 15 m ago", "1 d 3 h ago": one format for every time on the page
-function since(ms) {
-  const m = Math.max(0, Math.floor((Date.now() - ms) / 60e3));
-  if (m < 1) return "just now";
-  if (m < 60) return `${m} m ago`;
-  const h = Math.floor(m / 60);
-  if (h < 24) return `${h} h ${m % 60} m ago`;
-  return `${Math.floor(h / 24)} d ${h % 24} h ago`;
+// ---------- numbers ----------
+const dates = Object.keys(D.days).sort();                 // days that have a snapshot (the last fetch of that day)
+const FIRST = dates[0], LAST = dates.at(-1);
+const vmap = {};                                            // date -> platform -> id -> views
+for (const d of dates) { vmap[d] = {}; for (const p of P) { const x = D.days[d][p]; if (x) vmap[d][p] = Object.fromEntries(x.videos.map(v => [v.id, v])); } }
+const datesFor = {}; for (const p of P) datesFor[p] = dates.filter(d => vmap[d][p]);
+const latest = {}; for (const p of P) { const ds = datesFor[p]; if (ds.length) latest[p] = D.days[ds.at(-1)][p]; }
+function snapOn(p, date) { const ds = datesFor[p]; for (let i = ds.length - 1; i >= 0; i--) if (ds[i] <= date) return ds[i]; return null; }
+function vid(p, id) { return latest[p]?.videos.find(v => v.id === id); }
+// views one video gained on one day (null = unknown)
+function gain(p, id, date) {
+  const ds = datesFor[p]; if (!ds.length || date > ds.at(-1) || date < ds[0]) return null;
+  const v = vid(p, id); if (v && v.posted > date) return 0;
+  const cur = vmap[snapOn(p, date)][p][id]?.views;
+  if (cur == null) return 0;
+  const prevD = snapOn(p, addDays(date, -1));
+  if (!prevD) return v && v.posted === date ? cur : null;   // first day we have: only known for Shorts posted that day
+  return cur - (vmap[prevD][p][id]?.views ?? 0);
 }
-// a date-only post time (older data) is shown to the day
-function postedText(lp) {
-  if (!lp) return "–";
-  if (lp.exact) return since(lp.t);
-  const days = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - Date.parse(lp.day)) / D1);
-  return days <= 0 ? "today" : days === 1 ? "yesterday" : `${days} d ago`;
+const S = (D.shorts || []).map((s, i) => {
+  const on = P.filter(p => s.on[p] && vid(p, s.on[p]));
+  const per = Object.fromEntries(on.map(p => [p, vid(p, s.on[p])]));
+  const views = on.reduce((a, p) => a + (per[p].views || 0), 0);
+  const likes = on.reduce((a, p) => a + (per[p].likes || 0), 0), comments = on.reduce((a, p) => a + (per[p].comments || 0), 0);
+  return {...s, i, on, per, views, likes, comments, eng: views ? (likes + comments) / views * 100 : 0};
+}).filter(s => s.on.length);
+// views a Short (or everything) gained between two days, per platform
+function shortGain(s, from, to) {
+  const out = {}; let any = false;
+  for (const p of s.on) { let t = 0; for (let d = from; d <= to; d = addDays(d, 1)) { const g = gain(p, s.on && s.per[p].id, d); if (g != null) { t += g; any = true; } } out[p] = t; }
+  out.total = P.reduce((a, p) => a + (out[p] || 0), 0); out.known = any; return out;
 }
-// times that keep ticking: <span data-since="ms" data-exact="1|0" data-day="YYYY-MM-DD">
-function timeEl(cls, lp, prefix = "") {
-  const s = el("span", cls, prefix + postedText(lp));
-  if (lp) { s.dataset.t = lp.t; s.dataset.exact = lp.exact ? 1 : 0; s.dataset.day = lp.day; s.dataset.prefix = prefix; }
-  if (lp) s.title = lp.exact ? new Date(lp.t).toLocaleString() : lp.day;
-  return s;
+const dayCache = {};
+function dayTotals(date) {
+  if (dayCache[date]) return dayCache[date];
+  const out = {total: 0, known: false}; for (const p of P) out[p] = 0;
+  for (const p of P) for (const v of latest[p]?.videos || []) { const g = gain(p, v.id, date); if (g != null) { out[p] += g; out.total += g; out.known = true; } }
+  return dayCache[date] = out;
 }
-function tick() {
-  document.querySelectorAll("[data-t]").forEach(s => {
-    s.textContent = s.dataset.prefix + postedText({ t: +s.dataset.t, exact: s.dataset.exact === "1", day: s.dataset.day });
-  });
+const postedOn = date => S.filter(s => s.posted === date);
+const totalViews = P.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + v.views, 0) || 0), 0);
+const followers = P.reduce((a, p) => a + (latest[p]?.followers || 0), 0);
+const ST = D.status || {};
+const staleNote = p => {
+  const d = latest[p], st = ST[p] || {};
+  if (!d) return "";
+  if (d.stale_from || (st.error && st.ok)) {
+    const when = d.stale_from ? nice(d.stale_from) : new Date(st.ok).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"});
+    return `Showing numbers from ${when} (couldn't update since).`;
+  }
+  return "";
+};
+
+// ---------- state (kept across the automatic reloads) ----------
+const saved = JSON.parse(sessionStorage.getItem("sq-state") || "{}");
+let sel = saved.wasToday || !saved.sel || saved.sel > TODAY ? TODAY : saved.sel;
+let calMonth = saved.calMonth && !saved.wasToday ? saved.calMonth : sel.slice(0, 7);
+let range = saved.range || "7", topRange = saved.topRange || "day", pf = saved.pf || null, sortBy = saved.sortBy || "posted", view = saved.view || "grid";
+function keep() { sessionStorage.setItem("sq-state", JSON.stringify({sel, wasToday: sel === TODAY, calMonth, range, topRange, pf, sortBy, view, scroll: scrollY})); }
+addEventListener("beforeunload", keep);
+
+// ---------- tooltip ----------
+const tip = document.getElementById("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight; let x = e.clientX + 14, y = e.clientY + 12;
+  if (x + w > innerWidth - 8) x = e.clientX - w - 14; if (y + h > innerHeight - 8) y = e.clientY - h - 12;
+  tip.style.left = x + "px"; tip.style.top = y + "px"; }
+const hideTip = () => tip.style.display = "none";
+const tipRows = (obj, ps = P) => ps.filter(p => obj[p] != null).map(p => `<div class="r"><span><i class="dot" style="background:${col(p)}"></i>${NAME[p]}</span><b class="num">${full(obj[p])}</b></div>`).join("");
+
+// ---------- header ----------
+function header() {
+  const mine = pic("avatar_youtube") || pic("avatar_instagram") || pic("avatar_facebook") || pic("avatar_tiktok");
+  const me = document.getElementById("me"); if (mine) me.src = mine; else me.style.display = "none";
+  document.getElementById("accts").innerHTML = P.filter(p => latest[p]).map(p =>
+    `<span class="acct">${pic("avatar_" + p) ? `<img src="${pic("avatar_" + p)}" alt="">` : PH(p)}${badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"')}${esc(latest[p].account)}</span>`).join("");
+}
+const okTimes = P.map(p => ST[p]?.ok).filter(Boolean).map(t => new Date(t)).sort((a, b) => b - a);
+const newest = okTimes[0] || (D.updated ? new Date(D.updated) : null);
+function liveLine() {
+  const el = document.getElementById("live");
+  if (!newest) { el.textContent = "No numbers yet"; return; }
+  const age = Date.now() - newest, min = Math.round(age / 60e3);
+  const ago = min < 2 ? "just now" : min < 90 ? min + " min ago" : min < 2160 ? Math.round(min / 60) + " h ago" : Math.round(min / 1440) + " days ago";
+  const late = age > 40 * 60e3;
+  el.innerHTML = `<span class="pulse ${late ? "off" : ""}"></span>Updated ${newest.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})} · ${ago}<br>` +
+    (late ? `<span class="warnline">Updates are running late</span>` : `<span class="faint">Updates by itself every 10 minutes</span>`);
 }
 
-// numbers count up to their new value (not when the person asked for less motion)
-function count(node, value, render = fmt) {
-  const from = node.dataset.v != null ? +node.dataset.v : (calm ? value : 0);
-  node.dataset.v = value;
-  if (value == null) { node.textContent = "–"; return; }
-  if (calm || from === value) { node.textContent = render(value); return; }
-  const t0 = performance.now(), dur = 900;
-  const step = now => {
-    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-    node.textContent = render(from + (value - from) * e);
-    if (k < 1) requestAnimationFrame(step);
-  };
+// ---------- hero ----------
+function countUp(el, to) {
+  const key = "sq-hero-" + sel, from = Number(sessionStorage.getItem(key) ?? to); sessionStorage.setItem(key, to);
+  if (from === to || matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = full(to); return; }
+  const t0 = performance.now(), dur = 1100;
+  const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = full(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
-
-// ---------- the numbers ----------
-// snapshots: [{t: "…Z", youtube: [views, likes, followers], …}], oldest first (from publish.py)
-function valueAt(snaps, p, t) {
-  let best = null;
-  for (const s of snaps) { const ts = Date.parse(s.t); if (ts > t) break; if (s[p]) best = s[p]; }
-  return best;
+function hero() {
+  const t = dayTotals(sel), y = dayTotals(addDays(sel, -1)), isToday = sel === TODAY;
+  const label = isToday ? "Views today" : "Views on " + nice(sel, {weekday:"long", month:"short", day:"numeric"});
+  const diff = t.known && y.known ? t.total - y.total : null;
+  const posted = postedOn(sel);
+  const wk = (() => { let a = 0; for (let i = 0; i < 7; i++) a += dayTotals(addDays(sel, -i)).total; return a; })();
+  const best = S.map(s => ({s, g: shortGain(s, sel, sel)})).filter(x => x.g.known && x.g.total > 0).sort((a, b) => b.g.total - a.g.total)[0];
+  const share = P.filter(p => latest[p]).map(p => ({p, v: latest[p].videos.reduce((a, v) => a + v.views, 0)})).sort((a, b) => b.v - a.v);
+  const ins = [];
+  for (const p of P) { const n = staleNote(p); if (n) ins.push(`<div class="insight warn">${badge(p)}<div><b>${NAME[p]}:</b> ${esc(n)}</div></div>`); }
+  if (best) ins.push(`<div class="insight">${badge(best.s.on[0])}<div>Best Short ${isToday ? "today" : "that day"}: <b>${esc(best.s.title)}</b>, <span class="up">+${full(best.g.total)}</span> views</div></div>`);
+  if (share.length && totalViews) ins.push(`<div class="insight">${badge(share[0].p)}<div><b>${NAME[share[0].p]}</b> brings ${Math.round(share[0].v / totalViews * 100)}% of all your views${share[1] ? `, then ${NAME[share[1].p]} with ${Math.round(share[1].v / totalViews * 100)}%` : ""}.</div></div>`);
+  const week = S.filter(s => s.posted > addDays(sel, -7) && s.posted <= sel).length;
+  ins.push(`<div class="insight"><span class="dot" style="background:var(--text)"></span><div>${week} Short${week === 1 ? "" : "s"} went up in the 7 days to ${isToday ? "today" : nice(sel)}${posted.length ? `, ${posted.length} of them ${isToday ? "today" : "that day"}` : ""}.</div></div>`);
+  document.getElementById("hero").innerHTML = `
+    <div class="hero-k">${label}${isToday ? ' <span class="pulse" title="live"></span>' : ""}</div>
+    <div class="hero-v" id="hero-v">${t.known ? full(t.total) : "–"}</div>
+    <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? "All four platforms together" :
+      `<span class="${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> vs ${isToday ? "yesterday" : "the day before"} · all four platforms together`}</div>
+    <svg class="spark" id="spark" aria-hidden="true"></svg>
+    <div class="minis">
+      <div class="mini"><div class="k">Last 7 days</div><div class="v num">${fmt(wk)}</div></div>
+      <div class="mini"><div class="k">All-time views</div><div class="v num">${fmt(totalViews)}</div></div>
+      <div class="mini"><div class="k">Followers, all platforms</div><div class="v num">${fmt(followers)}</div></div>
+    </div>
+    <div class="insights">${ins.join("")}</div>`;
+  if (t.known) countUp(document.getElementById("hero-v"), t.total);
+  spark();
 }
-function lastPost(videos) {
-  let lp = null;
-  for (const v of videos) {
-    const exact = !!v.posted_at, t = exact ? Date.parse(v.posted_at) : v.posted ? Date.parse(v.posted + "T00:00:00Z") : NaN;
-    if (isNaN(t)) continue;
-    if (!lp || t > lp.t) lp = { t, exact, day: (v.posted_at || v.posted).slice(0, 10) };
+// today: views gained since midnight from the 5-minute points; another day: daily views around it
+function todayPoints() {
+  const base = {}; const y = addDays(TODAY, -1);
+  for (const p of P) { const d = snapOn(p, y); base[p] = d ? D.days[d][p].videos.reduce((a, v) => a + v.views, 0) : null; }
+  return (D.live || []).filter(pt => pt.t.slice(0, 10) === TODAY).map(pt => {
+    const o = {t: new Date(pt.t)}; let tot = 0;
+    for (const p of P) if (pt[p] && base[p] != null) { o[p] = pt[p][0] - base[p]; tot += o[p]; }
+    o.total = tot; return o;
+  });
+}
+function spark() {
+  const svg = document.getElementById("spark"), W = svg.clientWidth || 400, H = 64;
+  let pts, label;
+  if (sel === TODAY) {
+    pts = todayPoints().map(o => ({x: (o.t.getHours() * 60 + o.t.getMinutes()) / 1440, v: o.total, l: o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}));
+    label = "since midnight";
+  } else {
+    pts = []; for (let i = -13; i <= 0; i++) { const d = addDays(sel, i), t = dayTotals(d); if (t.known) pts.push({x: (i + 13) / 13, v: t.total, l: nice(d), d}); }
+    label = "daily, 2 weeks";
   }
-  return lp;
+  if (pts.length < 2) { svg.innerHTML = `<text x="0" y="${H - 8}">${sel === TODAY ? "Today's line fills in through the day." : ""}</text>`; return; }
+  const max = Math.max(1, ...pts.map(p => p.v)), X = x => 2 + x * (W - 4), Y = v => H - 4 - (H - 10) * v / max;
+  const line = pts.map(p => `${X(p.x)},${Y(p.v)}`).join(" ");
+  svg.innerHTML = `<polygon points="${X(pts[0].x)},${H - 4} ${line} ${X(pts.at(-1).x)},${H - 4}" fill="rgba(127,184,255,.12)"/>
+    <polyline points="${line}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${X(pts.at(-1).x)}" cy="${Y(pts.at(-1).v)}" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+    <text x="${W}" y="10" text-anchor="end">${label}</text>`;
+  svg.onmousemove = e => { const r = svg.getBoundingClientRect(), x = (e.clientX - r.left - 2) / (W - 4);
+    const p = pts.reduce((a, b) => Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a); showTip(e, `<b>${p.l}</b><br>${full(p.v)} views`); };
+  svg.onmouseleave = hideTip;
 }
-// views a platform had when the post went up, from the snapshot log (needs the post's exact time,
-// and a snapshot from before it; the count starts with the first upload after the log began)
-function baseAt(D, p, lp) {
-  if (!lp?.exact) return null;
-  const s = valueAt(D.recent, p, lp.t);
-  return s ? { views: s[0], approx: false } : null;
-}
-function metrics(D) {
-  const snaps = D.recent, ref = snaps.length ? Date.parse(snaps.at(-1).t) : null;
-  const per = {};
-  for (const p of P) {
-    const x = D.platforms[p];
-    if (!x) continue;
-    const views = sum(x.videos, v => v.views), likes = sum(x.videos, v => v.likes), comments = sum(x.videos, v => v.comments);
-    const hourAgo = ref != null && valueAt(snaps, p, ref - H1);
-    const lp = lastPost(x.videos), base = baseAt(D, p, lp);
-    per[p] = { views, likes, comments, followers: x.followers, videos: x.videos.length, lp,
-               pastHour: hourAgo ? views - hourAgo[0] : null,
-               sincePost: base ? views - base.views : null, approx: base?.approx };
+
+// ---------- calendar ----------
+function calendar() {
+  const [y, m] = calMonth.split("-").map(Number), first = new Date(y, m - 1, 1);
+  document.getElementById("cal-title").textContent = first.toLocaleDateString([], {month:"long", year:"numeric"});
+  const lead = (first.getDay() + 6) % 7, days = new Date(y, m, 0).getDate();
+  const vals = []; for (let i = 1; i <= days; i++) { const d = iso(new Date(y, m - 1, i)); const t = dayTotals(d); if (t.known) vals.push(t.total); }
+  const max = Math.max(1, ...vals);
+  let h = ["Mo","Tu","We","Th","Fr","Sa","Su"].map(d => `<div class="dow">${d}</div>`).join("");
+  for (let i = 0; i < lead; i++) h += `<div class="day out"></div>`;
+  for (let i = 1; i <= days; i++) {
+    const d = iso(new Date(y, m - 1, i)), t = dayTotals(d), n = postedOn(d).length, fut = d > TODAY;
+    const a = t.known && t.total > 0 ? 0.12 + 0.6 * Math.sqrt(t.total / max) : 0;
+    h += `<button class="day ${d === TODAY ? "today" : ""} ${d === sel ? "sel" : ""} ${fut ? "future" : ""}" data-d="${d}" ${fut ? "disabled" : ""}
+      style="${a ? `background:rgba(var(--heat),${a.toFixed(2)})` : ""}" aria-label="${nice(d, {weekday:"long", month:"long", day:"numeric"})}: ${t.known ? full(t.total) + " views" : "no numbers"}${n ? `, ${n} Short${n > 1 ? "s" : ""} posted` : ""}">
+      <span class="n">${i}</span><span class="dots">${"<i></i>".repeat(Math.min(n, 3))}</span></button>`;
   }
-  const live = Object.keys(per);
-  const lp = live.map(p => per[p].lp).filter(Boolean).sort((a, b) => b.t - a.t)[0] || null;
-  const bases = live.map(p => baseAt(D, p, lp));
-  const all = {
-    views: sum(live, p => per[p].views), likes: sum(live, p => per[p].likes), comments: sum(live, p => per[p].comments),
-    followers: sum(live, p => per[p].followers), videos: sum(live, p => per[p].videos), lp,
-    pastHour: live.some(p => per[p].pastHour != null) ? sum(live, p => per[p].pastHour) : null,
-    sincePost: lp && bases.some(Boolean) ? sum(live, (p, i) => bases[live.indexOf(p)] ? per[p].views - bases[live.indexOf(p)].views : 0) : null,
-    approx: bases.some(b => b?.approx),
-    hourReady: ref != null && Date.parse(snaps[0].t) <= ref - H1,
-  };
-  return { per, all, live };
+  const cal = document.getElementById("cal"); cal.innerHTML = h;
+  cal.querySelectorAll(".day[data-d]:not(.future)").forEach(b => {
+    b.onclick = () => select(b.dataset.d);
+    b.onmousemove = e => { const d = b.dataset.d, t = dayTotals(d), ps = postedOn(d);
+      showTip(e, `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b><br>${t.known ? `${full(t.total)} views<div style="margin-top:4px">${tipRows(t)}</div>` : "No numbers saved"}${ps.length ? `<div style="margin-top:6px">Posted: ${ps.map(s => esc(s.title)).join("<br>")}</div>` : ""}`); };
+    b.onmouseleave = hideTip;
+  });
+  document.getElementById("ramp").innerHTML = [0.15, 0.3, 0.45, 0.6, 0.72].map(a => `<i style="background:rgba(var(--heat),${a})"></i>`).join("");
+  const ps = postedOn(sel);
+  document.getElementById("posted").innerHTML = `<div class="sub">${ps.length ? `Posted ${sel === TODAY ? "today" : "on " + nice(sel)}` : `Nothing posted ${sel === TODAY ? "today" : "on " + nice(sel)}`}</div>` +
+    ps.map(s => srow(s, shortGain(s, sel, sel), null, sel === TODAY ? "today" : "that day")).join("");
+  wireRows(document.getElementById("posted"));
+}
+function select(d) { sel = d; calMonth = d.slice(0, 7); keep(); renderDay(); }
+document.getElementById("cal-prev").onclick = () => { const d = parse(calMonth + "-01"); d.setMonth(d.getMonth() - 1); calMonth = iso(d).slice(0, 7); calendar(); };
+document.getElementById("cal-next").onclick = () => { const d = parse(calMonth + "-01"); d.setMonth(d.getMonth() + 1); calMonth = iso(d).slice(0, 7); calendar(); };
+document.getElementById("cal-today").onclick = () => select(TODAY);
+
+// ---------- platform cards ----------
+function plats() {
+  const t = dayTotals(sel);
+  document.getElementById("plats").innerHTML = P.map(p => {
+    const d = latest[p];
+    if (!d) return `<div class="card plat" style="--c:${col(p)}"><div class="plat-h">${PH(p).replace('class="ph"', 'class="av"')}<div><div class="nm">${NAME[p]}</div><div class="ac">not connected</div></div></div></div>`;
+    const v = d.videos.reduce((a, x) => a + x.views, 0), note = staleNote(p);
+    return `<div class="card plat" style="--c:${col(p)}">
+      <div class="plat-h">${pic("avatar_" + p) ? `<img class="av" src="${pic("avatar_" + p)}" alt="">` : PH(p).replace('class="ph"', 'class="av"')}
+        <div style="min-width:0"><div class="nm">${badge(p)} ${NAME[p]}</div><div class="ac">${esc(d.account)}</div></div></div>
+      <div class="big num">${full(v)}</div>
+      <div class="row"><span>${sel === TODAY ? "Today" : nice(sel)}</span><b class="${t[p] > 0 ? "up" : ""}">${t.known ? plus(t[p]) : "–"}</b></div>
+      <div class="row"><span>Followers</span><b>${full(d.followers || 0)}</b></div>
+      <div class="row"><span>Shorts</span><b>${d.videos.length}</b></div>
+      ${note ? `<div class="note">${esc(note)}</div>` : ""}</div>`;
+  }).join("");
 }
 
-// ---------- page parts ----------
-const sections = new Map();
-let jumped = false;
-
-function stamp(S) {
-  const D = S.D;
-  const live = S.el("live"), age = Date.now() - new Date(D.checked);
-  const u = S.el("updated");
-  u.replaceChildren(timeEl("", { t: Date.parse(D.checked), exact: true, day: "" }, "Updated "));
-  const stale = D.stale.length > 0 || age > 45 * 60e3;
-  live.classList.toggle("stale", stale);
-  if (stale) u.append(el("br"), el("span", "note", "Numbers pause while that PC is off."));
+// ---------- views over time ----------
+const RANGES = [["today", "Today"], ["7", "7 days"], ["30", "30 days"], ["all", "All"]];
+function rangeButtons() {
+  const el = document.getElementById("range");
+  el.innerHTML = RANGES.map(([k, n]) => `<button data-k="${k}" class="${range === k ? "on" : ""}">${n}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { range = b.dataset.k; keep(); rangeButtons(); chart(); });
 }
-
-function stat(box, key, k, cls = "") {
-  let s = box.querySelector(`[data-k="${key}"]`);
-  if (!s) {
-    s = el("div", "stat " + cls); s.dataset.k = key;
-    s.append(el("div", "k", k), el("div", "v num"), el("div", "s"));
-    box.append(s);
-  }
-  return { v: s.querySelector(".v"), s: s.querySelector(".s"), root: s };
-}
-
-function hero(S, M) {
-  const box = S.el("hero"), a = M.all;
-  const tv = stat(box, "views", "Total views · all platforms", "big");
-  count(tv.v, a.views);
-  tv.s.textContent = `${fmt(a.videos)} uploads · ${fmt(a.comments)} comments`;
-  const f = stat(box, "followers", "Total followers"); count(f.v, a.followers); f.s.textContent = "subscribers + followers";
-  const l = stat(box, "likes", "Total likes"); count(l.v, a.likes); l.s.textContent = a.views ? `${(100 * a.likes / a.views).toFixed(1)} per 100 views` : "";
-  const h = stat(box, "hour", "Views past hour");
-  count(h.v, a.pastHour, n => signed(n));
-  h.v.classList.toggle("up", a.pastHour > 0);
-  h.s.textContent = a.hourReady ? "all platforms" : "first full hour still collecting";
-  const sp = stat(box, "since", "Views since last post");
-  count(sp.v, a.sincePost, n => signed(n));
-  sp.v.classList.toggle("up", a.sincePost > 0);
-  sp.s.textContent = a.sincePost == null ? "starts counting at the next upload" : "resets on each new post";
-  const lp = stat(box, "posted", "Last posted");
-  lp.v.classList.add("time"); lp.v.replaceChildren(timeEl("", a.lp)); delete lp.v.dataset.v;
-  lp.s.textContent = a.lp?.exact ? new Date(a.lp.t).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) : (a.lp?.day || "");
-}
-
-function spark(D, p) {
-  const pts = D.recent.filter(s => s[p]).map(s => [Date.parse(s.t), s[p][0]]);
-  const cut = pts.length ? pts.at(-1)[0] - 48 * H1 : 0;
-  const use = pts.filter(q => q[0] >= cut);
-  if (use.length < 2) return null;
-  const W = 200, H = 36, x0 = use[0][0], x1 = use.at(-1)[0], lo = use[0][1], hi = Math.max(lo + 1, use.at(-1)[1]);
-  const X = t => (t - x0) / Math.max(1, x1 - x0) * W, Y = v => H - 3 - (v - lo) / (hi - lo) * (H - 6);
-  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
-  s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("preserveAspectRatio", "none");
-  s.setAttribute("role", "img"); s.setAttribute("aria-label", `${NAME[p]} views over the last ${Math.round((x1 - x0) / H1)} hours`);
-  const d = use.map((q, i) => `${i ? "L" : "M"}${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join("");
-  const area = document.createElementNS(ns, "path"); area.setAttribute("d", d + `L${W},${H}L0,${H}Z`);
-  area.setAttribute("fill", `var(--${p})`); area.setAttribute("fill-opacity", ".12");
-  const line = document.createElementNS(ns, "path"); line.setAttribute("d", d);
-  line.setAttribute("fill", "none"); line.setAttribute("stroke", `var(--${p})`); line.setAttribute("stroke-width", "2");
-  line.setAttribute("vector-effect", "non-scaling-stroke"); line.setAttribute("stroke-linejoin", "round");
-  s.append(area, line);
-  return s;
-}
-
-function plats(S, M) {
-  const D = S.D, box = S.el("plats");
-  for (const p of P) {
-    let c = box.querySelector(`[data-p="${p}"]`);
-    if (!c) { c = el("div", "card plat"); c.dataset.p = p; c.style.setProperty("--c", `var(--${p})`); box.append(c); }
-    const x = D.platforms[p], m = M.per[p];
-    c.classList.toggle("off", !x);
-    const name = el("div", "name"); name.append(sw(p), document.createTextNode(NAME[p]));
-    if (x) { const who = x.accounts.length === 1 ? x.accounts[0] : `${x.accounts.length} accounts`; const a = el("span", "acct", "· " + who); a.title = x.accounts.join(", "); name.append(a); }
-    if (!x) { c.replaceChildren(name, el("div", "views muted", "–"), el("div", "muted", "not connected")); continue; }
-    const views = c.querySelector(".views") || el("div", "views num");
-    if (!views.firstChild || views.firstChild.nodeType !== 3) views.replaceChildren(document.createTextNode(""), el("small", null, "views"));
-    const tn = { set textContent(v) { views.firstChild.nodeValue = v; } };
-    const holder = { dataset: views.dataset, set textContent(v) { tn.textContent = v; } };
-    count(holder, m.views);
-    const sp = el("div", "spark"); const g = spark(D, p); if (g) sp.append(g);
-    const dl = el("dl");
-    const row = (k, v, cls = "") => { const dd = el("dd", cls); typeof v === "string" ? dd.textContent = v : dd.append(v); dl.append(el("dt", null, k), dd); };
-    row(FOLLOW[p], fmt(m.followers));
-    row("Likes", fmt(m.likes));
-    row("Past hour", m.pastHour == null ? "–" : signed(m.pastHour), m.pastHour > 0 ? "up" : "");
-    row("Since last post", m.sincePost == null ? "–" : signed(m.sincePost), m.sincePost > 0 ? "up" : "");
-    row("Last posted", timeEl("", m.lp));
-    const kids = [name, views, sp, dl];
-    if (x.failing) kids.push(el("div", "warn", "Last update failed; showing earlier numbers"));
-    c.replaceChildren(...kids);
-  }
-}
-
-// ---------- chart: views gained per hour / per day, or total views ----------
-const MODES = [["hour", "Per hour"], ["day", "Per day"], ["total", "Total"]];
-function buckets(S, mode) {
-  const D = S.D, live = P.filter(p => D.platforms[p]);
-  if (mode === "hour") {
-    const snaps = D.recent; if (snaps.length < 2) return { live, rows: [] };
-    const end = Date.parse(snaps.at(-1).t), start = Date.parse(snaps[0].t);
-    const n = Math.min(24, Math.floor((end - start) / H1));
-    const hf = new Intl.DateTimeFormat([], { hour: "numeric" });
-    const rows = [];
-    for (let k = n - 1; k >= 0; k--) {
-      const b = end - (k + 1) * H1, e = end - k * H1, r = { label: hf.format(new Date(e)), full: `${hf.format(new Date(b))} – ${hf.format(new Date(e))}`, v: {} };
-      for (const p of live) { const A = valueAt(snaps, p, b), B = valueAt(snaps, p, e); if (A && B) r.v[p] = Math.max(0, B[0] - A[0]); }
-      rows.push(r);
-    }
-    return { live, rows };
-  }
-  const days = D.days, df = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", timeZone: "UTC" });
-  const rows = [];
-  for (let i = 1; i < days.length; i++) {
-    const r = { label: df.format(new Date(days[i].date + "T00:00:00Z")), full: df.format(new Date(days[i].date + "T00:00:00Z")), v: {} };
-    for (const p of live) if (days[i][p] && days[i - 1][p]) r.v[p] = Math.max(0, days[i][p].views - days[i - 1][p].views);
-    rows.push(r);
-  }
-  return { live, rows: rows.slice(-30) };
-}
-function scale(v) {
-  if (!(v > 0)) return { max: 4, step: 1, n: 4 };
-  const raw = v / 4, e = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / e;
-  const step = (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * e;
-  const n = Math.max(1, Math.ceil(v / step));
-  return { max: n * step, step, n };
-}
-function svgKit(W, H, label) {
-  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
-  s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("role", "img"); s.setAttribute("aria-label", label);
-  const add = (tag, a, text, parent = s) => { const n = document.createElementNS(ns, tag); for (const k in a) n.setAttribute(k, a[k]); if (text != null) n.textContent = text; parent.append(n); return n; };
-  return { s, add };
-}
-function showTip(box, tip, title, items, total, xPx) {
-  tip.replaceChildren(el("div", "h", title));
-  for (const [p, v] of items) { const r = el("div", "r"); r.append(sw(p), document.createTextNode(NAME[p]), el("b", null, fmt(v))); tip.append(r); }
-  if (total != null) { const r = el("div", "r t"); r.append(document.createTextNode("All platforms"), el("b", null, fmt(total))); tip.append(r); }
-  tip.style.display = "block";
-  const w = tip.offsetWidth, bw = box.clientWidth;
-  tip.style.left = Math.min(Math.max(xPx + 14, 0), bw - w) + "px";
-  if (xPx + 14 + w > bw) tip.style.left = Math.max(0, xPx - w - 14) + "px";
-  tip.style.top = "6px";
-}
-
-function chart(S) {
-  const D = S.D, box = S.el("chart"), foot = S.el("chart-foot"), tbl = S.el("chart-table");
-  box.replaceChildren(); foot.replaceChildren(); tbl.replaceChildren();
-  const modes = S.el("modes"); modes.replaceChildren();
-  for (const [k, n] of MODES) {
-    const b = el("button", S.mode === k ? "on" : "", n); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", S.mode === k);
-    b.onclick = () => { S.mode = k; chart(S); }; modes.append(b);
-  }
-  const leg = S.el("legend"); leg.replaceChildren();
-  const live = P.filter(p => D.platforms[p]);
-  for (const p of live) { const s = el("span"); s.append(sw(p), document.createTextNode(NAME[p])); leg.append(s); }
-  S.el("chart-title").textContent = S.mode === "total" ? "Total views" : S.mode === "hour" ? "Views gained each hour" : "Views gained each day";
-  if (S.mode === "total") return totalChart(S, box, foot, tbl, live);
-
-  const { rows } = buckets(S, S.mode);
-  if (!rows.length) {
-    box.append(el("div", "empty", S.mode === "hour"
-      ? "Hourly bars fill in as new numbers arrive. The first bar shows one hour after the first update."
-      : "Daily bars appear after two days of numbers."));
+function chart() {
+  const svg = document.getElementById("chart"), W = svg.clientWidth || 600, H = 300, L = 46, R = 10, T = 10, B = 26;
+  const live = P.filter(p => latest[p]);
+  document.getElementById("legend").innerHTML = live.map(p => `<span>${badge(p)}${NAME[p]}</span>`).join("");
+  const grid = (max, fmtY) => { let s = ""; for (let k = 0; k <= 4; k++) { const v = max * k / 4, y = T + (H - T - B) * (1 - k / 4);
+    s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="${k ? "#232931" : "#3a414c"}"/><text x="${L - 8}" y="${y + 4}" text-anchor="end">${fmtY(v)}</text>`; } return s; };
+  if (range === "today") {
+    const pts = todayPoints();
+    document.getElementById("chart-sub").textContent = "Views gained since midnight";
+    if (pts.length < 2) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Today's lines fill in through the day.</text>`; svg.onmousemove = null; return; }
+    const max = Math.max(1, ...pts.flatMap(o => live.map(p => o[p] || 0)));
+    const t0 = new Date(TODAY + "T00:00"), x = t => L + (W - L - R) * (t - t0) / 864e5, y = v => T + (H - T - B) * (1 - v / max);
+    let s = grid(max, v => fmt(Math.round(v)));
+    for (let hr = 0; hr <= 24; hr += 6) s += `<text x="${x(new Date(t0.getTime() + hr * 36e5))}" y="${H - 6}" text-anchor="${hr === 0 ? "start" : hr === 24 ? "end" : "middle"}">${hr === 24 ? "midnight" : new Date(t0.getTime() + hr * 36e5).toLocaleTimeString([], {hour:"numeric"})}</text>`;
+    for (const p of live) s += `<polyline points="${pts.filter(o => o[p] != null).map(o => `${x(o.t)},${y(o[p])}`).join(" ")}" fill="none" stroke="${col(p)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    s += `<line id="hv" y1="${T}" y2="${H - B}" stroke="#4a5360" visibility="hidden"/><g id="hd"></g>`;
+    svg.innerHTML = s;
+    svg.onmousemove = e => { const r = svg.getBoundingClientRect(), mx = e.clientX - r.left;
+      const o = pts.reduce((a, b) => Math.abs(x(b.t) - mx) < Math.abs(x(a.t) - mx) ? b : a);
+      const hv = svg.querySelector("#hv"); hv.setAttribute("x1", x(o.t)); hv.setAttribute("x2", x(o.t)); hv.setAttribute("visibility", "visible");
+      svg.querySelector("#hd").innerHTML = live.filter(p => o[p] != null).map(p => `<circle cx="${x(o.t)}" cy="${y(o[p])}" r="4.5" fill="${col(p)}" stroke="var(--surface)" stroke-width="2"/>`).join("");
+      showTip(e, `<b>${o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}</b> · ${full(o.total)} today${tipRows(o, live)}`); };
+    svg.onmouseleave = () => { hideTip(); const hv = svg.querySelector("#hv"); if (hv) hv.setAttribute("visibility", "hidden"); svg.querySelector("#hd").innerHTML = ""; };
     return;
   }
-  const W = 1000, H = 300, L = 50, R = 12, T = 14, B = 28;
-  const tot = r => sum(live, p => r.v[p]);
-  const sc = scale(Math.max(...rows.map(tot))), max = sc.max;
-  const slot = (W - L - R) / rows.length, bw = Math.max(4, Math.min(44, slot * 0.68));
-  const y = v => T + (H - T - B) * (1 - v / max);
-  const { s, add } = svgKit(W, H, S.el("chart-title").textContent + ", stacked by platform");
-  for (let k = 0; k <= sc.n; k++) { const v = sc.step * k; if (k) add("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: "grid-line" }); add("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end", class: "axis" }, compact(v)); }
-  add("line", { x1: L, x2: W - R, y1: y(0), y2: y(0), class: "baseline" });
-  const every = Math.ceil(rows.length / 12);
-  const tip = el("div", "tip");
-  rows.forEach((r, i) => {
-    const cx = L + slot * (i + .5), x0 = cx - bw / 2;
-    if (i % every === 0 || i === rows.length - 1) add("text", { x: cx, y: H - 8, "text-anchor": "middle", class: "axis" }, r.label);
-    // segments bottom-up in the fixed order, 2px surface gap between them, rounded top on the last one only
-    const segs = live.filter(p => r.v[p] > 0);
-    let acc = 0;
-    segs.forEach((p, j) => {
-      const v = r.v[p], top = y(acc + v), bottom = y(acc), gap = j ? 2 : 0, h = Math.max(0, bottom - top - gap);
-      acc += v;
-      if (h <= 0) return;
-      const last = j === segs.length - 1, rad = Math.min(4, h, bw / 2);
-      const d = last
-        ? `M${x0},${top + h}V${top + rad}Q${x0},${top} ${x0 + rad},${top}H${x0 + bw - rad}Q${x0 + bw},${top} ${x0 + bw},${top + rad}V${top + h}Z`
-        : `M${x0},${top}H${x0 + bw}V${top + h}H${x0}Z`;
-      add("path", { d, fill: `var(--${p})` });
-    });
-    const hit = add("rect", { x: L + slot * i, y: T, width: slot, height: H - T - B, class: "bar-hit" });
-    hit.addEventListener("pointerenter", () => {
-      const rect = s.getBoundingClientRect();
-      showTip(box, tip, r.full, live.filter(p => r.v[p] != null).map(p => [p, r.v[p]]), tot(r), cx * rect.width / W);
-    });
-    hit.addEventListener("pointerleave", () => { tip.style.display = "none"; });
-  });
-  box.append(s, tip);
-
-  const best = rows.reduce((a, b) => tot(b) > tot(a) ? b : a);
-  const all = sum(rows, tot);
-  const unit = S.mode === "hour" ? "hour" : "day";
-  const f1 = el("span"); f1.append(document.createTextNode(`Best ${unit}: `), el("b", null, `+${fmt(tot(best))}`), document.createTextNode(` (${best.full})`));
-  const f2 = el("span"); f2.append(document.createTextNode(`Shown here: `), el("b", null, `+${fmt(all)}`), document.createTextNode(` over ${rows.length} ${unit}${rows.length > 1 ? "s" : ""}`));
-  const f3 = el("span"); f3.append(document.createTextNode(`Average: `), el("b", null, `+${fmt(all / rows.length)}`), document.createTextNode(unit === "hour" ? " an hour" : " a day"));
-  foot.append(f1, f2, f3);
-  // the same numbers as a table
-  const t = el("table"), hr = el("tr");
-  hr.append(el("th", null, S.mode === "hour" ? "Hour" : "Day"), ...live.map(p => el("th", "n", NAME[p])), el("th", "n", "All"));
-  t.append(el("thead")); t.tHead.append(hr);
-  const tb = el("tbody");
-  for (const r of rows) { const tr = el("tr"); tr.append(el("td", null, r.full), ...live.map(p => el("td", "n", r.v[p] == null ? "–" : fmt(r.v[p]))), el("td", "n", fmt(tot(r)))); tb.append(tr); }
-  t.append(tb); tbl.append(t);
-}
-
-function totalChart(S, box, foot, tbl, live) {
-  const D = S.D;
-  // fine points from the snapshot log when there are enough, else one point a day
-  let pts = D.recent.length >= 3
-    ? D.recent.map(s => ({ t: Date.parse(s.t), v: Object.fromEntries(live.map(p => [p, s[p]?.[0]])) }))
-    : D.days.map(d => ({ t: Date.parse(d.date + "T23:59:00Z"), v: Object.fromEntries(live.map(p => [p, d[p]?.views])) }));
-  if (pts.length < 2) { box.append(el("div", "empty", "The lines appear after the second update.")); return; }
-  const W = 1000, H = 300, L = 50, R = 96, T = 14, B = 28;
-  const t0 = pts[0].t, t1 = pts.at(-1).t;
-  const sc = scale(Math.max(1, ...pts.flatMap(q => live.map(p => q.v[p] || 0)))), max = sc.max;
-  const x = t => L + (t - t0) / Math.max(1, t1 - t0) * (W - L - R);
-  const y = v => T + (H - T - B) * (1 - v / max);
-  const { s, add } = svgKit(W, H, "Total views on each platform over time");
-  for (let k = 0; k <= sc.n; k++) { const v = sc.step * k; add("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: k ? "grid-line" : "baseline" }); add("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end", class: "axis" }, compact(v)); }
-  const span = t1 - t0, df = span > 2 * D1
-    ? new Intl.DateTimeFormat("en", { month: "short", day: "numeric" })
-    : new Intl.DateTimeFormat([], { weekday: "short", hour: "numeric" });
-  for (let k = 0; k <= 5; k++) { const t = t0 + span * k / 5; add("text", { x: x(t), y: H - 8, "text-anchor": k === 0 ? "start" : k === 5 ? "end" : "middle", class: "axis" }, df.format(new Date(t))); }
-  const ends = [];
-  for (const p of live) {
-    const q = pts.filter(z => z.v[p] != null);
-    if (!q.length) continue;
-    add("polyline", { points: q.map(z => `${x(z.t).toFixed(1)},${y(z.v[p]).toFixed(1)}`).join(" "), fill: "none", stroke: `var(--${p})`, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" });
-    ends.push({ p, y: y(q.at(-1).v[p]) });
-  }
-  ends.sort((a, b) => a.y - b.y);
-  for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
-  for (const e of ends) add("text", { x: W - R + 8, y: e.y + 4, class: "endlabel" }, NAME[e.p]);
-  const cross = add("line", { y1: T, y2: H - B, stroke: "var(--text-2)", "stroke-width": 1, "stroke-dasharray": "3 3", visibility: "hidden" });
-  const dots = live.map(p => add("circle", { r: 5, fill: `var(--${p})`, stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" }));
-  const hit = add("rect", { x: L, y: T, width: W - L - R, height: H - T - B, fill: "transparent" });
-  const tip = el("div", "tip");
-  box.append(s, tip);
-  const tf = new Intl.DateTimeFormat([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
-  hit.addEventListener("pointermove", ev => {
-    const r = s.getBoundingClientRect(), mx = (ev.clientX - r.left) * W / r.width;
-    const t = t0 + (mx - L) / (W - L - R) * (t1 - t0);
-    const q = pts.reduce((a, b) => Math.abs(b.t - t) < Math.abs(a.t - t) ? b : a);
-    const px = x(q.t);
-    cross.setAttribute("x1", px); cross.setAttribute("x2", px); cross.setAttribute("visibility", "visible");
-    live.forEach((p, j) => { const v = q.v[p]; dots[j].setAttribute("visibility", v != null ? "visible" : "hidden"); if (v != null) { dots[j].setAttribute("cx", px); dots[j].setAttribute("cy", y(v)); } });
-    showTip(box, tip, D.recent.length >= 3 ? tf.format(new Date(q.t)) : new Date(q.t).toISOString().slice(0, 10),
-            live.filter(p => q.v[p] != null).map(p => [p, q.v[p]]), sum(live, p => q.v[p]), px * r.width / W);
-  });
-  hit.addEventListener("pointerleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dots.forEach(d => d.setAttribute("visibility", "hidden")); });
-  const first = pts[0], last = pts.at(-1);
-  const f = el("span"); f.append(document.createTextNode("Gained in this view: "), el("b", null, signed(sum(live, p => (last.v[p] || 0) - (first.v[p] || 0)))));
-  foot.append(f);
-  const t = el("table"), hr = el("tr");
-  hr.append(el("th", null, "Time"), ...live.map(p => el("th", "n", NAME[p])), el("th", "n", "All"));
-  t.append(el("thead")); t.tHead.append(hr);
-  const tb = el("tbody");
-  for (const q of pts.slice(-48)) { const tr = el("tr"); tr.append(el("td", null, tf.format(new Date(q.t))), ...live.map(p => el("td", "n", q.v[p] == null ? "–" : fmt(q.v[p]))), el("td", "n", fmt(sum(live, p => q.v[p])))); tb.append(tr); }
-  t.append(tb); tbl.append(t);
-}
-
-// ---------- every video ----------
-const COLS = [["title", "Video"], ["p", "Where"], ["posted", "Posted"], ["views", "Views", 1], ["since_yesterday", "Since yesterday", 1], ["likes", "Likes", 1], ["comments", "Comments", 1]];
-function table(S) {
-  const { D, sortKey, desc, only } = S;
-  const rows = P.flatMap(p => (D.platforms[p]?.videos || []).map(v => ({ ...v, p, posted: v.posted_at || v.posted })));
-  const f = S.el("filters"); f.replaceChildren();
-  for (const p of [null, ...P]) {
-    if (p && !D.platforms[p]) continue;
-    const b = el("button", only === p ? "on" : ""); if (p) b.append(sw(p)); b.append(document.createTextNode(p ? NAME[p] : "All"));
-    b.onclick = () => { S.only = p; table(S); }; f.append(b);
-  }
-  const head = S.el("head"); head.replaceChildren();
-  for (const [k, n, num] of COLS) {
-    const th = el("th", num ? "n" : "", n + (sortKey === k ? (desc ? " ↓" : " ↑") : ""));
-    th.onclick = () => { S.desc = sortKey === k ? !desc : true; S.sortKey = k; table(S); }; head.append(th);
-  }
-  const list = rows.filter(r => !only || r.p === only).sort((a, b) => {
-    const A = a[sortKey] ?? -1, B2 = b[sortKey] ?? -1;
-    return (A > B2 ? 1 : A < B2 ? -1 : 0) * (desc ? -1 : 1);
-  });
-  const body = S.el("rows"); body.replaceChildren();
-  if (!list.length) { const tr = el("tr"), td = el("td", "empty", "No videos yet."); td.colSpan = COLS.length; tr.append(td); body.append(tr); return; }
-  for (const r of list) {
-    const tr = el("tr");
-    const t = el("td", "t"), a = el("a", null, r.title || "(no title)"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; a.title = r.title; t.append(a);
-    const w = el("td"), chip = el("span", "chip"); chip.append(sw(r.p), document.createTextNode(NAME[r.p])); w.append(chip);
-    const sy = r.since_yesterday;
-    const when = el("td", "muted nw");
-    if (r.posted_at) when.append(timeEl("", { t: Date.parse(r.posted_at), exact: true, day: r.posted_at.slice(0, 10) })); else when.textContent = r.posted || "";
-    tr.append(t, w, when, el("td", "n", fmt(r.views)),
-      el("td", "n " + (sy > 0 ? "up" : "muted"), sy == null ? "–" : (sy > 0 ? "+" : "") + fmt(sy)),
-      el("td", "n", fmt(r.likes)), el("td", "n", fmt(r.comments)));
-    body.append(tr);
-  }
-}
-
-// ---- Same Short, four platforms: match each upload across platforms by its words ----
-const STOP = new Set(("a an and the to of in on for is it its you your i my me we this that these with at by from be are was " +
-  "if what how can do don't does will just so or but as into out up not no all one minecraft").split(" "));
-function words(t) {
-  const w = (t || "").toLowerCase().replace(/(\d),(?=\d{3})/g, "$1").replace(/’/g, "'")
-    .match(/[\p{L}\p{N}]+(?:[.'][\p{L}\p{N}]+)*/gu) || [];
-  return new Set(w.slice(0, 20).filter(x => !STOP.has(x))
-    .map(x => x.length > 3 && x.endsWith("s") && !x.endsWith("ss") ? x.slice(0, -1) : x));
-}
-function overlap(A, B) {
-  let n = 0; for (const x of A) if (B.has(x)) n++;
-  return n >= 2 ? n / Math.min(A.size, B.size) : 0;
-}
-function groupShorts(D) {
-  const groups = [];
-  const near = (a, b) => !a || !b || Math.abs(new Date(a) - new Date(b)) <= 3 * 864e5;
-  for (const p of P) {
-    const vids = (D.platforms[p]?.videos || []).map(v => ({ ...v, p, w: words(v.title) }));
-    const pairs = [];
-    vids.forEach((v, i) => groups.forEach((g, j) => {
-      const s = Math.max(...Object.values(g.by).map(m => near(m.posted, v.posted) ? overlap(v.w, m.w) : 0));
-      if (s >= 0.5) pairs.push([s, i, j]);
-    }));
-    pairs.sort((a, b) => b[0] - a[0]);
-    const used = new Set();
-    for (const [, i, j] of pairs) if (!used.has(i) && !groups[j].by[p]) { groups[j].by[p] = vids[i]; used.add(i); }
-    vids.forEach((v, i) => { if (!used.has(i)) groups.push({ by: { [p]: v } }); });
-  }
-  for (const g of groups) {
-    const vs = Object.values(g.by);
-    g.total = sum(vs, v => v.views);
-    g.posted = vs.map(v => v.posted).filter(Boolean).sort()[0] || "";
-    g.best = vs.length > 1 && g.total > 0 ? vs.reduce((a, b) => (b.views > a.views ? b : a)).p : null;
-    const yt = g.by.youtube?.title;
-    const first = t => (t || "").split(/\n|(?<=[.!?])\s/)[0].trim();
-    g.title = yt || vs.map(v => first(v.title)).filter(Boolean).sort((a, b) => a.length - b.length)[0] || "(no title)";
-    g.url = (g.by.youtube || vs[0]).url;
-  }
-  return groups.sort((a, b) => b.total - a.total);
-}
-
-function compare(S) {
-  const D = S.D, box = S.el("cmp"), tally = S.el("tally");
-  box.replaceChildren(); tally.replaceChildren();
-  const live = P.filter(p => D.platforms[p]);
-  const groups = groupShorts(D);
-  box.style.gridTemplateColumns = `minmax(230px, 2.2fr) repeat(${live.length}, minmax(112px, 1fr)) 84px`;
-  if (!groups.length) { box.append(el("div", "empty", "No Shorts yet.")); return; }
-
-  const multi = groups.filter(g => g.best);
-  if (multi.length) {
-    const wins = Object.fromEntries(live.map(p => [p, multi.filter(g => g.best === p).length]));
-    const order = live.filter(p => wins[p]).sort((a, b) => wins[b] - wins[a]);
-    const lead = el("span"); lead.append(document.createTextNode("Most views on: "));
-    tally.append(lead);
-    for (const p of order) {
-      const t = el("span"); t.append(sw(p), document.createTextNode(NAME[p] + " "), el("b", null, `${wins[p]} of ${multi.length}`));
-      tally.append(t);
-    }
-  }
-
-  const cell = (cls, ...kids) => { const d = el("div", cls); d.setAttribute("role", "cell"); d.append(...kids); return d; };
-  const hd = (cls, ...kids) => { const d = el("div", "hd " + cls); d.setAttribute("role", "columnheader"); d.append(...kids); return d; };
-  box.append(hd("", document.createTextNode("Short")));
-  for (const p of live) box.append(hd("", sw(p), document.createTextNode(NAME[p])));
-  box.append(hd("n", document.createTextNode("Total")));
-
-  const wrap = box.closest(".cmp-wrap");
-  const tip = wrap.querySelector(".tip") || wrap.appendChild(el("div", "tip"));
-  for (const g of groups) {
-    const max = Math.max(1, ...Object.values(g.by).map(v => v.views || 0));
-    const name = el("div", "name"); name.setAttribute("role", "cell");
-    const a = el("a", null, g.title); a.href = g.url; a.target = "_blank"; a.rel = "noopener"; a.title = g.title;
-    name.append(a, el("div", "muted", g.posted.slice(0, 10) + (live.length > 1 && Object.keys(g.by).length < live.length ? ` · on ${Object.keys(g.by).length} of ${live.length}` : "")));
-    box.append(name);
-    for (const p of live) {
-      const v = g.by[p];
-      if (!v) { box.append(cell("cell muted", el("div", "num", "not posted"))); continue; }
-      const num = el("div", "num"), link = el("a", null, fmt(v.views));
-      link.href = v.url; link.target = "_blank"; link.rel = "noopener";
-      num.append(link);
-      if (g.best === p) num.append(el("span", "tag", "★ best"));
-      const bar = el("div", "bar"), fill = el("i");
-      fill.style.width = (100 * (v.views || 0) / max).toFixed(1) + "%"; fill.style.background = `var(--${p})`;
-      bar.append(fill);
-      const c = cell("cell" + (g.best === p ? " best" : ""), num, bar);
-      c.addEventListener("pointerenter", () => {
-        tip.replaceChildren(el("div", "h", NAME[p]));
-        const share = g.total ? Math.round(100 * v.views / g.total) : 0;
-        for (const [k, val] of [["Views", fmt(v.views)], ["Share of this Short", share + "%"], ["Likes", fmt(v.likes || 0)], ["Comments", fmt(v.comments || 0)]]) {
-          const r = el("div", "r"); r.append(document.createTextNode(k), el("b", null, val)); tip.append(r);
-        }
-        tip.style.display = "block";
-        const W = wrap.getBoundingClientRect(), C = c.getBoundingClientRect();
-        tip.style.left = Math.max(0, Math.min(C.left - W.left, W.width - tip.offsetWidth)) + "px";
-        tip.style.top = (C.bottom - W.top + 4) + "px";
+  const n = range === "all" ? Math.max(7, Math.round((parse(sel) - parse(FIRST || sel)) / 864e5) + 1) : Number(range);
+  const ds = []; for (let i = n - 1; i >= 0; i--) ds.push(addDays(sel, -i));
+  document.getElementById("chart-sub").textContent = `Views gained each day, up to ${sel === TODAY ? "today" : nice(sel)}. Click a bar to pick that day.`;
+  const tots = ds.map(d => dayTotals(d));
+  const max = Math.max(1, ...tots.map(t => t.total));
+  const bw = (W - L - R) / ds.length, gap = Math.min(8, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  let s = grid(max, v => fmt(Math.round(v)));
+  const every = Math.ceil(ds.length / 8);
+  ds.forEach((d, i) => {
+    const x0 = L + i * bw + gap / 2, t = tots[i];
+    if (t.known) {
+      let acc = 0; const segs = live.filter(p => t[p] > 0);
+      segs.forEach((p, k) => {
+        const y1 = y(acc + t[p]), y0 = y(acc), top = k === segs.length - 1, hgt = Math.max(0, y0 - y1 - (top ? 0 : 2));
+        const r = top ? Math.min(4, w / 2, hgt) : 0;
+        s += r ? `<path d="M${x0},${y0}V${y1 + r}Q${x0},${y1} ${x0 + r},${y1}H${x0 + w - r}Q${x0 + w},${y1} ${x0 + w},${y1 + r}V${y0}Z" fill="${col(p)}"/>`
+               : `<rect x="${x0}" y="${y1 + (top ? 0 : 2)}" width="${w}" height="${hgt}" fill="${col(p)}"/>`;
+        acc += t[p];
       });
-      c.addEventListener("pointerleave", () => { tip.style.display = "none"; });
-      box.append(c);
     }
-    box.append(cell("tot", document.createTextNode(fmt(g.total))));
-  }
-}
-
-// ---------- all channels together ----------
-function overview(list) {
-  const box = document.getElementById("overview");
-  box.hidden = list.length < 2;
-  if (box.hidden) return;
-  const q = n => box.querySelector(`[data-el="${n}"]`);
-  const pick = f => list.some(x => f(x.M.all) != null) ? sum(list, x => f(x.M.all)) : null;
-  const stats = q("ov-stats");
-  const tv = stat(stats, "views", "Total views · every channel", "big"); count(tv.v, pick(a => a.views));
-  tv.s.textContent = `${list.length} channels · ${fmt(pick(a => a.videos))} uploads`;
-  const f = stat(stats, "followers", "Total followers"); count(f.v, pick(a => a.followers)); f.s.textContent = "all platforms";
-  const l = stat(stats, "likes", "Total likes"); count(l.v, pick(a => a.likes)); l.s.textContent = `${fmt(pick(a => a.comments))} comments`;
-  const h = stat(stats, "hour", "Views past hour"); count(h.v, pick(a => a.pastHour), signed); h.v.classList.toggle("up", pick(a => a.pastHour) > 0);
-  h.s.textContent = "every channel";
-  const lps = list.map(x => x.M.all.lp).filter(Boolean).sort((a, b) => b.t - a.t);
-  const lp = stat(stats, "posted", "Newest upload"); lp.v.classList.add("time"); lp.v.replaceChildren(timeEl("", lps[0]));
-  lp.s.textContent = list.find(x => x.M.all.lp === lps[0])?.label || "";
-  stat(stats, "pad", "").root.style.visibility = "hidden";
-  const rows = q("ov-rows"); rows.replaceChildren();
-  const head = el("div", "row hd");
-  for (const t of ["Channel", "Views", "Followers", "Likes", "Past hour", "Last posted"]) head.append(el("div", null, t));
-  rows.append(head);
-  for (const x of list) {
-    const r = el("div", "row"), a = el("a", null, x.label); a.href = "#" + x.id;
-    const m = x.M.all;
-    r.append(el("div").appendChild(a).parentNode, el("div", "num", fmt(m.views)), el("div", "num", fmt(m.followers)), el("div", "num", fmt(m.likes)),
-      el("div", "num" + (m.pastHour > 0 ? " up" : ""), m.pastHour == null ? "–" : signed(m.pastHour)), el("div").appendChild(timeEl("muted", m.lp)).parentNode);
-    rows.append(r);
-  }
-  q("ov-hint").textContent = "added up across YouTube, TikTok, Instagram and Facebook";
-}
-
-// ---------- loading ----------
-// sources.json lists the channels, in page order; each one gets its own section:
-// [{"file": "stats.json", "label": "Squirtle Clips", "sub": "Minecraft Shorts"}, ...]
-async function getJSON(name) {
-  const r = await fetch(name + "?ts=" + Date.now(), { cache: "no-store" });
-  if (!r.ok) throw new Error(name + " " + r.status);
-  return r.json();
-}
-
-function merge(files) {
-  const out = { checked: null, stale: [], platforms: {}, days: [], recent: [] };
-  const byDate = {};
-  for (const { label, d } of files) {
-    if (!out.checked || d.checked > out.checked) out.checked = d.checked;
-    if (Date.now() - new Date(d.checked) > 45 * 60e3) out.stale.push(label);
-    for (const p of P) {
-      const x = d.platforms?.[p];
-      if (!x) continue;
-      const m = out.platforms[p] ||= { followers: 0, accounts: [], failing: false, videos: [] };
-      m.followers += x.followers || 0;
-      m.accounts.push(x.account || label);
-      m.failing ||= !!x.failing;
-      for (const v of x.videos) m.videos.push({ ...v, channel: x.account || label });
-    }
-    for (const day of d.days || []) {
-      const row = byDate[day.date] ||= { date: day.date };
-      for (const p of P) if (day[p]) {
-        const r = row[p] ||= { views: 0, followers: 0 };
-        r.views += day[p].views || 0; r.followers += day[p].followers || 0;
-      }
-    }
-    if (files.length === 1) out.recent = (d.recent || []).slice().sort((a, b) => a.t < b.t ? -1 : 1);
-  }
-  out.days = Object.keys(byDate).sort().map(k => byDate[k]);
-  return out;
-}
-
-function section(label, sub) {
-  if (!sections.has(label)) {
-    const root = document.getElementById("channel").content.cloneNode(true).firstElementChild;
-    root.id = label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-    sections.set(label, { root, el: n => root.querySelector(`[data-el="${n}"]`), D: null, sortKey: "views", desc: true, only: null, mode: "hour" });
-  }
-  const S = sections.get(label);
-  S.el("name").textContent = label;
-  S.el("sub").textContent = (sub ? sub + " · " : "") + P.map(p => NAME[p]).join(", ");
-  return S;
-}
-
-async function load() {
-  let sources;
-  try { sources = await getJSON("sources.json"); } catch { sources = [{ file: "stats.json", label: "Squirtle Clips", sub: "Minecraft Shorts" }]; }
-  const files = await Promise.all(sources.map(s => getJSON(s.file).catch(() => null)));
-  const box = document.getElementById("channels");
-  const shownNow = [];
-  sources.forEach((s, i) => {
-    const d = files[i], label = s.label || d?.label || s.file;
-    if (!d?.platforms) return;   // keep whatever that section showed last
-    const S = section(label, s.sub);
-    S.D = merge([{ label, d }]);
-    // a channel with no hourly numbers yet opens on the daily or total view
-    if (!S.modeSet) { S.modeSet = true; const r = S.D.recent; if (r.length < 2 || Date.parse(r.at(-1).t) - Date.parse(r[0].t) < H1) S.mode = r.length >= 3 ? "total" : S.D.days.length > 1 ? "day" : "total"; }
-    document.getElementById("status")?.remove();
-    if (!S.root.isConnected) {   // keep page order even if an earlier channel loads later
-      const next = sources.slice(i + 1).map(x => sections.get(x.label)?.root).find(x => x?.isConnected);
-      box.insertBefore(S.root, next || null);
-    }
-    const M = metrics(S.D);
-    S.M = M;
-    stamp(S); hero(S, M); plats(S, M); chart(S); compare(S); table(S);
+    if (d === sel) s += `<rect x="${x0 - 2}" y="${T - 2}" width="${w + 4}" height="${H - T - B + 4}" rx="6" fill="none" stroke="#5b6470" stroke-dasharray="3 3"/>`;
+    if (i % every === 0 || i === ds.length - 1) s += `<text x="${x0 + w / 2}" y="${H - 6}" text-anchor="middle">${nice(d)}</text>`;
+    s += `<rect class="hit" data-i="${i}" x="${L + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" style="cursor:pointer"/>`;
   });
-  for (const S of sections.values()) if (S.root.isConnected) shownNow.push({ label: S.el("name").textContent, id: S.root.id, M: S.M });
-  overview(shownNow);
-  const shown = [...box.querySelectorAll(".channel")];
-  document.getElementById("jump").replaceChildren(...(shown.length < 2 ? [] : shown.map(c => {
-    const a = el("a", "", c.querySelector("h1").textContent); a.href = "#" + c.id; return a;
-  })));
-  if (!jumped && shown.length) { jumped = true; if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView(); }
-  const status = document.getElementById("status");
-  if (status) status.textContent = "Waiting for the first update";
+  svg.innerHTML = s;
+  svg.querySelectorAll(".hit").forEach(r => {
+    const i = +r.dataset.i, t = tots[i], d = ds[i];
+    r.onmousemove = e => showTip(e, `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b> · ${t.known ? full(t.total) + " views" : "no numbers"}${t.known ? tipRows(t, live) : ""}${postedOn(d).length ? `<div style="margin-top:5px" class="mute">${postedOn(d).length} Short${postedOn(d).length > 1 ? "s" : ""} posted</div>` : ""}`);
+    r.onmouseleave = hideTip;
+    r.onclick = () => { if (d <= TODAY) { hideTip(); select(d); } };
+  });
+  svg.onmousemove = null;
 }
-load();
-setInterval(load, 3 * 60 * 1000);
-setInterval(() => { sections.forEach(stamp); tick(); }, 30 * 1000);
+
+// ---------- top 5 ----------
+const TOPS = [["day", "Today"], ["week", "Week"], ["month", "Month"], ["all", "All time"]];
+function topButtons() {
+  const el = document.getElementById("top-range");
+  el.innerHTML = TOPS.map(([k, n]) => `<button data-k="${k}" class="${topRange === k ? "on" : ""}">${k === "day" && sel !== TODAY ? nice(sel) : n}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { topRange = b.dataset.k; keep(); topButtons(); top5(); });
+}
+function windowOf(k) { return k === "day" ? [sel, sel] : k === "week" ? [addDays(sel, -6), sel] : k === "month" ? [addDays(sel, -29), sel] : null; }
+function srow(s, g, rank, unit) {
+  const val = g ? g.total : s.views, parts = g ? g : s.per;
+  const tot = Math.max(1, s.on.reduce((a, p) => a + Math.max(0, g ? (g[p] || 0) : s.per[p].views), 0));
+  return `<button class="srow" data-s="${s.i}">${rank != null ? `<span class="rank">${rank}</span>` : `<span></span>`}
+    <img class="thumb" src="${pic(s.pic)}" alt="">
+    <div style="min-width:0"><div class="t">${esc(s.title)}</div>
+      <div class="meta">${s.on.map(badge).join("")}<span style="margin-left:4px">${nice(s.posted)}</span></div>
+      <div class="stack">${s.on.map(p => { const v = Math.max(0, g ? (g[p] || 0) : s.per[p].views); return v ? `<i style="width:${v / tot * 100}%;background:${col(p)}"></i>` : ""; }).join("")}</div></div>
+    <div class="val">${g && !g.known ? "–" : (g ? plus(val) : fmt(val))}<small>${unit}</small></div></button>`;
+}
+function wireRows(root) {
+  root.querySelectorAll("[data-s]").forEach(b => {
+    b.onclick = () => openShort(S.find(s => s.i === +b.dataset.s));
+  });
+}
+function top5() {
+  const w = windowOf(topRange);
+  const list = S.map(s => ({s, g: w ? shortGain(s, w[0], w[1]) : null}))
+    .sort((a, b) => (b.g ? b.g.total : b.s.views) - (a.g ? a.g.total : a.s.views)).slice(0, 5);
+  document.getElementById("top-sub").textContent = w ? (w[0] === w[1] ? `Views gained ${sel === TODAY ? "today" : "on " + nice(sel)}` : `Views gained ${nice(w[0])} – ${nice(w[1])}`) : "Total views on every platform";
+  const unit = w ? (w[0] === w[1] ? (sel === TODAY ? "today" : "that day") : "views") : "total";
+  document.getElementById("top").innerHTML = list.length ? list.map((x, k) => srow(x.s, x.g, k + 1, unit)).join("") : `<div class="empty">No Shorts yet.</div>`;
+  wireRows(document.getElementById("top"));
+}
+
+// ---------- where views come from / engagement ----------
+function share() {
+  const live = P.filter(p => latest[p]);
+  const v = Object.fromEntries(live.map(p => [p, latest[p].videos.reduce((a, x) => a + x.views, 0)]));
+  const tot = Math.max(1, Object.values(v).reduce((a, b) => a + b, 0));
+  document.getElementById("share").innerHTML = live.map(p => `<i style="width:${v[p] / tot * 100}%;background:${col(p)}" title="${NAME[p]} ${Math.round(v[p] / tot * 100)}%"></i>`).join("");
+  document.getElementById("share-rows").innerHTML = live.slice().sort((a, b) => v[b] - v[a]).map(p => `<div class="share-row">${badge(p)}
+    <div><div style="display:flex;justify-content:space-between"><span>${NAME[p]}</span><span class="mute num">${full(v[p])}</span></div>
+    <div class="bar"><i style="width:${v[p] / tot * 100}%;background:${col(p)}"></i></div></div><b class="num">${Math.round(v[p] / tot * 100)}%</b></div>`).join("");
+  const e = Object.fromEntries(live.map(p => { const vs = latest[p].videos, vw = vs.reduce((a, x) => a + x.views, 0);
+    return [p, vw ? vs.reduce((a, x) => a + (x.likes || 0) + (x.comments || 0), 0) / vw * 100 : 0]; }));
+  const emax = Math.max(0.1, ...Object.values(e));
+  document.getElementById("eng").innerHTML = live.slice().sort((a, b) => e[b] - e[a]).map(p => `<div class="share-row">${badge(p)}
+    <div><div>${NAME[p]}</div><div class="bar"><i style="width:${e[p] / emax * 100}%;background:${col(p)}"></i></div></div><b class="num">${e[p].toFixed(1)}</b></div>`).join("") +
+    `<div class="sub" style="margin-top:4px">A higher number means people who watch also like or comment more.</div>`;
+}
+
+// ---------- every Short ----------
+function allShorts() {
+  const pfEl = document.getElementById("pf");
+  pfEl.innerHTML = [null, ...P.filter(p => latest[p])].map(p => `<button class="chip ${pf === p ? "on" : ""}" data-p="${p}">${p ? badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"') + NAME[p] : "All"}</button>`).join("");
+  pfEl.querySelectorAll("button").forEach(b => b.onclick = () => { pf = b.dataset.p === "null" ? null : b.dataset.p; keep(); allShorts(); });
+  const sortEl = document.getElementById("sort"); sortEl.value = sortBy; sortEl.onchange = () => { sortBy = sortEl.value; keep(); allShorts(); };
+  document.querySelectorAll("#view button").forEach(b => { b.classList.toggle("on", b.dataset.v === view); b.onclick = () => { view = b.dataset.v; keep(); allShorts(); }; });
+  const rows = S.filter(s => !pf || s.on.includes(pf)).map(s => ({s, g: shortGain(s, sel, sel)}));
+  const key = {posted: x => x.s.posted + String(x.s.views).padStart(12, "0"), views: x => x.s.views, day: x => x.g.total, eng: x => x.s.eng}[sortBy];
+  rows.sort((a, b) => { const A = key(a), B = key(b); return A > B ? -1 : A < B ? 1 : 0; });
+  const dayLabel = sel === TODAY ? "today" : nice(sel);
+  const el = document.getElementById("shorts");
+  if (!rows.length) { el.innerHTML = `<div class="empty">No Shorts on ${NAME[pf] || "any platform"} yet.</div>`; return; }
+  if (view === "table") {
+    el.innerHTML = `<div style="overflow-x:auto"><table><thead><tr><th>Short</th><th>Posted</th>${P.map(p => `<th class="n">${NAME[p]}</th>`).join("")}<th class="n">Total</th><th class="n">${esc(dayLabel)}</th><th class="n">Likes</th><th class="n">Comments</th></tr></thead><tbody>` +
+      rows.map(({s, g}) => `<tr data-s="${s.i}"><td>${esc(s.title)}</td><td>${nice(s.posted)}</td>${P.map(p => `<td class="n">${s.per[p] ? full(s.per[p].views) : '<span class="faint">–</span>'}</td>`).join("")}
+        <td class="n"><b>${full(s.views)}</b></td><td class="n ${g.total > 0 ? "up" : ""}">${g.known ? plus(g.total) : "–"}</td><td class="n">${full(s.likes)}</td><td class="n">${full(s.comments)}</td></tr>`).join("") + `</tbody></table></div>`;
+  } else {
+    el.innerHTML = `<div class="shorts">` + rows.map(({s, g}) => `<button class="sc" data-s="${s.i}">
+      <div class="pic">${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="" loading="lazy">` : ""}${s.posted >= addDays(TODAY, -1) ? `<span class="new">NEW</span>` : ""}
+        <div class="ov"><b class="num">${fmt(s.views)}</b><span style="display:flex;gap:3px">${s.on.map(badge).join("")}</span></div></div>
+      <div class="body"><div class="t">${esc(s.title)}</div>
+        <div class="pp">${s.on.map(p => `<span><i class="dot" style="background:${col(p)}"></i>${fmt(s.per[p].views)}</span>`).join("")}</div>
+        <div class="foot"><span>${nice(s.posted)}</span><span class="${g.total > 0 ? "up" : ""}">${g.known ? plus(g.total) + " " + esc(dayLabel) : ""}</span></div></div></button>`).join("") + `</div>`;
+  }
+  wireRows(el);
+}
+
+// ---------- one Short: numbers, chart and its own calendar ----------
+const dlg = document.getElementById("dlg");
+function openShort(s) {
+  if (!s) return;
+  const engTxt = s.views ? s.eng.toFixed(1) : "–";
+  const end = TODAY, start = s.posted;
+  const ds = []; for (let d = start; d <= end && ds.length < 400; d = addDays(d, 1)) ds.push(d);
+  const g = Object.fromEntries(ds.map(d => [d, shortGain(s, d, d)]));
+  const months = [...new Set(ds.map(d => d.slice(0, 7)))];
+  let mi = months.length - 1;
+  const selDay = ds.includes(sel) ? sel : ds.at(-1);
+  dlg.innerHTML = `<button class="icon-btn close" aria-label="Close">✕</button>
+    <div class="dl">
+      <div><img class="bigpic" src="${pic(s.pic)}" alt=""></div>
+      <div style="min-width:0">
+        <h3>${esc(s.title)}</h3>
+        <div class="sub">Posted ${nice(s.posted, {weekday:"long", month:"long", day:"numeric", year:"numeric"})} · on ${s.on.map(p => NAME[p]).join(", ")}</div>
+        <div class="minis">
+          <div class="mini"><div class="k">Total views</div><div class="v num">${full(s.views)}</div></div>
+          <div class="mini"><div class="k">Likes · comments</div><div class="v num">${fmt(s.likes)} · ${fmt(s.comments)}</div></div>
+          <div class="mini"><div class="k">Engagement</div><div class="v num">${engTxt}<span class="sub"> per 100 views</span></div></div>
+        </div>
+        <div class="dsec">
+          <div class="prow head"><span></span><span>Platform</span><span class="n">Views</span><span class="n">Likes</span><span class="n">Comments</span><span></span></div>
+          ${P.map(p => s.per[p] ? `<div class="prow">${badge(p)}<span>${NAME[p]}${(latest[p]?.stale_from) ? ' <span class="warnline" style="font-size:11.5px">(old numbers)</span>' : ""}</span><span class="n">${full(s.per[p].views)}</span><span class="n">${full(s.per[p].likes)}</span><span class="n">${full(s.per[p].comments)}</span><a href="${esc(s.per[p].url)}" target="_blank" rel="noopener">Open ↗</a></div>`
+            : `<div class="prow" style="opacity:.5">${badge(p)}<span>${NAME[p]}</span><span class="n faint" style="grid-column:span 4;text-align:left">not found on ${NAME[p]}</span></div>`).join("")}
+        </div>
+        <div class="dsec twocol">
+          <div><h4>Views each day</h4><svg class="chart" id="dchart" height="170"></svg></div>
+          <div><h4 style="display:flex;justify-content:space-between;align-items:center"><span id="dmonth"></span>
+              <span class="cal-nav"><button class="icon-btn" id="dprev" aria-label="Previous month">‹</button><button class="icon-btn" id="dnext" aria-label="Next month">›</button></span></h4>
+            <div class="cal" id="dcal"></div><div class="daynote" id="dnote"></div></div>
+        </div>
+      </div>
+    </div>`;
+  dlg.querySelector(".close").onclick = () => dlg.close();
+  dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
+  const note = d => { const x = g[d]; document.getElementById("dnote").innerHTML = `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b>${d === s.posted ? " · posted" : ""}: ` +
+    (x && x.known ? `<span class="up">${plus(x.total)}</span> views ` + s.on.filter(p => x[p]).map(p => `<span style="white-space:nowrap"><i class="dot" style="background:${col(p)}"></i> ${NAME[p]} ${plus(x[p])}</span>`).join(" ") : "no numbers saved for this day"); };
+  const mmax = Math.max(1, ...ds.map(d => g[d].total));
+  const drawCal = (pick) => {
+    const [y, m] = months[mi].split("-").map(Number), first = new Date(y, m - 1, 1), lead = (first.getDay() + 6) % 7, n = new Date(y, m, 0).getDate();
+    document.getElementById("dmonth").textContent = first.toLocaleDateString([], {month:"long", year:"numeric"});
+    let h = ["Mo","Tu","We","Th","Fr","Sa","Su"].map(x => `<div class="dow">${x}</div>`).join("") + `<div class="day out"></div>`.repeat(lead);
+    for (let i = 1; i <= n; i++) {
+      const d = iso(new Date(y, m - 1, i)), inR = d >= start && d <= end, x = g[d];
+      const a = inR && x?.known && x.total > 0 ? 0.12 + 0.6 * Math.sqrt(x.total / mmax) : 0;
+      h += `<button class="day ${d === TODAY ? "today" : ""} ${d === pick ? "sel" : ""} ${inR ? "" : "future"}" data-d="${d}" ${inR ? "" : "disabled"} style="${a ? `background:rgba(var(--heat),${a.toFixed(2)})` : ""}">
+        <span class="n">${i}</span><span class="dots">${d === s.posted ? "<i></i>" : ""}</span></button>`;
+    }
+    const c = document.getElementById("dcal"); c.innerHTML = h;
+    c.querySelectorAll(".day[data-d]:not(.future)").forEach(b => b.onclick = () => { drawCal(b.dataset.d); note(b.dataset.d); });
+    document.getElementById("dprev").disabled = mi === 0; document.getElementById("dnext").disabled = mi === months.length - 1;
+  };
+  document.getElementById("dprev").onclick = () => { if (mi > 0) { mi--; drawCal(); } };
+  document.getElementById("dnext").onclick = () => { if (mi < months.length - 1) { mi++; drawCal(); } };
+  mi = months.indexOf(selDay.slice(0, 7)); drawCal(selDay); note(selDay);
+  dlg.showModal();
+  // bars: views each day since posting
+  const svg = document.getElementById("dchart"), W = svg.clientWidth || 360, H = 170, L = 40, R = 6, T = 8, B = 22;
+  const max = Math.max(1, ...ds.map(d => g[d].total)), bw = (W - L - R) / ds.length, gap = Math.min(6, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  let h = ""; for (let k = 0; k <= 3; k++) { const yy = T + (H - T - B) * (1 - k / 3); h += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}" stroke="${k ? "#232931" : "#3a414c"}"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end">${fmt(Math.round(max * k / 3))}</text>`; }
+  const every = Math.ceil(ds.length / 6);
+  ds.forEach((d, i) => { const x0 = L + i * bw + gap / 2; let acc = 0; const segs = s.on.filter(p => g[d][p] > 0);
+    segs.forEach((p, k) => { const y1 = y(acc + g[d][p]), y0 = y(acc), top = k === segs.length - 1, hh = Math.max(0, y0 - y1 - (top ? 0 : 2)), r = top ? Math.min(4, w / 2, hh) : 0;
+      h += r ? `<path d="M${x0},${y0}V${y1 + r}Q${x0},${y1} ${x0 + r},${y1}H${x0 + w - r}Q${x0 + w},${y1} ${x0 + w},${y1 + r}V${y0}Z" fill="${col(p)}"/>` : `<rect x="${x0}" y="${y1 + (top ? 0 : 2)}" width="${w}" height="${hh}" fill="${col(p)}"/>`; acc += g[d][p]; });
+    if (i % every === 0 || i === ds.length - 1) h += `<text x="${x0 + w / 2}" y="${H - 5}" text-anchor="middle">${nice(d)}</text>`;
+    h += `<rect class="hit" data-d="${d}" x="${L + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" style="cursor:pointer"/>`; });
+  svg.innerHTML = h;
+  svg.querySelectorAll(".hit").forEach(r => { const d = r.dataset.d;
+    r.onmousemove = e => showTip(e, `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b> · ${g[d].known ? full(g[d].total) + " views" : "no numbers"}${g[d].known ? tipRows(g[d], s.on) : ""}`);
+    r.onmouseleave = hideTip; r.onclick = () => { mi = months.indexOf(d.slice(0, 7)); drawCal(d); note(d); }; });
+}
+
+// ---------- render ----------
+function renderDay() { hero(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
+header(); liveLine(); setInterval(liveLine, 30e3);
+rangeButtons(); share(); renderDay();
+addEventListener("resize", () => { chart(); spark(); });
+if (saved.scroll) requestAnimationFrame(() => scrollTo(0, saved.scroll));
+// reload every 5 minutes to pick up new numbers (not while a Short is open)
+setInterval(() => { if (!dlg.open) location.reload(); }, 5 * 60 * 1000);
 </script>
 </body>
 </html>

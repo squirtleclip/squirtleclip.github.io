@@ -215,12 +215,16 @@ def yt_fetch(cfg, tok):
         r = call("GET", api + "videos", {"part": "snippet,statistics", "id": ",".join(ids[k:k + 50])}, headers=h)
         for v in r.get("items", []):
             s = v["statistics"]
+            th = v["snippet"].get("thumbnails", {})
             videos.append({"id": v["id"], "title": v["snippet"]["title"], "posted": v["snippet"]["publishedAt"][:10],
                            "posted_at": utc_stamp(v["snippet"]["publishedAt"]),
                            "url": f"https://youtube.com/shorts/{v['id']}", "views": int(s.get("viewCount", 0)),
-                           "likes": int(s.get("likeCount", 0)), "comments": int(s.get("commentCount", 0))})
+                           "likes": int(s.get("likeCount", 0)), "comments": int(s.get("commentCount", 0)),
+                           "_img": (th.get("high") or th.get("medium") or th.get("default") or {}).get("url")})
     st = ch["statistics"]
-    return {"account": ch["snippet"]["title"], "followers": int(st.get("subscriberCount", 0)), "videos": videos}
+    av = ch["snippet"].get("thumbnails", {})
+    return {"account": ch["snippet"]["title"], "followers": int(st.get("subscriberCount", 0)), "videos": videos,
+            "_avatar": (av.get("medium") or av.get("default") or {}).get("url")}
 
 
 # ---------- Instagram + Facebook page (Meta Graph API) ----------
@@ -311,9 +315,9 @@ def ig_fetch(cfg, tok):
     if not m.get("ig_id"):
         raise RuntimeError("no Instagram account is linked to the Facebook page")
     t = m["page_token"]
-    acct = call("GET", f"{GRAPH}/{m['ig_id']}", {"fields": "username,followers_count", "access_token": t})
+    acct = call("GET", f"{GRAPH}/{m['ig_id']}", {"fields": "username,followers_count,profile_picture_url", "access_token": t})
     r = call("GET", f"{GRAPH}/{m['ig_id']}/media", {"access_token": t, "limit": 50,
-             "fields": "id,caption,permalink,timestamp,like_count,comments_count,media_product_type"})
+             "fields": "id,caption,permalink,timestamp,like_count,comments_count,media_product_type,thumbnail_url,media_type,media_url"})
     videos = []
     for x in r.get("data", []):
         videos.append({"id": x["id"], "title": (x.get("caption") or "").split("#")[0].strip()[:90],
@@ -322,16 +326,18 @@ def ig_fetch(cfg, tok):
                        # Instagram's "views" can sit at 0 for a while (e.g. right after switching to a Creator
                        # account) even when the reel has reach; show the larger of the two so it isn't blank
                        "views": ig_views(x["id"], t),
-                       "likes": x.get("like_count", 0), "comments": x.get("comments_count", 0)})
-    return {"account": "@" + acct.get("username", ""), "followers": acct.get("followers_count", 0), "videos": videos}
+                       "likes": x.get("like_count", 0), "comments": x.get("comments_count", 0),
+                       "_img": x.get("thumbnail_url") or (x.get("media_url") if x.get("media_type") == "IMAGE" else None)})
+    return {"account": "@" + acct.get("username", ""), "followers": acct.get("followers_count", 0), "videos": videos,
+            "_avatar": acct.get("profile_picture_url")}
 
 
 def fb_fetch(cfg, tok):
     m = tok["meta"]
     t = m["page_token"]
-    page = call("GET", f"{GRAPH}/{m['page_id']}", {"fields": "name,followers_count", "access_token": t})
+    page = call("GET", f"{GRAPH}/{m['page_id']}", {"fields": "name,followers_count,picture.type(large){url}", "access_token": t})
     r = call("GET", f"{GRAPH}/{m['page_id']}/video_reels",
-             {"fields": "id,description,created_time,permalink_url,likes.limit(0).summary(true),"
+             {"fields": "id,description,created_time,permalink_url,picture,likes.limit(0).summary(true),"
                         "comments.limit(0).summary(true)", "access_token": t, "limit": 50})
     videos = []
     for x in r.get("data", []):
@@ -346,8 +352,10 @@ def fb_fetch(cfg, tok):
                        "views": try_metric(f"{x['id']}/video_insights", t,
                                            ["blue_reels_play_count", "fb_reels_total_plays", "total_video_views"]),
                        "likes": stats.get("likes", {}).get("summary", {}).get("total_count", 0),
-                       "comments": stats.get("comments", {}).get("summary", {}).get("total_count", 0)})
-    return {"account": page.get("name"), "followers": page.get("followers_count", 0), "videos": videos}
+                       "comments": stats.get("comments", {}).get("summary", {}).get("total_count", 0),
+                       "_img": x.get("picture")})
+    return {"account": page.get("name"), "followers": page.get("followers_count", 0), "videos": videos,
+            "_avatar": (page.get("picture") or {}).get("data", {}).get("url")}
 
 
 # ---------- TikTok (Login Kit for desktop + Display API) ----------
@@ -381,13 +389,16 @@ def tt_fetch(cfg, tok):
         t = call("POST", "https://open.tiktokapis.com/v2/oauth/token/", data={
             "client_key": c["client_key"], "client_secret": c["client_secret"], "grant_type": "refresh_token",
             "refresh_token": tt["refresh_token"]})
+        if "access_token" not in t:
+            raise RuntimeError("TikTok sign-in has run out: run  python stats.py login tiktok  "
+                               f"({t.get('error_description') or t.get('error') or t})")
         tt.update(refresh_token=t.get("refresh_token", tt["refresh_token"]), access_token=t["access_token"],
                   expires_at=time.time() + int(t.get("expires_in", 86400)) - 300)
     h = {"Authorization": "Bearer " + tt["access_token"]}
     u = call("GET", "https://open.tiktokapis.com/v2/user/info/",
-             {"fields": "display_name,follower_count"}, headers=h)["data"]["user"]
+             {"fields": "display_name,follower_count,avatar_url"}, headers=h)["data"]["user"]
     videos, cursor = [], None
-    fields = "id,title,video_description,create_time,share_url,view_count,like_count,comment_count"
+    fields = "id,title,video_description,create_time,share_url,view_count,like_count,comment_count,cover_image_url"
     while True:
         body = {"max_count": 20}
         if cursor:
@@ -398,12 +409,13 @@ def tt_fetch(cfg, tok):
                            "posted": dt.datetime.fromtimestamp(v.get("create_time", 0)).date().isoformat(),
                            "posted_at": utc_stamp(v.get("create_time")),
                            "url": v.get("share_url"), "views": v.get("view_count", 0),
-                           "likes": v.get("like_count", 0), "comments": v.get("comment_count", 0)})
+                           "likes": v.get("like_count", 0), "comments": v.get("comment_count", 0),
+                           "_img": v.get("cover_image_url")})
         if not r.get("has_more"):
             break
         cursor = r.get("cursor")
     return {"account": u.get("display_name", ""), "followers": u.get("follower_count", 0),
-            "videos": videos}
+            "videos": videos, "_avatar": u.get("avatar_url")}
 
 
 # ---------- commands ----------
@@ -441,6 +453,141 @@ def cmd_login(name):
     LOGIN[name](cfg, tok)
     save(TOKENS, tok)
     print(f"{name}: signed in. Run  python stats.py fetch")
+
+
+IMG = HERE / "data" / "img"
+LIVE = HERE / "data" / "live.json"
+
+
+def grab_picture(url, dest, tall=False):
+    """Download a picture once and keep a small JPEG (CDN links from TikTok and Meta expire within days)."""
+    if not url:
+        return
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 squirtle-stats"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        raw = r.read()
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        from PIL import Image
+        import io
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        if tall and im.width > im.height * 0.6:      # landscape thumbnail of a vertical Short: keep the middle
+            w = int(im.height * 9 / 16)
+            im = im.crop(((im.width - w) // 2, 0, (im.width - w) // 2 + w, im.height))
+        im.thumbnail((180, 320) if tall else (160, 160))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=80, optimize=True)
+        raw = buf.getvalue()
+    except Exception:
+        pass   # no Pillow, or an odd format: keep the original bytes
+    tmp = dest.with_suffix(".tmp")
+    tmp.write_bytes(raw)
+    os.replace(tmp, dest)
+
+
+def keep_pictures(plat, res):
+    """Pull the temporary picture links out of a fetch result and save the pictures under data/img."""
+    jobs = []
+    av = res.pop("_avatar", None)
+    a = IMG / f"avatar_{plat}.jpg"
+    if av and (not a.exists() or time.time() - a.stat().st_mtime > 86400):
+        jobs.append((av, a, False))
+    for v in res.get("videos", []):
+        u = v.pop("_img", None)
+        f = IMG / f"{plat}_{v['id']}.jpg"
+        if u and not f.exists():
+            jobs.append((u, f, True))
+    for u, f, tall in jobs:
+        try:
+            grab_picture(u, f, tall)
+        except Exception as e:
+            print(f"{plat}: picture {f.name} not saved ({str(e)[:80]})")
+
+
+def add_live_point(day, stamp):
+    """One point per fetch: views and followers per platform. Every point for 2 days, then one per hour, 60 days."""
+    live = load(LIVE, [])
+    live.append({"t": stamp, **{p: [sum(v["views"] for v in d.get("videos", [])), d.get("followers", 0)]
+                                for p, d in day.items()}})
+    now = dt.datetime.now()
+    kept, hours = [], set()
+    for pt in live:
+        t = dt.datetime.fromisoformat(pt["t"])
+        age = now - t
+        if age > dt.timedelta(days=60):
+            continue
+        if age > dt.timedelta(days=2):
+            h = t.strftime("%Y%m%d%H")
+            if h in hours:
+                continue
+            hours.add(h)
+        kept.append(pt)
+    save(LIVE, kept)
+
+
+STOP = set("the a an to of in on at and or your you is it its this that for with from can be my i we they so just "
+           "are was will if when how what why do does not no".split())
+
+
+def words(t):
+    import re
+    return {w for w in re.sub(r"[^a-z0-9 ]", " ", re.sub(r"['’]", "", (t or "").lower())).split() if w not in STOP}
+
+
+def match_shorts(latest, cfg):
+    """Group the same Short across the four platforms by title words and posting date.
+    Wrong or missing matches can be fixed in config.json: "same_short": [["youtube:ID", "tiktok:ID", ...], ...]"""
+    items = [(p, v) for p, d in latest.items() for v in d.get("videos", [])]
+    group = {f"{p}:{v['id']}": i for i, (p, v) in enumerate(items)}
+    members = {i: {f"{p}:{v['id']}"} for i, (p, v) in enumerate(items)}
+
+    def plats(g):
+        return {k.split(":")[0] for k in members[g]}
+
+    def merge(a, b):
+        ga, gb = group[a], group[b]
+        if ga == gb or plats(ga) & plats(gb):
+            return
+        for k in members.pop(gb):
+            group[k] = ga
+            members[ga].add(k)
+
+    for fixed in cfg.get("same_short", []):
+        known = [k for k in fixed if k in group]
+        for k in known[1:]:
+            merge(known[0], k)
+    pairs = []
+    for i, (p1, v1) in enumerate(items):
+        w1 = words(v1["title"])
+        for p2, v2 in items[i + 1:]:
+            if p1 == p2:
+                continue
+            w2 = words(v2["title"])
+            if not w1 or not w2:
+                continue
+            score = len(w1 & w2) / min(len(w1), len(w2))
+            try:
+                gap = abs((dt.date.fromisoformat(v1["posted"]) - dt.date.fromisoformat(v2["posted"])).days)
+            except ValueError:
+                gap = 0
+            if gap > 3:
+                score *= 0.5
+            if score >= 0.5:
+                pairs.append((score, f"{p1}:{v1['id']}", f"{p2}:{v2['id']}"))
+    for _, a, b in sorted(pairs, reverse=True):
+        merge(a, b)
+    by_key = {f"{p}:{v['id']}": (p, v) for p, v in items}
+    order = ("youtube", "tiktok", "instagram", "facebook")
+    shorts = []
+    for g in members.values():
+        vids = sorted((by_key[k] for k in g), key=lambda pv: order.index(pv[0]))
+        name = next((v["title"] for p, v in vids if p == "youtube" and v["title"]), None) or \
+            min((v["title"].split(".")[0] for p, v in vids if v["title"]), key=len, default="(no title)")
+        pic = next((f"{p}_{v['id']}" for pref in ("instagram", "tiktok", "facebook", "youtube") for p, v in vids
+                    if p == pref and (IMG / f"{p}_{v['id']}.jpg").exists()), None)
+        shorts.append({"title": name, "posted": min(v["posted"] for _, v in vids if v["posted"]),
+                       "pic": pic, "on": {p: v["id"] for p, v in vids}})
+    return sorted(shorts, key=lambda s: s["posted"], reverse=True)
 
 
 def take_lock():
@@ -505,7 +652,9 @@ def _fetch(force):
             continue
         st["tried"] = stamp
         try:
-            day[plat] = fn(cfg, tok)
+            res = fn(cfg, tok)
+            keep_pictures(plat, res)
+            day[plat] = res
             st.update(ok=stamp, ok_ts=now, error=None)
             n = day[plat]
             print(f"{plat}: {n['account']}, {len(n['videos'])} videos, {sum(v['views'] for v in n['videos'])} views")
@@ -529,6 +678,7 @@ def _fetch(force):
     hist["updated"] = dt.datetime.now().isoformat(timespec="minutes")
     hist["checked"] = stamp
     save(HISTORY, hist)
+    add_live_point(day, stamp)
 
 
 def cmd_demo():
@@ -559,6 +709,17 @@ def cmd_demo():
 
 def cmd_build():
     hist = load(HISTORY, {"days": {}})
+    cfg = load(CONFIG, {})
+    days = sorted(hist["days"])
+    latest = {}
+    for d in days:                    # newest numbers of each platform
+        latest.update(hist["days"][d])
+    hist["shorts"] = match_shorts(latest, cfg)
+    hist["live"] = load(LIVE, [])
+    pics = {}
+    for f in sorted(IMG.glob("*.jpg")) if IMG.exists() else []:
+        pics[f.stem] = "data:image/jpeg;base64," + base64.b64encode(f.read_bytes()).decode()
+    hist["pics"] = pics
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     write_atomic(OUT, tpl.replace("/*DATA*/null", json.dumps(hist).replace("</", "<\\/")))
@@ -568,6 +729,36 @@ def cmd_build():
     if dest:
         write_atomic(dest, OUT.read_text(encoding="utf-8"))
         print(f"copied to {dest}")
+
+
+def cmd_build_site(site):
+    """The public page: like cmd_build, but pictures go next to it as files (img/NAME.jpg) instead of inside it,
+    so each 10-minute update only changes the page's numbers."""
+    import shutil
+    site = pathlib.Path(site)
+    hist = load(HISTORY, {"days": {}})
+    cfg = load(CONFIG, {})
+    latest = {}
+    for d in sorted(hist["days"]):
+        latest.update(hist["days"][d])
+    hist["shorts"] = match_shorts(latest, cfg)
+    hist["live"] = load(LIVE, [])
+    for st in hist.get("status", {}).values():     # error texts can hold API details: the page only needs "failed"
+        if st.get("error"):
+            st["error"] = "failed"
+    hist.pop("meta_usage", None)
+    out_img = site / "img"
+    out_img.mkdir(parents=True, exist_ok=True)
+    pics = {}
+    for f in sorted(IMG.glob("*.jpg")) if IMG.exists() else []:
+        dest = out_img / f.name
+        if not dest.exists() or dest.read_bytes() != f.read_bytes():
+            shutil.copyfile(f, dest)
+        pics[f.stem] = f"img/{f.name}?v={int(f.stat().st_mtime)}" if f.stem.startswith("avatar_") else f"img/{f.name}"
+    hist["pics"] = pics
+    tpl = (HERE / "template.html").read_text(encoding="utf-8")
+    write_atomic(site / "index.html", tpl.replace("/*DATA*/null", json.dumps(hist).replace("</", "<\\/")))
+    print(f"wrote {site / 'index.html'} ({len(pics)} pictures)")
 
 
 def cmd_status():
