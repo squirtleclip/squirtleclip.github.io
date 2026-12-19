@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T03:00:01Z",
+ "checked": "2026-12-19T03:10:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T03:00:01Z",
+   "updated": "2026-12-19T03:10:01Z",
    "failing": false,
    "videos": [
     {
@@ -29,13 +29,13 @@
      "since_yesterday": null
     },
     {
-     "title": "How To Catch The Friend Stealing Your Diamonds",
+     "title": "The Chest Trap Your Friend Can't Escape",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 2,
+     "views": 4,
      "likes": 0,
-     "comments": 0,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T03:00:01Z",
+   "updated": "2026-12-19T03:10:01Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T03:00:01Z",
+   "updated": "2026-12-19T03:10:01Z",
    "failing": false,
    "videos": [
     {
@@ -209,7 +209,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7319,
+     "views": 7320,
      "likes": 55,
      "comments": 1,
      "since_yesterday": null
@@ -229,17 +229,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21351,
+     "views": 21364,
      "likes": 253,
      "comments": 2,
-     "since_yesterday": 19000
+     "since_yesterday": 19013
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-19T03:00:01Z",
+   "updated": "2026-12-19T03:10:01Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 289,
+     "views": 300,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -267,8 +267,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 1888,
-     "likes": 13,
+     "views": 1993,
+     "likes": 15,
      "comments": 1,
      "since_yesterday": null
     },
@@ -277,8 +277,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 1525,
-     "likes": 21,
+     "views": 1663,
+     "likes": 22,
      "comments": 2,
      "since_yesterday": null
     },
@@ -297,10 +297,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4901,
+     "views": 4902,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 4218
+     "since_yesterday": 4219
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -338,7 +338,7 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 7185,
+    "views": 7187,
     "followers": 3
    },
    "tiktok": {
@@ -346,11 +346,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 39717,
+    "views": 39731,
     "followers": 3
    },
    "facebook": {
-    "views": 14018,
+    "views": 14273,
     "followers": 7
    }
   }
@@ -583,6 +583,29 @@
    "facebook": [
     14018,
     88,
+    7
+   ]
+  },
+  {
+   "t": "2026-12-19T03:10:01Z",
+   "youtube": [
+    7187,
+    59,
+    3
+   ],
+   "tiktok": [
+    5384,
+    140,
+    3
+   ],
+   "instagram": [
+    39731,
+    443,
+    3
+   ],
+   "facebook": [
+    14273,
+    91,
     7
    ]
   }
