@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T02:30:01Z",
+ "checked": "2026-12-19T02:40:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T02:30:01Z",
+   "updated": "2026-12-19T02:40:01Z",
    "failing": false,
    "videos": [
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T02:30:01Z",
+   "updated": "2026-12-19T02:40:01Z",
    "failing": false,
    "videos": [
     {
@@ -101,7 +101,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:58:27Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
-     "views": 198,
+     "views": 199,
      "likes": 10,
      "comments": 0,
      "since_yesterday": null
@@ -111,7 +111,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:06:32Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
-     "views": 224,
+     "views": 225,
      "likes": 11,
      "comments": 1,
      "since_yesterday": null
@@ -121,7 +121,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:56:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
-     "views": 235,
+     "views": 236,
      "likes": 15,
      "comments": 0,
      "since_yesterday": null
@@ -131,7 +131,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:10:33Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720615195571244318",
-     "views": 211,
+     "views": 213,
      "likes": 10,
      "comments": 0,
      "since_yesterday": null
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T02:30:01Z",
+   "updated": "2026-12-19T02:40:01Z",
    "failing": false,
    "videos": [
     {
@@ -209,7 +209,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7307,
+     "views": 7310,
      "likes": 55,
      "comments": 1,
      "since_yesterday": null
@@ -229,17 +229,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21327,
+     "views": 21340,
      "likes": 252,
      "comments": 2,
-     "since_yesterday": 18976
+     "since_yesterday": 18989
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-19T02:30:01Z",
+   "updated": "2026-12-19T02:40:01Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 263,
+     "views": 269,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -257,7 +257,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:00:37Z",
      "url": "https://www.facebook.com/reel/3338639152995152/",
-     "views": 269,
+     "views": 274,
      "likes": 3,
      "comments": 2,
      "since_yesterday": null
@@ -267,8 +267,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 1518,
-     "likes": 11,
+     "views": 1638,
+     "likes": 12,
      "comments": 1,
      "since_yesterday": null
     },
@@ -277,9 +277,9 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 1081,
-     "likes": 14,
-     "comments": 1,
+     "views": 1253,
+     "likes": 16,
+     "comments": 2,
      "since_yesterday": null
     },
     {
@@ -342,15 +342,15 @@
     "followers": 3
    },
    "tiktok": {
-    "views": 5375,
+    "views": 5380,
     "followers": 3
    },
    "instagram": {
-    "views": 39673,
+    "views": 39689,
     "followers": 3
    },
    "facebook": {
-    "views": 13170,
+    "views": 13473,
     "followers": 7
    }
   }
@@ -514,6 +514,29 @@
    "facebook": [
     13170,
     78,
+    7
+   ]
+  },
+  {
+   "t": "2026-12-19T02:40:01Z",
+   "youtube": [
+    7187,
+    59,
+    3
+   ],
+   "tiktok": [
+    5380,
+    139,
+    3
+   ],
+   "instagram": [
+    39689,
+    442,
+    3
+   ],
+   "facebook": [
+    13473,
+    81,
     7
    ]
   }
