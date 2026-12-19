@@ -738,7 +738,7 @@ CHANNELS = [  # the page tabs: (file, name)
 ]
 
 
-def write_page(site, hist, live, page, name, avatars=True, channels=None, chan_of=None):
+def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_of=None):
     """One channel's page from template.html; pictures sit next to it as files (img/NAME.jpg) instead of inside it,
     so each 10-minute update only changes the page's numbers."""
     import shutil
@@ -760,17 +760,22 @@ def write_page(site, hist, live, page, name, avatars=True, channels=None, chan_o
     hist["channel"] = name
     hist["page"] = page
     hist["tabs"] = CHANNELS
+    hist["built"] = int(time.time())
     out_img = site / "img"
     out_img.mkdir(parents=True, exist_ok=True)
-    wanted = {f"{p}_{v['id']}" for p, d in latest.items() for v in d.get("videos", [])} | ({f"avatar_{p}" for p in latest} if avatars else set())
+    # avatars: {key the page asks for: picture file name}; default = this channel's own avatar_<platform>
+    if avatars is None:
+        avatars = {f"avatar_{p}": f"avatar_{p}" for p in latest}
+    wanted = {f"{p}_{v['id']}": f"{p}_{v['id']}" for p, d in latest.items() for v in d.get("videos", [])} | avatars
     pics = {}
-    for f in sorted(IMG.glob("*.jpg")) if IMG.exists() else []:
-        if f.stem not in wanted:
+    for key, stem in wanted.items():
+        f = IMG / f"{stem}.jpg"
+        if not f.exists():
             continue
         dest = out_img / f.name
         if not dest.exists() or dest.read_bytes() != f.read_bytes():
             shutil.copyfile(f, dest)
-        pics[f.stem] = f"img/{f.name}?v={int(f.stat().st_mtime)}" if f.stem.startswith("avatar_") else f"img/{f.name}"
+        pics[key] = f"img/{f.name}?v={int(f.stat().st_mtime)}" if key in avatars else f"img/{f.name}"
     hist["pics"] = pics
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
     write_atomic(site / page, tpl.replace("/*DATA*/null", json.dumps(hist).replace("</", "<\\/")))
@@ -782,6 +787,25 @@ def lantern_id(v):
     import re
     m = re.search(r"(?:shorts/|v=|youtu\.be/)([\w-]{11})", v.get("url") or "")
     return "L" + (m.group(1) if m else hashlib.sha1((v.get("url") or v.get("title") or "").encode()).hexdigest()[:12])
+
+
+def lantern_avatar(day):
+    """Lantern Legends' profile picture: from its YouTube channel, refreshed once a day."""
+    f = IMG / "lavatar_youtube.jpg"
+    if f.exists() and time.time() - f.stat().st_mtime < 86400:
+        return
+    y = load(TOKENS, {}).get("youtube", {})
+    ids = [v["id"][1:] for v in day.get("youtube", {}).get("videos", []) if len(v["id"]) == 12]
+    if not ids or not y.get("access_token") or time.time() > y.get("expires_at", 0):
+        return
+    try:
+        h = {"Authorization": "Bearer " + y["access_token"]}
+        api = "https://www.googleapis.com/youtube/v3/"
+        cid = call("GET", api + "videos", {"part": "snippet", "id": ids[0]}, headers=h)["items"][0]["snippet"]["channelId"]
+        th = call("GET", api + "channels", {"part": "snippet", "id": cid}, headers=h)["items"][0]["snippet"]["thumbnails"]
+        grab_picture((th.get("high") or th.get("medium") or th.get("default"))["url"], f)
+    except Exception as e:
+        print(f"lantern: profile picture not saved ({str(e)[:80]})")
 
 
 def lantern_history(site):
@@ -822,6 +846,7 @@ def lantern_history(site):
                     grab_picture(f"https://i.ytimg.com/vi/{v['id'][1:]}/hqdefault.jpg", f, True)
                 except Exception as e:
                     print(f"lantern: picture {f.name} not saved ({str(e)[:80]})")
+    lantern_avatar(day)
     live = []
     for pt in src.get("recent", []):   # {t (UTC), platform: [views, likes, followers]} -> page's live points
         try:
@@ -895,12 +920,13 @@ def cmd_build_site(site):
     chans, cards = [("Squirtle Clips", main)], [channel_card("Squirtle Clips", "index.html", main, "avatar_youtube")]
     lh, ll = lantern_history(site)
     if lh:
-        write_page(site, lh, ll, "lantern.html", "Lantern Legends", avatars=False)
+        write_page(site, lh, ll, "lantern.html", "Lantern Legends",
+                   avatars={f"avatar_{p}": "lavatar_youtube" for p in ("youtube", "instagram", "tiktok", "facebook")})
         chans.append(("Lantern Legends", lh))
-        cards.append(channel_card("Lantern Legends", "lantern.html", lh, None))
+        cards.append(channel_card("Lantern Legends", "lantern.html", lh, "lavatar_youtube"))
     allh, chan_of = merge_channels(chans)
     write_page(site, allh, merge_live(mlive, ll if lh else []), "all.html", "All channels",
-               channels=cards, chan_of=chan_of)
+               avatars={c["avatar"]: c["avatar"] for c in cards if c["avatar"]}, channels=cards, chan_of=chan_of)
 
 
 def cmd_status():

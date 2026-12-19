@@ -58,7 +58,9 @@
   .warnline { color:var(--warn); }
   @media (max-width:900px) { .topbar-in { grid-template-columns:1fr auto; } .tabs { grid-column:1 / -1; grid-row:2; justify-self:stretch; display:flex; overflow-x:auto; }
     .tabs a { flex:1; text-align:center; } }
-  @media (max-width:560px) { .live { font-size:11.5px; } .topbar-in { padding:10px 14px; } main { padding:16px 14px 30px; } }
+  @media (max-width:700px) { .accts { display:none; } .live .faint, .live br { display:none; } .live { font-size:11.5px; white-space:nowrap; }
+    .me { width:36px; height:36px; font-size:13px; } header h1 { font-size:17px; } .topbar-in { padding:10px 14px; gap:10px 12px; }
+    .tabs a { padding:7px 6px; font-size:12.5px; } main { padding:16px 14px 30px; } .card { padding:16px; } }
 
   /* platform icons */
   .ico { width:16px; height:16px; flex:none; display:inline-block; vertical-align:-3px; }
@@ -216,6 +218,10 @@
   .prow { display:grid; grid-template-columns:22px minmax(0,1fr) repeat(3, minmax(56px,auto)) auto; gap:10px; align-items:center;
           padding:8px 0; border-bottom:1px solid var(--line); font-size:13px; }
   .prow .n { text-align:right; font-variant-numeric:tabular-nums; }
+  .prow > span:nth-child(2) { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  @media (max-width:560px) { .prow { grid-template-columns:20px minmax(0,1fr) repeat(3, auto) auto; gap:8px; font-size:12px; }
+    .shorts { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; } .sc .pic .ov b { font-size:17px; }
+    .dl { padding:16px; gap:14px; } .dl .mini .v { font-size:17px; } }
   .prow a { font-size:12px; color:var(--accent); text-decoration:none; white-space:nowrap; } .prow a:hover { text-decoration:underline; }
   .prow.head { color:var(--text-3); font-size:11.5px; padding-top:0; }
   .dsec { margin-top:18px; }
@@ -422,7 +428,7 @@ function avatarFor(page, name, pics) {
 function header() {
   const name = D.channel || "Squirtle Clips";
   document.getElementById("chan").textContent = name; document.title = name + " stats";
-  document.getElementById("tabs").innerHTML = (D.tabs || []).map(([f, n]) => `<a href="${f}" class="${f === D.page ? "on" : ""}">${esc(n)}</a>`).join("");
+  document.getElementById("tabs").innerHTML = (D.tabs || []).map(([f, n]) => `<a href="${f}?b=${D.built || ""}" class="${f === D.page ? "on" : ""}">${esc(n)}</a>`).join("");
   const mine = pic("avatar_youtube") || pic("avatar_instagram") || pic("avatar_facebook") || pic("avatar_tiktok");
   document.getElementById("me-box").innerHTML = mine && !D.channels ? `<img class="me" src="${mine}" alt="">` : avatarFor(D.page, name);
   if (D.channels) { document.getElementById("accts").innerHTML = `<span class="acct" style="padding:2px 9px">${D.channels.map(c => esc(c.name)).join(" + ")}</span>`; return; }
@@ -600,7 +606,7 @@ function chart() {
   }
   const n = range === "all" ? Math.max(7, Math.round((parse(sel) - parse(FIRST || sel)) / 864e5) + 1) : Number(range);
   const ds = []; for (let i = n - 1; i >= 0; i--) ds.push(addDays(sel, -i));
-  while (ds.length > 3 && !dayTotals(ds[0]).known) ds.shift();
+  while (ds.length > 1 && !dayTotals(ds[0]).known) ds.shift();
   document.getElementById("chart-sub").textContent = `Views gained each day, up to ${sel === TODAY ? "today" : nice(sel)}. Click a bar to pick that day.`;
   const tots = ds.map(d => dayTotals(d));
   const max = Math.max(1, ...tots.map(t => t.total));
@@ -790,7 +796,7 @@ function openShort(s) {
 function chans() {
   const el = document.getElementById("chans"); if (!D.channels) return;
   el.hidden = false;
-  el.innerHTML = D.channels.map(c => `<a class="card chan" href="${c.page}">
+  el.innerHTML = D.channels.map(c => `<a class="card chan" href="${c.page}?b=${D.built || ""}">
     <div class="chan-h">${avatarFor(c.page, c.name, c.avatar ? pic(c.avatar) : "")}<div><b>${esc(c.name)}</b><div class="sub">${c.shorts} Shorts · ${c.platforms} platforms</div></div></div>
     <div><div class="big num">${full(c.views)}</div><div class="sub">total views${c.today != null ? ` · <span class="up">${plus(c.today)}</span> today` : ""}</div></div>
     <div class="cells"><div>Likes<b>${fmt(c.likes)}</b></div><div>Comments<b>${fmt(c.comments)}</b></div><div>Followers<b>${fmt(c.followers)}</b></div></div>
