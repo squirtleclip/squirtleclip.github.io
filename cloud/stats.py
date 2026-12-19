@@ -734,10 +734,11 @@ def cmd_build():
 CHANNELS = [  # the page tabs: (file, name)
     ("index.html", "Squirtle Clips"),
     ("lantern.html", "Lantern Legends"),
+    ("all.html", "All channels"),
 ]
 
 
-def write_page(site, hist, live, page, name, avatars=True):
+def write_page(site, hist, live, page, name, avatars=True, channels=None, chan_of=None):
     """One channel's page from template.html; pictures sit next to it as files (img/NAME.jpg) instead of inside it,
     so each 10-minute update only changes the page's numbers."""
     import shutil
@@ -747,6 +748,11 @@ def write_page(site, hist, live, page, name, avatars=True):
         latest.update(hist["days"][d])
     hist = dict(hist)
     hist["shorts"] = match_shorts(latest, cfg)
+    if chan_of:   # all channels page: say which channel each Short is from
+        for sh in hist["shorts"]:
+            sh["ch"] = next((chan_of[f"{p}:{i}"] for p, i in sh["on"].items() if f"{p}:{i}" in chan_of), None)
+    if channels:
+        hist["channels"] = channels
     hist["live"] = live
     hist["status"] = {p: {**st, "error": "failed" if st.get("error") else None}   # never show API error details
                       for p, st in hist.get("status", {}).items()}
@@ -827,12 +833,74 @@ def lantern_history(site):
     return hist, live
 
 
+def snap(hist, day):
+    """A channel's numbers as they stood on a day: its last snapshot on or before it."""
+    ds = [d for d in hist["days"] if d <= day]
+    return hist["days"][max(ds)] if ds else None
+
+
+def channel_card(name, page, hist, avatar):
+    today = dt.date.today().isoformat()
+    now, before = snap(hist, today) or {}, snap(hist, (dt.date.today() - dt.timedelta(days=1)).isoformat())
+    vids = [v for x in now.values() for v in x.get("videos", [])]
+    views = sum(v.get("views") or 0 for v in vids)
+    return {"name": name, "page": page, "avatar": avatar, "views": views,
+            "likes": sum(v.get("likes") or 0 for v in vids), "comments": sum(v.get("comments") or 0 for v in vids),
+            "followers": sum(x.get("followers") or 0 for x in now.values()), "platforms": len(now),
+            "shorts": len(match_shorts(now, load(CONFIG, {}) if page == "index.html" else {})),
+            "today": views - sum(v.get("views") or 0 for x in before.values() for v in x.get("videos", [])) if before else None}
+
+
+def merge_channels(chans):
+    """All channels added up: for every day, each channel's numbers as they stood that day."""
+    days = sorted(set().union(*[h["days"] for _, h in chans]))
+    out = {"days": {}, "status": chans[0][1].get("status", {}), "updated": chans[0][1].get("updated"),
+           "checked": chans[0][1].get("checked")}
+    chan_of = {}
+    for name, h in chans:
+        for x in h["days"].values():
+            for p, d in x.items():
+                for v in d.get("videos", []):
+                    chan_of[f"{p}:{v['id']}"] = name
+    for day in days:
+        merged = {}
+        for name, h in chans:
+            for p, x in (snap(h, day) or {}).items():
+                t = merged.setdefault(p, {"account": f"{len(chans)} channels", "followers": 0, "videos": []})
+                t["followers"] += x.get("followers") or 0
+                t["videos"] = t["videos"] + x.get("videos", [])
+        out["days"][day] = merged
+    return out, chan_of
+
+
+def merge_live(main, other):
+    """Add the other channel's latest point (at or before each time) to each of the main channel's points."""
+    other = sorted(other, key=lambda x: x["t"])
+    out, j, last = [], 0, None
+    for pt in sorted(main, key=lambda x: x["t"]):
+        while j < len(other) and other[j]["t"] <= pt["t"]:
+            last, j = other[j], j + 1
+        o = {k: list(v) for k, v in pt.items() if k != "t"}
+        for p, v in (last or {}).items():
+            if p != "t" and p in o:
+                o[p] = [o[p][0] + v[0], o[p][1] + v[1]]
+        out.append({"t": pt["t"], **o})
+    return out
+
+
 def cmd_build_site(site):
     site = pathlib.Path(site)
-    write_page(site, load(HISTORY, {"days": {}}), load(LIVE, []), "index.html", "Squirtle Clips")
+    main, mlive = load(HISTORY, {"days": {}}), load(LIVE, [])
+    write_page(site, main, mlive, "index.html", "Squirtle Clips")
+    chans, cards = [("Squirtle Clips", main)], [channel_card("Squirtle Clips", "index.html", main, "avatar_youtube")]
     lh, ll = lantern_history(site)
     if lh:
         write_page(site, lh, ll, "lantern.html", "Lantern Legends", avatars=False)
+        chans.append(("Lantern Legends", lh))
+        cards.append(channel_card("Lantern Legends", "lantern.html", lh, None))
+    allh, chan_of = merge_channels(chans)
+    write_page(site, allh, merge_live(mlive, ll if lh else []), "all.html", "All channels",
+               channels=cards, chan_of=chan_of)
 
 
 def cmd_status():

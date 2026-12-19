@@ -8,45 +8,57 @@
 <style>
   :root {
     color-scheme: dark;
-    --bg:#0d1014; --surface:#161a20; --surface-2:#1d222a; --line:#272d36; --line-2:#343b46;
-    --text:#eef1f4; --text-2:#a3abb6; --text-3:#78818d;
+    --bg:#0a0c10; --surface:#12161c; --surface-2:#1a1f27; --surface-3:#222833; --line:#232a34; --line-2:#323a46;
+    --text:#f1f4f8; --text-2:#a7b0bc; --text-3:#7a8491;
     /* platform colors: validated as a set on --surface (dark, adjacent pairs, in this order) */
     --youtube:#ef5350; --instagram:#c46ae0; --tiktok:#10a3a0; --facebook:#4c8ef0;
     --heat:92,211,138;            /* calendar: one hue, more views = stronger */
     --up:#5cd38a; --warn:#f3c95b; --accent:#7fb8ff;
-    --r:14px;
+    --r:18px;
   }
   * { box-sizing:border-box; }
   html { background:var(--bg); }
-  body { margin:0; color:var(--text); font:14.5px/1.45 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif; }
+  body { margin:0; color:var(--text); font:14.5px/1.5 "Segoe UI Variable Text","Segoe UI",Inter,system-ui,sans-serif; min-height:100vh;
+         background:radial-gradient(1100px 520px at 12% -8%, rgba(127,184,255,.10), transparent 60%),
+                    radial-gradient(900px 480px at 95% -10%, rgba(196,106,224,.09), transparent 60%), var(--bg); background-attachment:fixed; }
   button { font:inherit; color:inherit; }
-  main { max-width:1240px; margin:0 auto; padding:22px 20px 70px; }
+  main { max-width:1260px; margin:0 auto; padding:22px 22px 40px; }
   a { color:inherit; }
   .mute { color:var(--text-2); } .faint { color:var(--text-3); }
   .num { font-variant-numeric:tabular-nums; }
-  .card { background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:18px; min-width:0; }
-  h2 { font-size:15px; font-weight:600; margin:0; }
-  .card-h { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; flex-wrap:wrap; }
-  .sub { font-size:12.5px; color:var(--text-2); }
+  .card { background:linear-gradient(180deg, rgba(255,255,255,.028), rgba(255,255,255,0) 140px), var(--surface);
+          border:1px solid var(--line); border-radius:var(--r); padding:20px; min-width:0; box-shadow:0 1px 0 rgba(255,255,255,.03) inset, 0 12px 32px rgba(0,0,0,.25); }
+  h2 { font-size:15.5px; font-weight:650; margin:0; letter-spacing:-.005em; }
+  .card-h { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .sub { font-size:12.5px; color:var(--text-2); margin-top:2px; }
 
-  /* header */
-  header { display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:18px; }
-  .me { width:52px; height:52px; border-radius:50%; object-fit:cover; background:var(--surface-2); border:2px solid var(--line-2); }
-  header h1 { font-size:22px; margin:0; letter-spacing:-.01em; }
-  .accts { display:flex; gap:6px; margin-top:4px; flex-wrap:wrap; }
-  .acct { display:flex; align-items:center; gap:6px; font-size:12px; color:var(--text-2); background:var(--surface);
-          border:1px solid var(--line); border-radius:999px; padding:3px 9px 3px 3px; }
-  .acct img, .acct .ph { width:20px; height:20px; border-radius:50%; object-fit:cover; display:grid; place-items:center; }
-  .live { margin-left:auto; text-align:right; font-size:12.5px; color:var(--text-2); }
+  /* top bar */
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(10,12,16,.78); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+            border-bottom:1px solid var(--line); }
+  .topbar-in { max-width:1260px; margin:0 auto; padding:12px 22px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px; }
+  .brand { display:flex; align-items:center; gap:12px; min-width:0; }
+  .me { width:44px; height:44px; border-radius:50%; object-fit:cover; background:var(--surface-2); border:2px solid var(--line-2); flex:none;
+        display:grid; place-items:center; font-weight:700; font-size:15px; color:#fff; }
+  .me.ini { background:linear-gradient(135deg, #f0a35a, #c46ae0); border-color:transparent; }
+  .me.all { background:linear-gradient(135deg, var(--youtube), var(--instagram) 40%, var(--tiktok) 70%, var(--facebook)); border-color:transparent; }
+  header h1 { font-size:19px; margin:0; letter-spacing:-.01em; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .accts { display:flex; gap:5px; margin-top:4px; flex-wrap:wrap; }
+  .acct { display:flex; align-items:center; gap:5px; font-size:11.5px; color:var(--text-2); background:var(--surface);
+          border:1px solid var(--line); border-radius:999px; padding:2px 8px 2px 2px; }
+  .acct img, .acct .ph { width:18px; height:18px; border-radius:50%; object-fit:cover; display:grid; place-items:center; }
+  .tabs { display:inline-flex; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:4px; gap:2px; }
+  .tabs a { text-decoration:none; color:var(--text-2); font-size:13.5px; font-weight:600; padding:7px 16px; border-radius:10px; white-space:nowrap; transition:background .15s,color .15s; }
+  .tabs a:hover { color:var(--text); background:var(--surface-2); }
+  .tabs a.on { color:var(--text); background:var(--surface-3); box-shadow:0 1px 0 rgba(255,255,255,.06) inset; }
+  .live { justify-self:end; text-align:right; font-size:12.5px; color:var(--text-2); line-height:1.45; }
   .pulse { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--up); margin-right:6px;
            box-shadow:0 0 0 0 rgba(92,211,138,.6); animation:pulse 2s infinite; vertical-align:1px; }
   .pulse.off { background:var(--warn); animation:none; }
   @keyframes pulse { 70% { box-shadow:0 0 0 8px rgba(92,211,138,0); } 100% { box-shadow:0 0 0 0 rgba(92,211,138,0); } }
   .warnline { color:var(--warn); }
-  .tabs { display:inline-flex; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:3px; gap:2px; margin-bottom:8px; }
-  .tabs a { text-decoration:none; color:var(--text-2); font-size:13px; font-weight:550; padding:6px 13px; border-radius:9px; }
-  .tabs a:hover { color:var(--text); background:var(--surface-2); }
-  .tabs a.on { color:var(--text); background:var(--line-2); }
+  @media (max-width:900px) { .topbar-in { grid-template-columns:1fr auto; } .tabs { grid-column:1 / -1; grid-row:2; justify-self:stretch; display:flex; overflow-x:auto; }
+    .tabs a { flex:1; text-align:center; } }
+  @media (max-width:560px) { .live { font-size:11.5px; } .topbar-in { padding:10px 14px; } main { padding:16px 14px 30px; } }
 
   /* platform icons */
   .ico { width:16px; height:16px; flex:none; display:inline-block; vertical-align:-3px; }
@@ -54,61 +66,80 @@
   .badge .ico { width:13px; height:13px; color:#fff; }
 
   /* layout */
-  .top { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr); gap:14px; }
-  .grid2 { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:14px; margin-top:14px; }
+  .top { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr); gap:16px; align-items:start; }
+  .grid2 { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:16px; margin-top:16px; }
   .grid2.wide { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); }
-  @media (max-width:900px) { .top, .grid2, .grid2.wide { grid-template-columns:1fr; } .live { margin-left:0; text-align:left; width:100%; } }
+  @media (max-width:900px) { .top, .grid2, .grid2.wide { grid-template-columns:1fr; } }
 
   /* hero */
-  .hero-k { font-size:13px; color:var(--text-2); display:flex; align-items:center; gap:8px; }
-  .hero-v { font-size:56px; font-weight:700; letter-spacing:-.02em; line-height:1.05; margin:6px 0 4px; }
+  .hero-top { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+  .hero-k { font-size:13px; color:var(--text-2); display:flex; align-items:center; gap:8px; font-weight:550; text-transform:uppercase; letter-spacing:.06em; font-size:11.5px; }
+  .hero-v { font-size:64px; font-weight:750; letter-spacing:-.03em; line-height:1; margin:10px 0 8px;
+            background:linear-gradient(180deg, #fff, #c9d6e6); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .hero-s { font-size:13px; color:var(--text-2); }
+  .pill { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:999px; font-size:12.5px; font-weight:600; }
+  .pill.up { background:rgba(92,211,138,.13); color:var(--up); } .pill.down { background:rgba(255,255,255,.06); color:var(--text-2); }
   .up { color:var(--up); } .down { color:var(--text-2); }
-  .minis { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:16px; }
-  .mini { background:var(--surface-2); border-radius:10px; padding:10px 12px; }
-  .mini .k { font-size:12px; color:var(--text-2); } .mini .v { font-size:20px; font-weight:650; margin-top:2px; }
-  .spark { width:100%; height:64px; display:block; margin-top:12px; }
+  .minis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:18px; }
+  .mini { background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:11px 13px; }
+  .mini .k { font-size:12px; color:var(--text-2); display:flex; align-items:center; gap:6px; } .mini .v { font-size:21px; font-weight:700; margin-top:3px; letter-spacing:-.01em; }
+  .mini .k svg { width:14px; height:14px; opacity:.8; }
+  .spark { width:min(320px, 100%); height:70px; display:block; }
   .insights { display:flex; flex-direction:column; gap:7px; margin-top:16px; }
-  .insight { display:flex; gap:9px; align-items:flex-start; font-size:13.5px; background:var(--surface-2); border-radius:10px; padding:9px 11px; }
+  .insight { display:flex; gap:10px; align-items:center; font-size:13.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:9px 12px; }
   .insight b { font-weight:600; }
-  .insight .dot { margin-top:6px; }
-  .insight.warn { border:1px solid #5a4a1c; background:#241f12; }
+  .insight.warn { border-color:#5a4a1c; background:#211c10; }
+
+  /* channels (all channels page) */
+  .chans { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; margin-top:16px; }
+  .chan { display:flex; flex-direction:column; gap:12px; text-decoration:none; transition:transform .15s, border-color .15s; }
+  .chan:hover { transform:translateY(-2px); border-color:var(--line-2); }
+  .chan-h { display:flex; align-items:center; gap:12px; } .chan-h .me { width:40px; height:40px; }
+  .chan-h b { font-size:16px; } .chan-h .sub { margin:0; }
+  .chan .big { font-size:30px; font-weight:750; letter-spacing:-.02em; }
+  .chan .cells { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .chan .cells div { background:var(--surface-2); border-radius:10px; padding:8px 10px; font-size:12px; color:var(--text-2); }
+  .chan .cells b { display:block; font-size:16px; color:var(--text); font-variant-numeric:tabular-nums; }
+  .chan .go { font-size:12.5px; color:var(--accent); }
 
   /* calendar */
   .cal-nav { display:flex; align-items:center; gap:4px; }
-  .icon-btn { background:transparent; border:1px solid var(--line); border-radius:8px; width:30px; height:30px; cursor:pointer; color:var(--text-2); }
-  .icon-btn:hover { background:var(--surface-2); color:var(--text); }
-  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
-  .cal .dow { font-size:11px; color:var(--text-3); text-align:center; padding-bottom:2px; }
-  .day { aspect-ratio:1/1; border-radius:9px; border:1px solid transparent; background:var(--surface-2); cursor:pointer; position:relative;
-         display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:0; min-height:34px; }
+  .icon-btn { background:var(--surface-2); border:1px solid var(--line); border-radius:9px; width:30px; height:30px; cursor:pointer; color:var(--text-2); }
+  .icon-btn:hover { background:var(--surface-3); color:var(--text); }
+  .icon-btn:disabled { opacity:.35; cursor:default; }
+  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; }
+  .cal .dow { font-size:11px; color:var(--text-3); text-align:center; padding-bottom:2px; font-weight:600; }
+  .day { aspect-ratio:1/1; border-radius:10px; border:1px solid transparent; background:var(--surface-2); cursor:pointer; position:relative;
+         display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:0; min-height:34px; transition:border-color .12s; }
   .day .n { font-size:13px; font-variant-numeric:tabular-nums; }
   .day .dots { display:flex; gap:3px; height:5px; }
   .day .dots i { width:5px; height:5px; border-radius:50%; background:var(--text); }
-  .day.today .n { font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+  .day.today .n { font-weight:750; text-decoration:underline; text-underline-offset:3px; }
   .day.sel { border-color:var(--text); box-shadow:0 0 0 1px var(--text) inset; }
   .day.out { visibility:hidden; }
-  .day.future { opacity:.35; cursor:default; }
+  .day.future { opacity:.3; cursor:default; }
   .day:hover:not(.future) { border-color:var(--line-2); }
   .cal-legend { display:flex; align-items:center; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--text-2); margin-top:12px; }
   .ramp { display:inline-flex; gap:2px; vertical-align:-2px; margin:0 4px; } .ramp i { width:12px; height:12px; border-radius:3px; }
-  .posted-list { margin-top:14px; display:flex; flex-direction:column; gap:8px; }
+  .posted-list { margin-top:14px; display:flex; flex-direction:column; gap:6px; }
 
   /* short rows (top 5, posted that day) */
-  .srow { display:grid; grid-template-columns:auto 40px minmax(0,1fr) auto; gap:12px; align-items:center; padding:8px; border-radius:11px;
-          cursor:pointer; border:1px solid transparent; background:none; text-align:left; width:100%; }
+  .srow { display:grid; grid-template-columns:auto 44px minmax(0,1fr) auto; gap:12px; align-items:center; padding:8px; border-radius:12px;
+          cursor:pointer; border:1px solid transparent; background:none; text-align:left; width:100%; transition:background .12s; }
   .srow:hover { background:var(--surface-2); border-color:var(--line); }
-  .srow .rank { font-size:13px; color:var(--text-3); width:16px; text-align:center; font-variant-numeric:tabular-nums; }
-  .thumb { width:40px; height:62px; border-radius:7px; object-fit:cover; background:var(--surface-2); display:block; }
-  .srow .t { font-size:13.5px; font-weight:550; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-  .srow .meta { display:flex; align-items:center; gap:5px; margin-top:5px; font-size:12px; color:var(--text-3); white-space:nowrap; }
-  .srow .val { text-align:right; font-weight:650; font-variant-numeric:tabular-nums; font-size:15px; white-space:nowrap; min-width:58px; }
+  .srow .rank { font-size:13px; font-weight:700; color:var(--text-3); width:18px; text-align:center; font-variant-numeric:tabular-nums; }
+  .srow .rank.r1 { color:#f3c95b; } .srow .rank.r2 { color:#cfd6df; } .srow .rank.r3 { color:#e0a074; }
+  .thumb { width:44px; height:66px; border-radius:8px; object-fit:cover; background:var(--surface-3); display:block; }
+  .srow .t { font-size:13.5px; font-weight:600; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .srow .meta { display:flex; align-items:center; gap:4px; margin-top:5px; font-size:12px; color:var(--text-3); white-space:nowrap; }
+  .srow .meta .badge { width:18px; height:18px; border-radius:6px; } .srow .meta .badge .ico { width:11px; height:11px; }
+  .srow .val { text-align:right; font-weight:700; font-variant-numeric:tabular-nums; font-size:15px; white-space:nowrap; min-width:58px; }
   .srow .val small { display:block; font-weight:400; font-size:11.5px; color:var(--text-3); }
-  .stack { display:flex; gap:2px; height:6px; margin-top:7px; border-radius:3px; overflow:hidden; }
+  .stack { display:flex; gap:2px; height:5px; margin-top:7px; border-radius:3px; overflow:hidden; }
   .stack i { display:block; height:100%; min-width:2px; }
-  .seg { display:inline-flex; flex-wrap:wrap; background:var(--surface-2); border-radius:10px; padding:3px; gap:2px; }
-  .seg button { background:transparent; border:0; border-radius:8px; padding:5px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer; }
-  .seg button.on { background:var(--line-2); color:var(--text); }
+  .seg { display:inline-flex; flex-wrap:wrap; background:var(--surface-2); border:1px solid var(--line); border-radius:11px; padding:3px; gap:2px; }
+  .seg button { background:transparent; border:0; border-radius:8px; padding:5px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer; font-weight:550; }
+  .seg button.on { background:var(--surface-3); color:var(--text); }
 
   /* chart */
   .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:var(--text-2); margin-bottom:8px; }
@@ -116,25 +147,27 @@
   .dot { width:9px; height:9px; border-radius:50%; display:inline-block; flex:none; }
   svg.chart { width:100%; display:block; overflow:visible; }
   svg text { fill:var(--text-3); font-size:11px; font-family:inherit; }
-  .share { display:flex; gap:2px; height:14px; border-radius:7px; overflow:hidden; margin:8px 0 12px; }
+  .share { display:flex; gap:2px; height:12px; border-radius:6px; overflow:hidden; margin:4px 0 16px; }
   .share i { display:block; height:100%; }
-  .share-rows { display:flex; flex-direction:column; gap:9px; }
+  .share-rows { display:flex; flex-direction:column; gap:11px; }
   .share-row { display:grid; grid-template-columns:22px minmax(0,1fr) auto; gap:10px; align-items:center; font-size:13px; }
-  .share-row .bar { height:6px; background:var(--surface-2); border-radius:3px; margin-top:4px; overflow:hidden; }
+  .share-row .bar { height:6px; background:var(--surface-2); border-radius:3px; margin-top:5px; overflow:hidden; }
   .share-row .bar i { display:block; height:100%; border-radius:3px; }
 
   /* platform cards */
-  .plats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:14px; }
-  @media (max-width:1000px) { .plats { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  @media (max-width:520px) { .plats { grid-template-columns:1fr; } .minis { grid-template-columns:1fr 1fr; } .hero-v { font-size:48px; } }
+  .plats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:16px; }
+  @media (max-width:1000px) { .plats { grid-template-columns:repeat(2,minmax(0,1fr)); } .minis { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:520px) { .plats { grid-template-columns:1fr; } .hero-v { font-size:50px; } }
   .plat { position:relative; overflow:hidden; }
   .plat::before { content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--c); }
+  .plat::after { content:""; position:absolute; inset:0; background:radial-gradient(240px 120px at 0% 0%, var(--c), transparent 70%); opacity:.08; pointer-events:none; }
   .plat-h { display:flex; align-items:center; gap:10px; }
   .plat-h .av { width:36px; height:36px; border-radius:50%; object-fit:cover; background:var(--surface-2); flex:none; display:grid; place-items:center; }
-  .plat-h .nm { font-size:13px; font-weight:600; display:flex; align-items:center; gap:6px; }
+  .plat-h .nm { font-size:13.5px; font-weight:650; display:flex; align-items:center; gap:6px; }
   .plat-h .ac { font-size:12px; color:var(--text-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .plat .big { font-size:28px; font-weight:700; margin-top:12px; }
-  .plat .row { display:flex; justify-content:space-between; font-size:12.5px; color:var(--text-2); margin-top:4px; }
+  .plat .big { font-size:30px; font-weight:750; margin-top:14px; letter-spacing:-.02em; }
+  .plat .big small { font-size:13px; font-weight:500; color:var(--text-3); margin-left:4px; letter-spacing:0; }
+  .plat .row { display:flex; justify-content:space-between; font-size:12.5px; color:var(--text-2); margin-top:5px; }
   .plat .row b { color:var(--text); font-weight:600; font-variant-numeric:tabular-nums; }
   .plat .note { font-size:12px; color:var(--warn); margin-top:8px; }
 
@@ -144,66 +177,67 @@
   .chip { background:transparent; border:1px solid var(--line); border-radius:999px; padding:4px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer;
           display:inline-flex; align-items:center; gap:6px; }
   .chip.on { color:var(--text); border-color:var(--line-2); background:var(--surface-2); }
-  select { background:var(--surface-2); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:5px 8px; font:inherit; font-size:12.5px; }
-  .shorts { display:grid; grid-template-columns:repeat(auto-fill,minmax(178px,1fr)); gap:14px; }
-  .sc { background:var(--surface-2); border:1px solid var(--line); border-radius:13px; overflow:hidden; cursor:pointer; text-align:left; padding:0;
-        display:flex; flex-direction:column; transition:transform .15s, border-color .15s; }
-  .sc:hover { transform:translateY(-2px); border-color:var(--line-2); }
+  select { background:var(--surface-2); color:var(--text); border:1px solid var(--line); border-radius:9px; padding:6px 9px; font:inherit; font-size:12.5px; }
+  .shorts { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:14px; }
+  .sc { background:var(--surface-2); border:1px solid var(--line); border-radius:14px; overflow:hidden; cursor:pointer; text-align:left; padding:0;
+        display:flex; flex-direction:column; transition:transform .15s, border-color .15s, box-shadow .15s; }
+  .sc:hover { transform:translateY(-3px); border-color:var(--line-2); box-shadow:0 12px 28px rgba(0,0,0,.35); }
   .sc .pic { position:relative; aspect-ratio:9/13; background:#0b0d10; }
   .sc .pic img { width:100%; height:100%; object-fit:cover; display:block; }
-  .sc .pic .ov { position:absolute; inset:auto 0 0 0; padding:26px 10px 8px; background:linear-gradient(transparent, rgba(0,0,0,.85));
+  .sc .pic .ov { position:absolute; inset:auto 0 0 0; padding:30px 10px 9px; background:linear-gradient(transparent, rgba(0,0,0,.88));
                  display:flex; align-items:flex-end; justify-content:space-between; }
-  .sc .pic .ov b { font-size:20px; font-weight:700; }
-  .sc .pic .new { position:absolute; top:8px; left:8px; font-size:11px; font-weight:700; background:var(--up); color:#06210f; border-radius:6px; padding:2px 7px; }
+  .sc .pic .ov b { font-size:21px; font-weight:750; }
+  .sc .pic .ov .badge { width:19px; height:19px; border-radius:6px; } .sc .pic .ov .badge .ico { width:11px; height:11px; }
+  .sc .pic .new { position:absolute; top:8px; left:8px; font-size:10.5px; font-weight:800; letter-spacing:.04em; background:var(--up); color:#06210f; border-radius:6px; padding:2px 7px; }
+  .sc .pic .ch { position:absolute; top:8px; right:8px; font-size:10.5px; font-weight:700; background:rgba(0,0,0,.6); border-radius:6px; padding:2px 7px; }
   .sc .body { padding:10px 11px 12px; display:flex; flex-direction:column; gap:7px; flex:1; }
-  .sc .t { font-size:13px; font-weight:550; line-height:1.3; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .sc .t { font-size:13px; font-weight:600; line-height:1.3; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
   .sc .pp { display:flex; flex-wrap:wrap; gap:4px 9px; font-size:12px; color:var(--text-2); }
   .sc .pp span { display:inline-flex; align-items:center; gap:4px; font-variant-numeric:tabular-nums; }
   .sc .foot { display:flex; justify-content:space-between; font-size:12px; color:var(--text-3); margin-top:auto; }
   table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:13px; }
-  th, td { text-align:left; padding:8px 7px; border-bottom:1px solid var(--line); }
+  th, td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); }
   th { font-size:12px; color:var(--text-2); font-weight:600; white-space:nowrap; }
   td.n, th.n { text-align:right; }
   tbody tr { cursor:pointer; } tbody tr:hover { background:var(--surface-2); }
   .empty { color:var(--text-2); padding:22px 0; text-align:center; font-size:13px; }
+  footer { text-align:center; color:var(--text-3); font-size:12px; padding:10px 0 30px; }
 
   /* detail */
-  dialog { background:var(--surface); color:var(--text); border:1px solid var(--line-2); border-radius:18px; padding:0; width:min(940px, 96vw);
-           max-height:92vh; }
-  dialog::backdrop { background:rgba(4,6,9,.72); backdrop-filter:blur(3px); }
-  .dl { display:grid; grid-template-columns:200px minmax(0,1fr); gap:20px; padding:20px; }
+  dialog { background:var(--surface); color:var(--text); border:1px solid var(--line-2); border-radius:20px; padding:0; width:min(960px, 96vw);
+           max-height:92vh; box-shadow:0 30px 80px rgba(0,0,0,.6); }
+  dialog::backdrop { background:rgba(4,6,9,.72); backdrop-filter:blur(4px); }
+  .dl { display:grid; grid-template-columns:210px minmax(0,1fr); gap:22px; padding:22px; }
   @media (max-width:700px) { .dl { grid-template-columns:1fr; } .dl .bigpic { max-width:180px; } }
-  .bigpic { width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:12px; background:#0b0d10; display:block; }
-  .dl h3 { font-size:19px; margin:0 26px 4px 0; line-height:1.3; }
-  .close { position:absolute; top:12px; right:12px; }
+  .bigpic { width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:14px; background:#0b0d10; display:block; }
+  .dl h3 { font-size:20px; margin:0 30px 4px 0; line-height:1.3; }
+  .dl .minis { grid-template-columns:repeat(3,1fr); }
+  .close { position:absolute; top:14px; right:14px; }
   .prow { display:grid; grid-template-columns:22px minmax(0,1fr) repeat(3, minmax(56px,auto)) auto; gap:10px; align-items:center;
           padding:8px 0; border-bottom:1px solid var(--line); font-size:13px; }
   .prow .n { text-align:right; font-variant-numeric:tabular-nums; }
   .prow a { font-size:12px; color:var(--accent); text-decoration:none; white-space:nowrap; } .prow a:hover { text-decoration:underline; }
   .prow.head { color:var(--text-3); font-size:11.5px; padding-top:0; }
   .dsec { margin-top:18px; }
-  .dsec h4 { font-size:13px; margin:0 0 10px; font-weight:600; }
+  .dsec h4 { font-size:13px; margin:0 0 10px; font-weight:650; }
   .twocol { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(240px,1fr); gap:18px; }
   @media (max-width:760px) { .twocol { grid-template-columns:1fr; } }
   .daynote { font-size:12.5px; color:var(--text-2); margin-top:10px; min-height:18px; }
 
-  #tip { position:fixed; pointer-events:none; z-index:50; background:#090b0e; border:1px solid var(--line-2); border-radius:9px;
-         padding:8px 10px; font-size:12.5px; display:none; max-width:280px; box-shadow:0 8px 24px rgba(0,0,0,.4); }
+  #tip { position:fixed; pointer-events:none; z-index:50; background:rgba(9,11,14,.96); border:1px solid var(--line-2); border-radius:10px;
+         padding:9px 11px; font-size:12.5px; display:none; max-width:280px; box-shadow:0 10px 28px rgba(0,0,0,.45); }
   #tip .r { display:flex; align-items:center; gap:7px; justify-content:space-between; } #tip .r span:first-child { display:flex; align-items:center; gap:6px; }
   .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
-  @media (prefers-reduced-motion:reduce) { .pulse { animation:none; } .sc { transition:none; } }
+  @media (prefers-reduced-motion:reduce) { .pulse { animation:none; } .sc, .chan, .day, .srow { transition:none; } }
 </style>
 </head>
 <body>
+<header class="topbar"><div class="topbar-in">
+  <div class="brand"><span id="me-box"></span><div style="min-width:0"><h1 id="chan">Squirtle Clips</h1><div class="accts" id="accts"></div></div></div>
+  <nav class="tabs" id="tabs"></nav>
+  <div class="live" id="live"></div>
+</div></header>
 <main>
-  <header>
-    <img class="me" id="me" alt="">
-    <div>
-      <h1 id="chan">Squirtle Clips</h1>
-      <div class="accts" id="accts"></div>
-    </div>
-    <div class="live"><nav class="tabs" id="tabs"></nav><div id="live"></div></div>
-  </header>
 
   <section class="top">
     <div class="card" id="hero"></div>
@@ -222,6 +256,7 @@
     </div>
   </section>
 
+  <section class="chans" id="chans" hidden></section>
   <section class="plats" id="plats"></section>
 
   <section class="grid2 wide">
@@ -270,6 +305,7 @@
     </div>
     <div id="shorts"></div>
   </section>
+  <footer>Numbers come straight from YouTube, TikTok, Instagram and Facebook and update by themselves every 10 minutes.</footer>
 </main>
 
 <dialog id="dlg"></dialog>
@@ -340,6 +376,13 @@ function dayTotals(date) {
 }
 const postedOn = date => S.filter(s => s.posted === date);
 const totalViews = P.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + v.views, 0) || 0), 0);
+const totalLikes = P.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + (v.likes || 0), 0) || 0), 0);
+const KI = {
+  week: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/></svg>',
+  user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+};
 const followers = P.reduce((a, p) => a + (latest[p]?.followers || 0), 0);
 const ST = D.status || {};
 const staleNote = p => {
@@ -371,12 +414,18 @@ const hideTip = () => tip.style.display = "none";
 const tipRows = (obj, ps = P) => ps.filter(p => obj[p] != null).map(p => `<div class="r"><span><i class="dot" style="background:${col(p)}"></i>${NAME[p]}</span><b class="num">${full(obj[p])}</b></div>`).join("");
 
 // ---------- header ----------
+const initials = n => n.split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+function avatarFor(page, name, pics) {
+  if (page === "all.html") return `<span class="me all">∑</span>`;
+  return pics ? `<img class="me" src="${pics}" alt="">` : `<span class="me ini">${esc(initials(name))}</span>`;
+}
 function header() {
   const name = D.channel || "Squirtle Clips";
   document.getElementById("chan").textContent = name; document.title = name + " stats";
   document.getElementById("tabs").innerHTML = (D.tabs || []).map(([f, n]) => `<a href="${f}" class="${f === D.page ? "on" : ""}">${esc(n)}</a>`).join("");
   const mine = pic("avatar_youtube") || pic("avatar_instagram") || pic("avatar_facebook") || pic("avatar_tiktok");
-  const me = document.getElementById("me"); if (mine) me.src = mine; else me.style.display = "none";
+  document.getElementById("me-box").innerHTML = mine && !D.channels ? `<img class="me" src="${mine}" alt="">` : avatarFor(D.page, name);
+  if (D.channels) { document.getElementById("accts").innerHTML = `<span class="acct" style="padding:2px 9px">${D.channels.map(c => esc(c.name)).join(" + ")}</span>`; return; }
   document.getElementById("accts").innerHTML = P.filter(p => latest[p]).map(p =>
     `<span class="acct">${pic("avatar_" + p) ? `<img src="${pic("avatar_" + p)}" alt="">` : PH(p)}${badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"')}${esc(latest[p].account)}</span>`).join("");
 }
@@ -415,15 +464,17 @@ function hero() {
   const week = S.filter(s => s.posted > addDays(sel, -7) && s.posted <= sel).length;
   ins.push(`<div class="insight"><span class="dot" style="background:var(--text)"></span><div>${week} Short${week === 1 ? "" : "s"} went up in the 7 days to ${isToday ? "today" : nice(sel)}${posted.length ? `, ${posted.length} of them ${isToday ? "today" : "that day"}` : ""}.</div></div>`);
   document.getElementById("hero").innerHTML = `
-    <div class="hero-k">${label}${isToday ? ' <span class="pulse" title="live"></span>' : ""}</div>
-    <div class="hero-v" id="hero-v">${t.known ? full(t.total) : "–"}</div>
-    <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? "All four platforms together" :
-      `<span class="${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> vs ${isToday ? "yesterday" : "the day before"} · all four platforms together`}</div>
-    <svg class="spark" id="spark" aria-hidden="true"></svg>
+    <div class="hero-top"><div>
+      <div class="hero-k">${label}${isToday ? ' <span class="pulse" title="live"></span>' : ""}</div>
+      <div class="hero-v num" id="hero-v">${t.known ? full(t.total) : "–"}</div>
+      <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? "YouTube, TikTok, Instagram and Facebook together" :
+        `<span class="pill ${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> vs ${isToday ? "yesterday" : "the day before"}`}</div>
+      </div><svg class="spark" id="spark" aria-hidden="true"></svg></div>
     <div class="minis">
-      <div class="mini"><div class="k">Last 7 days</div><div class="v num">${fmt(wk)}</div></div>
-      <div class="mini"><div class="k">All-time views</div><div class="v num">${fmt(totalViews)}</div></div>
-      <div class="mini"><div class="k">Followers, all platforms</div><div class="v num">${fmt(followers)}</div></div>
+      <div class="mini"><div class="k">${KI.week}Last 7 days</div><div class="v num">${fmt(wk)}</div></div>
+      <div class="mini"><div class="k">${KI.eye}Total views</div><div class="v num">${fmt(totalViews)}</div></div>
+      <div class="mini"><div class="k">${KI.heart}Likes</div><div class="v num">${fmt(totalLikes)}</div></div>
+      <div class="mini"><div class="k">${KI.user}Followers</div><div class="v num">${fmt(followers)}</div></div>
     </div>
     <div class="insights">${ins.join("")}</div>`;
   if (t.known) countUp(document.getElementById("hero-v"), t.total);
@@ -440,7 +491,7 @@ function todayPoints() {
   });
 }
 function spark() {
-  const svg = document.getElementById("spark"), W = svg.clientWidth || 400, H = 64;
+  const svg = document.getElementById("spark"), W = svg.clientWidth || 320, H = 70;
   let pts, label;
   if (sel === TODAY) {
     pts = todayPoints().map(o => ({x: (o.t.getHours() * 60 + o.t.getMinutes()) / 1440, v: o.total, l: o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}));
@@ -449,7 +500,8 @@ function spark() {
     pts = []; for (let i = -13; i <= 0; i++) { const d = addDays(sel, i), t = dayTotals(d); if (t.known) pts.push({x: (i + 13) / 13, v: t.total, l: nice(d), d}); }
     label = "daily, 2 weeks";
   }
-  if (pts.length < 2) { svg.innerHTML = `<text x="0" y="${H - 8}">${sel === TODAY ? "Today's line fills in through the day." : ""}</text>`; return; }
+  svg.style.display = pts.length < 2 ? "none" : "";
+  if (pts.length < 2) { svg.innerHTML = ""; return; }
   const max = Math.max(1, ...pts.map(p => p.v)), X = x => 2 + x * (W - 4), Y = v => H - 4 - (H - 10) * v / max;
   const line = pts.map(p => `${X(p.x)},${Y(p.v)}`).join(" ");
   svg.innerHTML = `<polygon points="${X(pts[0].x)},${H - 4} ${line} ${X(pts.at(-1).x)},${H - 4}" fill="rgba(127,184,255,.12)"/>
@@ -505,7 +557,7 @@ function plats() {
     return `<div class="card plat" style="--c:${col(p)}">
       <div class="plat-h">${pic("avatar_" + p) ? `<img class="av" src="${pic("avatar_" + p)}" alt="">` : PH(p).replace('class="ph"', 'class="av"')}
         <div style="min-width:0"><div class="nm">${badge(p)} ${NAME[p]}</div><div class="ac">${esc(d.account)}</div></div></div>
-      <div class="big num">${full(v)}</div>
+      <div class="big num">${full(v)}<small>views</small></div>
       <div class="row"><span>${sel === TODAY ? "Today" : nice(sel)}</span><b class="${t[p] > 0 ? "up" : ""}">${t.known ? plus(t[p]) : "–"}</b></div>
       <div class="row"><span>Followers</span><b>${full(d.followers || 0)}</b></div>
       <div class="row"><span>Shorts</span><b>${d.videos.length}</b></div>
@@ -547,14 +599,16 @@ function chart() {
   }
   const n = range === "all" ? Math.max(7, Math.round((parse(sel) - parse(FIRST || sel)) / 864e5) + 1) : Number(range);
   const ds = []; for (let i = n - 1; i >= 0; i--) ds.push(addDays(sel, -i));
+  while (ds.length > 3 && !dayTotals(ds[0]).known) ds.shift();
   document.getElementById("chart-sub").textContent = `Views gained each day, up to ${sel === TODAY ? "today" : nice(sel)}. Click a bar to pick that day.`;
   const tots = ds.map(d => dayTotals(d));
   const max = Math.max(1, ...tots.map(t => t.total));
-  const bw = (W - L - R) / ds.length, gap = Math.min(8, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  const bw = Math.min(70, (W - L - R) / ds.length), gap = Math.min(10, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  const off = (W - L - R - bw * ds.length) / 2;
   let s = grid(max, v => fmt(Math.round(v)));
   const every = Math.ceil(ds.length / 8);
   ds.forEach((d, i) => {
-    const x0 = L + i * bw + gap / 2, t = tots[i];
+    const x0 = L + off + i * bw + gap / 2, t = tots[i];
     if (t.known) {
       let acc = 0; const segs = live.filter(p => t[p] > 0);
       segs.forEach((p, k) => {
@@ -567,7 +621,7 @@ function chart() {
     }
     if (d === sel) s += `<rect x="${x0 - 2}" y="${T - 2}" width="${w + 4}" height="${H - T - B + 4}" rx="6" fill="none" stroke="#5b6470" stroke-dasharray="3 3"/>`;
     if (i % every === 0 || i === ds.length - 1) s += `<text x="${x0 + w / 2}" y="${H - 6}" text-anchor="middle">${nice(d)}</text>`;
-    s += `<rect class="hit" data-i="${i}" x="${L + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" style="cursor:pointer"/>`;
+    s += `<rect class="hit" data-i="${i}" x="${L + off + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" style="cursor:pointer"/>`;
   });
   svg.innerHTML = s;
   svg.querySelectorAll(".hit").forEach(r => {
@@ -590,7 +644,7 @@ function windowOf(k) { return k === "day" ? [sel, sel] : k === "week" ? [addDays
 function srow(s, g, rank, unit) {
   const val = g ? g.total : s.views, parts = g ? g : s.per;
   const tot = Math.max(1, s.on.reduce((a, p) => a + Math.max(0, g ? (g[p] || 0) : s.per[p].views), 0));
-  return `<button class="srow" data-s="${s.i}">${rank != null ? `<span class="rank">${rank}</span>` : `<span></span>`}
+  return `<button class="srow" data-s="${s.i}">${rank != null ? `<span class="rank r${rank}">${rank}</span>` : `<span></span>`}
     ${pic(s.pic) ? `<img class="thumb" src="${pic(s.pic)}" alt="">` : `<span class="thumb"></span>`}
     <div style="min-width:0"><div class="t">${esc(s.title)}</div>
       <div class="meta">${s.on.map(badge).join("")}<span style="margin-left:4px">${nice(s.posted)}</span></div>
@@ -648,7 +702,7 @@ function allShorts() {
         <td class="n"><b>${full(s.views)}</b></td><td class="n ${g.total > 0 ? "up" : ""}">${g.known ? plus(g.total) : "–"}</td><td class="n">${full(s.likes)}</td><td class="n">${full(s.comments)}</td></tr>`).join("") + `</tbody></table></div>`;
   } else {
     el.innerHTML = `<div class="shorts">` + rows.map(({s, g}) => `<button class="sc" data-s="${s.i}">
-      <div class="pic">${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="" loading="lazy">` : ""}${s.posted >= addDays(TODAY, -1) ? `<span class="new">NEW</span>` : ""}
+      <div class="pic">${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="" loading="lazy">` : ""}${s.posted >= addDays(TODAY, -1) ? `<span class="new">NEW</span>` : ""}${s.ch ? `<span class="ch">${esc(s.ch)}</span>` : ""}
         <div class="ov"><b class="num">${fmt(s.views)}</b><span style="display:flex;gap:3px">${s.on.map(badge).join("")}</span></div></div>
       <div class="body"><div class="t">${esc(s.title)}</div>
         <div class="pp">${s.on.map(p => `<span><i class="dot" style="background:${col(p)}"></i>${fmt(s.per[p].views)}</span>`).join("")}</div>
@@ -717,7 +771,7 @@ function openShort(s) {
   dlg.showModal();
   // bars: views each day since posting
   const svg = document.getElementById("dchart"), W = svg.clientWidth || 360, H = 170, L = 40, R = 6, T = 8, B = 22;
-  const max = Math.max(1, ...ds.map(d => g[d].total)), bw = (W - L - R) / ds.length, gap = Math.min(6, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  const max = Math.max(1, ...ds.map(d => g[d].total)), bw = Math.min(60, (W - L - R) / ds.length), gap = Math.min(6, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
   let h = ""; for (let k = 0; k <= 3; k++) { const yy = T + (H - T - B) * (1 - k / 3); h += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}" stroke="${k ? "#232931" : "#3a414c"}"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end">${fmt(Math.round(max * k / 3))}</text>`; }
   const every = Math.ceil(ds.length / 6);
   ds.forEach((d, i) => { const x0 = L + i * bw + gap / 2; let acc = 0; const segs = s.on.filter(p => g[d][p] > 0);
@@ -732,9 +786,18 @@ function openShort(s) {
 }
 
 // ---------- render ----------
+function chans() {
+  const el = document.getElementById("chans"); if (!D.channels) return;
+  el.hidden = false;
+  el.innerHTML = D.channels.map(c => `<a class="card chan" href="${c.page}">
+    <div class="chan-h">${avatarFor(c.page, c.name, c.avatar ? pic(c.avatar) : "")}<div><b>${esc(c.name)}</b><div class="sub">${c.shorts} Shorts · ${c.platforms} platforms</div></div></div>
+    <div><div class="big num">${full(c.views)}</div><div class="sub">total views${c.today != null ? ` · <span class="up">${plus(c.today)}</span> today` : ""}</div></div>
+    <div class="cells"><div>Likes<b>${fmt(c.likes)}</b></div><div>Comments<b>${fmt(c.comments)}</b></div><div>Followers<b>${fmt(c.followers)}</b></div></div>
+    <span class="go">Open ${esc(c.name)} →</span></a>`).join("");
+}
 function renderDay() { hero(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
 header(); liveLine(); setInterval(liveLine, 30e3);
-rangeButtons(); share(); renderDay();
+rangeButtons(); share(); chans(); renderDay();
 addEventListener("resize", () => { chart(); spark(); });
 if (saved.scroll) requestAnimationFrame(() => scrollTo(0, saved.scroll));
 // reload every 5 minutes to pick up new numbers (not while a Short is open)
