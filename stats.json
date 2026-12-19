@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T19:49:51Z",
+ "checked": "2026-12-19T19:59:50Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-19T19:49:51Z",
+   "updated": "2026-12-19T19:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -23,8 +23,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 780,
-     "likes": 8,
+     "views": 801,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1179,
+     "views": 1202,
      "likes": 14,
      "comments": 0,
      "since_yesterday": null
@@ -83,47 +83,47 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 15735,
+     "views": 15957,
      "likes": 23,
      "comments": 5,
-     "since_yesterday": 14000
+     "since_yesterday": 14222
     },
     {
      "title": "Never Throw Snowballs at the Warden",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1703,
+     "views": 1695,
      "likes": 15,
      "comments": 1,
-     "since_yesterday": 491
+     "since_yesterday": 483
     },
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 3223,
+     "views": 3236,
      "likes": 24,
      "comments": 1,
-     "since_yesterday": 793
+     "since_yesterday": 806
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2635,
+     "views": 2648,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 481
+     "since_yesterday": 494
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T19:49:51Z",
+   "updated": "2026-12-19T19:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -231,17 +231,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3788,
+     "views": 3789,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 15
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T19:49:51Z",
+   "updated": "2026-12-19T19:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -249,7 +249,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1635,
+     "views": 1669,
      "likes": 26,
      "comments": 0,
      "since_yesterday": null
@@ -269,7 +269,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2846,
+     "views": 2847,
      "likes": 43,
      "comments": 0,
      "since_yesterday": null
@@ -349,17 +349,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21888,
+     "views": 21892,
      "likes": 254,
      "comments": 2,
-     "since_yesterday": 423
+     "since_yesterday": 427
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-19T19:49:51Z",
+   "updated": "2026-12-19T19:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -367,7 +367,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 79,
+     "views": 84,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -387,7 +387,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 253,
+     "views": 254,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -397,10 +397,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4016,
+     "views": 4020,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 4012
+     "since_yesterday": 4016
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -437,20 +437,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4940,
+     "views": 4941,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 1761
+     "since_yesterday": 1762
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4871,
+     "views": 4872,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 20
+     "since_yesterday": 21
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -517,19 +517,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 26911,
+    "views": 27195,
     "followers": 9
    },
    "tiktok": {
-    "views": 5845,
+    "views": 5846,
     "followers": 3
    },
    "instagram": {
-    "views": 49194,
+    "views": 49233,
     "followers": 4
    },
    "facebook": {
-    "views": 25891,
+    "views": 25903,
     "followers": 20
    }
   }
@@ -1727,6 +1727,29 @@
    ],
    "facebook": [
     25891,
+    214,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-19T19:59:50Z",
+   "youtube": [
+    27195,
+    106,
+    9
+   ],
+   "tiktok": [
+    5846,
+    152,
+    3
+   ],
+   "instagram": [
+    49233,
+    552,
+    4
+   ],
+   "facebook": [
+    25903,
     214,
     20
    ]
