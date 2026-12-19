@@ -1,19 +1,19 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T00:42:57Z",
+ "checked": "2026-12-19T01:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 1,
-   "updated": "2026-12-19T00:42:57Z",
+   "followers": 4,
+   "updated": "2026-12-19T01:02:57Z",
    "failing": false,
    "videos": [
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
      "posted": "2026-12-18",
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 254,
-     "likes": 4,
+     "views": 434,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -31,14 +31,14 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T00:42:57Z",
+   "updated": "2026-12-19T01:02:57Z",
    "failing": false,
    "videos": [
     {
      "title": "Never Say Her Name Three Times... Legend",
      "posted": "2026-12-18",
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 1,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -47,8 +47,8 @@
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
      "posted": "2026-12-18",
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720793002599353613",
-     "views": 150,
-     "likes": 2,
+     "views": 154,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     }
@@ -57,15 +57,15 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 0,
-   "updated": "2026-12-19T00:42:57Z",
+   "updated": "2026-12-19T01:02:57Z",
    "failing": false,
    "videos": [
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 0,
-     "likes": 0,
+     "views": 74,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -74,7 +74,7 @@
      "posted": "2026-12-18",
      "url": "https://www.instagram.com/reel/DhG9HNJylFX/",
      "views": 0,
-     "likes": 3,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     }
@@ -83,14 +83,14 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T00:42:57Z",
+   "updated": "2026-12-19T01:02:57Z",
    "failing": false,
    "videos": [
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "url": "https://www.facebook.com/reel/4734554430147410/",
-     "views": 16,
+     "views": 88,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -99,7 +99,7 @@
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
      "posted": "2026-12-18",
      "url": "https://www.facebook.com/reel/3579279795582904/",
-     "views": 257,
+     "views": 264,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -111,19 +111,19 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 412,
-    "followers": 1
+    "views": 592,
+    "followers": 4
    },
    "tiktok": {
-    "views": 151,
+    "views": 158,
     "followers": 0
    },
    "instagram": {
-    "views": 0,
+    "views": 74,
     "followers": 0
    },
    "facebook": {
-    "views": 273,
+    "views": 352,
     "followers": 0
    }
   }
