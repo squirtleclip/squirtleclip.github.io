@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T04:42:57Z",
+ "checked": "2026-12-19T05:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 6,
-   "updated": "2026-12-19T04:42:57Z",
+   "followers": 5,
+   "updated": "2026-12-19T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,27 +13,27 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 1241,
-     "likes": 26,
+     "views": 1347,
+     "likes": 24,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 13
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/MDSNyHFHH1I",
-     "views": 167,
+     "views": 166,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     }
    ]
   },
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T04:42:57Z",
+   "updated": "2026-12-19T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -41,10 +41,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 122,
-     "likes": 5,
+     "views": 128,
+     "likes": 6,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 1
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -54,14 +54,14 @@
      "views": 219,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     }
    ]
   },
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 3,
-   "updated": "2026-12-19T04:42:57Z",
+   "updated": "2026-12-19T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -69,10 +69,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 867,
-     "likes": 50,
+     "views": 899,
+     "likes": 51,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 9
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -82,14 +82,14 @@
      "views": 0,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     }
    ]
   },
   "facebook": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T04:42:57Z",
+   "updated": "2026-12-19T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -97,20 +97,20 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4734554430147410/",
-     "views": 214,
+     "views": 216,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 1
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/3579279795582904/",
-     "views": 295,
+     "views": 297,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     }
    ]
   }
@@ -119,19 +119,38 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 1408,
-    "followers": 6
+    "views": 1500,
+    "followers": 5
    },
    "tiktok": {
-    "views": 341,
+    "views": 346,
     "followers": 0
    },
    "instagram": {
-    "views": 867,
+    "views": 890,
     "followers": 3
    },
    "facebook": {
-    "views": 509,
+    "views": 512,
+    "followers": 0
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "youtube": {
+    "views": 1513,
+    "followers": 5
+   },
+   "tiktok": {
+    "views": 347,
+    "followers": 0
+   },
+   "instagram": {
+    "views": 899,
+    "followers": 3
+   },
+   "facebook": {
+    "views": 513,
     "followers": 0
    }
   }
@@ -317,6 +336,29 @@
    ],
    "facebook": [
     509,
+    4,
+    0
+   ]
+  },
+  {
+   "t": "2026-12-19T05:02:57Z",
+   "youtube": [
+    1513,
+    28,
+    5
+   ],
+   "tiktok": [
+    347,
+    14,
+    0
+   ],
+   "instagram": [
+    899,
+    56,
+    3
+   ],
+   "facebook": [
+    513,
     4,
     0
    ]
