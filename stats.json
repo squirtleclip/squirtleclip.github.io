@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T02:50:01Z",
+ "checked": "2026-12-19T03:00:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T02:50:01Z",
+   "updated": "2026-12-19T03:00:01Z",
    "failing": false,
    "videos": [
     {
@@ -29,13 +29,13 @@
      "since_yesterday": null
     },
     {
-     "title": "The Chest Trap Your Friend Can't Escape",
+     "title": "How To Catch The Friend Stealing Your Diamonds",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 4,
+     "views": 2,
      "likes": 0,
-     "comments": 1,
+     "comments": 0,
      "since_yesterday": null
     },
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T02:50:01Z",
+   "updated": "2026-12-19T03:00:01Z",
    "failing": false,
    "videos": [
     {
@@ -111,8 +111,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:06:32Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
-     "views": 226,
-     "likes": 11,
+     "views": 227,
+     "likes": 12,
      "comments": 1,
      "since_yesterday": null
     },
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T02:50:01Z",
+   "updated": "2026-12-19T03:00:01Z",
    "failing": false,
    "videos": [
     {
@@ -189,7 +189,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:08:09Z",
      "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
-     "views": 1941,
+     "views": 1942,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -209,7 +209,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7313,
+     "views": 7319,
      "likes": 55,
      "comments": 1,
      "since_yesterday": null
@@ -229,17 +229,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21347,
+     "views": 21351,
      "likes": 253,
      "comments": 2,
-     "since_yesterday": 18996
+     "since_yesterday": 19000
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-19T02:50:01Z",
+   "updated": "2026-12-19T03:00:01Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 279,
+     "views": 289,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -267,8 +267,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 1759,
-     "likes": 12,
+     "views": 1888,
+     "likes": 13,
      "comments": 1,
      "since_yesterday": null
     },
@@ -277,8 +277,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 1392,
-     "likes": 16,
+     "views": 1525,
+     "likes": 21,
      "comments": 2,
      "since_yesterday": null
     },
@@ -338,19 +338,19 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 7187,
+    "views": 7185,
     "followers": 3
    },
    "tiktok": {
-    "views": 5383,
+    "views": 5384,
     "followers": 3
    },
    "instagram": {
-    "views": 39706,
+    "views": 39717,
     "followers": 3
    },
    "facebook": {
-    "views": 13746,
+    "views": 14018,
     "followers": 7
    }
   }
@@ -560,6 +560,29 @@
    "facebook": [
     13746,
     82,
+    7
+   ]
+  },
+  {
+   "t": "2026-12-19T03:00:01Z",
+   "youtube": [
+    7185,
+    59,
+    3
+   ],
+   "tiktok": [
+    5384,
+    140,
+    3
+   ],
+   "instagram": [
+    39717,
+    443,
+    3
+   ],
+   "facebook": [
+    14018,
+    88,
     7
    ]
   }
