@@ -1,0 +1,612 @@
+"""Squirtle Clips stats: views from YouTube, TikTok, Instagram and the Facebook page in one page.
+
+Python 3.10+, standard library only.
+
+  python stats.py setup youtube|meta|tiktok   save an app's id and secret (asks for them)
+  python stats.py setup youtube FILE.json     or read them from Google's downloaded client file
+  python stats.py login youtube|meta|tiktok   sign in once in the browser; keeps the token
+  python stats.py fetch                       read today's numbers from every platform that is due
+  python stats.py fetch --all                 ignore the per-platform intervals and read every platform now
+  python stats.py build                       write out/dashboard.html from the saved history
+  python stats.py open                        build, then open it in the browser
+  python stats.py demo                        fill the history with sample data (to try the page)
+  python stats.py status                      what's connected
+
+Secrets and tokens live in ~/.squirtle-dashboard/ (never in this folder, so it can be shared).
+Numbers are saved per day in data/history.json, so the page can draw views over time.
+A scheduled task runs fetch every 5 minutes (each platform has its own minimum interval, see INTERVALS);
+when a platform fails, its last good numbers stay on the page, marked with when they're from.
+"""
+import base64, datetime as dt, hashlib, html, http.server, json, os, pathlib, random, secrets
+import sys, threading, time, urllib.error, urllib.parse, urllib.request, webbrowser
+
+
+def utc_stamp(value):
+    """API post time (ISO text like 2026-12-18T20:34:00+0000 / ...Z, or a unix number) -> '...Z' UTC text."""
+    try:
+        if isinstance(value, (int, float)):
+            t = dt.datetime.fromtimestamp(value, dt.timezone.utc)
+        else:
+            text = str(value).strip().replace("Z", "+00:00")
+            if len(text) > 5 and text[-5] in "+-" and text[-3] != ":":
+                text = text[:-2] + ":" + text[-2:]
+            t = dt.datetime.fromisoformat(text)
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=dt.timezone.utc)
+        return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    except (TypeError, ValueError, OSError):
+        return None
+
+HERE = pathlib.Path(__file__).resolve().parent
+PRIVATE = pathlib.Path.home() / ".squirtle-dashboard"
+CONFIG = PRIVATE / "config.json"      # app ids and secrets you created
+TOKENS = PRIVATE / "tokens.json"      # sign-in tokens
+HISTORY = HERE / "data" / "history.json"
+OUT = HERE / "out" / "dashboard.html"
+PORT = 8765
+GRAPH = "https://graph.facebook.com/v23.0"
+PLATFORMS = ("youtube", "tiktok", "instagram", "facebook")
+LOCK = HERE / "data" / "fetch.lock"
+LOG = HERE / "data" / "fetch.log"
+# minimum minutes between fetches of each platform (override with "intervals" in config.json).
+INTERVALS = {"youtube": 5, "tiktok": 5, "instagram": 5, "facebook": 5}
+# Instagram and Facebook make about one call per video per fetch and share Meta's rate budget. Meta says in each
+# answer how much of it is used (%); past these levels they slow down by themselves: {percent: minutes}.
+META_SLOWDOWN = {25: 15, 50: 60}
+USAGE = {}               # highest usage % Meta reported in this run, per header
+
+
+# ---------- small helpers ----------
+def load(p, default):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def write_atomic(p, text):
+    """Write to a temp file, then swap it in, so a crash or a page reloading mid-write never sees half a file."""
+    p = pathlib.Path(p)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    tmp = p.with_name(p.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    for i in range(5):
+        try:
+            os.replace(tmp, p)
+            return
+        except PermissionError:   # Windows: a browser or antivirus may hold the file for a moment
+            time.sleep(0.5 * (i + 1))
+    os.replace(tmp, p)
+
+
+def save(p, data):
+    write_atomic(p, json.dumps(data, indent=2))
+
+
+def note_usage(headers):
+    """Meta reports how much of its rate budget the app has used (percent, rolling hour) in these headers."""
+    for h in ("x-app-usage", "x-business-use-case-usage", "x-ad-account-usage"):
+        raw = headers.get(h) if headers else None
+        if not raw:
+            continue
+        try:
+            j = json.loads(raw)
+        except json.JSONDecodeError:
+            continue
+        items = [j] if h == "x-app-usage" else [x for v in j.values() for x in (v if isinstance(v, list) else [v])]
+        pct = max([v for it in items for k, v in it.items() if isinstance(v, (int, float))
+                   and k in ("call_count", "total_cputime", "total_time", "acc_id_util_pct")] or [0])
+        USAGE[h] = max(USAGE.get(h, 0), pct)
+
+
+def call(method, url, params=None, data=None, headers=None, as_json=None):
+    if params:
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+    body = None
+    headers = dict(headers or {})
+    if as_json is not None:
+        body = json.dumps(as_json).encode()
+        headers["Content-Type"] = "application/json"
+    elif data is not None:
+        body = urllib.parse.urlencode(data).encode()
+        headers["Content-Type"] = "application/x-www-form-urlencoded"
+    req = urllib.request.Request(url, data=body, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            note_usage(r.headers)
+            return json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        note_usage(e.headers)
+        text = e.read().decode(errors="replace")
+        raise RuntimeError(f"{method} {url.split('?')[0]} -> {e.code}: {text[:400]}") from None
+
+
+def wait_for_code(auth_url, host="127.0.0.1"):
+    """Opens the sign-in page and waits for the platform to send the browser back here with ?code=..."""
+    got = {}
+
+    class H(http.server.BaseHTTPRequestHandler):
+        timeout = 5   # Chrome opens spare empty connections; don't wait on them forever
+
+        def do_GET(self):
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+            if "code" in q or "error" in q:
+                got.update({k: v[0] for k, v in q.items()})
+                msg = "Signed in. You can close this tab." if "code" in q else f"Sign-in failed: {q}"
+            else:
+                msg = "Waiting for sign-in..."
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.end_headers()
+            self.wfile.write(f"<h2 style='font-family:sans-serif'>{html.escape(msg)}</h2>".encode())
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.ThreadingHTTPServer((host, PORT), H)
+    srv.daemon_threads = True
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    print("Opening the sign-in page. If it doesn't open, paste this into the browser:\n" + auth_url, flush=True)
+    (PRIVATE / "last_login_url.txt").write_text(auth_url, encoding="utf-8")
+    if not os.environ.get("NO_BROWSER"):
+        webbrowser.open(auth_url)
+    t0 = time.time()
+    while not got and time.time() - t0 < 300:
+        time.sleep(0.3)
+    srv.shutdown()
+    if "code" not in got:
+        raise SystemExit(f"No sign-in code came back ({got or 'timed out after 5 minutes'}).")
+    return got
+
+
+def need(cfg, name, *keys):
+    c = cfg.get(name) or {}
+    if not all(c.get(k) for k in keys):
+        raise SystemExit(f"{name} isn't set up yet: run  python stats.py setup {name}")
+    return c
+
+
+# ---------- YouTube (Data API v3) ----------
+YT_SCOPE = "https://www.googleapis.com/auth/youtube.readonly"
+YT_REDIRECT = f"http://127.0.0.1:{PORT}/"
+
+
+def yt_login(cfg, tok):
+    c = need(cfg, "youtube", "client_id", "client_secret")
+    verifier = secrets.token_urlsafe(48)
+    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
+    url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
+        "client_id": c["client_id"], "redirect_uri": YT_REDIRECT, "response_type": "code", "scope": YT_SCOPE,
+        "access_type": "offline", "prompt": "consent", "code_challenge": challenge, "code_challenge_method": "S256"})
+    code = wait_for_code(url)["code"]
+    t = call("POST", "https://oauth2.googleapis.com/token", data={
+        "client_id": c["client_id"], "client_secret": c["client_secret"], "code": code, "code_verifier": verifier,
+        "grant_type": "authorization_code", "redirect_uri": YT_REDIRECT})
+    tok["youtube"] = {"refresh_token": t["refresh_token"]}
+
+
+def yt_fetch(cfg, tok):
+    c = need(cfg, "youtube", "client_id", "client_secret")
+    y = tok["youtube"]
+    if not y.get("access_token") or time.time() > y.get("expires_at", 0):
+        # access tokens last 1 h; the refresh token keeps working as long as the Google app is "In production"
+        t = call("POST", "https://oauth2.googleapis.com/token", data={
+            "client_id": c["client_id"], "client_secret": c["client_secret"],
+            "refresh_token": y["refresh_token"], "grant_type": "refresh_token"})
+        y.update(access_token=t["access_token"], expires_at=time.time() + int(t.get("expires_in", 3600)) - 300)
+        if t.get("refresh_token"):
+            y["refresh_token"] = t["refresh_token"]
+    h = {"Authorization": "Bearer " + y["access_token"]}
+    api = "https://www.googleapis.com/youtube/v3/"
+    ch = call("GET", api + "channels", {"part": "snippet,statistics,contentDetails", "mine": "true"}, headers=h)["items"][0]
+    uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, page = [], None
+    while True:
+        p = {"part": "contentDetails", "playlistId": uploads, "maxResults": 50}
+        if page:
+            p["pageToken"] = page
+        r = call("GET", api + "playlistItems", p, headers=h)
+        ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        page = r.get("nextPageToken")
+        if not page:
+            break
+    videos = []
+    for k in range(0, len(ids), 50):
+        r = call("GET", api + "videos", {"part": "snippet,statistics", "id": ",".join(ids[k:k + 50])}, headers=h)
+        for v in r.get("items", []):
+            s = v["statistics"]
+            videos.append({"id": v["id"], "title": v["snippet"]["title"], "posted": v["snippet"]["publishedAt"][:10],
+                           "posted_at": utc_stamp(v["snippet"]["publishedAt"]),
+                           "url": f"https://youtube.com/shorts/{v['id']}", "views": int(s.get("viewCount", 0)),
+                           "likes": int(s.get("likeCount", 0)), "comments": int(s.get("commentCount", 0))})
+    st = ch["statistics"]
+    return {"account": ch["snippet"]["title"], "followers": int(st.get("subscriberCount", 0)), "videos": videos}
+
+
+# ---------- Instagram + Facebook page (Meta Graph API) ----------
+META_SCOPES = "pages_show_list,pages_read_engagement,read_insights,instagram_basic,instagram_manage_insights"
+META_REDIRECT = f"http://localhost:{PORT}/"
+
+
+def meta_login(cfg, tok):
+    c = need(cfg, "meta", "app_id", "app_secret")
+    state = secrets.token_urlsafe(16)
+    url = "https://www.facebook.com/v23.0/dialog/oauth?" + urllib.parse.urlencode({
+        "client_id": c["app_id"], "redirect_uri": META_REDIRECT, "scope": META_SCOPES,
+        "response_type": "code", "state": state})
+    got = wait_for_code(url, host="localhost")
+    if got.get("state") != state:
+        raise SystemExit("Sign-in answer didn't match (state); try again.")
+    short = call("GET", GRAPH + "/oauth/access_token", {
+        "client_id": c["app_id"], "client_secret": c["app_secret"], "redirect_uri": META_REDIRECT, "code": got["code"]})
+    long = call("GET", GRAPH + "/oauth/access_token", {
+        "grant_type": "fb_exchange_token", "client_id": c["app_id"], "client_secret": c["app_secret"],
+        "fb_exchange_token": short["access_token"]})
+    user_token = long["access_token"]
+    save(PRIVATE / "meta_user_token.json", {"token": user_token})   # kept private; lets fetch re-find the page
+    fields = "id,name,access_token,instagram_business_account{id,username}"
+    pages = call("GET", GRAPH + "/me/accounts", {"fields": fields, "access_token": user_token}).get("data", [])
+    if not pages:
+        # Facebook Login for Business can grant a page without listing it in /me/accounts:
+        # read the granted page ids from the token itself and ask for each page directly.
+        dbg = call("GET", GRAPH + "/debug_token", {"input_token": user_token,
+                   "access_token": f"{c['app_id']}|{c['app_secret']}"}).get("data", {})
+        ids = {i for s in dbg.get("granular_scopes", []) if s.get("scope", "").startswith("pages_")
+               for i in s.get("target_ids", [])}
+        print("granted:", ", ".join(s.get("scope", "") for s in dbg.get("granular_scopes", [])) or dbg.get("scopes"))
+        if cfg["meta"].get("page_id"):
+            ids.add(cfg["meta"]["page_id"])
+        print("me:", call("GET", GRAPH + "/me", {"fields": "id,name", "access_token": user_token}))
+        for pid in ids:
+            try:
+                pages.append(call("GET", f"{GRAPH}/{pid}", {"fields": fields, "access_token": user_token}))
+            except RuntimeError as e:
+                print(f"page {pid}: {e}")
+    print("pages found:", [p.get("name", p.get("id")) for p in pages])
+    want = (cfg["meta"].get("page_name") or "Squirtle Clips").lower()
+    page = next((p for p in pages if p["name"].lower() == want), pages[0] if pages else None)
+    if not page:
+        raise SystemExit("No Facebook page came back: tick the Squirtle Clips page when Facebook asks which pages.")
+    ig = page.get("instagram_business_account") or {}
+    tok["meta"] = {"page_id": page["id"], "page_name": page["name"], "page_token": page["access_token"],
+                   "ig_id": ig.get("id"), "ig_username": ig.get("username")}
+    print(f"Connected page {page['name']}" + (f" and Instagram @{ig['username']}" if ig else
+          " (no Instagram linked to it: see SETUP.md, Instagram must be a Creator account linked to the page)"))
+
+
+def first_value(r):
+    for m in r.get("data", []):
+        vals = m.get("values") or [{}]
+        v = vals[-1].get("value", m.get("total_value", {}).get("value"))
+        if isinstance(v, (int, float)):
+            return int(v)
+    return None
+
+
+def try_metric(path, token, metrics):
+    for m in metrics:
+        try:
+            v = first_value(call("GET", f"{GRAPH}/{path}", {"metric": m, "access_token": token}))
+            if v is not None:
+                return v
+        except RuntimeError:
+            pass
+    return 0
+
+
+def ig_views(media_id, token):
+    try:
+        r = call("GET", f"{GRAPH}/{media_id}/insights", {"metric": "views,reach", "access_token": token})
+        vals = [first_value({"data": [m]}) for m in r.get("data", [])]
+        vals = [v for v in vals if v is not None]
+        if vals:
+            return max(vals)
+    except RuntimeError:
+        pass
+    return max(try_metric(f"{media_id}/insights", token, ["views"]), try_metric(f"{media_id}/insights", token, ["reach"]))
+
+
+def ig_fetch(cfg, tok):
+    m = tok["meta"]
+    if not m.get("ig_id"):
+        raise RuntimeError("no Instagram account is linked to the Facebook page")
+    t = m["page_token"]
+    acct = call("GET", f"{GRAPH}/{m['ig_id']}", {"fields": "username,followers_count", "access_token": t})
+    r = call("GET", f"{GRAPH}/{m['ig_id']}/media", {"access_token": t, "limit": 50,
+             "fields": "id,caption,permalink,timestamp,like_count,comments_count,media_product_type"})
+    videos = []
+    for x in r.get("data", []):
+        videos.append({"id": x["id"], "title": (x.get("caption") or "").split("#")[0].strip()[:90],
+                       "posted": x.get("timestamp", "")[:10], "url": x.get("permalink"),
+                       "posted_at": utc_stamp(x.get("timestamp")),
+                       # Instagram's "views" can sit at 0 for a while (e.g. right after switching to a Creator
+                       # account) even when the reel has reach; show the larger of the two so it isn't blank
+                       "views": ig_views(x["id"], t),
+                       "likes": x.get("like_count", 0), "comments": x.get("comments_count", 0)})
+    return {"account": "@" + acct.get("username", ""), "followers": acct.get("followers_count", 0), "videos": videos}
+
+
+def fb_fetch(cfg, tok):
+    m = tok["meta"]
+    t = m["page_token"]
+    page = call("GET", f"{GRAPH}/{m['page_id']}", {"fields": "name,followers_count", "access_token": t})
+    r = call("GET", f"{GRAPH}/{m['page_id']}/video_reels",
+             {"fields": "id,description,created_time,permalink_url,likes.limit(0).summary(true),"
+                        "comments.limit(0).summary(true)", "access_token": t, "limit": 50})
+    videos = []
+    for x in r.get("data", []):
+        url = x.get("permalink_url") or ""
+        if url.startswith("/"):
+            url = "https://www.facebook.com" + url
+        stats = x if "likes" in x and "comments" in x else call(
+            "GET", f"{GRAPH}/{x['id']}", {"fields": "likes.summary(true),comments.summary(true)", "access_token": t})
+        videos.append({"id": x["id"], "title": (x.get("description") or "").split("#")[0].strip()[:90],
+                       "posted": x.get("created_time", "")[:10], "url": url,
+                       "posted_at": utc_stamp(x.get("created_time")),
+                       "views": try_metric(f"{x['id']}/video_insights", t,
+                                           ["blue_reels_play_count", "fb_reels_total_plays", "total_video_views"]),
+                       "likes": stats.get("likes", {}).get("summary", {}).get("total_count", 0),
+                       "comments": stats.get("comments", {}).get("summary", {}).get("total_count", 0)})
+    return {"account": page.get("name"), "followers": page.get("followers_count", 0), "videos": videos}
+
+
+# ---------- TikTok (Login Kit for desktop + Display API) ----------
+TT_REDIRECT = f"http://localhost:{PORT}/callback/"
+TT_SCOPES = "user.info.basic,user.info.stats,video.list"
+
+
+def tt_login(cfg, tok):
+    c = need(cfg, "tiktok", "client_key", "client_secret")
+    verifier = secrets.token_urlsafe(48)
+    challenge = hashlib.sha256(verifier.encode()).hexdigest()   # TikTok desktop apps use the hex digest
+    state = secrets.token_urlsafe(16)
+    url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
+        "client_key": c["client_key"], "scope": TT_SCOPES, "response_type": "code", "redirect_uri": TT_REDIRECT,
+        "state": state, "code_challenge": challenge, "code_challenge_method": "S256"})
+    got = wait_for_code(url, host="localhost")
+    t = call("POST", "https://open.tiktokapis.com/v2/oauth/token/", data={
+        "client_key": c["client_key"], "client_secret": c["client_secret"], "code": got["code"],
+        "grant_type": "authorization_code", "redirect_uri": TT_REDIRECT, "code_verifier": verifier})
+    if "refresh_token" not in t:
+        raise SystemExit(f"TikTok didn't give a token: {t}")
+    tok["tiktok"] = {"refresh_token": t["refresh_token"], "access_token": t["access_token"],
+                     "expires_at": time.time() + int(t.get("expires_in", 86400)) - 300}
+
+
+def tt_fetch(cfg, tok):
+    c = need(cfg, "tiktok", "client_key", "client_secret")
+    tt = tok["tiktok"]
+    if not tt.get("access_token") or time.time() > tt.get("expires_at", 0):
+        # access tokens last 24 h; only refresh once it has run out
+        t = call("POST", "https://open.tiktokapis.com/v2/oauth/token/", data={
+            "client_key": c["client_key"], "client_secret": c["client_secret"], "grant_type": "refresh_token",
+            "refresh_token": tt["refresh_token"]})
+        tt.update(refresh_token=t.get("refresh_token", tt["refresh_token"]), access_token=t["access_token"],
+                  expires_at=time.time() + int(t.get("expires_in", 86400)) - 300)
+    h = {"Authorization": "Bearer " + tt["access_token"]}
+    u = call("GET", "https://open.tiktokapis.com/v2/user/info/",
+             {"fields": "display_name,follower_count"}, headers=h)["data"]["user"]
+    videos, cursor = [], None
+    fields = "id,title,video_description,create_time,share_url,view_count,like_count,comment_count"
+    while True:
+        body = {"max_count": 20}
+        if cursor:
+            body["cursor"] = cursor
+        r = call("POST", "https://open.tiktokapis.com/v2/video/list/", {"fields": fields}, headers=h, as_json=body)["data"]
+        for v in r.get("videos", []):
+            videos.append({"id": v["id"], "title": (v.get("title") or v.get("video_description") or "").split("#")[0].strip()[:90],
+                           "posted": dt.datetime.fromtimestamp(v.get("create_time", 0)).date().isoformat(),
+                           "posted_at": utc_stamp(v.get("create_time")),
+                           "url": v.get("share_url"), "views": v.get("view_count", 0),
+                           "likes": v.get("like_count", 0), "comments": v.get("comment_count", 0)})
+        if not r.get("has_more"):
+            break
+        cursor = r.get("cursor")
+    return {"account": u.get("display_name", ""), "followers": u.get("follower_count", 0),
+            "videos": videos}
+
+
+# ---------- commands ----------
+SETUP_FIELDS = {"youtube": ["client_id", "client_secret"], "meta": ["app_id", "app_secret"],
+                "tiktok": ["client_key", "client_secret"]}
+LOGIN = {"youtube": yt_login, "meta": meta_login, "tiktok": tt_login}
+FETCH = {"youtube": (yt_fetch, "youtube"), "tiktok": (tt_fetch, "tiktok"),
+         "instagram": (ig_fetch, "meta"), "facebook": (fb_fetch, "meta")}
+
+
+def cmd_setup(name, json_file=None):
+    import getpass
+    cfg = load(CONFIG, {})
+    entry = cfg.get(name, {})
+    if json_file:  # Google's "Download JSON" for a Desktop OAuth client
+        j = json.loads(pathlib.Path(json_file).read_text(encoding="utf-8"))
+        j = j.get("installed") or j.get("web") or j
+        entry.update(client_id=j["client_id"], client_secret=j["client_secret"])
+        cfg[name] = entry
+        save(CONFIG, cfg)
+        print(f"Saved to {CONFIG}. You can delete {json_file} now. Next: python stats.py login {name}")
+        return
+    for f in SETUP_FIELDS[name]:
+        ask = getpass.getpass if "secret" in f else input
+        v = ask(f"{name} {f}{' (hidden while you type)' if 'secret' in f else ''}: ").strip()
+        if v:
+            entry[f] = v
+    cfg[name] = entry
+    save(CONFIG, cfg)
+    print(f"Saved to {CONFIG}. Next: python stats.py login {name}")
+
+
+def cmd_login(name):
+    cfg, tok = load(CONFIG, {}), load(TOKENS, {})
+    LOGIN[name](cfg, tok)
+    save(TOKENS, tok)
+    print(f"{name}: signed in. Run  python stats.py fetch")
+
+
+def take_lock():
+    """Only one fetch at a time (the 5-minute task and the Downloads .bat could overlap and both refresh tokens)."""
+    LOCK.parent.mkdir(parents=True, exist_ok=True)
+    try:
+        if time.time() - LOCK.stat().st_mtime > 600:   # left behind by a run that was killed
+            LOCK.unlink()
+    except FileNotFoundError:
+        pass
+    try:
+        fd = os.open(LOCK, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        return False
+    os.write(fd, str(os.getpid()).encode())
+    os.close(fd)
+    return True
+
+
+def last_good(hist, plat, before):
+    for d in sorted(hist["days"], reverse=True):
+        if d < before and plat in hist["days"][d]:
+            return d, hist["days"][d][plat]
+    return None, None
+
+
+def cmd_fetch(force=False):
+    if not take_lock():
+        print("another fetch is running; skipped")
+        return False
+    try:
+        _fetch(force)
+    finally:
+        LOCK.unlink(missing_ok=True)
+    return True
+
+
+def _fetch(force):
+    cfg, tok = load(CONFIG, {}), load(TOKENS, {})
+    hist = load(HISTORY, None)
+    if hist is None or "days" not in hist:
+        if HISTORY.exists():   # unreadable: keep it aside rather than start over on top of it
+            HISTORY.replace(HISTORY.with_name(f"history.broken-{int(time.time())}.json"))
+        hist = {"days": {}}
+    now = time.time()
+    stamp = dt.datetime.now().isoformat(timespec="seconds")
+    today = dt.date.today().isoformat()
+    day = hist["days"].get(today, {})
+    status = hist.setdefault("status", {})
+    every = {**INTERVALS, **cfg.get("intervals", {})}
+    pct = (hist.get("meta_usage") or {}).get("pct", 0)
+    for plat in ("instagram", "facebook"):
+        every[plat] = max([every[plat]] + [m for lvl, m in META_SLOWDOWN.items() if pct >= lvl])
+    for plat, (fn, key) in FETCH.items():
+        st = status.setdefault(plat, {})
+        if key not in tok:
+            print(f"{plat}: not connected (skipped)")
+            continue
+        due = force or plat not in day or day[plat].get("stale_from") or \
+            now - st.get("ok_ts", 0) >= every[plat] * 60 - 45
+        if not due:
+            continue
+        st["tried"] = stamp
+        try:
+            day[plat] = fn(cfg, tok)
+            st.update(ok=stamp, ok_ts=now, error=None)
+            n = day[plat]
+            print(f"{plat}: {n['account']}, {len(n['videos'])} videos, {sum(v['views'] for v in n['videos'])} views")
+        except Exception as e:  # one platform failing shouldn't stop the rest
+            st["error"] = str(e)[:300]
+            print(f"{plat}: FAILED, {e}")
+            if plat not in day:   # first fetch of a new day failed: keep showing the last good numbers
+                d, good = last_good(hist, plat, today)
+                if good:
+                    day[plat] = {**good, "stale_from": good.get("stale_from") or d}
+        finally:
+            save(TOKENS, tok)   # a refreshed token is kept even if a later step fails
+    if USAGE:
+        top = max(USAGE.values())
+        print("meta usage (% of hourly budget): " + ", ".join(f"{k} {v}" for k, v in USAGE.items()))
+        hist["meta_usage"] = {"at": stamp, "pct": top}
+        slow = max([0] + [m for lvl, m in META_SLOWDOWN.items() if top >= lvl])
+        if slow:
+            print(f"meta usage is {top}%: Instagram and Facebook now update every {slow} minutes")
+    hist["days"][today] = day
+    hist["updated"] = dt.datetime.now().isoformat(timespec="minutes")
+    hist["checked"] = stamp
+    save(HISTORY, hist)
+
+
+def cmd_demo():
+    hist = {"days": {}, "demo": True}
+    titles = ["You Don't Get Your XP Back When You Die", "The Rarest Block in Minecraft", "In This World, Your Height..."]
+    start = dt.date.today() - dt.timedelta(days=13)
+    rnd = random.Random(7)
+    base = {p: [rnd.randint(50, 400) for _ in titles] for p in PLATFORMS}
+    for d in range(14):
+        day = {}
+        for p in PLATFORMS:
+            vids = []
+            for i, t in enumerate(titles):
+                if d < i * 4:
+                    continue
+                grow = base[p][i] * (1 + (d - i * 4)) ** 1.6
+                vids.append({"id": f"{p}{i}", "title": t, "posted": (start + dt.timedelta(days=i * 4)).isoformat(),
+                             "url": "#", "views": int(grow), "likes": int(grow * 0.06), "comments": int(grow * 0.004)})
+            day[p] = {"account": {"youtube": "squirtleclips", "tiktok": "@squirtle.clip",
+                                  "instagram": "@squirtleclip", "facebook": "Squirtle Clips"}[p],
+                      "followers": 3 + d * rnd.randint(1, 9), "videos": vids}
+        hist["days"][(start + dt.timedelta(days=d)).isoformat()] = day
+    hist["updated"] = dt.datetime.now().isoformat(timespec="minutes")
+    save(HISTORY, hist)
+    print("Sample data written (marked as demo). Run  python stats.py fetch  to replace today's with real numbers,")
+    print("or delete data/history.json to start clean.")
+
+
+def cmd_build():
+    hist = load(HISTORY, {"days": {}})
+    tpl = (HERE / "template.html").read_text(encoding="utf-8")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    write_atomic(OUT, tpl.replace("/*DATA*/null", json.dumps(hist).replace("</", "<\\/")))
+    print(f"wrote {OUT}")
+    # also keep an up-to-date copy wherever the owner asked (config "copy_to"), so it opens from there any time
+    dest = load(PRIVATE / "config.json", {}).get("copy_to")
+    if dest:
+        write_atomic(dest, OUT.read_text(encoding="utf-8"))
+        print(f"copied to {dest}")
+
+
+def cmd_status():
+    cfg, tok = load(CONFIG, {}), load(TOKENS, {})
+    for name in ("youtube", "meta", "tiktok"):
+        print(f"{name:8} app saved: {'yes' if name in cfg else 'no ':3}  signed in: {'yes' if name in tok else 'no'}"
+              + (f"  ({tok['meta'].get('page_name')}, IG {tok['meta'].get('ig_username')})" if name == "meta" and name in tok else ""))
+    h = load(HISTORY, {"days": {}})
+    print(f"history: {len(h['days'])} days" + (" (sample data)" if h.get("demo") else ""))
+
+
+def main():
+    if sys.stdout is None:   # started by pythonw (the hidden scheduled task): print into data/fetch.log
+        LOG.parent.mkdir(parents=True, exist_ok=True)
+        if LOG.exists() and LOG.stat().st_size > 1_000_000:
+            LOG.replace(LOG.with_suffix(".old.log"))
+        sys.stdout = sys.stderr = open(LOG, "a", encoding="utf-8", buffering=1)
+        print(f"--- {dt.datetime.now().isoformat(timespec='seconds')} {' '.join(sys.argv[1:])}")
+    a = sys.argv[1:]
+    if not a or a[0] in ("-h", "--help"):
+        print(__doc__)
+    elif a[0] == "setup" and len(a) == 3 and a[1] == "youtube":
+        cmd_setup("youtube", a[2])
+    elif a[0] in ("setup", "login") and len(a) == 2 and a[1] in SETUP_FIELDS:
+        (cmd_setup if a[0] == "setup" else cmd_login)(a[1])
+    elif a[0] == "fetch":
+        if cmd_fetch(force="--all" in a):
+            cmd_build()
+    elif a[0] == "build":
+        cmd_build()
+    elif a[0] == "open":
+        cmd_build(); webbrowser.open(OUT.as_uri())
+    elif a[0] == "demo":
+        cmd_demo(); cmd_build()
+    elif a[0] == "status":
+        cmd_status()
+    else:
+        print(__doc__)
+
+
+if __name__ == "__main__":
+    main()

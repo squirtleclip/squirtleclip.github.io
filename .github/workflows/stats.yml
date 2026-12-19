@@ -1,0 +1,70 @@
+# Updates the page from GitHub's computers every 10 minutes (no PC needed).
+# 1. unlock the saved state (sign-in tokens + number history), kept encrypted on the cloud-state branch
+# 2. fetch YouTube, TikTok, Instagram and Facebook numbers   (cloud/stats.py)
+# 3. publish the public numbers to stats.json                (scripts/publish.py)
+# 4. lock the state again and save it (TikTok gives a new token on every refresh, so this always runs)
+name: Update stats
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stats            # never two runs at once: both would refresh the same tokens
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      TZ: America/New_York   # days roll over at midnight Eastern, like on the PC
+      STATE_KEY: ${{ secrets.STATE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unlock saved state
+        id: load
+        run: |
+          if [ -z "$STATE_KEY" ] || ! git fetch -q origin cloud-state; then
+            echo "No saved state yet: run move-to-cloud.ps1 once on the PC."; echo "ready=no" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git show origin/cloud-state:state.enc > "$RUNNER_TEMP/state.enc"
+          mkdir -p "$RUNNER_TEMP/s"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/state.enc" -out "$RUNNER_TEMP/state.tgz"
+          tar -xzf "$RUNNER_TEMP/state.tgz" -C "$RUNNER_TEMP/s"
+          mkdir -p ~/.squirtle-dashboard cloud/data
+          cp "$RUNNER_TEMP"/s/private/* ~/.squirtle-dashboard/
+          cp "$RUNNER_TEMP"/s/data/* cloud/data/
+          test -s ~/.squirtle-dashboard/tokens.json
+          echo "ready=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Fetch numbers
+        if: steps.load.outputs.ready == 'yes'
+        run: python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_fetch()"
+
+      - name: Publish stats.json
+        if: steps.load.outputs.ready == 'yes'
+        run: |
+          git config user.name squirtleclip
+          git config user.email 370880991+squirtleclip@users.noreply.github.com
+          python3 scripts/publish.py cloud/data/history.json
+          tail -n 2 scripts/publish.log
+
+      - name: Lock and save state
+        if: always() && steps.load.outputs.ready == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s ~/.squirtle-dashboard/tokens.json
+          o="$RUNNER_TEMP/o"; mkdir -p "$o/private" "$o/data"
+          cp ~/.squirtle-dashboard/config.json ~/.squirtle-dashboard/tokens.json "$o/private/"
+          cp cloud/data/history.json "$o/data/"
+          [ -f cloud/data/recent-stats.json ] && cp cloud/data/recent-stats.json "$o/data/"
+          tar -czf "$RUNNER_TEMP/new.tgz" -C "$o" .
+          mkdir "$RUNNER_TEMP/st" && cd "$RUNNER_TEMP/st"
+          openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/new.tgz" -out state.enc
+          git init -q -b cloud-state
+          git add state.enc
+          git -c user.name=squirtleclip -c user.email=370880991+squirtleclip@users.noreply.github.com commit -q -m "Saved state"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cloud-state
