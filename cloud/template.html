@@ -494,7 +494,8 @@ function spark() {
   const svg = document.getElementById("spark"), W = svg.clientWidth || 320, H = 70;
   let pts, label;
   if (sel === TODAY) {
-    pts = todayPoints().map(o => ({x: (o.t.getHours() * 60 + o.t.getMinutes()) / 1440, v: o.total, l: o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}));
+    const tp = todayPoints(), t0 = tp[0]?.t, span = Math.max(1, (tp.at(-1)?.t - t0) || 1);
+    pts = tp.map(o => ({x: (o.t - t0) / span, v: o.total, l: o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}));
     label = "since midnight";
   } else {
     pts = []; for (let i = -13; i <= 0; i++) { const d = addDays(sel, i), t = dayTotals(d); if (t.known) pts.push({x: (i + 13) / 13, v: t.total, l: nice(d), d}); }
@@ -555,7 +556,7 @@ function plats() {
     if (!d) return `<div class="card plat" style="--c:${col(p)}"><div class="plat-h">${PH(p).replace('class="ph"', 'class="av"')}<div><div class="nm">${NAME[p]}</div><div class="ac">not connected</div></div></div></div>`;
     const v = d.videos.reduce((a, x) => a + x.views, 0), note = staleNote(p);
     return `<div class="card plat" style="--c:${col(p)}">
-      <div class="plat-h">${pic("avatar_" + p) ? `<img class="av" src="${pic("avatar_" + p)}" alt="">` : PH(p).replace('class="ph"', 'class="av"')}
+      <div class="plat-h">${pic("avatar_" + p) && !D.channels ? `<img class="av" src="${pic("avatar_" + p)}" alt="">` : PH(p).replace('class="ph"', 'class="av"')}
         <div style="min-width:0"><div class="nm">${badge(p)} ${NAME[p]}</div><div class="ac">${esc(d.account)}</div></div></div>
       <div class="big num">${full(v)}<small>views</small></div>
       <div class="row"><span>${sel === TODAY ? "Today" : nice(sel)}</span><b class="${t[p] > 0 ? "up" : ""}">${t.known ? plus(t[p]) : "–"}</b></div>
