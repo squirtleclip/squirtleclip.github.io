@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T02:10:01Z",
+ "checked": "2026-12-19T02:20:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T02:10:01Z",
+   "updated": "2026-12-19T02:20:01Z",
    "failing": false,
    "videos": [
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T02:10:01Z",
+   "updated": "2026-12-19T02:20:01Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T02:10:01Z",
+   "updated": "2026-12-19T02:20:01Z",
    "failing": false,
    "videos": [
     {
@@ -209,7 +209,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7306,
+     "views": 7307,
      "likes": 55,
      "comments": 1,
      "since_yesterday": null
@@ -229,17 +229,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21305,
-     "likes": 251,
+     "views": 21318,
+     "likes": 252,
      "comments": 2,
-     "since_yesterday": 18954
+     "since_yesterday": 18967
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-19T02:10:01Z",
+   "updated": "2026-12-19T02:20:01Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 250,
+     "views": 256,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -257,7 +257,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:00:37Z",
      "url": "https://www.facebook.com/reel/3338639152995152/",
-     "views": 262,
+     "views": 267,
      "likes": 3,
      "comments": 2,
      "since_yesterday": null
@@ -267,7 +267,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 1226,
+     "views": 1366,
      "likes": 11,
      "comments": 1,
      "since_yesterday": null
@@ -277,8 +277,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 767,
-     "likes": 11,
+     "views": 920,
+     "likes": 12,
      "comments": 1,
      "since_yesterday": null
     },
@@ -287,7 +287,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4830,
+     "views": 4831,
      "likes": 27,
      "comments": 1,
      "since_yesterday": null
@@ -346,11 +346,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 39648,
+    "views": 39662,
     "followers": 3
    },
    "facebook": {
-    "views": 12542,
+    "views": 12847,
     "followers": 7
    }
   }
@@ -468,6 +468,29 @@
    "facebook": [
     12542,
     75,
+    7
+   ]
+  },
+  {
+   "t": "2026-12-19T02:20:01Z",
+   "youtube": [
+    7187,
+    59,
+    3
+   ],
+   "tiktok": [
+    5372,
+    139,
+    3
+   ],
+   "instagram": [
+    39662,
+    442,
+    3
+   ],
+   "facebook": [
+    12847,
+    76,
     7
    ]
   }
