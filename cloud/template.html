@@ -90,8 +90,13 @@
   .col { display:flex; flex-direction:column; gap:16px; min-width:0; }
   .pulse-dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc84; margin-right:8px; vertical-align:2px; box-shadow:0 0 0 0 #3ddc8466; animation:pd 2s infinite; }
   @keyframes pd { 70% { box-shadow:0 0 0 7px #3ddc8400; } 100% { box-shadow:0 0 0 0 #3ddc8400; } }
-  .mv .val small { display:block; }
-  .mv .likes { font-size:12px; color:var(--text-2); font-weight:600; margin-top:2px; }
+  .mvgrid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:8px; }
+  .mvt { position:relative; padding:0; border:1px solid var(--line); border-radius:10px; overflow:hidden; aspect-ratio:9/16; background:var(--surface-2); cursor:pointer; transition:transform .15s, border-color .15s; }
+  .mvt:hover { transform:translateY(-2px); border-color:var(--line-2); }
+  .mvt img, .mvt .noimg { width:100%; height:100%; object-fit:cover; display:block; }
+  .mvt .gv { position:absolute; top:5px; right:5px; background:#1f9d55; color:#fff; font-size:12px; font-weight:750; padding:2px 6px; border-radius:7px; font-variant-numeric:tabular-nums; box-shadow:0 2px 6px rgba(0,0,0,.45); }
+  .mvt .gl { position:absolute; bottom:5px; left:5px; background:rgba(0,0,0,.72); color:#fff; font-size:10.5px; font-weight:650; padding:1px 5px; border-radius:6px; }
+  @media (max-width:560px) { .mvgrid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
   .insights { display:flex; flex-direction:column; gap:7px; margin-top:16px; }
   .insight { display:flex; gap:10px; align-items:center; font-size:13.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:9px 12px; }
   .insight b { font-weight:600; }
@@ -686,10 +691,11 @@ function moves() {
   }).filter(x => x.g.total > 0 || x.g.likes > 0).sort((a, b) => b.g.total - a.g.total || b.g.likes - a.g.likes);
   if (!list.length) { box.innerHTML = `<div class="empty">No new views or likes in the last update. Check back in 10 minutes.</div>`; return; }
   const tv = list.reduce((a, x) => a + x.g.total, 0), tl = list.reduce((a, x) => a + x.g.likes, 0);
-  box.innerHTML = `<div class="sub" style="margin:-4px 0 8px"><b class="up">+${full(tv)}</b> views and <b class="up">+${full(tl)}</b> likes across ${list.length} Short${list.length === 1 ? "" : "s"}</div>` +
-    list.slice(0, 3).map(x => srow(x.s, x.g, null, "views").replace('class="srow"', 'class="srow mv"')
-      .replace(/<small>views<\/small><\/div><\/button>$/, `<small>views</small>${x.g.likes ? `<div class="likes">+${full(x.g.likes)} likes</div>` : ""}</div></button>`)).join("") +
-    (list.length > 3 ? `<div class="sub" style="margin-top:6px">and ${list.length - 3} more Short${list.length - 3 === 1 ? "" : "s"}</div>` : "");
+  box.innerHTML = `<div class="sub" style="margin:-4px 0 10px"><b class="up">+${full(tv)}</b> views and <b class="up">+${full(tl)}</b> likes across ${list.length} Short${list.length === 1 ? "" : "s"}</div>
+    <div class="mvgrid">${list.slice(0, 12).map(x => `<button class="mvt" data-s="${x.s.i}" title="${esc(x.s.title)}: +${full(x.g.total)} views, +${full(x.g.likes)} likes">
+      ${pic(x.s.pic) ? `<img src="${pic(x.s.pic)}" alt="">` : `<span class="noimg"></span>`}
+      ${x.g.total ? `<b class="gv">+${fmt(x.g.total)}</b>` : ""}${x.g.likes ? `<b class="gl">♥ +${fmt(x.g.likes)}</b>` : ""}</button>`).join("")}</div>` +
+    (list.length > 12 ? `<div class="sub" style="margin-top:8px">and ${list.length - 12} more</div>` : "");
   wireRows(box);
 }
 function top5() {
