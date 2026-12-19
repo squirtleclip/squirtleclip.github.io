@@ -731,34 +731,108 @@ def cmd_build():
         print(f"copied to {dest}")
 
 
-def cmd_build_site(site):
-    """The public page: like cmd_build, but pictures go next to it as files (img/NAME.jpg) instead of inside it,
+CHANNELS = [  # the page tabs: (file, name)
+    ("index.html", "Squirtle Clips"),
+    ("lantern.html", "Lantern Legends"),
+]
+
+
+def write_page(site, hist, live, page, name, avatars=True):
+    """One channel's page from template.html; pictures sit next to it as files (img/NAME.jpg) instead of inside it,
     so each 10-minute update only changes the page's numbers."""
     import shutil
-    site = pathlib.Path(site)
-    hist = load(HISTORY, {"days": {}})
     cfg = load(CONFIG, {})
     latest = {}
     for d in sorted(hist["days"]):
         latest.update(hist["days"][d])
+    hist = dict(hist)
     hist["shorts"] = match_shorts(latest, cfg)
-    hist["live"] = load(LIVE, [])
-    for st in hist.get("status", {}).values():     # error texts can hold API details: the page only needs "failed"
-        if st.get("error"):
-            st["error"] = "failed"
+    hist["live"] = live
+    hist["status"] = {p: {**st, "error": "failed" if st.get("error") else None}   # never show API error details
+                      for p, st in hist.get("status", {}).items()}
     hist.pop("meta_usage", None)
+    hist["channel"] = name
+    hist["page"] = page
+    hist["tabs"] = CHANNELS
     out_img = site / "img"
     out_img.mkdir(parents=True, exist_ok=True)
+    wanted = {f"{p}_{v['id']}" for p, d in latest.items() for v in d.get("videos", [])} | ({f"avatar_{p}" for p in latest} if avatars else set())
     pics = {}
     for f in sorted(IMG.glob("*.jpg")) if IMG.exists() else []:
+        if f.stem not in wanted:
+            continue
         dest = out_img / f.name
         if not dest.exists() or dest.read_bytes() != f.read_bytes():
             shutil.copyfile(f, dest)
         pics[f.stem] = f"img/{f.name}?v={int(f.stat().st_mtime)}" if f.stem.startswith("avatar_") else f"img/{f.name}"
     hist["pics"] = pics
     tpl = (HERE / "template.html").read_text(encoding="utf-8")
-    write_atomic(site / "index.html", tpl.replace("/*DATA*/null", json.dumps(hist).replace("</", "<\\/")))
-    print(f"wrote {site / 'index.html'} ({len(pics)} pictures)")
+    write_atomic(site / page, tpl.replace("/*DATA*/null", json.dumps(hist).replace("</", "<\\/")))
+    print(f"wrote {site / page} ({len(pics)} pictures)")
+
+
+def lantern_id(v):
+    """Lantern Legends' published numbers have no video ids: use the YouTube id, else a hash of the link."""
+    import re
+    m = re.search(r"(?:shorts/|v=|youtu\.be/)([\w-]{11})", v.get("url") or "")
+    return "L" + (m.group(1) if m else hashlib.sha1((v.get("url") or v.get("title") or "").encode()).hexdigest()[:12])
+
+
+def lantern_history(site):
+    """Lantern Legends publishes only its latest numbers (stats-lantern.json, from the friend's PC).
+    Keep them day by day here (data/lantern-history.json), so its page can show days, calendar and Top 5 too."""
+    src = load(pathlib.Path(site) / "stats-lantern.json", None)
+    if not src or not src.get("platforms"):
+        return None, []
+    H = HERE / "data" / "lantern-history.json"
+    hist = load(H, {"days": {}})
+    plats = src["platforms"]
+    last = src["days"][-1]["date"] if src.get("days") else dt.date.today().isoformat()
+    keep = ("title", "posted", "posted_at", "url", "views", "likes", "comments")
+    day, status = {}, {}
+    for p, x in plats.items():
+        day[p] = {"account": x.get("account", ""), "followers": x.get("followers", 0),
+                  "videos": [{"id": lantern_id(v), **{k: v.get(k) for k in keep}} for v in x.get("videos", [])]}
+        status[p] = {"ok": x.get("updated"), "error": "failed" if x.get("failing") else None}
+    if not any(d < last for d in hist["days"]):   # first time: rebuild the day before from "since yesterday"
+        prev = (dt.date.fromisoformat(last) - dt.timedelta(days=1)).isoformat()
+        pday = {}
+        for p, x in plats.items():
+            vids = [{"id": lantern_id(v), **{k: v.get(k) for k in keep}, "views": v["views"] - v["since_yesterday"]}
+                    for v in x.get("videos", []) if v.get("since_yesterday") is not None]
+            if vids:
+                pday[p] = {"account": x.get("account", ""), "followers": x.get("followers", 0), "videos": vids}
+        if pday:
+            hist["days"][prev] = pday
+    hist["days"][last] = day
+    hist["status"] = status
+    hist["updated"] = hist["checked"] = src.get("checked")
+    save(H, hist)
+    for p, d in day.items():   # YouTube thumbnails are public: keep one per Short
+        for v in d["videos"]:
+            f = IMG / f"{p}_{v['id']}.jpg"
+            if p == "youtube" and not f.exists() and len(v["id"]) == 12:
+                try:
+                    grab_picture(f"https://i.ytimg.com/vi/{v['id'][1:]}/hqdefault.jpg", f, True)
+                except Exception as e:
+                    print(f"lantern: picture {f.name} not saved ({str(e)[:80]})")
+    live = []
+    for pt in src.get("recent", []):   # {t (UTC), platform: [views, likes, followers]} -> page's live points
+        try:
+            t = dt.datetime.fromisoformat(pt["t"].replace("Z", "+00:00")).astimezone().replace(tzinfo=None)
+        except (KeyError, ValueError):
+            continue
+        live.append({"t": t.isoformat(timespec="seconds"),
+                     **{p: [x[0], x[2]] for p, x in pt.items() if p != "t" and isinstance(x, list) and len(x) >= 3}})
+    return hist, live
+
+
+def cmd_build_site(site):
+    site = pathlib.Path(site)
+    write_page(site, load(HISTORY, {"days": {}}), load(LIVE, []), "index.html", "Squirtle Clips")
+    lh, ll = lantern_history(site)
+    if lh:
+        write_page(site, lh, ll, "lantern.html", "Lantern Legends", avatars=False)
 
 
 def cmd_status():

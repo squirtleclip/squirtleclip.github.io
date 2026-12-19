@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name squirtleclip
           git config user.email 370880991+squirtleclip@users.noreply.github.com
-          PUBLISH_ALSO="index.html img" python3 scripts/publish.py cloud/data/history.json
+          PUBLISH_ALSO="index.html lantern.html img" python3 scripts/publish.py cloud/data/history.json
           tail -n 2 scripts/publish.log
 
       - name: Lock and save state
@@ -65,10 +65,7 @@ jobs:
           test -s ~/.squirtle-dashboard/tokens.json
           o="$RUNNER_TEMP/o"; mkdir -p "$o/private" "$o/data"
           cp ~/.squirtle-dashboard/config.json ~/.squirtle-dashboard/tokens.json "$o/private/"
-          cp cloud/data/history.json "$o/data/"
-          [ -f cloud/data/recent-stats.json ] && cp cloud/data/recent-stats.json "$o/data/"
-          [ -f cloud/data/live.json ] && cp cloud/data/live.json "$o/data/"
-          [ -d cloud/data/img ] && cp -r cloud/data/img "$o/data/"
+          cp -r cloud/data/. "$o/data/"     # history, live points, pictures, Lantern Legends history
           tar -czf "$RUNNER_TEMP/new.tgz" -C "$o" .
           mkdir "$RUNNER_TEMP/st" && cd "$RUNNER_TEMP/st"
           openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/new.tgz" -out state.enc
