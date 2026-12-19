@@ -1,19 +1,29 @@
 {
  "label": "",
- "checked": "2026-12-19T04:40:01Z",
+ "checked": "2026-12-19T04:50:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T04:40:01Z",
+   "updated": "2026-12-19T04:50:01Z",
    "failing": false,
    "videos": [
+    {
+     "title": "I Trapped My Friend… But He's a Wizard",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T04:41:00Z",
+     "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
+     "views": 133,
+     "likes": 2,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 8,
+     "views": 10,
      "likes": 0,
      "comments": 1,
      "since_yesterday": null
@@ -53,7 +63,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1170,
+     "views": 1212,
      "likes": 14,
      "comments": 1,
      "since_yesterday": null
@@ -73,19 +83,29 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2151,
+     "views": 2154,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 383
+     "since_yesterday": 386
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T04:40:01Z",
+   "updated": "2026-12-19T04:50:01Z",
    "failing": false,
    "videos": [
+    {
+     "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
+     "posted": "2026-12-18",
+     "posted_at": "2026-12-19T04:41:41Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7720870673417063693",
+     "views": 23,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I gave piglins 1,000 gold... they gave me 925 gravel. Only 90 ender pearls (about 1 per 11",
      "posted": "2026-12-18",
@@ -151,19 +171,29 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3773,
+     "views": 3774,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 3107
+     "since_yesterday": 3108
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T04:40:01Z",
+   "updated": "2026-12-19T04:50:01Z",
    "failing": false,
    "videos": [
+    {
+     "title": "I trapped my friend… but he's a wizard 🪄",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T04:43:15Z",
+     "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
      "posted": "2026-12-18",
@@ -179,7 +209,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:59:46Z",
      "url": "https://www.instagram.com/reel/DhG4cxkhkro/",
-     "views": 1569,
+     "views": 1570,
      "likes": 17,
      "comments": 1,
      "since_yesterday": null
@@ -199,7 +229,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2228,
+     "views": 2229,
      "likes": 25,
      "comments": 2,
      "since_yesterday": null
@@ -229,25 +259,35 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21442,
+     "views": 21457,
      "likes": 253,
      "comments": 2,
-     "since_yesterday": 19091
+     "since_yesterday": 19106
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-19T04:40:01Z",
+   "updated": "2026-12-19T04:50:01Z",
    "failing": false,
    "videos": [
+    {
+     "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T04:43:56Z",
+     "url": "https://www.facebook.com/reel/4554455881491847/",
+     "views": 2,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 345,
+     "views": 352,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -257,7 +297,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:00:37Z",
      "url": "https://www.facebook.com/reel/3338639152995152/",
-     "views": 282,
+     "views": 284,
      "likes": 3,
      "comments": 2,
      "since_yesterday": null
@@ -267,8 +307,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 2947,
-     "likes": 27,
+     "views": 3034,
+     "likes": 28,
      "comments": 1,
      "since_yesterday": null
     },
@@ -277,7 +317,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 2970,
+     "views": 3117,
      "likes": 32,
      "comments": 2,
      "since_yesterday": null
@@ -287,7 +327,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4847,
+     "views": 4848,
      "likes": 27,
      "comments": 1,
      "since_yesterday": null
@@ -307,10 +347,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:49Z",
      "url": "https://www.facebook.com/reel/1513512300685319/",
-     "views": 308,
+     "views": 309,
      "likes": 3,
      "comments": 1,
-     "since_yesterday": 41
+     "since_yesterday": 42
     }
    ]
   }
@@ -338,19 +378,19 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 7515,
+    "views": 7695,
     "followers": 3
    },
    "tiktok": {
-    "views": 5399,
+    "views": 5423,
     "followers": 3
    },
    "instagram": {
-    "views": 39871,
+    "views": 39888,
     "followers": 3
    },
    "facebook": {
-    "views": 16603,
+    "views": 16850,
     "followers": 9
    }
   }
@@ -813,6 +853,29 @@
    "facebook": [
     16603,
     113,
+    9
+   ]
+  },
+  {
+   "t": "2026-12-19T04:50:01Z",
+   "youtube": [
+    7695,
+    62,
+    3
+   ],
+   "tiktok": [
+    5423,
+    141,
+    3
+   ],
+   "instagram": [
+    39888,
+    443,
+    3
+   ],
+   "facebook": [
+    16850,
+    115,
     9
    ]
   }
