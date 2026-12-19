@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name squirtleclip
           git config user.email 370880991+squirtleclip@users.noreply.github.com
-          PUBLISH_ALSO="index.html lantern.html img" python3 scripts/publish.py cloud/data/history.json
+          PUBLISH_ALSO="index.html lantern.html all.html img" python3 scripts/publish.py cloud/data/history.json
           tail -n 2 scripts/publish.log
 
       - name: Lock and save state
