@@ -1,4 +1,6 @@
 # Updates the page from GitHub's computers every 10 minutes (no PC needed).
+# GitHub's own timer often runs 20-60 minutes late, so each run stays on for about 50 minutes
+# and updates every 10 minutes itself; the timer just starts the next run.
 # 1. unlock the saved state (sign-in tokens + number history), kept encrypted on the cloud-state branch
 # 2. fetch YouTube, TikTok, Instagram and Facebook numbers   (cloud/stats.py)
 # 3. build the page (index.html + img/) and publish it with stats.json   (cloud/template.html, scripts/publish.py)
@@ -6,7 +8,7 @@
 name: Update stats
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/15 * * * *"   # a waiting run takes over as soon as the current one ends
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 58
     env:
       TZ: America/New_York   # days roll over at midnight Eastern, like on the PC
       STATE_KEY: ${{ secrets.STATE_KEY }}
@@ -39,36 +41,52 @@ jobs:
           test -s ~/.squirtle-dashboard/tokens.json
           echo "ready=yes" >> "$GITHUB_OUTPUT"
 
-      - name: Fetch numbers
+      - name: Update every 10 minutes
         if: steps.load.outputs.ready == 'yes'
-        run: |
-          pip install -q pillow || true    # shrinks the Short pictures; without it they are kept as they come
-          python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_fetch()"
-
-      - name: Build the page
-        if: steps.load.outputs.ready == 'yes'
-        run: python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_build_site('.')"
-
-      - name: Publish stats.json
-        if: steps.load.outputs.ready == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name squirtleclip
           git config user.email 370880991+squirtleclip@users.noreply.github.com
-          PUBLISH_ALSO="index.html lantern.html all.html img" python3 scripts/publish.py cloud/data/history.json
-          tail -n 2 scripts/publish.log
+          pip install -q pillow || true    # shrinks the Short pictures; without it they are kept as they come
+          save_state() {
+            test -s ~/.squirtle-dashboard/tokens.json || return 1
+            o="$RUNNER_TEMP/o"; rm -rf "$o" "$RUNNER_TEMP/st"; mkdir -p "$o/private" "$o/data" "$RUNNER_TEMP/st"
+            cp ~/.squirtle-dashboard/config.json ~/.squirtle-dashboard/tokens.json "$o/private/"
+            cp -r cloud/data/. "$o/data/"     # history, live points, pictures, Lantern Legends history
+            tar -czf "$RUNNER_TEMP/new.tgz" -C "$o" .
+            openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/new.tgz" -out "$RUNNER_TEMP/st/state.enc"
+            ( cd "$RUNNER_TEMP/st" && git init -q -b cloud-state && git add state.enc &&
+              git -c user.name=squirtleclip -c user.email=370880991+squirtleclip@users.noreply.github.com commit -q -m "Saved state" &&
+              git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cloud-state )
+          }
+          end=$(( $(date +%s) + 50*60 ))
+          while :; do
+            start=$(date +%s)
+            echo "== update at $(date +%H:%M)"
+            git pull -q --rebase --autostash || true      # newest Lantern Legends numbers
+            python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_fetch()" || echo "fetch had a problem"
+            save_state || echo "could not save state"     # TikTok swaps its token on every refresh: save right away
+            python3 -c "import sys; sys.path.insert(0, 'cloud'); import stats; stats.cmd_build_site('.')" || echo "build had a problem"
+            PUBLISH_ALSO="index.html lantern.html all.html img" python3 scripts/publish.py cloud/data/history.json || echo "publish had a problem"
+            tail -n 2 scripts/publish.log || true
+            next=$(( start + 600 ))
+            [ $(( next + 120 )) -gt $end ] && break        # leave the rest to the next run
+            wait_s=$(( next - $(date +%s) )); [ $wait_s -gt 0 ] && sleep $wait_s || true
+          done
 
-      - name: Lock and save state
+      - name: Save state (if the run was stopped)
         if: always() && steps.load.outputs.ready == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           test -s ~/.squirtle-dashboard/tokens.json
-          o="$RUNNER_TEMP/o"; mkdir -p "$o/private" "$o/data"
+          o="$RUNNER_TEMP/o2"; mkdir -p "$o/private" "$o/data" "$RUNNER_TEMP/st2"
           cp ~/.squirtle-dashboard/config.json ~/.squirtle-dashboard/tokens.json "$o/private/"
-          cp -r cloud/data/. "$o/data/"     # history, live points, pictures, Lantern Legends history
-          tar -czf "$RUNNER_TEMP/new.tgz" -C "$o" .
-          mkdir "$RUNNER_TEMP/st" && cd "$RUNNER_TEMP/st"
-          openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/new.tgz" -out state.enc
+          cp -r cloud/data/. "$o/data/"
+          tar -czf "$RUNNER_TEMP/new2.tgz" -C "$o" .
+          cd "$RUNNER_TEMP/st2"
+          openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 -pass env:STATE_KEY -in "$RUNNER_TEMP/new2.tgz" -out state.enc
           git init -q -b cloud-state
           git add state.enc
           git -c user.name=squirtleclip -c user.email=370880991+squirtleclip@users.noreply.github.com commit -q -m "Saved state"
