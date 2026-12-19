@@ -71,6 +71,25 @@
   td.t { max-width: 420px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   td a { text-decoration: none; } td a:hover { text-decoration: underline; }
   .chip { font-size: 12px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); }
+  .cmp-wrap { position: relative; }
+  .tally { display: flex; gap: 8px 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin-bottom: 8px; }
+  .tally span { display: flex; align-items: center; gap: 6px; }
+  .tally b { color: var(--text); }
+  .cmp { display: grid; grid-template-columns: minmax(230px, 2.2fr) repeat(4, minmax(112px, 1fr)) 84px; min-width: 820px; font-size: 14px; }
+  .cmp > div { padding: 9px 8px; border-bottom: 1px solid var(--line); min-width: 0; }
+  .cmp .hd { font-size: 12px; color: var(--text-2); font-weight: 600; display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .cmp .hd.n, .cmp .tot { justify-content: flex-end; text-align: right; }
+  .cmp .name a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-decoration: none; }
+  .cmp .name a:hover { text-decoration: underline; }
+  .cmp .name .muted { font-size: 12px; }
+  .cmp .cell { cursor: default; }
+  .cmp .num { display: flex; justify-content: space-between; gap: 6px; font-variant-numeric: tabular-nums; }
+  .cmp .num a { text-decoration: none; } .cmp .num a:hover { text-decoration: underline; }
+  .cmp .best .num a { font-weight: 700; }
+  .cmp .tag { font-size: 11px; font-weight: 700; color: var(--text); white-space: nowrap; }
+  .cmp .bar { height: 8px; background: var(--track); border-radius: 4px; margin-top: 6px; overflow: hidden; }
+  .cmp .bar i { display: block; height: 100%; border-radius: 4px; }
+  .cmp .tot { font-weight: 700; font-variant-numeric: tabular-nums; display: flex; align-items: flex-start; }
   .muted { color: var(--text-2); }
   .nw { white-space: nowrap; }
   .empty { color: var(--text-2); padding: 28px; text-align: center; }
@@ -102,6 +121,12 @@
       <h2>Total views per day</h2>
       <div class="legend" data-el="legend"></div>
       <div class="chart" data-el="chart"></div>
+    </section>
+
+    <section class="card">
+      <h2>Same Short, four platforms</h2>
+      <div class="tally" data-el="tally"></div>
+      <div class="cmp-wrap"><div class="scroll"><div class="cmp" data-el="cmp" role="table" aria-label="Views of each Short on every platform"></div></div></div>
     </section>
 
     <section class="card">
@@ -262,6 +287,111 @@ function table(S) {
   }
 }
 
+// ---- Same Short, four platforms: match each upload across platforms by its words ----
+const STOP = new Set(("a an and the to of in on for is it its you your i my me we this that these with at by from be are was " +
+  "if what how can do don't does will just so or but as into out up not no all one minecraft").split(" "));
+function words(t) {
+  const w = (t || "").toLowerCase().replace(/(\d),(?=\d{3})/g, "$1").replace(/’/g, "'")
+    .match(/[\p{L}\p{N}]+(?:[.'][\p{L}\p{N}]+)*/gu) || [];
+  return new Set(w.slice(0, 20).filter(x => !STOP.has(x))
+    .map(x => x.length > 3 && x.endsWith("s") && !x.endsWith("ss") ? x.slice(0, -1) : x));
+}
+function overlap(A, B) {
+  let n = 0; for (const x of A) if (B.has(x)) n++;
+  return n >= 2 ? n / Math.min(A.size, B.size) : 0;
+}
+function groupShorts(D) {
+  const groups = [];
+  const near = (a, b) => !a || !b || Math.abs(new Date(a) - new Date(b)) <= 3 * 864e5;
+  for (const p of P) {
+    const vids = (D.platforms[p]?.videos || []).map(v => ({ ...v, p, w: words(v.title) }));
+    const pairs = [];
+    vids.forEach((v, i) => groups.forEach((g, j) => {
+      const s = Math.max(...Object.values(g.by).map(m => near(m.posted, v.posted) ? overlap(v.w, m.w) : 0));
+      if (s >= 0.5) pairs.push([s, i, j]);
+    }));
+    pairs.sort((a, b) => b[0] - a[0]);
+    const used = new Set();
+    for (const [, i, j] of pairs) if (!used.has(i) && !groups[j].by[p]) { groups[j].by[p] = vids[i]; used.add(i); }
+    vids.forEach((v, i) => { if (!used.has(i)) groups.push({ by: { [p]: v } }); });
+  }
+  for (const g of groups) {
+    const vs = Object.values(g.by);
+    g.total = sum(vs, v => v.views);
+    g.posted = vs.map(v => v.posted).filter(Boolean).sort()[0] || "";
+    g.best = vs.length > 1 && g.total > 0 ? vs.reduce((a, b) => (b.views > a.views ? b : a)).p : null;
+    const yt = g.by.youtube?.title;
+    const first = t => (t || "").split(/\n|(?<=[.!?])\s/)[0].trim();
+    g.title = yt || vs.map(v => first(v.title)).filter(Boolean).sort((a, b) => a.length - b.length)[0] || "(no title)";
+    g.url = (g.by.youtube || vs[0]).url;
+  }
+  return groups.sort((a, b) => b.total - a.total);
+}
+
+function compare(S) {
+  const D = S.D, box = S.el("cmp"), tally = S.el("tally");
+  box.replaceChildren(); tally.replaceChildren();
+  const live = P.filter(p => D.platforms[p]);
+  const groups = groupShorts(D);
+  box.style.gridTemplateColumns = `minmax(230px, 2.2fr) repeat(${live.length}, minmax(112px, 1fr)) 84px`;
+  if (!groups.length) { box.append(el("div", "empty", "No Shorts yet.")); return; }
+
+  // who wins most often
+  const multi = groups.filter(g => g.best);
+  if (multi.length) {
+    const wins = Object.fromEntries(live.map(p => [p, multi.filter(g => g.best === p).length]));
+    const order = live.filter(p => wins[p]).sort((a, b) => wins[b] - wins[a]);
+    const lead = el("span"); lead.append(document.createTextNode("Most views on: "));
+    tally.append(lead);
+    for (const p of order) {
+      const t = el("span"); t.append(sw(p), document.createTextNode(NAME[p] + " "), el("b", null, `${wins[p]} of ${multi.length}`));
+      tally.append(t);
+    }
+  }
+
+  const cell = (cls, ...kids) => { const d = el("div", cls); d.setAttribute("role", "cell"); d.append(...kids); return d; };
+  const hd = (cls, ...kids) => { const d = el("div", "hd " + cls); d.setAttribute("role", "columnheader"); d.append(...kids); return d; };
+  box.append(hd("", document.createTextNode("Short")));
+  for (const p of live) box.append(hd("", sw(p), document.createTextNode(NAME[p])));
+  box.append(hd("n", document.createTextNode("Total")));
+
+  const wrap = box.closest(".cmp-wrap");
+  const tip = wrap.querySelector(".tip") || wrap.appendChild(el("div", "tip"));
+  for (const g of groups) {
+    const max = Math.max(1, ...Object.values(g.by).map(v => v.views || 0));
+    const name = el("div", "name"); name.setAttribute("role", "cell");
+    const a = el("a", null, g.title); a.href = g.url; a.target = "_blank"; a.rel = "noopener"; a.title = g.title;
+    name.append(a, el("div", "muted", g.posted + (live.length > 1 && Object.keys(g.by).length < live.length ? ` · on ${Object.keys(g.by).length} of ${live.length}` : "")));
+    box.append(name);
+    for (const p of live) {
+      const v = g.by[p];
+      if (!v) { box.append(cell("cell muted", el("div", "num", "not posted"))); continue; }
+      const num = el("div", "num"), link = el("a", null, fmt(v.views));
+      link.href = v.url; link.target = "_blank"; link.rel = "noopener";
+      num.append(link);
+      if (g.best === p) num.append(el("span", "tag", "★ best"));
+      const bar = el("div", "bar"), fill = el("i");
+      fill.style.width = (100 * (v.views || 0) / max).toFixed(1) + "%"; fill.style.background = `var(--${p})`;
+      bar.append(fill);
+      const c = cell("cell" + (g.best === p ? " best" : ""), num, bar);
+      c.addEventListener("pointerenter", () => {
+        tip.replaceChildren(el("div", null, NAME[p]));
+        const share = g.total ? Math.round(100 * v.views / g.total) : 0;
+        for (const [k, val] of [["Views", fmt(v.views)], ["Share of this Short", share + "%"], ["Likes", fmt(v.likes || 0)], ["Comments", fmt(v.comments || 0)]]) {
+          const r = el("div", "r"); r.append(document.createTextNode(k), el("b", null, val)); tip.append(r);
+        }
+        tip.style.display = "block";
+        const W = wrap.getBoundingClientRect(), C = c.getBoundingClientRect();
+        tip.style.left = Math.max(0, Math.min(C.left - W.left, W.width - tip.offsetWidth)) + "px";
+        tip.style.top = (C.bottom - W.top + 4) + "px";
+      });
+      c.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+      box.append(c);
+    }
+    box.append(cell("tot", document.createTextNode(fmt(g.total))));
+  }
+}
+
 // sources.json lists the channels, in page order; each one gets its own section:
 // [{"file": "stats.json", "label": "Squirtle Clips", "sub": "Minecraft Shorts"}, ...]
 async function getJSON(name) {
@@ -324,7 +454,7 @@ async function load() {
       const next = sources.slice(i + 1).map(x => sections.get(x.label)?.root).find(x => x?.isConnected);
       box.insertBefore(S.root, next || null);
     }
-    stamp(S); tiles(S); chart(S); table(S);
+    stamp(S); tiles(S); chart(S); compare(S); table(S);
   });
   const shown = [...box.querySelectorAll(".channel")];
   document.getElementById("jump").replaceChildren(...(shown.length < 2 ? [] : shown.map(c => {
