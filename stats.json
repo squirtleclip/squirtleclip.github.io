@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T21:30:57Z",
+ "checked": "2026-12-19T21:41:38Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-19T21:30:57Z",
+   "updated": "2026-12-19T21:41:38Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 811,
+     "views": 814,
      "likes": 7,
      "comments": 0,
      "since_yesterday": null
@@ -33,8 +33,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1273,
-     "likes": 17,
+     "views": 1274,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1567,
+     "views": 1572,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 1382
+     "since_yesterday": 1387
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -63,10 +63,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 35,
+     "views": 34,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 20
+     "since_yesterday": 19
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -83,10 +83,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 16625,
+     "views": 16677,
      "likes": 26,
      "comments": 6,
-     "since_yesterday": 14890
+     "since_yesterday": 14942
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T21:30:57Z",
+   "updated": "2026-12-19T21:41:38Z",
    "failing": false,
    "videos": [
     {
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T21:30:57Z",
+   "updated": "2026-12-19T21:41:38Z",
    "failing": false,
    "videos": [
     {
@@ -249,8 +249,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1840,
-     "likes": 31,
+     "views": 1851,
+     "likes": 32,
      "comments": 0,
      "since_yesterday": null
     },
@@ -269,7 +269,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2898,
+     "views": 2900,
      "likes": 43,
      "comments": 0,
      "since_yesterday": null
@@ -349,17 +349,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21898,
+     "views": 21899,
      "likes": 254,
      "comments": 2,
-     "since_yesterday": 433
+     "since_yesterday": 434
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-19T21:30:57Z",
+   "updated": "2026-12-19T21:41:38Z",
    "failing": false,
    "videos": [
     {
@@ -367,8 +367,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 138,
-     "likes": 0,
+     "views": 207,
+     "likes": 1,
      "comments": 0,
      "since_yesterday": null
     },
@@ -387,7 +387,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 257,
+     "views": 258,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -407,10 +407,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 481,
+     "views": 482,
      "likes": 4,
      "comments": 1,
-     "since_yesterday": 126
+     "since_yesterday": 127
     },
     {
      "title": "I crashed a plane into the Ender Dragon. Buildings wreck the plane, but the pillagers, the",
@@ -517,7 +517,7 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 28013,
+    "views": 28073,
     "followers": 9
    },
    "tiktok": {
@@ -525,11 +525,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 49467,
+    "views": 49481,
     "followers": 4
    },
    "facebook": {
-    "views": 25992,
+    "views": 26063,
     "followers": 20
    }
   }
@@ -1958,6 +1958,29 @@
    "facebook": [
     25992,
     214,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-19T21:41:38Z",
+   "youtube": [
+    28073,
+    114,
+    9
+   ],
+   "tiktok": [
+    5862,
+    152,
+    3
+   ],
+   "instagram": [
+    49481,
+    558,
+    4
+   ],
+   "facebook": [
+    26063,
+    215,
     20
    ]
   }
