@@ -1,16 +1,17 @@
 {
  "label": "",
- "checked": "2026-12-19T01:30:01Z",
+ "checked": "2026-12-19T01:40:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T01:30:01Z",
+   "updated": "2026-12-19T01:40:01Z",
    "failing": false,
    "videos": [
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
      "views": 8,
      "likes": 0,
@@ -20,6 +21,7 @@
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
      "views": 9,
      "likes": 0,
@@ -29,6 +31,7 @@
     {
      "title": "The Chest Trap Your Friend Can't Escape",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
      "views": 4,
      "likes": 0,
@@ -38,6 +41,7 @@
     {
      "title": "Your Friend Can't Hide From These Game Rules",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
      "views": 1509,
      "likes": 13,
@@ -47,6 +51,7 @@
     {
      "title": "Never Throw Snowballs at the Warden",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
      "views": 1170,
      "likes": 14,
@@ -56,6 +61,7 @@
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
      "views": 2336,
      "likes": 20,
@@ -65,6 +71,7 @@
     {
      "title": "You Don't Get Your XP Back When You Die",
      "posted": "2026-12-17",
+     "posted_at": null,
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
      "views": 2151,
      "likes": 12,
@@ -76,12 +83,13 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T01:30:01Z",
+   "updated": "2026-12-19T01:40:01Z",
    "failing": false,
    "videos": [
     {
      "title": "I gave piglins 1,000 gold... they gave me 925 gravel. Only 90 ender pearls (about 1 per 11",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720788677911235871",
      "views": 1,
      "likes": 0,
@@ -91,6 +99,7 @@
     {
      "title": "I crashed a plane into the Ender Dragon. The scarier the mob, the less it cares. (Immersiv",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
      "views": 196,
      "likes": 10,
@@ -100,6 +109,7 @@
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
      "views": 223,
      "likes": 11,
@@ -109,6 +119,7 @@
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator.",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
      "views": 232,
      "likes": 14,
@@ -118,6 +129,7 @@
     {
      "title": "Never throw snowballs at the Warden. The first one distracts it, but every throw puts YOU ",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720615195571244318",
      "views": 211,
      "likes": 10,
@@ -127,6 +139,7 @@
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊 Sneaking doesn't save you, sprinting does. ",
      "posted": "2026-12-17",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
      "views": 739,
      "likes": 22,
@@ -136,6 +149,7 @@
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-17",
+     "posted_at": null,
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
      "views": 3765,
      "likes": 71,
@@ -147,21 +161,23 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T01:30:01Z",
+   "updated": "2026-12-19T01:40:01Z",
    "failing": false,
    "videos": [
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhG7TR-B2mG/",
-     "views": 1664,
-     "likes": 15,
+     "views": 1666,
+     "likes": 16,
      "comments": 1,
      "since_yesterday": null
     },
     {
      "title": "I crashed a plane into the Ender Dragon ✈️🐉",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhG4cxkhkro/",
      "views": 1563,
      "likes": 17,
@@ -171,6 +187,7 @@
     {
      "title": "Your friend can't hide from these game rules 👀",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
      "views": 1940,
      "likes": 25,
@@ -180,8 +197,9 @@
     {
      "title": "The chest trap your friend can't escape 💎",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2196,
+     "views": 2198,
      "likes": 25,
      "comments": 2,
      "since_yesterday": null
@@ -189,8 +207,9 @@
     {
      "title": "Never throw snowballs at the Warden ❄️",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7295,
+     "views": 7297,
      "likes": 55,
      "comments": 1,
      "since_yesterday": null
@@ -198,6 +217,7 @@
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhEqxi7BfZj/",
      "views": 3653,
      "likes": 52,
@@ -207,25 +227,27 @@
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21242,
-     "likes": 249,
+     "views": 21264,
+     "likes": 250,
      "comments": 2,
-     "since_yesterday": 18891
+     "since_yesterday": 18913
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-19T01:30:01Z",
+   "updated": "2026-12-19T01:40:01Z",
    "failing": false,
    "videos": [
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 224,
+     "views": 229,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -233,8 +255,9 @@
     {
      "title": "I crashed a plane into the Ender Dragon. Buildings wreck the plane, but the pillagers, the",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/3338639152995152/",
-     "views": 244,
+     "views": 247,
      "likes": 2,
      "comments": 2,
      "since_yesterday": null
@@ -242,17 +265,19 @@
     {
      "title": "Your friend can't hide from these game rules: name tags, subtitles, invisibility… and phan",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 705,
-     "likes": 8,
+     "views": 844,
+     "likes": 9,
      "comments": 1,
      "since_yesterday": null
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 390,
+     "views": 426,
      "likes": 8,
      "comments": 1,
      "since_yesterday": null
@@ -260,6 +285,7 @@
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/40880871664891621/",
      "views": 4825,
      "likes": 27,
@@ -269,15 +295,17 @@
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4898,
+     "views": 4899,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 4215
+     "since_yesterday": 4216
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
      "posted": "2026-12-18",
+     "posted_at": null,
      "url": "https://www.facebook.com/reel/1513512300685319/",
      "views": 306,
      "likes": 3,
@@ -318,13 +346,38 @@
     "followers": 3
    },
    "instagram": {
-    "views": 39553,
+    "views": 39581,
     "followers": 3
    },
    "facebook": {
-    "views": 11592,
+    "views": 11776,
     "followers": 6
    }
+  }
+ ],
+ "recent": [
+  {
+   "t": "2026-12-19T01:40:01Z",
+   "youtube": [
+    7187,
+    59,
+    3
+   ],
+   "tiktok": [
+    5367,
+    138,
+    3
+   ],
+   "instagram": [
+    39581,
+    440,
+    3
+   ],
+   "facebook": [
+    11776,
+    69,
+    6
+   ]
   }
  ]
 }
