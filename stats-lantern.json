@@ -1,13 +1,23 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T18:42:57Z",
+ "checked": "2026-12-19T19:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 5,
-   "updated": "2026-12-19T18:42:57Z",
+   "followers": 6,
+   "updated": "2026-12-19T19:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Get Off at a Station That Isn't on the Map",
+     "posted": "2026-12-19",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
+     "views": 168,
+     "likes": 6,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
      "posted": "2026-12-18",
@@ -33,9 +43,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T18:42:57Z",
+   "updated": "2026-12-19T19:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
+     "posted": "2026-12-19",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Say Her Name Three Times... Legend",
      "posted": "2026-12-18",
@@ -61,18 +81,28 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 5,
-   "updated": "2026-12-19T18:42:57Z",
+   "updated": "2026-12-19T19:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
+     "posted": "2026-12-19",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1602,
+     "views": 1610,
      "likes": 108,
      "comments": 0,
-     "since_yesterday": 712
+     "since_yesterday": 720
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -89,18 +119,28 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-19T18:42:57Z",
+   "updated": "2026-12-19T19:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
+     "posted": "2026-12-19",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/1877303876742548/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4734554430147410/",
-     "views": 227,
+     "views": 229,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -138,19 +178,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 1649,
-    "followers": 5
+    "views": 1817,
+    "followers": 6
    },
    "tiktok": {
-    "views": 409,
+    "views": 411,
     "followers": 0
    },
    "instagram": {
-    "views": 1602,
+    "views": 1610,
     "followers": 5
    },
    "facebook": {
-    "views": 555,
+    "views": 557,
     "followers": 1
    }
   }
@@ -1279,6 +1319,29 @@
    ],
    "facebook": [
     555,
+    4,
+    1
+   ]
+  },
+  {
+   "t": "2026-12-19T19:02:57Z",
+   "youtube": [
+    1817,
+    36,
+    6
+   ],
+   "tiktok": [
+    411,
+    30,
+    0
+   ],
+   "instagram": [
+    1610,
+    116,
+    5
+   ],
+   "facebook": [
+    557,
     4,
     1
    ]
