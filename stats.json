@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T14:14:10Z",
+ "checked": "2026-12-19T14:20:00Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T14:14:10Z",
+   "updated": "2026-12-19T14:20:00Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 0,
-     "likes": 0,
+     "views": 52,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,10 +23,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1550,
+     "views": 1551,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 1365
+     "since_yesterday": 1366
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -43,10 +43,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 41,
+     "views": 42,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -63,10 +63,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 6105,
+     "views": 6166,
      "likes": 16,
      "comments": 5,
-     "since_yesterday": 4370
+     "since_yesterday": 4431
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -83,10 +83,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 2608,
+     "views": 2737,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 178
+     "since_yesterday": 307
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -103,9 +103,19 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T14:14:10Z",
+   "updated": "2026-12-19T14:20:00Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T14:14:49Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
+     "views": 16,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
      "posted": "2026-12-18",
@@ -191,18 +201,28 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T13:15:02Z",
-   "failing": true,
+   "updated": "2026-12-19T14:20:00Z",
+   "failing": false,
    "videos": [
+    {
+     "title": "Your items stop despawning if you run 250 blocks away 💎",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T14:17:21Z",
+     "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I trapped my friend… but he's a wizard 🪄",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2170,
+     "views": 2188,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2170
+     "since_yesterday": 2188
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -219,118 +239,128 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:59:46Z",
      "url": "https://www.instagram.com/reel/DhG4cxkhkro/",
-     "views": 1622,
+     "views": 1625,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 50
+     "since_yesterday": 53
     },
     {
      "title": "Your friend can't hide from these game rules 👀",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:08:09Z",
      "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
-     "views": 1985,
+     "views": 1996,
      "likes": 25,
      "comments": 1,
-     "since_yesterday": 33
+     "since_yesterday": 44
     },
     {
      "title": "The chest trap your friend can't escape 💎",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2290,
+     "views": 2297,
      "likes": 26,
      "comments": 2,
-     "since_yesterday": 61
+     "since_yesterday": 68
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7444,
+     "views": 7446,
      "likes": 55,
      "comments": 1,
-     "since_yesterday": 105
+     "since_yesterday": 107
     },
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:21:47Z",
      "url": "https://www.instagram.com/reel/DhEqxi7BfZj/",
-     "views": 3661,
+     "views": 3662,
      "likes": 52,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21749,
+     "views": 21783,
      "likes": 253,
      "comments": 2,
-     "since_yesterday": 284
+     "since_yesterday": 318
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2026-12-19T13:15:02Z",
-   "failing": true,
+   "updated": "2026-12-19T14:20:00Z",
+   "failing": false,
    "videos": [
+    {
+     "title": "Your dropped items vanish after 5 minutes... unless you run 250 blocks away. The timer onl",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T14:19:09Z",
+     "url": "https://www.facebook.com/reel/2068510427146011/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 2989,
-     "likes": 42,
+     "views": 3518,
+     "likes": 44,
      "comments": 0,
-     "since_yesterday": 2985
+     "since_yesterday": 3514
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 461,
+     "views": 473,
      "likes": 4,
      "comments": 1,
-     "since_yesterday": 106
+     "since_yesterday": 118
     },
     {
      "title": "I crashed a plane into the Ender Dragon. Buildings wreck the plane, but the pillagers, the",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:00:37Z",
      "url": "https://www.facebook.com/reel/3338639152995152/",
-     "views": 332,
-     "likes": 3,
+     "views": 336,
+     "likes": 4,
      "comments": 2,
-     "since_yesterday": 46
+     "since_yesterday": 50
     },
     {
      "title": "Your friend can't hide from these game rules: name tags, subtitles, invisibility… and phan",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5324,
+     "views": 5365,
      "likes": 54,
      "comments": 1,
-     "since_yesterday": 2252
+     "since_yesterday": 2293
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4836,
+     "views": 4847,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 1657
+     "since_yesterday": 1668
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -347,10 +377,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4916,
+     "views": 4917,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -407,19 +437,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 13882,
+    "views": 14126,
     "followers": 3
    },
    "tiktok": {
-    "views": 5548,
+    "views": 5564,
     "followers": 3
    },
    "instagram": {
-    "views": 42635,
+    "views": 42711,
     "followers": 4
    },
    "facebook": {
-    "views": 24038,
+    "views": 24636,
     "followers": 19
    }
   }
@@ -1181,6 +1211,29 @@
    "facebook": [
     24038,
     197,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-19T14:20:00Z",
+   "youtube": [
+    14126,
+    75,
+    3
+   ],
+   "tiktok": [
+    5564,
+    142,
+    3
+   ],
+   "instagram": [
+    42711,
+    461,
+    4
+   ],
+   "facebook": [
+    24636,
+    200,
     19
    ]
   }
