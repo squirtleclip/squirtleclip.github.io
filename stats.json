@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T13:20:02Z",
+ "checked": "2026-12-19T13:30:02Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T13:20:02Z",
+   "updated": "2026-12-19T13:30:02Z",
    "failing": false,
    "videos": [
     {
@@ -53,10 +53,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 5364,
+     "views": 5508,
      "likes": 15,
-     "comments": 4,
-     "since_yesterday": 3629
+     "comments": 5,
+     "since_yesterday": 3773
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -73,10 +73,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 2608,
+     "views": 2590,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 178
+     "since_yesterday": 160
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -93,7 +93,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T13:20:02Z",
+   "updated": "2026-12-19T13:30:02Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 13124,
+    "views": 13250,
     "followers": 3
    },
    "tiktok": {
@@ -1063,6 +1063,29 @@
    "t": "2026-12-19T13:20:02Z",
    "youtube": [
     13124,
+    72,
+    3
+   ],
+   "tiktok": [
+    5546,
+    142,
+    3
+   ],
+   "instagram": [
+    42635,
+    461,
+    4
+   ],
+   "facebook": [
+    24038,
+    197,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-19T13:30:02Z",
+   "youtube": [
+    13250,
     72,
     3
    ],
