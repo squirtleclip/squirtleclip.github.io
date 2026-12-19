@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T21:20:58Z",
+ "checked": "2026-12-19T21:30:57Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-19T21:20:58Z",
+   "updated": "2026-12-19T21:30:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 809,
+     "views": 811,
      "likes": 7,
      "comments": 0,
      "since_yesterday": null
@@ -33,8 +33,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1272,
-     "likes": 16,
+     "views": 1273,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,10 +63,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 34,
+     "views": 35,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 19
+     "since_yesterday": 20
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -83,10 +83,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 16570,
-     "likes": 25,
+     "views": 16625,
+     "likes": 26,
      "comments": 6,
-     "since_yesterday": 14835
+     "since_yesterday": 14890
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T21:20:58Z",
+   "updated": "2026-12-19T21:30:57Z",
    "failing": false,
    "videos": [
     {
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T21:20:58Z",
+   "updated": "2026-12-19T21:30:57Z",
    "failing": false,
    "videos": [
     {
@@ -249,7 +249,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1829,
+     "views": 1840,
      "likes": 31,
      "comments": 0,
      "since_yesterday": null
@@ -269,7 +269,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2895,
+     "views": 2898,
      "likes": 43,
      "comments": 0,
      "since_yesterday": null
@@ -359,7 +359,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-19T21:20:58Z",
+   "updated": "2026-12-19T21:30:57Z",
    "failing": false,
    "videos": [
     {
@@ -367,7 +367,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 133,
+     "views": 138,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -387,7 +387,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 256,
+     "views": 257,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -517,7 +517,7 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 27954,
+    "views": 28013,
     "followers": 9
    },
    "tiktok": {
@@ -525,11 +525,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 49453,
+    "views": 49467,
     "followers": 4
    },
    "facebook": {
-    "views": 25986,
+    "views": 25992,
     "followers": 20
    }
   }
@@ -1934,6 +1934,29 @@
    ],
    "facebook": [
     25986,
+    214,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-19T21:30:57Z",
+   "youtube": [
+    28013,
+    112,
+    9
+   ],
+   "tiktok": [
+    5862,
+    152,
+    3
+   ],
+   "instagram": [
+    49467,
+    557,
+    4
+   ],
+   "facebook": [
+    25992,
     214,
     20
    ]
