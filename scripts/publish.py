@@ -187,6 +187,9 @@ def main():
         log("commit: " + (r.stdout + r.stderr).strip()[:300])
         return
     r = git("push", "-q")
+    if r.returncode != 0:   # the other PC pushed in between: take its commit and try once more
+        git("pull", "-q", "--rebase", "--autostash")
+        r = git("push", "-q")
     log("pushed" if r.returncode == 0 else "push failed: " + r.stderr.strip()[:300])
 
 
