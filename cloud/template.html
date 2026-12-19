@@ -87,6 +87,11 @@
   .mini .k { font-size:12px; color:var(--text-2); display:flex; align-items:center; gap:6px; } .mini .v { font-size:21px; font-weight:700; margin-top:3px; letter-spacing:-.01em; }
   .mini .k svg { width:14px; height:14px; opacity:.8; }
   .spark { width:min(320px, 100%); height:70px; display:block; }
+  .col { display:flex; flex-direction:column; gap:16px; min-width:0; }
+  .pulse-dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc84; margin-right:8px; vertical-align:2px; box-shadow:0 0 0 0 #3ddc8466; animation:pd 2s infinite; }
+  @keyframes pd { 70% { box-shadow:0 0 0 7px #3ddc8400; } 100% { box-shadow:0 0 0 0 #3ddc8400; } }
+  .mv .val small { display:block; }
+  .mv .likes { font-size:12px; color:var(--text-2); font-weight:600; margin-top:2px; }
   .insights { display:flex; flex-direction:column; gap:7px; margin-top:16px; }
   .insight { display:flex; gap:10px; align-items:center; font-size:13.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:9px 12px; }
   .insight b { font-weight:600; }
@@ -246,7 +251,13 @@
 <main>
 
   <section class="top">
-    <div class="card" id="hero"></div>
+    <div class="col">
+      <div class="card" id="hero"></div>
+      <div class="card">
+        <div class="card-h"><div><h2><span class="pulse-dot"></span>Last 10 minutes</h2><div class="sub" id="moves-sub"></div></div></div>
+        <div id="moves"></div>
+      </div>
+    </div>
     <div class="card">
       <div class="card-h">
         <h2 id="cal-title"></h2>
@@ -663,6 +674,24 @@ function wireRows(root) {
     b.onclick = () => openShort(S.find(s => s.i === +b.dataset.s));
   });
 }
+function moves() {
+  const M = D.moves, box = document.getElementById("moves"), sub = document.getElementById("moves-sub");
+  const clock = t => new Date(t * 1000).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"});
+  if (!M || !M.from) { sub.textContent = "Since the last update"; box.innerHTML = `<div class="empty">Gains show here after the next update.</div>`; return; }
+  sub.textContent = `Views and likes gained from ${clock(M.from)} to ${clock(M.to)}`;
+  const list = S.map(s => {
+    const g = {total: 0, likes: 0, known: true};
+    for (const p of s.on) { const d = M.v[`${p}:${s.per[p].id}`]; if (d) { g[p] = d[0]; g.total += d[0]; g.likes += d[1]; } }
+    return {s, g};
+  }).filter(x => x.g.total > 0 || x.g.likes > 0).sort((a, b) => b.g.total - a.g.total || b.g.likes - a.g.likes);
+  if (!list.length) { box.innerHTML = `<div class="empty">No new views or likes in the last update. Check back in 10 minutes.</div>`; return; }
+  const tv = list.reduce((a, x) => a + x.g.total, 0), tl = list.reduce((a, x) => a + x.g.likes, 0);
+  box.innerHTML = `<div class="sub" style="margin:-4px 0 8px"><b class="up">+${full(tv)}</b> views and <b class="up">+${full(tl)}</b> likes across ${list.length} Short${list.length === 1 ? "" : "s"}</div>` +
+    list.slice(0, 3).map(x => srow(x.s, x.g, null, "views").replace('class="srow"', 'class="srow mv"')
+      .replace(/<small>views<\/small><\/div><\/button>$/, `<small>views</small>${x.g.likes ? `<div class="likes">+${full(x.g.likes)} likes</div>` : ""}</div></button>`)).join("") +
+    (list.length > 3 ? `<div class="sub" style="margin-top:6px">and ${list.length - 3} more Short${list.length - 3 === 1 ? "" : "s"}</div>` : "");
+  wireRows(box);
+}
 function top5() {
   const w = windowOf(topRange);
   const list = S.map(s => ({s, g: w ? shortGain(s, w[0], w[1]) : null}))
@@ -802,7 +831,7 @@ function chans() {
     <div class="cells"><div>Likes<b>${fmt(c.likes)}</b></div><div>Comments<b>${fmt(c.comments)}</b></div><div>Followers<b>${fmt(c.followers)}</b></div></div>
     <span class="go">Open ${esc(c.name)} →</span></a>`).join("");
 }
-function renderDay() { hero(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
+function renderDay() { hero(); moves(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
 header(); liveLine(); setInterval(liveLine, 30e3);
 rangeButtons(); share(); chans(); renderDay();
 addEventListener("resize", () => { chart(); spark(); });

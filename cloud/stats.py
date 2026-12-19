@@ -738,6 +738,24 @@ CHANNELS = [  # the page tabs: (file, name)
 ]
 
 
+def recent_moves(latest, page):
+    """Views and likes each video gained since the previous update (about 10 minutes).
+    The last result is kept until the numbers change again, so a page built twice in a row still shows it."""
+    f = HERE / "data" / f"moves-{page}.json"
+    old = load(f, {})
+    cur = {f"{p}:{v['id']}": [v.get("views") or 0, v.get("likes") or 0]
+           for p, d in latest.items() for v in d.get("videos", [])}
+    if old.get("cur") == cur:
+        return old.get("moves")
+    now = int(time.time())
+    moves = None
+    if old.get("cur"):
+        v = {k: [n[0] - old["cur"][k][0], n[1] - old["cur"][k][1]] for k, n in cur.items() if k in old["cur"]}
+        moves = {"from": old.get("t"), "to": now, "v": {k: d for k, d in v.items() if d[0] > 0 or d[1] > 0}}
+    write_atomic(f, json.dumps({"cur": cur, "t": now, "moves": moves}))
+    return moves
+
+
 def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_of=None):
     """One channel's page from template.html; pictures sit next to it as files (img/NAME.jpg) instead of inside it,
     so each 10-minute update only changes the page's numbers."""
@@ -757,6 +775,7 @@ def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_o
     hist["status"] = {p: {**st, "error": "failed" if st.get("error") else None}   # never show API error details
                       for p, st in hist.get("status", {}).items()}
     hist.pop("meta_usage", None)
+    hist["moves"] = recent_moves(latest, page)
     hist["channel"] = name
     hist["page"] = page
     hist["tabs"] = CHANNELS
