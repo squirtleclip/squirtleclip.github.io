@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T21:03:00Z",
+ "checked": "2026-12-19T21:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 8,
-   "updated": "2026-12-19T21:03:00Z",
+   "updated": "2026-12-19T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 521,
-     "likes": 13,
+     "views": 645,
+     "likes": 15,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,7 +43,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T21:03:00Z",
+   "updated": "2026-12-19T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -81,7 +81,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 5,
-   "updated": "2026-12-19T21:03:00Z",
+   "updated": "2026-12-19T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -89,8 +89,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 399,
-     "likes": 16,
+     "views": 435,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": null
     },
@@ -99,10 +99,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1626,
+     "views": 1628,
      "likes": 109,
      "comments": 0,
-     "since_yesterday": 736
+     "since_yesterday": 738
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -110,7 +110,7 @@
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhG9HNJylFX/",
      "views": 0,
-     "likes": 8,
+     "likes": 9,
      "comments": 0,
      "since_yesterday": 0
     }
@@ -119,7 +119,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-19T21:03:00Z",
+   "updated": "2026-12-19T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -127,7 +127,7 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 135,
+     "views": 180,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -178,7 +178,7 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 2179,
+    "views": 2303,
     "followers": 8
    },
    "tiktok": {
@@ -186,11 +186,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 2025,
+    "views": 2063,
     "followers": 5
    },
    "facebook": {
-    "views": 695,
+    "views": 740,
     "followers": 1
    }
   }
@@ -1480,6 +1480,29 @@
    ],
    "facebook": [
     695,
+    6,
+    1
+   ]
+  },
+  {
+   "t": "2026-12-19T21:22:57Z",
+   "youtube": [
+    2303,
+    45,
+    8
+   ],
+   "tiktok": [
+    600,
+    38,
+    0
+   ],
+   "instagram": [
+    2063,
+    135,
+    5
+   ],
+   "facebook": [
+    740,
     6,
     1
    ]
