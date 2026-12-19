@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T00:14:04Z",
+ "checked": "2026-12-19T00:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-19T00:12:57Z",
+   "updated": "2026-12-19T00:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -31,15 +31,24 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T00:14:04Z",
+   "updated": "2026-12-19T00:22:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Say Her Name Three Times... Legend",
+     "posted": "2026-12-18",
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
      "posted": "2026-12-18",
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720793002599353613",
-     "views": 122,
-     "likes": 1,
+     "views": 136,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     }
@@ -48,7 +57,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 0,
-   "updated": "2026-12-19T00:12:57Z",
+   "updated": "2026-12-19T00:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -65,15 +74,15 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T00:12:57Z",
+   "updated": "2026-12-19T00:22:57Z",
    "failing": false,
    "videos": [
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
      "posted": "2026-12-18",
      "url": "https://www.facebook.com/reel/3579279795582904/",
-     "views": 81,
-     "likes": 1,
+     "views": 168,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     }
@@ -88,7 +97,7 @@
     "followers": 1
    },
    "tiktok": {
-    "views": 122,
+    "views": 136,
     "followers": 0
    },
    "instagram": {
@@ -96,7 +105,7 @@
     "followers": 0
    },
    "facebook": {
-    "views": 81,
+    "views": 168,
     "followers": 0
    }
   }
