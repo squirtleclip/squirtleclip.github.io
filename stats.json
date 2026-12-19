@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T03:20:01Z",
+ "checked": "2026-12-19T03:30:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T03:20:01Z",
+   "updated": "2026-12-19T03:30:01Z",
    "failing": false,
    "videos": [
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T03:20:01Z",
+   "updated": "2026-12-19T03:30:01Z",
    "failing": false,
    "videos": [
     {
@@ -151,17 +151,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3766,
+     "views": 3767,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 3100
+     "since_yesterday": 3101
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 3,
-   "updated": "2026-12-19T03:20:01Z",
+   "updated": "2026-12-19T03:30:01Z",
    "failing": false,
    "videos": [
     {
@@ -189,7 +189,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:08:09Z",
      "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
-     "views": 1945,
+     "views": 1947,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -199,7 +199,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2209,
+     "views": 2211,
      "likes": 25,
      "comments": 2,
      "since_yesterday": null
@@ -209,7 +209,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7322,
+     "views": 7324,
      "likes": 55,
      "comments": 1,
      "since_yesterday": null
@@ -229,17 +229,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21378,
+     "views": 21391,
      "likes": 253,
      "comments": 2,
-     "since_yesterday": 19027
+     "since_yesterday": 19040
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-19T03:20:01Z",
+   "updated": "2026-12-19T03:30:01Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 307,
+     "views": 312,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -267,8 +267,8 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 2108,
-     "likes": 16,
+     "views": 2227,
+     "likes": 17,
      "comments": 1,
      "since_yesterday": null
     },
@@ -277,7 +277,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 1797,
+     "views": 1948,
      "likes": 23,
      "comments": 2,
      "since_yesterday": null
@@ -287,7 +287,7 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4835,
+     "views": 4838,
      "likes": 27,
      "comments": 1,
      "since_yesterday": null
@@ -297,10 +297,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4902,
+     "views": 4903,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 4219
+     "since_yesterday": 4220
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -342,15 +342,15 @@
     "followers": 3
    },
    "tiktok": {
-    "views": 5385,
+    "views": 5386,
     "followers": 3
    },
    "instagram": {
-    "views": 39753,
+    "views": 39772,
     "followers": 3
    },
    "facebook": {
-    "views": 14531,
+    "views": 14810,
     "followers": 7
    }
   }
@@ -629,6 +629,29 @@
    "facebook": [
     14531,
     93,
+    7
+   ]
+  },
+  {
+   "t": "2026-12-19T03:30:01Z",
+   "youtube": [
+    7187,
+    59,
+    3
+   ],
+   "tiktok": [
+    5386,
+    140,
+    3
+   ],
+   "instagram": [
+    39772,
+    443,
+    3
+   ],
+   "facebook": [
+    14810,
+    94,
     7
    ]
   }
