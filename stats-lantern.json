@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T13:22:57Z",
+ "checked": "2026-12-19T13:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 5,
-   "updated": "2026-12-19T13:22:57Z",
+   "updated": "2026-12-19T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,27 +13,27 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 1430,
+     "views": 1446,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 96
+     "since_yesterday": 112
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/MDSNyHFHH1I",
-     "views": 179,
+     "views": 185,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 19
     }
    ]
   },
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T13:22:57Z",
+   "updated": "2026-12-19T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -41,10 +41,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 142,
+     "views": 143,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -138,11 +138,11 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 1609,
+    "views": 1631,
     "followers": 5
    },
    "tiktok": {
-    "views": 361,
+    "views": 362,
     "followers": 0
    },
    "instagram": {
@@ -924,6 +924,29 @@
    ],
    "tiktok": [
     361,
+    17,
+    0
+   ],
+   "instagram": [
+    1485,
+    101,
+    5
+   ],
+   "facebook": [
+    538,
+    4,
+    1
+   ]
+  },
+  {
+   "t": "2026-12-19T13:42:57Z",
+   "youtube": [
+    1631,
+    30,
+    5
+   ],
+   "tiktok": [
+    362,
     17,
     0
    ],
