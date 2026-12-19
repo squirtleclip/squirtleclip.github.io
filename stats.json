@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T12:40:01Z",
+ "checked": "2026-12-19T12:50:01Z",
  "platforms": {
   "youtube": {
    "account": "squirtleclips",
    "followers": 3,
-   "updated": "2026-12-19T12:40:01Z",
+   "updated": "2026-12-19T12:50:01Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 36,
+     "views": 41,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 26
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -53,20 +53,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 4637,
+     "views": 4820,
      "likes": 15,
      "comments": 4,
-     "since_yesterday": 2902
+     "since_yesterday": 3085
     },
     {
      "title": "Never Throw Snowballs at the Warden",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1346,
+     "views": 1348,
      "likes": 15,
      "comments": 1,
-     "since_yesterday": 134
+     "since_yesterday": 136
     },
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
@@ -93,7 +93,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T12:40:01Z",
+   "updated": "2026-12-19T12:50:01Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T12:40:01Z",
+   "updated": "2026-12-19T12:50:01Z",
    "failing": false,
    "videos": [
     {
@@ -189,10 +189,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2160,
+     "views": 2161,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2160
+     "since_yesterday": 2161
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -269,7 +269,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2026-12-19T12:40:01Z",
+   "updated": "2026-12-19T12:50:01Z",
    "failing": false,
    "videos": [
     {
@@ -277,20 +277,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 2877,
+     "views": 2906,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 2873
+     "since_yesterday": 2902
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:25:05Z",
      "url": "https://www.facebook.com/reel/1686264216282917/",
-     "views": 458,
+     "views": 459,
      "likes": 4,
      "comments": 1,
-     "since_yesterday": 103
+     "since_yesterday": 104
     },
     {
      "title": "I crashed a plane into the Ender Dragon. Buildings wreck the plane, but the pillagers, the",
@@ -307,30 +307,30 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5279,
+     "views": 5295,
      "likes": 52,
      "comments": 1,
-     "since_yesterday": 2207
+     "since_yesterday": 2223
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4823,
+     "views": 4824,
      "likes": 43,
      "comments": 2,
-     "since_yesterday": 1644
+     "since_yesterday": 1645
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4866,
+     "views": 4867,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -397,7 +397,7 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 12390,
+    "views": 12580,
     "followers": 3
    },
    "tiktok": {
@@ -405,11 +405,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 42604,
+    "views": 42605,
     "followers": 4
    },
    "facebook": {
-    "views": 23861,
+    "views": 23909,
     "followers": 19
    }
   }
@@ -986,6 +986,29 @@
    ],
    "facebook": [
     23861,
+    191,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-19T12:50:01Z",
+   "youtube": [
+    12580,
+    72,
+    3
+   ],
+   "tiktok": [
+    5546,
+    142,
+    3
+   ],
+   "instagram": [
+    42605,
+    460,
+    4
+   ],
+   "facebook": [
+    23909,
     191,
     19
    ]
