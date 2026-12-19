@@ -84,6 +84,7 @@ def build(h, label=""):
             "videos": [{
                 "title": (v.get("title") or "").split("\n")[0],
                 "posted": v.get("posted"),
+                "posted_at": v.get("posted_at"),
                 "url": clean_url(v.get("url")),
                 "views": v.get("views") or 0,
                 "likes": v.get("likes") or 0,
@@ -92,6 +93,49 @@ def build(h, label=""):
             } for v in x.get("videos", [])],
         }
     return out
+
+
+def totals(h):
+    """Per-platform totals right now: [views, likes, followers]."""
+    days = sorted(h.get("days", {}))
+    if not days:
+        return {}
+    out = {}
+    for p in PLATFORMS:
+        x = h["days"][days[-1]].get(p)
+        if x:
+            vids = x.get("videos", [])
+            out[p] = [sum(v.get("views") or 0 for v in vids), sum(v.get("likes") or 0 for v in vids),
+                      x.get("followers") or 0]
+    return out
+
+
+def recent(h, path):
+    """Keep a log of totals at each fetch (for 'views in the past hour' and 'since last post').
+    Every change from the past 48 hours is kept, then one point an hour, for up to 30 days."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            snaps = json.load(f)
+    except (OSError, ValueError):
+        snaps = []
+    t = iso(h.get("checked") or h.get("updated"))
+    now = totals(h)
+    if t and now and (not snaps or (snaps[-1]["t"] < t and {k: v for k, v in snaps[-1].items() if k != "t"} != now)):
+        snaps.append({"t": t, **now})
+    end = datetime.datetime.now(datetime.timezone.utc)
+    stamp = lambda d: d.strftime("%Y-%m-%dT%H:%M:%SZ")
+    keep, hours = [], set()
+    for s in snaps:
+        if s["t"] < stamp(end - datetime.timedelta(days=30)):
+            continue
+        if s["t"] < stamp(end - datetime.timedelta(hours=48)):
+            if s["t"][:13] in hours:
+                continue
+            hours.add(s["t"][:13])
+        keep.append(s)
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(keep, f, separators=(",", ":"))
+    return keep
 
 
 def git(*args):
@@ -115,7 +159,10 @@ def main():
         sys.exit("--out must be a file name like stats-NAME.json")
     OUT = os.path.join(SITE, name)
     with open(args[0], encoding="utf-8") as f:
-        new = build(json.load(f), opts.get("--label", ""))
+        hist = json.load(f)
+    new = build(hist, opts.get("--label", ""))
+    # the snapshot log stays on this PC, next to history.json
+    new["recent"] = recent(hist, os.path.join(os.path.dirname(os.path.abspath(args[0])), "recent-" + name))
 
     old = {}
     if os.path.exists(OUT):

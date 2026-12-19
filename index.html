@@ -7,62 +7,125 @@
 <meta name="description" content="Live stats for Squirtle Clips and Lantern Legends on YouTube, TikTok, Instagram and Facebook.">
 <style>
   :root {
-    --bg: #f6f6f6; --surface: #ffffff; --line: #e6e6e6; --track: #efefef;
-    --text: #191919; --text-2: #666666; --good: #006c10; --warn: #8a5a00;
+    --bg: #f4f5f7; --surface: #ffffff; --surface-2: #f8f9fa; --line: #e4e6ea; --track: #eef0f2;
+    --text: #191919; --text-2: #626770; --good: #006c10; --warn: #8a5a00;
     /* fixed series order: YouTube, TikTok, Instagram, Facebook */
     --youtube: #257de0; --tiktok: #f47230; --instagram: #00b894; --facebook: #f2a600;
-    --shadow: 0 1px 2px rgba(0,0,0,.06), 0 2px 8px rgba(0,0,0,.04);
+    --shadow: 0 1px 2px rgba(16,24,40,.05), 0 4px 16px rgba(16,24,40,.05);
+    --radius: 16px;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #111111; --surface: #191919; --line: #2c2c2c; --track: #262626;
-      --text: #efefef; --text-2: #9c9c9c; --good: #53c556; --warn: #f3c95b;
+      --bg: #0e0f11; --surface: #17181b; --surface-2: #1d1f23; --line: #2a2d32; --track: #25282d;
+      --text: #f0f1f3; --text-2: #9ca1a9; --good: #53c556; --warn: #f3c95b;
       --youtube: #338ced; --tiktok: #e76624; --instagram: #00a888; --facebook: #d28e05;
       --shadow: none;
     }
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text);
-         font: 15px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
-  main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 48px; }
+         font: 15px/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 56px; }
   a { color: inherit; }
-  header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; flex-wrap: wrap; }
-  header h1 { margin: 0; font-size: 26px; }
-  header .sub { color: var(--text-2); font-size: 14px; }
-  .live { margin-left: auto; color: var(--text-2); font-size: 13px; text-align: right; }
-  .live .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--good); margin-right: 6px; vertical-align: 1px; }
-  .live.stale .dot { background: var(--warn); }
-  .live .note { color: var(--warn); }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 16px 18px; }
-  .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 12px; margin-bottom: 12px; }
-  .tile .k { color: var(--text-2); font-size: 13px; display: flex; align-items: center; gap: 7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .tile .v { font-size: 32px; font-weight: 700; letter-spacing: -.5px; margin-top: 2px; font-variant-numeric: tabular-nums; }
-  .tile .s { font-size: 13px; color: var(--text-2); font-variant-numeric: tabular-nums; }
-  .tile.total { border-color: var(--text-2); }
+  .num, .v, td.n { font-variant-numeric: tabular-nums; }
+  .muted { color: var(--text-2); }
   .up { color: var(--good); }
   .warn { color: var(--warn); }
+  .nw { white-space: nowrap; }
+  .empty { color: var(--text-2); padding: 28px; text-align: center; }
   .sw { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
-  h2 { font-size: 15px; margin: 0 0 10px; }
-  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin-bottom: 6px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; }
+  h2 { font-size: 16px; margin: 0; }
+  .card-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .card-head .hint { color: var(--text-2); font-size: 13px; }
+
+  /* top bar */
+  .topbar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
+  .brand { font-weight: 800; font-size: 18px; letter-spacing: -.2px; display: flex; align-items: center; gap: 10px; }
+  .brand .stripe { display: inline-flex; gap: 3px; }
+  .brand .stripe i { width: 6px; height: 18px; border-radius: 3px; display: block; }
+  #jump { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+  #jump a { color: var(--text-2); border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; font-size: 13px; text-decoration: none; }
+  #jump a:hover { color: var(--text); border-color: var(--text-2); }
+
+  /* all-channels overview */
+  .overview { margin-bottom: 36px; }
+  .overview .rows { display: grid; gap: 0; margin-top: 14px; }
+  .overview .row { display: grid; grid-template-columns: minmax(160px, 1.4fr) repeat(5, minmax(100px, 1fr)); gap: 8px; padding: 10px 0; border-top: 1px solid var(--line); align-items: baseline; font-size: 14px; }
+  .overview .row.hd { font-size: 12px; color: var(--text-2); font-weight: 600; border-top: 0; padding-top: 0; }
+  .overview .row > :not(:first-child) { text-align: right; }
+  .overview .row a { text-decoration: none; font-weight: 600; } .overview .row a:hover { text-decoration: underline; }
+
+  /* channel header */
+  .channel + .channel { margin-top: 52px; }
+  .ch-head { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 14px; flex-wrap: wrap; }
+  .ch-head h1 { margin: 0; font-size: 30px; letter-spacing: -.6px; line-height: 1.1; }
+  .ch-head .sub { color: var(--text-2); font-size: 14px; margin-top: 4px; }
+  .live { margin-left: auto; color: var(--text-2); font-size: 13px; text-align: right; }
+  .live .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--good); margin-right: 6px; vertical-align: 1px;
+               box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 60%, transparent); animation: pulse 2.4s infinite; }
+  .live.stale .dot { background: var(--warn); animation: none; }
+  .live .note { color: var(--warn); }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--good) 55%, transparent); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+  /* hero: totals across all platforms */
+  .hero { position: relative; overflow: hidden; padding: 22px 22px 18px; margin-bottom: 12px; }
+  .hero::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
+                  background: linear-gradient(90deg, var(--youtube) 0 25%, var(--tiktok) 25% 50%, var(--instagram) 50% 75%, var(--facebook) 75%); }
+  .hero-grid { display: grid; grid-template-columns: 1.5fr repeat(5, 1fr); gap: 18px 22px; align-items: end; }
+  .stat .k { color: var(--text-2); font-size: 13px; white-space: nowrap; }
+  .stat .v { font-size: 26px; font-weight: 750; letter-spacing: -.5px; margin-top: 2px; white-space: nowrap; }
+  .stat .s { color: var(--text-2); font-size: 12px; margin-top: 1px; white-space: nowrap; }
+  .stat.big .v { font-size: 48px; letter-spacing: -1.4px; line-height: 1.05; }
+  .stat .v.time { font-size: 22px; }
+
+  /* platform cards */
+  .plats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 12px; }
+  .plat { border-top: 4px solid var(--c); padding-top: 14px; display: flex; flex-direction: column; gap: 10px; transition: transform .15s, box-shadow .15s; }
+  .plat:hover { transform: translateY(-2px); }
+  .plat .name { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; min-width: 0; }
+  .plat .name .acct { color: var(--text-2); font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .plat .views { font-size: 34px; font-weight: 750; letter-spacing: -.8px; line-height: 1.05; }
+  .plat .views small { font-size: 13px; font-weight: 400; color: var(--text-2); letter-spacing: 0; margin-left: 4px; }
+  .plat .spark { height: 36px; }
+  .plat .spark svg { display: block; width: 100%; height: 36px; overflow: visible; }
+  .plat dl { display: grid; grid-template-columns: 1fr auto; gap: 5px 10px; margin: 0; font-size: 13px; }
+  .plat dt { color: var(--text-2); }
+  .plat dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .plat.off { opacity: .6; }
+
+  /* chart */
+  .seg { display: inline-flex; background: var(--track); border-radius: 999px; padding: 3px; margin-left: auto; }
+  .seg button { border: 0; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
+  .seg button.on { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.12); font-weight: 600; }
+  .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin-bottom: 8px; }
   .legend span { display: flex; align-items: center; gap: 6px; }
   .chart { position: relative; }
   .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
   .axis { fill: var(--text-2); font-size: 11px; }
   .endlabel { fill: var(--text); font-size: 12px; font-weight: 600; }
   .grid-line { stroke: var(--line); stroke-width: 1; }
+  .baseline { stroke: var(--text-2); stroke-width: 1; opacity: .5; }
+  .bar-hit { fill: transparent; cursor: default; }
+  .bar-hit:hover, .bar-hit.on { fill: var(--text); fill-opacity: .05; }
   .tip { position: absolute; pointer-events: none; background: var(--surface); color: var(--text); border: 1px solid var(--line);
-         border-radius: 8px; padding: 7px 10px; font-size: 13px; box-shadow: 0 4px 14px rgba(0,0,0,.15); white-space: nowrap; display: none; z-index: 2; }
+         border-radius: 10px; padding: 8px 11px; font-size: 13px; box-shadow: 0 6px 20px rgba(0,0,0,.16); white-space: nowrap; display: none; z-index: 3; }
+  .tip .h { font-weight: 600; margin-bottom: 3px; }
   .tip .r { display: flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
-  .tip .r b { margin-left: auto; padding-left: 12px; }
-  section + section { margin-top: 12px; }
-  #jump { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
-  #jump a { color: var(--text-2); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; font-size: 13px; text-decoration: none; }
-  #jump a:hover { color: var(--text); border-color: var(--text-2); }
-  .channel + .channel { margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .tip .r b { margin-left: auto; padding-left: 14px; }
+  .tip .r.t { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 4px; font-weight: 600; }
+  .chart-foot { color: var(--text-2); font-size: 13px; margin-top: 8px; display: flex; gap: 18px; flex-wrap: wrap; }
+  .chart-foot b { color: var(--text); }
+  .chart-table { margin-top: 8px; font-size: 13px; }
+  .chart-table summary { color: var(--text-2); cursor: pointer; }
+
+  section.card + section.card { margin-top: 12px; }
+
+  /* compare + table */
   .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
   .filters button { background: transparent; color: var(--text-2); border: 1px solid var(--line); border-radius: 999px;
                     padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
-  .filters button.on { color: var(--text); border-color: var(--text-2); }
+  .filters button.on { color: var(--text); border-color: var(--text-2); background: var(--surface-2); }
   .scroll { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
   th, td { padding: 9px 8px; border-bottom: 1px solid var(--line); text-align: left; }
@@ -70,6 +133,7 @@
   td.n, th.n { text-align: right; }
   td.t { max-width: 420px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   td a { text-decoration: none; } td a:hover { text-decoration: underline; }
+  tbody tr:hover td { background: var(--surface-2); }
   .chip { font-size: 12px; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; color: var(--text-2); }
   .cmp-wrap { position: relative; }
   .tally { display: flex; gap: 8px 16px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin-bottom: 8px; }
@@ -90,47 +154,75 @@
   .cmp .bar { height: 8px; background: var(--track); border-radius: 4px; margin-top: 6px; overflow: hidden; }
   .cmp .bar i { display: block; height: 100%; border-radius: 4px; }
   .cmp .tot { font-weight: 700; font-variant-numeric: tabular-nums; display: flex; align-items: flex-start; }
-  .muted { color: var(--text-2); }
-  .nw { white-space: nowrap; }
-  .empty { color: var(--text-2); padding: 28px; text-align: center; }
-  footer { color: var(--text-2); font-size: 12px; margin-top: 20px; text-align: center; }
+  footer { color: var(--text-2); font-size: 12px; margin-top: 28px; text-align: center; }
+
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: repeat(3, 1fr); }
+    .stat.big { grid-column: 1 / -1; }
+    .plats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .hero-grid { grid-template-columns: repeat(2, 1fr); }
+    .plats { grid-template-columns: 1fr; }
+    .overview .row { grid-template-columns: minmax(120px, 1.4fr) repeat(3, 1fr); }
+    .overview .row > :nth-child(5), .overview .row > :nth-child(6) { display: none; }
+    .ch-head h1 { font-size: 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .live .dot { animation: none; } .plat { transition: none; } }
 </style>
 </head>
 <body>
 <main>
-  <nav id="jump" aria-label="Channels"></nav>
+  <div class="topbar">
+    <div class="brand"><span class="stripe" aria-hidden="true"><i style="background:var(--youtube)"></i><i style="background:var(--tiktok)"></i><i style="background:var(--instagram)"></i><i style="background:var(--facebook)"></i></span>Live Shorts stats</div>
+    <nav id="jump" aria-label="Channels"></nav>
+  </div>
+
+  <section class="card overview" id="overview" hidden>
+    <div class="card-head"><h2>All channels</h2><span class="hint" data-el="ov-hint"></span></div>
+    <div class="hero-grid" data-el="ov-stats"></div>
+    <div class="rows" data-el="ov-rows" role="table" aria-label="Totals for each channel"></div>
+  </section>
+
   <div id="channels"><p class="empty" id="status">Loading…</p></div>
 
-  <footer>Views, likes and comments come from each platform's official API and refresh about every 15 minutes.</footer>
+  <footer>Views, likes, comments and followers come from each platform's official API. The page refreshes itself every few minutes.</footer>
 </main>
 
 <!-- one of these per entry in sources.json -->
 <template id="channel">
   <section class="channel">
-    <header>
+    <div class="ch-head">
       <div>
         <h1 data-el="name"></h1>
         <div class="sub" data-el="sub"></div>
       </div>
       <div class="live" data-el="live"><span class="dot"></span><span data-el="updated"></span></div>
-    </header>
+    </div>
 
-    <section class="tiles" data-el="tiles"></section>
+    <section class="card hero"><div class="hero-grid" data-el="hero"></div></section>
+
+    <section class="plats" data-el="plats"></section>
 
     <section class="card">
-      <h2>Total views per day</h2>
+      <div class="card-head">
+        <h2 data-el="chart-title">Views gained</h2>
+        <div class="seg" data-el="modes" role="tablist" aria-label="Chart range"></div>
+      </div>
       <div class="legend" data-el="legend"></div>
       <div class="chart" data-el="chart"></div>
+      <div class="chart-foot" data-el="chart-foot"></div>
+      <details class="chart-table"><summary>Show the numbers as a table</summary><div class="scroll" data-el="chart-table"></div></details>
     </section>
 
     <section class="card">
-      <h2>Same Short, four platforms</h2>
+      <div class="card-head"><h2>Same Short, four platforms</h2></div>
       <div class="tally" data-el="tally"></div>
       <div class="cmp-wrap"><div class="scroll"><div class="cmp" data-el="cmp" role="table" aria-label="Views of each Short on every platform"></div></div></div>
     </section>
 
     <section class="card">
-      <h2>Every video</h2>
+      <div class="card-head"><h2>Every video</h2></div>
       <div class="filters" data-el="filters"></div>
       <div class="scroll"><table><thead><tr data-el="head"></tr></thead><tbody data-el="rows"></tbody></table></div>
     </section>
@@ -140,124 +232,387 @@
 <script>
 const P = ["youtube", "tiktok", "instagram", "facebook"];
 const NAME = { youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" };
+const FOLLOW = { youtube: "Subscribers", tiktok: "Followers", instagram: "Followers", facebook: "Followers" };
+const H1 = 3600e3, D1 = 864e5;
 const nf = new Intl.NumberFormat("en");
-const fmt = n => nf.format(n);
+const fmt = n => nf.format(Math.round(n));
 const compact = n => new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(n);
+const signed = n => n == null ? "–" : (n > 0 ? "+" : "") + fmt(n);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const sw = p => { const s = el("i", "sw"); s.style.background = `var(--${p})`; return s; };
 const sum = (a, f) => a.reduce((s, x) => s + (f(x) || 0), 0);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-function ago(iso) {
-  const s = (Date.now() - new Date(iso)) / 1000;
-  if (s < 90) return "just now";
-  if (s < 5400) return Math.round(s / 60) + " min ago";
-  if (s < 129600) return Math.round(s / 3600) + " h ago";
-  return Math.round(s / 86400) + " days ago";
+// "just now", "12 m ago", "2 h 15 m ago", "1 d 3 h ago": one format for every time on the page
+function since(ms) {
+  const m = Math.max(0, Math.floor((Date.now() - ms) / 60e3));
+  if (m < 1) return "just now";
+  if (m < 60) return `${m} m ago`;
+  const h = Math.floor(m / 60);
+  if (h < 24) return `${h} h ${m % 60} m ago`;
+  return `${Math.floor(h / 24)} d ${h % 24} h ago`;
+}
+// a date-only post time (older data) is shown to the day
+function postedText(lp) {
+  if (!lp) return "–";
+  if (lp.exact) return since(lp.t);
+  const days = Math.round((Date.parse(new Date().toISOString().slice(0, 10)) - Date.parse(lp.day)) / D1);
+  return days <= 0 ? "today" : days === 1 ? "yesterday" : `${days} d ago`;
+}
+// times that keep ticking: <span data-since="ms" data-exact="1|0" data-day="YYYY-MM-DD">
+function timeEl(cls, lp, prefix = "") {
+  const s = el("span", cls, prefix + postedText(lp));
+  if (lp) { s.dataset.t = lp.t; s.dataset.exact = lp.exact ? 1 : 0; s.dataset.day = lp.day; s.dataset.prefix = prefix; }
+  if (lp) s.title = lp.exact ? new Date(lp.t).toLocaleString() : lp.day;
+  return s;
+}
+function tick() {
+  document.querySelectorAll("[data-t]").forEach(s => {
+    s.textContent = s.dataset.prefix + postedText({ t: +s.dataset.t, exact: s.dataset.exact === "1", day: s.dataset.day });
+  });
 }
 
-// one entry per channel section: { el(name), D, sortKey, desc, only }
+// numbers count up to their new value (not when the person asked for less motion)
+function count(node, value, render = fmt) {
+  const from = node.dataset.v != null ? +node.dataset.v : (calm ? value : 0);
+  node.dataset.v = value;
+  if (value == null) { node.textContent = "–"; return; }
+  if (calm || from === value) { node.textContent = render(value); return; }
+  const t0 = performance.now(), dur = 900;
+  const step = now => {
+    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+    node.textContent = render(from + (value - from) * e);
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+// ---------- the numbers ----------
+// snapshots: [{t: "…Z", youtube: [views, likes, followers], …}], oldest first (from publish.py)
+function valueAt(snaps, p, t) {
+  let best = null;
+  for (const s of snaps) { const ts = Date.parse(s.t); if (ts > t) break; if (s[p]) best = s[p]; }
+  return best;
+}
+function lastPost(videos) {
+  let lp = null;
+  for (const v of videos) {
+    const exact = !!v.posted_at, t = exact ? Date.parse(v.posted_at) : v.posted ? Date.parse(v.posted + "T00:00:00Z") : NaN;
+    if (isNaN(t)) continue;
+    if (!lp || t > lp.t) lp = { t, exact, day: (v.posted_at || v.posted).slice(0, 10) };
+  }
+  return lp;
+}
+// views a platform had when the post went up, from the snapshot log (needs the post's exact time,
+// and a snapshot from before it; the count starts with the first upload after the log began)
+function baseAt(D, p, lp) {
+  if (!lp?.exact) return null;
+  const s = valueAt(D.recent, p, lp.t);
+  return s ? { views: s[0], approx: false } : null;
+}
+function metrics(D) {
+  const snaps = D.recent, ref = snaps.length ? Date.parse(snaps.at(-1).t) : null;
+  const per = {};
+  for (const p of P) {
+    const x = D.platforms[p];
+    if (!x) continue;
+    const views = sum(x.videos, v => v.views), likes = sum(x.videos, v => v.likes), comments = sum(x.videos, v => v.comments);
+    const hourAgo = ref != null && valueAt(snaps, p, ref - H1);
+    const lp = lastPost(x.videos), base = baseAt(D, p, lp);
+    per[p] = { views, likes, comments, followers: x.followers, videos: x.videos.length, lp,
+               pastHour: hourAgo ? views - hourAgo[0] : null,
+               sincePost: base ? views - base.views : null, approx: base?.approx };
+  }
+  const live = Object.keys(per);
+  const lp = live.map(p => per[p].lp).filter(Boolean).sort((a, b) => b.t - a.t)[0] || null;
+  const bases = live.map(p => baseAt(D, p, lp));
+  const all = {
+    views: sum(live, p => per[p].views), likes: sum(live, p => per[p].likes), comments: sum(live, p => per[p].comments),
+    followers: sum(live, p => per[p].followers), videos: sum(live, p => per[p].videos), lp,
+    pastHour: live.some(p => per[p].pastHour != null) ? sum(live, p => per[p].pastHour) : null,
+    sincePost: lp && bases.some(Boolean) ? sum(live, (p, i) => bases[live.indexOf(p)] ? per[p].views - bases[live.indexOf(p)].views : 0) : null,
+    approx: bases.some(b => b?.approx),
+    hourReady: ref != null && Date.parse(snaps[0].t) <= ref - H1,
+  };
+  return { per, all, live };
+}
+
+// ---------- page parts ----------
 const sections = new Map();
-let jumped = false;   // a link like /#lantern-legends scrolls there once, after the first load
+let jumped = false;
 
 function stamp(S) {
   const D = S.D;
   const live = S.el("live"), age = Date.now() - new Date(D.checked);
   const u = S.el("updated");
-  u.replaceChildren(document.createTextNode("Updated " + ago(D.checked)));
+  u.replaceChildren(timeEl("", { t: Date.parse(D.checked), exact: true, day: "" }, "Updated "));
   const stale = D.stale.length > 0 || age > 45 * 60e3;
   live.classList.toggle("stale", stale);
   if (stale) u.append(el("br"), el("span", "note", "Numbers pause while that PC is off."));
 }
 
-function tiles(S) {
-  const D = S.D, box = S.el("tiles"); box.replaceChildren();
-  const days = D.days, last = days.at(-1), prev = days.at(-2);
-  const dayViews = (d, p) => d?.[p]?.views ?? null;
-  const total = d => d ? sum(P, p => dayViews(d, p)) : null;
+function stat(box, key, k, cls = "") {
+  let s = box.querySelector(`[data-k="${key}"]`);
+  if (!s) {
+    s = el("div", "stat " + cls); s.dataset.k = key;
+    s.append(el("div", "k", k), el("div", "v num"), el("div", "s"));
+    box.append(s);
+  }
+  return { v: s.querySelector(".v"), s: s.querySelector(".s"), root: s };
+}
 
-  const t = el("div", "card tile total");
-  t.append(el("div", "k", "All platforms · views"), el("div", "v", fmt(total(last) || 0)));
-  const s = el("div", "s");
-  if (prev) { s.append(el("span", "up", "+" + fmt(total(last) - total(prev))), document.createTextNode(" since yesterday · ")); }
-  s.append(document.createTextNode(fmt(sum(P, p => D.platforms[p]?.followers)) + " followers"));
-  t.append(s); box.append(t);
+function hero(S, M) {
+  const box = S.el("hero"), a = M.all;
+  const tv = stat(box, "views", "Total views · all platforms", "big");
+  count(tv.v, a.views);
+  tv.s.textContent = `${fmt(a.videos)} uploads · ${fmt(a.comments)} comments`;
+  const f = stat(box, "followers", "Total followers"); count(f.v, a.followers); f.s.textContent = "subscribers + followers";
+  const l = stat(box, "likes", "Total likes"); count(l.v, a.likes); l.s.textContent = a.views ? `${(100 * a.likes / a.views).toFixed(1)} per 100 views` : "";
+  const h = stat(box, "hour", "Views past hour");
+  count(h.v, a.pastHour, n => signed(n));
+  h.v.classList.toggle("up", a.pastHour > 0);
+  h.s.textContent = a.hourReady ? "all platforms" : "first full hour still collecting";
+  const sp = stat(box, "since", "Views since last post");
+  count(sp.v, a.sincePost, n => signed(n));
+  sp.v.classList.toggle("up", a.sincePost > 0);
+  sp.s.textContent = a.sincePost == null ? "starts counting at the next upload" : "resets on each new post";
+  const lp = stat(box, "posted", "Last posted");
+  lp.v.classList.add("time"); lp.v.replaceChildren(timeEl("", a.lp)); delete lp.v.dataset.v;
+  lp.s.textContent = a.lp?.exact ? new Date(a.lp.t).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) : (a.lp?.day || "");
+}
 
+function spark(D, p) {
+  const pts = D.recent.filter(s => s[p]).map(s => [Date.parse(s.t), s[p][0]]);
+  const cut = pts.length ? pts.at(-1)[0] - 48 * H1 : 0;
+  const use = pts.filter(q => q[0] >= cut);
+  if (use.length < 2) return null;
+  const W = 200, H = 36, x0 = use[0][0], x1 = use.at(-1)[0], lo = use[0][1], hi = Math.max(lo + 1, use.at(-1)[1]);
+  const X = t => (t - x0) / Math.max(1, x1 - x0) * W, Y = v => H - 3 - (v - lo) / (hi - lo) * (H - 6);
+  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
+  s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("preserveAspectRatio", "none");
+  s.setAttribute("role", "img"); s.setAttribute("aria-label", `${NAME[p]} views over the last ${Math.round((x1 - x0) / H1)} hours`);
+  const d = use.map((q, i) => `${i ? "L" : "M"}${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join("");
+  const area = document.createElementNS(ns, "path"); area.setAttribute("d", d + `L${W},${H}L0,${H}Z`);
+  area.setAttribute("fill", `var(--${p})`); area.setAttribute("fill-opacity", ".12");
+  const line = document.createElementNS(ns, "path"); line.setAttribute("d", d);
+  line.setAttribute("fill", "none"); line.setAttribute("stroke", `var(--${p})`); line.setAttribute("stroke-width", "2");
+  line.setAttribute("vector-effect", "non-scaling-stroke"); line.setAttribute("stroke-linejoin", "round");
+  s.append(area, line);
+  return s;
+}
+
+function plats(S, M) {
+  const D = S.D, box = S.el("plats");
   for (const p of P) {
-    const x = D.platforms[p], c = el("div", "card tile");
-    const who = !x ? "" : x.accounts.length === 1 ? " · " + x.accounts[0] : ` · ${x.accounts.length} accounts`;
-    const k = el("div", "k"); k.append(sw(p), document.createTextNode(NAME[p] + who));
-    if (x && x.accounts.length > 1) k.title = x.accounts.join(", ");
-    c.append(k);
-    if (!x) { c.append(el("div", "v muted", "–"), el("div", "s", "not connected")); box.append(c); continue; }
-    const v = sum(x.videos, y => y.views);
-    c.append(el("div", "v", fmt(v)));
-    const s2 = el("div", "s");
-    if (prev && dayViews(prev, p) != null) { s2.append(el("span", "up", "+" + fmt(v - dayViews(prev, p))), document.createTextNode(" · ")); }
-    s2.append(document.createTextNode(`${fmt(x.followers)} followers · ${x.videos.length} videos`));
-    c.append(s2);
-    if (x.failing) c.append(el("div", "s warn", "Last update failed; showing earlier numbers"));
-    box.append(c);
+    let c = box.querySelector(`[data-p="${p}"]`);
+    if (!c) { c = el("div", "card plat"); c.dataset.p = p; c.style.setProperty("--c", `var(--${p})`); box.append(c); }
+    const x = D.platforms[p], m = M.per[p];
+    c.classList.toggle("off", !x);
+    const name = el("div", "name"); name.append(sw(p), document.createTextNode(NAME[p]));
+    if (x) { const who = x.accounts.length === 1 ? x.accounts[0] : `${x.accounts.length} accounts`; const a = el("span", "acct", "· " + who); a.title = x.accounts.join(", "); name.append(a); }
+    if (!x) { c.replaceChildren(name, el("div", "views muted", "–"), el("div", "muted", "not connected")); continue; }
+    const views = c.querySelector(".views") || el("div", "views num");
+    if (!views.firstChild || views.firstChild.nodeType !== 3) views.replaceChildren(document.createTextNode(""), el("small", null, "views"));
+    const tn = { set textContent(v) { views.firstChild.nodeValue = v; } };
+    const holder = { dataset: views.dataset, set textContent(v) { tn.textContent = v; } };
+    count(holder, m.views);
+    const sp = el("div", "spark"); const g = spark(D, p); if (g) sp.append(g);
+    const dl = el("dl");
+    const row = (k, v, cls = "") => { const dd = el("dd", cls); typeof v === "string" ? dd.textContent = v : dd.append(v); dl.append(el("dt", null, k), dd); };
+    row(FOLLOW[p], fmt(m.followers));
+    row("Likes", fmt(m.likes));
+    row("Past hour", m.pastHour == null ? "–" : signed(m.pastHour), m.pastHour > 0 ? "up" : "");
+    row("Since last post", m.sincePost == null ? "–" : signed(m.sincePost), m.sincePost > 0 ? "up" : "");
+    row("Last posted", timeEl("", m.lp));
+    const kids = [name, views, sp, dl];
+    if (x.failing) kids.push(el("div", "warn", "Last update failed; showing earlier numbers"));
+    c.replaceChildren(...kids);
   }
 }
 
+// ---------- chart: views gained per hour / per day, or total views ----------
+const MODES = [["hour", "Per hour"], ["day", "Per day"], ["total", "Total"]];
+function buckets(S, mode) {
+  const D = S.D, live = P.filter(p => D.platforms[p]);
+  if (mode === "hour") {
+    const snaps = D.recent; if (snaps.length < 2) return { live, rows: [] };
+    const end = Date.parse(snaps.at(-1).t), start = Date.parse(snaps[0].t);
+    const n = Math.min(24, Math.floor((end - start) / H1));
+    const hf = new Intl.DateTimeFormat([], { hour: "numeric" });
+    const rows = [];
+    for (let k = n - 1; k >= 0; k--) {
+      const b = end - (k + 1) * H1, e = end - k * H1, r = { label: hf.format(new Date(e)), full: `${hf.format(new Date(b))} – ${hf.format(new Date(e))}`, v: {} };
+      for (const p of live) { const A = valueAt(snaps, p, b), B = valueAt(snaps, p, e); if (A && B) r.v[p] = Math.max(0, B[0] - A[0]); }
+      rows.push(r);
+    }
+    return { live, rows };
+  }
+  const days = D.days, df = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", timeZone: "UTC" });
+  const rows = [];
+  for (let i = 1; i < days.length; i++) {
+    const r = { label: df.format(new Date(days[i].date + "T00:00:00Z")), full: df.format(new Date(days[i].date + "T00:00:00Z")), v: {} };
+    for (const p of live) if (days[i][p] && days[i - 1][p]) r.v[p] = Math.max(0, days[i][p].views - days[i - 1][p].views);
+    rows.push(r);
+  }
+  return { live, rows: rows.slice(-30) };
+}
+function scale(v) {
+  if (!(v > 0)) return { max: 4, step: 1, n: 4 };
+  const raw = v / 4, e = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / e;
+  const step = (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * e;
+  const n = Math.max(1, Math.ceil(v / step));
+  return { max: n * step, step, n };
+}
+function svgKit(W, H, label) {
+  const ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg");
+  s.setAttribute("viewBox", `0 0 ${W} ${H}`); s.setAttribute("role", "img"); s.setAttribute("aria-label", label);
+  const add = (tag, a, text, parent = s) => { const n = document.createElementNS(ns, tag); for (const k in a) n.setAttribute(k, a[k]); if (text != null) n.textContent = text; parent.append(n); return n; };
+  return { s, add };
+}
+function showTip(box, tip, title, items, total, xPx) {
+  tip.replaceChildren(el("div", "h", title));
+  for (const [p, v] of items) { const r = el("div", "r"); r.append(sw(p), document.createTextNode(NAME[p]), el("b", null, fmt(v))); tip.append(r); }
+  if (total != null) { const r = el("div", "r t"); r.append(document.createTextNode("All platforms"), el("b", null, fmt(total))); tip.append(r); }
+  tip.style.display = "block";
+  const w = tip.offsetWidth, bw = box.clientWidth;
+  tip.style.left = Math.min(Math.max(xPx + 14, 0), bw - w) + "px";
+  if (xPx + 14 + w > bw) tip.style.left = Math.max(0, xPx - w - 14) + "px";
+  tip.style.top = "6px";
+}
+
 function chart(S) {
-  const D = S.D, box = S.el("chart"); box.replaceChildren();
+  const D = S.D, box = S.el("chart"), foot = S.el("chart-foot"), tbl = S.el("chart-table");
+  box.replaceChildren(); foot.replaceChildren(); tbl.replaceChildren();
+  const modes = S.el("modes"); modes.replaceChildren();
+  for (const [k, n] of MODES) {
+    const b = el("button", S.mode === k ? "on" : "", n); b.setAttribute("role", "tab"); b.setAttribute("aria-selected", S.mode === k);
+    b.onclick = () => { S.mode = k; chart(S); }; modes.append(b);
+  }
   const leg = S.el("legend"); leg.replaceChildren();
-  const days = D.days, live = P.filter(p => days.some(d => d[p]));
+  const live = P.filter(p => D.platforms[p]);
   for (const p of live) { const s = el("span"); s.append(sw(p), document.createTextNode(NAME[p])); leg.append(s); }
-  if (days.length < 2) { box.append(el("div", "empty", "The lines appear after two days of numbers.")); return; }
+  S.el("chart-title").textContent = S.mode === "total" ? "Total views" : S.mode === "hour" ? "Views gained each hour" : "Views gained each day";
+  if (S.mode === "total") return totalChart(S, box, foot, tbl, live);
 
-  const W = 1000, H = 280, L = 52, R = 96, T = 12, B = 26;
-  const max = Math.max(1, ...live.flatMap(p => days.map(d => d[p]?.views || 0)));
-  const x = i => L + i * (W - L - R) / (days.length - 1);
+  const { rows } = buckets(S, S.mode);
+  if (!rows.length) {
+    box.append(el("div", "empty", S.mode === "hour"
+      ? "Hourly bars fill in as new numbers arrive. The first bar shows one hour after the first update."
+      : "Daily bars appear after two days of numbers."));
+    return;
+  }
+  const W = 1000, H = 300, L = 50, R = 12, T = 14, B = 28;
+  const tot = r => sum(live, p => r.v[p]);
+  const sc = scale(Math.max(...rows.map(tot))), max = sc.max;
+  const slot = (W - L - R) / rows.length, bw = Math.max(4, Math.min(44, slot * 0.68));
   const y = v => T + (H - T - B) * (1 - v / max);
-  const ns = "http://www.w3.org/2000/svg";
-  const s = document.createElementNS(ns, "svg"); s.setAttribute("viewBox", `0 0 ${W} ${H}`);
-  s.setAttribute("role", "img"); s.setAttribute("aria-label", "Total views per day on each platform");
-  const add = (tag, a, text) => { const n = document.createElementNS(ns, tag); for (const k in a) n.setAttribute(k, a[k]); if (text != null) n.textContent = text; s.append(n); return n; };
-  for (let k = 0; k <= 4; k++) { const v = max * k / 4; add("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: "grid-line" }); add("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end", class: "axis" }, compact(Math.round(v))); }
-  const df = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", timeZone: "UTC" });
-  const lab = d => df.format(new Date(d + "T00:00:00Z"));
-  const step = Math.ceil(days.length / 8);
-  days.forEach((d, i) => { if (i % step === 0 || i === days.length - 1) add("text", { x: x(i), y: H - 6, "text-anchor": i === 0 ? "start" : i === days.length - 1 ? "end" : "middle", class: "axis" }, lab(d.date)); });
+  const { s, add } = svgKit(W, H, S.el("chart-title").textContent + ", stacked by platform");
+  for (let k = 0; k <= sc.n; k++) { const v = sc.step * k; if (k) add("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: "grid-line" }); add("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end", class: "axis" }, compact(v)); }
+  add("line", { x1: L, x2: W - R, y1: y(0), y2: y(0), class: "baseline" });
+  const every = Math.ceil(rows.length / 12);
+  const tip = el("div", "tip");
+  rows.forEach((r, i) => {
+    const cx = L + slot * (i + .5), x0 = cx - bw / 2;
+    if (i % every === 0 || i === rows.length - 1) add("text", { x: cx, y: H - 8, "text-anchor": "middle", class: "axis" }, r.label);
+    // segments bottom-up in the fixed order, 2px surface gap between them, rounded top on the last one only
+    const segs = live.filter(p => r.v[p] > 0);
+    let acc = 0;
+    segs.forEach((p, j) => {
+      const v = r.v[p], top = y(acc + v), bottom = y(acc), gap = j ? 2 : 0, h = Math.max(0, bottom - top - gap);
+      acc += v;
+      if (h <= 0) return;
+      const last = j === segs.length - 1, rad = Math.min(4, h, bw / 2);
+      const d = last
+        ? `M${x0},${top + h}V${top + rad}Q${x0},${top} ${x0 + rad},${top}H${x0 + bw - rad}Q${x0 + bw},${top} ${x0 + bw},${top + rad}V${top + h}Z`
+        : `M${x0},${top}H${x0 + bw}V${top + h}H${x0}Z`;
+      add("path", { d, fill: `var(--${p})` });
+    });
+    const hit = add("rect", { x: L + slot * i, y: T, width: slot, height: H - T - B, class: "bar-hit" });
+    hit.addEventListener("pointerenter", () => {
+      const rect = s.getBoundingClientRect();
+      showTip(box, tip, r.full, live.filter(p => r.v[p] != null).map(p => [p, r.v[p]]), tot(r), cx * rect.width / W);
+    });
+    hit.addEventListener("pointerleave", () => { tip.style.display = "none"; });
+  });
+  box.append(s, tip);
 
-  // lines, then end labels nudged apart so they never overlap
+  const best = rows.reduce((a, b) => tot(b) > tot(a) ? b : a);
+  const all = sum(rows, tot);
+  const unit = S.mode === "hour" ? "hour" : "day";
+  const f1 = el("span"); f1.append(document.createTextNode(`Best ${unit}: `), el("b", null, `+${fmt(tot(best))}`), document.createTextNode(` (${best.full})`));
+  const f2 = el("span"); f2.append(document.createTextNode(`Shown here: `), el("b", null, `+${fmt(all)}`), document.createTextNode(` over ${rows.length} ${unit}${rows.length > 1 ? "s" : ""}`));
+  const f3 = el("span"); f3.append(document.createTextNode(`Average: `), el("b", null, `+${fmt(all / rows.length)}`), document.createTextNode(unit === "hour" ? " an hour" : " a day"));
+  foot.append(f1, f2, f3);
+  // the same numbers as a table
+  const t = el("table"), hr = el("tr");
+  hr.append(el("th", null, S.mode === "hour" ? "Hour" : "Day"), ...live.map(p => el("th", "n", NAME[p])), el("th", "n", "All"));
+  t.append(el("thead")); t.tHead.append(hr);
+  const tb = el("tbody");
+  for (const r of rows) { const tr = el("tr"); tr.append(el("td", null, r.full), ...live.map(p => el("td", "n", r.v[p] == null ? "–" : fmt(r.v[p]))), el("td", "n", fmt(tot(r)))); tb.append(tr); }
+  t.append(tb); tbl.append(t);
+}
+
+function totalChart(S, box, foot, tbl, live) {
+  const D = S.D;
+  // fine points from the snapshot log when there are enough, else one point a day
+  let pts = D.recent.length >= 3
+    ? D.recent.map(s => ({ t: Date.parse(s.t), v: Object.fromEntries(live.map(p => [p, s[p]?.[0]])) }))
+    : D.days.map(d => ({ t: Date.parse(d.date + "T23:59:00Z"), v: Object.fromEntries(live.map(p => [p, d[p]?.views])) }));
+  if (pts.length < 2) { box.append(el("div", "empty", "The lines appear after the second update.")); return; }
+  const W = 1000, H = 300, L = 50, R = 96, T = 14, B = 28;
+  const t0 = pts[0].t, t1 = pts.at(-1).t;
+  const sc = scale(Math.max(1, ...pts.flatMap(q => live.map(p => q.v[p] || 0)))), max = sc.max;
+  const x = t => L + (t - t0) / Math.max(1, t1 - t0) * (W - L - R);
+  const y = v => T + (H - T - B) * (1 - v / max);
+  const { s, add } = svgKit(W, H, "Total views on each platform over time");
+  for (let k = 0; k <= sc.n; k++) { const v = sc.step * k; add("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), class: k ? "grid-line" : "baseline" }); add("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end", class: "axis" }, compact(v)); }
+  const span = t1 - t0, df = span > 2 * D1
+    ? new Intl.DateTimeFormat("en", { month: "short", day: "numeric" })
+    : new Intl.DateTimeFormat([], { weekday: "short", hour: "numeric" });
+  for (let k = 0; k <= 5; k++) { const t = t0 + span * k / 5; add("text", { x: x(t), y: H - 8, "text-anchor": k === 0 ? "start" : k === 5 ? "end" : "middle", class: "axis" }, df.format(new Date(t))); }
   const ends = [];
   for (const p of live) {
-    const pts = days.map((d, i) => d[p] ? `${x(i).toFixed(1)},${y(d[p].views).toFixed(1)}` : null).filter(Boolean).join(" ");
-    add("polyline", { points: pts, fill: "none", stroke: `var(--${p})`, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" });
-    const li = days.map((d, i) => d[p] ? i : -1).filter(i => i >= 0).at(-1);
-    ends.push({ p, x: x(li), y: y(days[li][p].views) });
+    const q = pts.filter(z => z.v[p] != null);
+    if (!q.length) continue;
+    add("polyline", { points: q.map(z => `${x(z.t).toFixed(1)},${y(z.v[p]).toFixed(1)}`).join(" "), fill: "none", stroke: `var(--${p})`, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" });
+    ends.push({ p, y: y(q.at(-1).v[p]) });
   }
   ends.sort((a, b) => a.y - b.y);
   for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
   for (const e of ends) add("text", { x: W - R + 8, y: e.y + 4, class: "endlabel" }, NAME[e.p]);
-
   const cross = add("line", { y1: T, y2: H - B, stroke: "var(--text-2)", "stroke-width": 1, "stroke-dasharray": "3 3", visibility: "hidden" });
   const dots = live.map(p => add("circle", { r: 5, fill: `var(--${p})`, stroke: "var(--surface)", "stroke-width": 2, visibility: "hidden" }));
   const hit = add("rect", { x: L, y: T, width: W - L - R, height: H - T - B, fill: "transparent" });
-  box.append(s);
-  const tip = el("div", "tip"); box.append(tip);
+  const tip = el("div", "tip");
+  box.append(s, tip);
+  const tf = new Intl.DateTimeFormat([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
   hit.addEventListener("pointermove", ev => {
     const r = s.getBoundingClientRect(), mx = (ev.clientX - r.left) * W / r.width;
-    const i = Math.max(0, Math.min(days.length - 1, Math.round((mx - L) / ((W - L - R) / (days.length - 1)))));
-    const px = x(i);
+    const t = t0 + (mx - L) / (W - L - R) * (t1 - t0);
+    const q = pts.reduce((a, b) => Math.abs(b.t - t) < Math.abs(a.t - t) ? b : a);
+    const px = x(q.t);
     cross.setAttribute("x1", px); cross.setAttribute("x2", px); cross.setAttribute("visibility", "visible");
-    live.forEach((p, j) => { const d = days[i][p]; dots[j].setAttribute("visibility", d ? "visible" : "hidden"); if (d) { dots[j].setAttribute("cx", px); dots[j].setAttribute("cy", y(d.views)); } });
-    tip.replaceChildren(el("div", null, lab(days[i].date)));
-    for (const p of live) { const d = days[i][p]; if (!d) continue; const row = el("div", "r"); row.append(sw(p), document.createTextNode(NAME[p]), el("b", null, fmt(d.views))); tip.append(row); }
-    tip.style.display = "block";
-    const left = px * r.width / W, w = tip.offsetWidth;
-    tip.style.left = Math.min(Math.max(left + 12, 0), r.width - w) + "px";
-    tip.style.top = "8px";
+    live.forEach((p, j) => { const v = q.v[p]; dots[j].setAttribute("visibility", v != null ? "visible" : "hidden"); if (v != null) { dots[j].setAttribute("cx", px); dots[j].setAttribute("cy", y(v)); } });
+    showTip(box, tip, D.recent.length >= 3 ? tf.format(new Date(q.t)) : new Date(q.t).toISOString().slice(0, 10),
+            live.filter(p => q.v[p] != null).map(p => [p, q.v[p]]), sum(live, p => q.v[p]), px * r.width / W);
   });
   hit.addEventListener("pointerleave", () => { tip.style.display = "none"; cross.setAttribute("visibility", "hidden"); dots.forEach(d => d.setAttribute("visibility", "hidden")); });
+  const first = pts[0], last = pts.at(-1);
+  const f = el("span"); f.append(document.createTextNode("Gained in this view: "), el("b", null, signed(sum(live, p => (last.v[p] || 0) - (first.v[p] || 0)))));
+  foot.append(f);
+  const t = el("table"), hr = el("tr");
+  hr.append(el("th", null, "Time"), ...live.map(p => el("th", "n", NAME[p])), el("th", "n", "All"));
+  t.append(el("thead")); t.tHead.append(hr);
+  const tb = el("tbody");
+  for (const q of pts.slice(-48)) { const tr = el("tr"); tr.append(el("td", null, tf.format(new Date(q.t))), ...live.map(p => el("td", "n", q.v[p] == null ? "–" : fmt(q.v[p]))), el("td", "n", fmt(sum(live, p => q.v[p])))); tb.append(tr); }
+  t.append(tb); tbl.append(t);
 }
 
+// ---------- every video ----------
 const COLS = [["title", "Video"], ["p", "Where"], ["posted", "Posted"], ["views", "Views", 1], ["since_yesterday", "Since yesterday", 1], ["likes", "Likes", 1], ["comments", "Comments", 1]];
 function table(S) {
   const { D, sortKey, desc, only } = S;
-  const rows = P.flatMap(p => (D.platforms[p]?.videos || []).map(v => ({ ...v, p })));
+  const rows = P.flatMap(p => (D.platforms[p]?.videos || []).map(v => ({ ...v, p, posted: v.posted_at || v.posted })));
   const f = S.el("filters"); f.replaceChildren();
   for (const p of [null, ...P]) {
     if (p && !D.platforms[p]) continue;
@@ -280,7 +635,9 @@ function table(S) {
     const t = el("td", "t"), a = el("a", null, r.title || "(no title)"); a.href = r.url; a.target = "_blank"; a.rel = "noopener"; a.title = r.title; t.append(a);
     const w = el("td"), chip = el("span", "chip"); chip.append(sw(r.p), document.createTextNode(NAME[r.p])); w.append(chip);
     const sy = r.since_yesterday;
-    tr.append(t, w, el("td", "muted nw", r.posted || ""), el("td", "n", fmt(r.views)),
+    const when = el("td", "muted nw");
+    if (r.posted_at) when.append(timeEl("", { t: Date.parse(r.posted_at), exact: true, day: r.posted_at.slice(0, 10) })); else when.textContent = r.posted || "";
+    tr.append(t, w, when, el("td", "n", fmt(r.views)),
       el("td", "n " + (sy > 0 ? "up" : "muted"), sy == null ? "–" : (sy > 0 ? "+" : "") + fmt(sy)),
       el("td", "n", fmt(r.likes)), el("td", "n", fmt(r.comments)));
     body.append(tr);
@@ -336,7 +693,6 @@ function compare(S) {
   box.style.gridTemplateColumns = `minmax(230px, 2.2fr) repeat(${live.length}, minmax(112px, 1fr)) 84px`;
   if (!groups.length) { box.append(el("div", "empty", "No Shorts yet.")); return; }
 
-  // who wins most often
   const multi = groups.filter(g => g.best);
   if (multi.length) {
     const wins = Object.fromEntries(live.map(p => [p, multi.filter(g => g.best === p).length]));
@@ -361,7 +717,7 @@ function compare(S) {
     const max = Math.max(1, ...Object.values(g.by).map(v => v.views || 0));
     const name = el("div", "name"); name.setAttribute("role", "cell");
     const a = el("a", null, g.title); a.href = g.url; a.target = "_blank"; a.rel = "noopener"; a.title = g.title;
-    name.append(a, el("div", "muted", g.posted + (live.length > 1 && Object.keys(g.by).length < live.length ? ` · on ${Object.keys(g.by).length} of ${live.length}` : "")));
+    name.append(a, el("div", "muted", g.posted.slice(0, 10) + (live.length > 1 && Object.keys(g.by).length < live.length ? ` · on ${Object.keys(g.by).length} of ${live.length}` : "")));
     box.append(name);
     for (const p of live) {
       const v = g.by[p];
@@ -375,7 +731,7 @@ function compare(S) {
       bar.append(fill);
       const c = cell("cell" + (g.best === p ? " best" : ""), num, bar);
       c.addEventListener("pointerenter", () => {
-        tip.replaceChildren(el("div", null, NAME[p]));
+        tip.replaceChildren(el("div", "h", NAME[p]));
         const share = g.total ? Math.round(100 * v.views / g.total) : 0;
         for (const [k, val] of [["Views", fmt(v.views)], ["Share of this Short", share + "%"], ["Likes", fmt(v.likes || 0)], ["Comments", fmt(v.comments || 0)]]) {
           const r = el("div", "r"); r.append(document.createTextNode(k), el("b", null, val)); tip.append(r);
@@ -392,6 +748,39 @@ function compare(S) {
   }
 }
 
+// ---------- all channels together ----------
+function overview(list) {
+  const box = document.getElementById("overview");
+  box.hidden = list.length < 2;
+  if (box.hidden) return;
+  const q = n => box.querySelector(`[data-el="${n}"]`);
+  const pick = f => list.some(x => f(x.M.all) != null) ? sum(list, x => f(x.M.all)) : null;
+  const stats = q("ov-stats");
+  const tv = stat(stats, "views", "Total views · every channel", "big"); count(tv.v, pick(a => a.views));
+  tv.s.textContent = `${list.length} channels · ${fmt(pick(a => a.videos))} uploads`;
+  const f = stat(stats, "followers", "Total followers"); count(f.v, pick(a => a.followers)); f.s.textContent = "all platforms";
+  const l = stat(stats, "likes", "Total likes"); count(l.v, pick(a => a.likes)); l.s.textContent = `${fmt(pick(a => a.comments))} comments`;
+  const h = stat(stats, "hour", "Views past hour"); count(h.v, pick(a => a.pastHour), signed); h.v.classList.toggle("up", pick(a => a.pastHour) > 0);
+  h.s.textContent = "every channel";
+  const lps = list.map(x => x.M.all.lp).filter(Boolean).sort((a, b) => b.t - a.t);
+  const lp = stat(stats, "posted", "Newest upload"); lp.v.classList.add("time"); lp.v.replaceChildren(timeEl("", lps[0]));
+  lp.s.textContent = list.find(x => x.M.all.lp === lps[0])?.label || "";
+  stat(stats, "pad", "").root.style.visibility = "hidden";
+  const rows = q("ov-rows"); rows.replaceChildren();
+  const head = el("div", "row hd");
+  for (const t of ["Channel", "Views", "Followers", "Likes", "Past hour", "Last posted"]) head.append(el("div", null, t));
+  rows.append(head);
+  for (const x of list) {
+    const r = el("div", "row"), a = el("a", null, x.label); a.href = "#" + x.id;
+    const m = x.M.all;
+    r.append(el("div").appendChild(a).parentNode, el("div", "num", fmt(m.views)), el("div", "num", fmt(m.followers)), el("div", "num", fmt(m.likes)),
+      el("div", "num" + (m.pastHour > 0 ? " up" : ""), m.pastHour == null ? "–" : signed(m.pastHour)), el("div").appendChild(timeEl("muted", m.lp)).parentNode);
+    rows.append(r);
+  }
+  q("ov-hint").textContent = "added up across YouTube, TikTok, Instagram and Facebook";
+}
+
+// ---------- loading ----------
 // sources.json lists the channels, in page order; each one gets its own section:
 // [{"file": "stats.json", "label": "Squirtle Clips", "sub": "Minecraft Shorts"}, ...]
 async function getJSON(name) {
@@ -401,7 +790,7 @@ async function getJSON(name) {
 }
 
 function merge(files) {
-  const out = { checked: null, stale: [], platforms: {}, days: [] };
+  const out = { checked: null, stale: [], platforms: {}, days: [], recent: [] };
   const byDate = {};
   for (const { label, d } of files) {
     if (!out.checked || d.checked > out.checked) out.checked = d.checked;
@@ -422,6 +811,7 @@ function merge(files) {
         r.views += day[p].views || 0; r.followers += day[p].followers || 0;
       }
     }
+    if (files.length === 1) out.recent = (d.recent || []).slice().sort((a, b) => a.t < b.t ? -1 : 1);
   }
   out.days = Object.keys(byDate).sort().map(k => byDate[k]);
   return out;
@@ -431,7 +821,7 @@ function section(label, sub) {
   if (!sections.has(label)) {
     const root = document.getElementById("channel").content.cloneNode(true).firstElementChild;
     root.id = label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-    sections.set(label, { root, el: n => root.querySelector(`[data-el="${n}"]`), D: null, sortKey: "views", desc: true, only: null });
+    sections.set(label, { root, el: n => root.querySelector(`[data-el="${n}"]`), D: null, sortKey: "views", desc: true, only: null, mode: "hour" });
   }
   const S = sections.get(label);
   S.el("name").textContent = label;
@@ -444,18 +834,25 @@ async function load() {
   try { sources = await getJSON("sources.json"); } catch { sources = [{ file: "stats.json", label: "Squirtle Clips", sub: "Minecraft Shorts" }]; }
   const files = await Promise.all(sources.map(s => getJSON(s.file).catch(() => null)));
   const box = document.getElementById("channels");
+  const shownNow = [];
   sources.forEach((s, i) => {
     const d = files[i], label = s.label || d?.label || s.file;
     if (!d?.platforms) return;   // keep whatever that section showed last
     const S = section(label, s.sub);
     S.D = merge([{ label, d }]);
+    // a channel with no hourly numbers yet opens on the daily or total view
+    if (!S.modeSet) { S.modeSet = true; if (S.D.recent.length < 2) S.mode = S.D.days.length > 1 ? "day" : "total"; }
     document.getElementById("status")?.remove();
     if (!S.root.isConnected) {   // keep page order even if an earlier channel loads later
       const next = sources.slice(i + 1).map(x => sections.get(x.label)?.root).find(x => x?.isConnected);
       box.insertBefore(S.root, next || null);
     }
-    stamp(S); tiles(S); chart(S); compare(S); table(S);
+    const M = metrics(S.D);
+    S.M = M;
+    stamp(S); hero(S, M); plats(S, M); chart(S); compare(S); table(S);
   });
+  for (const S of sections.values()) if (S.root.isConnected) shownNow.push({ label: S.el("name").textContent, id: S.root.id, M: S.M });
+  overview(shownNow);
   const shown = [...box.querySelectorAll(".channel")];
   document.getElementById("jump").replaceChildren(...(shown.length < 2 ? [] : shown.map(c => {
     const a = el("a", "", c.querySelector("h1").textContent); a.href = "#" + c.id; return a;
@@ -465,8 +862,8 @@ async function load() {
   if (status) status.textContent = "Waiting for the first update";
 }
 load();
-setInterval(load, 5 * 60 * 1000);
-setInterval(() => sections.forEach(stamp), 60 * 1000);
+setInterval(load, 3 * 60 * 1000);
+setInterval(() => { sections.forEach(stamp); tick(); }, 30 * 1000);
 </script>
 </body>
 </html>
