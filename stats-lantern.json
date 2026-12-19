@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T05:42:58Z",
+ "checked": "2026-12-19T06:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 5,
-   "updated": "2026-12-19T05:42:58Z",
+   "updated": "2026-12-19T06:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,27 +13,27 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 1353,
+     "views": 1355,
      "likes": 25,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 21
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/MDSNyHFHH1I",
-     "views": 167,
+     "views": 166,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     }
    ]
   },
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T05:42:58Z",
+   "updated": "2026-12-19T06:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -41,10 +41,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 131,
+     "views": 132,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -61,7 +61,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 3,
-   "updated": "2026-12-19T05:42:58Z",
+   "updated": "2026-12-19T06:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -69,10 +69,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 962,
-     "likes": 56,
+     "views": 1029,
+     "likes": 59,
      "comments": 0,
-     "since_yesterday": 72
+     "since_yesterday": 139
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -89,7 +89,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T05:42:58Z",
+   "updated": "2026-12-19T06:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -138,15 +138,15 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 1520,
+    "views": 1521,
     "followers": 5
    },
    "tiktok": {
-    "views": 350,
+    "views": 351,
     "followers": 0
    },
    "instagram": {
-    "views": 962,
+    "views": 1029,
     "followers": 3
    },
    "facebook": {
@@ -401,6 +401,29 @@
    "instagram": [
     962,
     61,
+    3
+   ],
+   "facebook": [
+    513,
+    4,
+    0
+   ]
+  },
+  {
+   "t": "2026-12-19T06:02:58Z",
+   "youtube": [
+    1521,
+    29,
+    5
+   ],
+   "tiktok": [
+    351,
+    16,
+    0
+   ],
+   "instagram": [
+    1029,
+    64,
     3
    ],
    "facebook": [
