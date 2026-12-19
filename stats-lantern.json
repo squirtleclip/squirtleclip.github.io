@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T02:42:57Z",
+ "checked": "2026-12-19T03:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 5,
-   "updated": "2026-12-19T02:42:57Z",
+   "followers": 6,
+   "updated": "2026-12-19T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 749,
-     "likes": 22,
+     "views": 939,
+     "likes": 26,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T02:42:57Z",
+   "updated": "2026-12-19T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -41,8 +41,8 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 93,
-     "likes": 1,
+     "views": 103,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -51,8 +51,8 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720793002599353613",
-     "views": 188,
-     "likes": 5,
+     "views": 199,
+     "likes": 6,
      "comments": 0,
      "since_yesterday": null
     }
@@ -61,7 +61,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 2,
-   "updated": "2026-12-19T02:42:57Z",
+   "updated": "2026-12-19T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -69,8 +69,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 579,
-     "likes": 28,
+     "views": 649,
+     "likes": 31,
      "comments": 0,
      "since_yesterday": null
     },
@@ -89,7 +89,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T02:42:57Z",
+   "updated": "2026-12-19T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -119,15 +119,15 @@
   {
    "date": "2026-12-18",
    "youtube": {
-    "views": 907,
-    "followers": 5
+    "views": 1097,
+    "followers": 6
    },
    "tiktok": {
-    "views": 281,
+    "views": 302,
     "followers": 0
    },
    "instagram": {
-    "views": 579,
+    "views": 649,
     "followers": 2
    },
    "facebook": {
@@ -175,6 +175,29 @@
    "instagram": [
     579,
     33,
+    2
+   ],
+   "facebook": [
+    504,
+    4,
+    0
+   ]
+  },
+  {
+   "t": "2026-12-19T03:02:57Z",
+   "youtube": [
+    1097,
+    30,
+    6
+   ],
+   "tiktok": [
+    302,
+    8,
+    0
+   ],
+   "instagram": [
+    649,
+    36,
     2
    ],
    "facebook": [
