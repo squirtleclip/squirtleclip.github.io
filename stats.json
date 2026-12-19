@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-19T23:02:34Z",
+ "checked": "2026-12-19T23:12:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-19T23:02:34Z",
+   "updated": "2026-12-19T23:12:33Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 879,
+     "views": 966,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -33,7 +33,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1354,
+     "views": 1382,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -83,10 +83,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 17979,
+     "views": 18454,
      "likes": 26,
      "comments": 6,
-     "since_yesterday": 16244
+     "since_yesterday": 16719
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -103,10 +103,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 3346,
+     "views": 3380,
      "likes": 23,
      "comments": 1,
-     "since_yesterday": 916
+     "since_yesterday": 950
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T23:02:34Z",
+   "updated": "2026-12-19T23:12:33Z",
    "failing": false,
    "videos": [
     {
@@ -141,7 +141,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 8,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T23:02:34Z",
+   "updated": "2026-12-19T23:12:33Z",
    "failing": false,
    "videos": [
     {
@@ -269,7 +269,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2929,
+     "views": 2930,
      "likes": 43,
      "comments": 0,
      "since_yesterday": null
@@ -349,17 +349,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21912,
+     "views": 21914,
      "likes": 254,
      "comments": 2,
-     "since_yesterday": 447
+     "since_yesterday": 449
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-19T23:02:34Z",
+   "updated": "2026-12-19T23:12:33Z",
    "failing": false,
    "videos": [
     {
@@ -377,7 +377,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 245,
+     "views": 246,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -387,7 +387,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 263,
+     "views": 265,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -397,10 +397,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4039,
+     "views": 4041,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 4035
+     "since_yesterday": 4037
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -517,19 +517,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 29624,
+    "views": 30248,
     "followers": 9
    },
    "tiktok": {
-    "views": 5869,
+    "views": 5870,
     "followers": 3
    },
    "instagram": {
-    "views": 49552,
+    "views": 49555,
     "followers": 4
    },
    "facebook": {
-    "views": 26107,
+    "views": 26112,
     "followers": 20
    }
   }
@@ -2164,6 +2164,29 @@
    ],
    "facebook": [
     26107,
+    216,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-19T23:12:33Z",
+   "youtube": [
+    30248,
+    112,
+    9
+   ],
+   "tiktok": [
+    5870,
+    153,
+    3
+   ],
+   "instagram": [
+    49555,
+    558,
+    4
+   ],
+   "facebook": [
+    26112,
     216,
     20
    ]
