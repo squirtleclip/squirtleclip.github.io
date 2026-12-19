@@ -694,10 +694,9 @@ function moves() {
   if (!list.length) { box.innerHTML = `<div class="empty">No new views or likes in the last update. Check back in 10 minutes.</div>`; return; }
   const tv = list.reduce((a, x) => a + x.g.total, 0), tl = list.reduce((a, x) => a + x.g.likes, 0);
   box.innerHTML = `<div class="sub" style="margin:-4px 0 10px"><b class="up">+${full(tv)}</b> views and <b class="up">+${full(tl)}</b> likes across ${list.length} Short${list.length === 1 ? "" : "s"}</div>
-    <div class="mvgrid">${list.slice(0, 16).map(x => `<button class="mvt" data-s="${x.s.i}" title="${esc(x.s.title)}: +${full(x.g.total)} views, +${full(x.g.likes)} likes">
+    <div class="mvgrid">${list.map(x => `<button class="mvt" data-s="${x.s.i}" title="${esc(x.s.title)}: +${full(x.g.total)} views, +${full(x.g.likes)} likes">
       ${pic(x.s.pic) ? `<img src="${pic(x.s.pic)}" alt="">` : `<span class="noimg"></span>`}
-      ${x.g.total ? `<b class="gv">+${fmt(x.g.total)}</b>` : ""}${x.g.likes ? `<b class="gl">♥${fmt(x.g.likes)}</b>` : ""}<span class="gp">${x.s.on.filter(p => x.g[p] > 0).map(badge).join("")}</span></button>`).join("")}</div>` +
-    (list.length > 16 ? `<div class="sub" style="margin-top:8px">and ${list.length - 16} more</div>` : "");
+      ${x.g.total ? `<b class="gv">+${fmt(x.g.total)}</b>` : ""}${x.g.likes ? `<b class="gl">♥${fmt(x.g.likes)}</b>` : ""}<span class="gp">${x.s.on.filter(p => x.g[p] > 0).map(badge).join("")}</span></button>`).join("")}</div>`;
   wireRows(box);
 }
 function top5() {
