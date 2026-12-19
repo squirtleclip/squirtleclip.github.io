@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-19T17:02:58Z",
+ "checked": "2026-12-19T17:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 5,
-   "updated": "2026-12-19T17:02:58Z",
+   "updated": "2026-12-19T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -33,7 +33,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-19T17:02:58Z",
+   "updated": "2026-12-19T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -41,10 +41,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 167,
-     "likes": 11,
+     "views": 169,
+     "likes": 12,
      "comments": 0,
-     "since_yesterday": 40
+     "since_yesterday": 42
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -61,7 +61,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 5,
-   "updated": "2026-12-19T17:02:58Z",
+   "updated": "2026-12-19T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -69,10 +69,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1574,
+     "views": 1575,
      "likes": 104,
      "comments": 0,
-     "since_yesterday": 684
+     "since_yesterday": 685
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -89,7 +89,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-19T17:02:58Z",
+   "updated": "2026-12-19T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -107,10 +107,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/3579279795582904/",
-     "views": 325,
+     "views": 326,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 28
+     "since_yesterday": 29
     }
    ]
   }
@@ -142,15 +142,15 @@
     "followers": 5
    },
    "tiktok": {
-    "views": 386,
+    "views": 388,
     "followers": 0
    },
    "instagram": {
-    "views": 1574,
+    "views": 1575,
     "followers": 5
    },
    "facebook": {
-    "views": 550,
+    "views": 551,
     "followers": 1
    }
   }
@@ -1164,6 +1164,29 @@
    ],
    "facebook": [
     550,
+    4,
+    1
+   ]
+  },
+  {
+   "t": "2026-12-19T17:22:58Z",
+   "youtube": [
+    1649,
+    30,
+    5
+   ],
+   "tiktok": [
+    388,
+    20,
+    0
+   ],
+   "instagram": [
+    1575,
+    112,
+    5
+   ],
+   "facebook": [
+    551,
     4,
     1
    ]
