@@ -841,7 +841,7 @@ async function load() {
     const S = section(label, s.sub);
     S.D = merge([{ label, d }]);
     // a channel with no hourly numbers yet opens on the daily or total view
-    if (!S.modeSet) { S.modeSet = true; if (S.D.recent.length < 2) S.mode = S.D.days.length > 1 ? "day" : "total"; }
+    if (!S.modeSet) { S.modeSet = true; const r = S.D.recent; if (r.length < 2 || Date.parse(r.at(-1).t) - Date.parse(r[0].t) < H1) S.mode = r.length >= 3 ? "total" : S.D.days.length > 1 ? "day" : "total"; }
     document.getElementById("status")?.remove();
     if (!S.root.isConnected) {   // keep page order even if an earlier channel loads later
       const next = sources.slice(i + 1).map(x => sections.get(x.label)?.root).find(x => x?.isConnected);
