@@ -1,13 +1,23 @@
 {
  "label": "",
- "checked": "2026-12-19T18:13:07Z",
+ "checked": "2026-12-19T18:49:25Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 5,
-   "updated": "2026-12-19T18:13:07Z",
+   "followers": 7,
+   "updated": "2026-12-19T18:49:25Z",
    "failing": false,
    "videos": [
+    {
+     "title": "How to Find Your Friend's Secret Base",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T18:33:46Z",
+     "url": "https://youtube.com/shorts/og67ZXoVvXs",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
      "posted": "2026-12-19",
@@ -23,7 +33,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 909,
+     "views": 1031,
      "likes": 13,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1565,
+     "views": 1567,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 1380
+     "since_yesterday": 1382
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -73,10 +83,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 11602,
+     "views": 13388,
      "likes": 22,
      "comments": 5,
-     "since_yesterday": 9867
+     "since_yesterday": 11653
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -93,27 +103,27 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 3076,
+     "views": 3152,
      "likes": 23,
      "comments": 1,
-     "since_yesterday": 646
+     "since_yesterday": 722
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2542,
+     "views": 2572,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 388
+     "since_yesterday": 418
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-19T18:13:07Z",
+   "updated": "2026-12-19T18:49:25Z",
    "failing": false,
    "videos": [
     {
@@ -121,7 +131,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 2,
+     "views": 4,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -131,7 +141,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:14:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
-     "views": 258,
+     "views": 262,
      "likes": 9,
      "comments": 0,
      "since_yesterday": null
@@ -171,10 +181,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:06:32Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
-     "views": 230,
+     "views": 231,
      "likes": 12,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator.",
@@ -211,25 +221,35 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3786,
+     "views": 3788,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 14
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-19T18:13:07Z",
+   "updated": "2026-12-19T18:49:25Z",
    "failing": false,
    "videos": [
+    {
+     "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-19T18:36:50Z",
+     "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Which gun would you pick?",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:44:35Z",
      "url": "https://www.instagram.com/reel/DhIyToRhRHo/",
-     "views": 1780,
+     "views": 1797,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -239,7 +259,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2810,
+     "views": 2830,
      "likes": 43,
      "comments": 0,
      "since_yesterday": null
@@ -249,30 +269,30 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2223,
+     "views": 2226,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2223
+     "since_yesterday": 2226
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:24:41Z",
      "url": "https://www.instagram.com/reel/DhG7TR-B2mG/",
-     "views": 1715,
+     "views": 1717,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 32
+     "since_yesterday": 34
     },
     {
      "title": "I crashed a plane into the Ender Dragon ✈️🐉",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:59:46Z",
      "url": "https://www.instagram.com/reel/DhG4cxkhkro/",
-     "views": 1625,
+     "views": 1627,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 53
+     "since_yesterday": 55
     },
     {
      "title": "Your friend can't hide from these game rules 👀",
@@ -289,10 +309,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2315,
+     "views": 2318,
      "likes": 26,
      "comments": 2,
-     "since_yesterday": 86
+     "since_yesterday": 89
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -319,17 +339,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21870,
+     "views": 21876,
      "likes": 254,
      "comments": 2,
-     "since_yesterday": 405
+     "since_yesterday": 411
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-19T18:13:07Z",
+   "updated": "2026-12-19T18:49:25Z",
    "failing": false,
    "videos": [
     {
@@ -337,7 +357,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 213,
+     "views": 239,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -347,7 +367,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 241,
+     "views": 251,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -357,10 +377,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 3997,
+     "views": 4008,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 3993
+     "since_yesterday": 4004
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -387,20 +407,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5409,
-     "likes": 54,
+     "views": 5418,
+     "likes": 55,
      "comments": 1,
-     "since_yesterday": 2337
+     "since_yesterday": 2346
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4934,
+     "views": 4938,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 1755
+     "since_yesterday": 1759
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -477,19 +497,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 22025,
-    "followers": 5
+    "views": 24041,
+    "followers": 7
    },
    "tiktok": {
-    "views": 5822,
+    "views": 5831,
     "followers": 3
    },
    "instagram": {
-    "views": 47465,
+    "views": 47518,
     "followers": 4
    },
    "facebook": {
-    "views": 25711,
+    "views": 25771,
     "followers": 20
    }
   }
@@ -1527,6 +1547,29 @@
    "facebook": [
     25711,
     212,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-19T18:49:25Z",
+   "youtube": [
+    24041,
+    102,
+    7
+   ],
+   "tiktok": [
+    5831,
+    152,
+    3
+   ],
+   "instagram": [
+    47518,
+    527,
+    4
+   ],
+   "facebook": [
+    25771,
+    213,
     20
    ]
   }
