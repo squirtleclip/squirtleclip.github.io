@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T17:02:57Z",
+ "checked": "2026-12-20T17:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-20T17:02:57Z",
+   "updated": "2026-12-20T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -73,7 +73,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T17:02:57Z",
+   "updated": "2026-12-20T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -141,7 +141,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T17:02:57Z",
+   "updated": "2026-12-20T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -149,7 +149,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2422,
+     "views": 2429,
      "likes": 83,
      "comments": 0,
      "since_yesterday": null
@@ -209,7 +209,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T17:02:57Z",
+   "updated": "2026-12-20T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -227,10 +227,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 382,
+     "views": 383,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 192
+     "since_yesterday": 193
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -325,11 +325,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 10906,
+    "views": 10913,
     "followers": 15
    },
    "facebook": {
-    "views": 1707,
+    "views": 1708,
     "followers": 4
    }
   }
@@ -2999,6 +2999,29 @@
    ],
    "facebook": [
     1707,
+    17,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T17:22:57Z",
+   "youtube": [
+    5685,
+    98,
+    13
+   ],
+   "tiktok": [
+    1183,
+    80,
+    0
+   ],
+   "instagram": [
+    10913,
+    499,
+    15
+   ],
+   "facebook": [
+    1708,
     17,
     4
    ]
