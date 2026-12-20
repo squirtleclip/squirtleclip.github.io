@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T02:48:09Z",
+ "checked": "2026-12-20T02:58:09Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 16,
-   "updated": "2026-12-20T02:48:09Z",
+   "followers": 18,
+   "updated": "2026-12-20T02:58:09Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 182,
-     "likes": 7,
+     "views": 260,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 241,
-     "likes": 2,
+     "views": 317,
+     "likes": 5,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 518,
+     "views": 519,
      "likes": 10,
      "comments": 0,
      "since_yesterday": null
@@ -53,7 +53,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 1184,
+     "views": 1194,
      "likes": 21,
      "comments": 0,
      "since_yesterday": null
@@ -63,7 +63,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1837,
+     "views": 1875,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -83,20 +83,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 54,
+     "views": 53,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 44
+     "since_yesterday": 43
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 39,
+     "views": 37,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 24
+     "since_yesterday": 22
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -113,20 +113,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 23085,
+     "views": 23171,
      "likes": 29,
      "comments": 6,
-     "since_yesterday": 21350
+     "since_yesterday": 21436
     },
     {
      "title": "Never Throw Snowballs at the Warden",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1777,
+     "views": 1772,
      "likes": 15,
      "comments": 1,
-     "since_yesterday": 565
+     "since_yesterday": 560
     },
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
@@ -143,17 +143,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2778,
+     "views": 2783,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 624
+     "since_yesterday": 629
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T02:48:09Z",
+   "updated": "2026-12-20T02:58:09Z",
    "failing": false,
    "videos": [
     {
@@ -171,7 +171,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 110,
+     "views": 117,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -181,7 +181,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 107,
+     "views": 108,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 6,
-   "updated": "2026-12-20T02:48:09Z",
+   "updated": "2026-12-20T02:58:09Z",
    "failing": false,
    "videos": [
     {
@@ -309,8 +309,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 4,
-     "likes": 0,
+     "views": 63,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -319,8 +319,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 1167,
-     "likes": 27,
+     "views": 1776,
+     "likes": 40,
      "comments": 0,
      "since_yesterday": null
     },
@@ -329,8 +329,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1251,
-     "likes": 17,
+     "views": 1255,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -339,7 +339,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1903,
+     "views": 1904,
      "likes": 35,
      "comments": 0,
      "since_yesterday": null
@@ -359,7 +359,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2972,
+     "views": 2973,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -369,10 +369,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2235,
+     "views": 2237,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2235
+     "since_yesterday": 2237
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -448,8 +448,8 @@
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 20,
-   "updated": "2026-12-20T02:48:09Z",
+   "followers": 21,
+   "updated": "2026-12-20T02:58:09Z",
    "failing": false,
    "videos": [
     {
@@ -457,7 +457,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 157,
+     "views": 204,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -467,7 +467,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 268,
+     "views": 272,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -497,8 +497,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 256,
-     "likes": 2,
+     "views": 259,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -507,7 +507,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 1894,
+     "views": 2014,
      "likes": 25,
      "comments": 0,
      "since_yesterday": null
@@ -517,10 +517,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4062,
+     "views": 4065,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 4058
+     "since_yesterday": 4061
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -567,10 +567,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4875,
+     "views": 4876,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 24
+     "since_yesterday": 25
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -637,20 +637,20 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 37017,
-    "followers": 16
+    "views": 37303,
+    "followers": 18
    },
    "tiktok": {
-    "views": 6101,
+    "views": 6109,
     "followers": 3
    },
    "instagram": {
-    "views": 52080,
+    "views": 52756,
     "followers": 6
    },
    "facebook": {
-    "views": 28435,
-    "followers": 20
+    "views": 28613,
+    "followers": 21
    }
   }
  ],
@@ -2792,6 +2792,29 @@
     28435,
     246,
     20
+   ]
+  },
+  {
+   "t": "2026-12-20T02:58:09Z",
+   "youtube": [
+    37303,
+    152,
+    18
+   ],
+   "tiktok": [
+    6109,
+    157,
+    3
+   ],
+   "instagram": [
+    52756,
+    623,
+    6
+   ],
+   "facebook": [
+    28613,
+    247,
+    21
    ]
   }
  ]
