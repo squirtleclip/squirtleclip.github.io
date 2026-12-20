@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T23:41:08Z",
+ "checked": "2026-12-20T23:51:08Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 53,
-   "updated": "2026-12-20T23:41:08Z",
+   "followers": 52,
+   "updated": "2026-12-20T23:51:08Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 26106,
-     "likes": 536,
+     "views": 26160,
+     "likes": 535,
      "comments": 3,
-     "since_yesterday": 25370
+     "since_yesterday": 25424
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -63,20 +63,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:33:46Z",
      "url": "https://youtube.com/shorts/og67ZXoVvXs",
-     "views": 19,
-     "likes": 1,
+     "views": 21,
+     "likes": 0,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 13
     },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 13478,
+     "views": 13584,
      "likes": 132,
      "comments": 0,
-     "since_yesterday": 11543
+     "since_yesterday": 11649
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -173,7 +173,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T23:41:08Z",
+   "updated": "2026-12-20T23:51:08Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 352,
+     "views": 353,
      "likes": 22,
      "comments": 2,
      "since_yesterday": null
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 9,
-   "updated": "2026-12-20T23:41:08Z",
+   "updated": "2026-12-20T23:51:08Z",
    "failing": false,
    "videos": [
     {
@@ -349,7 +349,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:42:26Z",
      "url": "https://www.instagram.com/reel/DhLdsEqh1xF/",
-     "views": 1925,
+     "views": 1926,
      "likes": 27,
      "comments": 1,
      "since_yesterday": null
@@ -359,30 +359,30 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2764,
+     "views": 2768,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 829
+     "since_yesterday": 833
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38365,
+     "views": 38397,
      "likes": 491,
      "comments": 0,
-     "since_yesterday": 32860
+     "since_yesterday": 32892
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3642,
+     "views": 3646,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 1364
+     "since_yesterday": 1368
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -449,10 +449,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:59:46Z",
      "url": "https://www.instagram.com/reel/DhG4cxkhkro/",
-     "views": 1640,
+     "views": 1645,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 11
     },
     {
      "title": "Your friend can't hide from these game rules 👀",
@@ -509,7 +509,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 25,
-   "updated": "2026-12-20T23:41:08Z",
+   "updated": "2026-12-20T23:51:08Z",
    "failing": false,
    "videos": [
     {
@@ -517,8 +517,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 1991,
-     "likes": 31,
+     "views": 2166,
+     "likes": 34,
      "comments": 1,
      "since_yesterday": null
     },
@@ -537,20 +537,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 4940,
+     "views": 4941,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4706
+     "since_yesterday": 4707
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4771,
+     "views": 4773,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4477
+     "since_yesterday": 4479
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -567,10 +567,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 303,
+     "views": 304,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 69
+     "since_yesterday": 70
     },
     {
      "title": "I tested over 40 guns from the Guns++ mod on a Warden. One needs 1,000 shots, the AWP need",
@@ -627,10 +627,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5522,
+     "views": 5523,
      "likes": 57,
      "comments": 1,
-     "since_yesterday": 39
+     "since_yesterday": 40
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -736,19 +736,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 86726,
-    "followers": 53
+    "views": 86888,
+    "followers": 52
    },
    "tiktok": {
-    "views": 6749,
+    "views": 6750,
     "followers": 3
    },
    "instagram": {
-    "views": 98737,
+    "views": 98783,
     "followers": 9
    },
    "facebook": {
-    "views": 43079,
+    "views": 43259,
     "followers": 25
    }
   }
@@ -5673,6 +5673,29 @@
    "facebook": [
     43079,
     385,
+    25
+   ]
+  },
+  {
+   "t": "2026-12-20T23:51:08Z",
+   "youtube": [
+    86888,
+    838,
+    52
+   ],
+   "tiktok": [
+    6750,
+    197,
+    3
+   ],
+   "instagram": [
+    98783,
+    1246,
+    9
+   ],
+   "facebook": [
+    43259,
+    388,
     25
    ]
   }
