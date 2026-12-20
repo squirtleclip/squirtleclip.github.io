@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T03:22:57Z",
+ "checked": "2026-12-20T03:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 11,
-   "updated": "2026-12-20T03:22:57Z",
+   "updated": "2026-12-20T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 260,
-     "likes": 7,
+     "views": 323,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,7 +63,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T03:22:57Z",
+   "updated": "2026-12-20T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -71,7 +71,7 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721209931235380493",
-     "views": 40,
+     "views": 47,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -121,7 +121,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 10,
-   "updated": "2026-12-20T03:22:57Z",
+   "updated": "2026-12-20T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -129,8 +129,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 336,
-     "likes": 14,
+     "views": 1693,
+     "likes": 50,
      "comments": 0,
      "since_yesterday": null
     },
@@ -139,8 +139,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2021,
-     "likes": 127,
+     "views": 2029,
+     "likes": 128,
      "comments": 1,
      "since_yesterday": null
     },
@@ -149,8 +149,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1328,
-     "likes": 44,
+     "views": 1390,
+     "likes": 45,
      "comments": 0,
      "since_yesterday": null
     },
@@ -159,10 +159,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1739,
+     "views": 1740,
      "likes": 122,
      "comments": 0,
-     "since_yesterday": 849
+     "since_yesterday": 850
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -179,7 +179,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-20T03:22:57Z",
+   "updated": "2026-12-20T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -187,7 +187,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 27,
+     "views": 31,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -197,7 +197,7 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 280,
+     "views": 283,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -258,19 +258,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 3584,
+    "views": 3647,
     "followers": 11
    },
    "tiktok": {
-    "views": 829,
+    "views": 836,
     "followers": 0
    },
    "instagram": {
-    "views": 5424,
+    "views": 6852,
     "followers": 10
    },
    "facebook": {
-    "views": 1081,
+    "views": 1088,
     "followers": 3
    }
   }
@@ -1997,6 +1997,29 @@
    ],
    "facebook": [
     1081,
+    10,
+    3
+   ]
+  },
+  {
+   "t": "2026-12-20T03:42:57Z",
+   "youtube": [
+    3647,
+    73,
+    11
+   ],
+   "tiktok": [
+    836,
+    56,
+    0
+   ],
+   "instagram": [
+    6852,
+    354,
+    10
+   ],
+   "facebook": [
+    1088,
     10,
     3
    ]
