@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T19:22:57Z",
+ "checked": "2026-12-20T19:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-20T19:22:57Z",
+   "updated": "2026-12-20T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1094,
+     "views": 1103,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1135,
+     "views": 1136,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 491
+     "since_yesterday": 492
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -53,20 +53,20 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1161,
+     "views": 1162,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 64
+     "since_yesterday": 65
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 1474,
+     "views": 1477,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 9
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T19:22:57Z",
+   "updated": "2026-12-20T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T19:22:57Z",
+   "updated": "2026-12-20T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -169,8 +169,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 1652,
-     "likes": 54,
+     "views": 1835,
+     "likes": 61,
      "comments": 0,
      "since_yesterday": null
     },
@@ -179,7 +179,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2462,
+     "views": 2463,
      "likes": 83,
      "comments": 0,
      "since_yesterday": null
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T19:22:57Z",
+   "updated": "2026-12-20T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 108,
+     "views": 121,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -267,20 +267,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 387,
+     "views": 391,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 197
+     "since_yesterday": 201
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 295,
+     "views": 296,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -357,7 +357,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 6684,
+    "views": 6698,
     "followers": 15
    },
    "tiktok": {
@@ -365,11 +365,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 12644,
+    "views": 12828,
     "followers": 15
    },
    "facebook": {
-    "views": 1821,
+    "views": 1839,
     "followers": 4
    }
   }
@@ -3200,6 +3200,29 @@
    ],
    "facebook": [
     1821,
+    17,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T19:42:57Z",
+   "youtube": [
+    6698,
+    116,
+    15
+   ],
+   "tiktok": [
+    1368,
+    96,
+    0
+   ],
+   "instagram": [
+    12828,
+    563,
+    15
+   ],
+   "facebook": [
+    1839,
     17,
     4
    ]
