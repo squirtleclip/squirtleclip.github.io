@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T03:48:06Z",
+ "checked": "2026-12-20T04:01:50Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 18,
-   "updated": "2026-12-20T03:48:06Z",
+   "followers": 21,
+   "updated": "2026-12-20T04:01:50Z",
    "failing": false,
    "videos": [
     {
@@ -23,8 +23,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 481,
-     "likes": 12,
+     "views": 528,
+     "likes": 15,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,8 +33,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 486,
-     "likes": 12,
+     "views": 548,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,8 +63,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 1597,
-     "likes": 18,
+     "views": 1717,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -73,7 +73,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1942,
+     "views": 1952,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -93,20 +93,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 58,
+     "views": 54,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 48
+     "since_yesterday": 44
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 40,
+     "views": 39,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 24
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -123,10 +123,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 23695,
+     "views": 23860,
      "likes": 29,
      "comments": 6,
-     "since_yesterday": 21960
+     "since_yesterday": 22125
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -153,19 +153,29 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2782,
+     "views": 2778,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 628
+     "since_yesterday": 624
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T03:48:06Z",
+   "updated": "2026-12-20T04:01:50Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-20T03:49:42Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7721228353180536095",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Lightning does something different to every Minecraft mob, and turtles get the worst deal.",
      "posted": "2026-12-19",
@@ -181,7 +191,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 167,
+     "views": 183,
      "likes": 11,
      "comments": 0,
      "since_yesterday": null
@@ -311,7 +321,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 7,
-   "updated": "2026-12-20T03:48:06Z",
+   "updated": "2026-12-20T04:01:50Z",
    "failing": false,
    "videos": [
     {
@@ -329,8 +339,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 2470,
-     "likes": 35,
+     "views": 2704,
+     "likes": 37,
      "comments": 0,
      "since_yesterday": null
     },
@@ -339,7 +349,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 2000,
+     "views": 2058,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -349,7 +359,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1258,
+     "views": 1261,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -359,7 +369,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1907,
+     "views": 1910,
      "likes": 35,
      "comments": 0,
      "since_yesterday": null
@@ -379,7 +389,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2977,
+     "views": 2980,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -389,10 +399,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2239,
+     "views": 2241,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2239
+     "since_yesterday": 2241
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -469,15 +479,25 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 21,
-   "updated": "2026-12-20T03:48:06Z",
+   "updated": "2026-12-20T04:01:50Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-20T03:48:28Z",
+     "url": "https://www.facebook.com/reel/3626365604185040/",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Lightning does something different to every Minecraft mob. Pigs, villagers, creepers, moos",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 227,
+     "views": 228,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -487,7 +507,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 282,
+     "views": 284,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -497,8 +517,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:59Z",
      "url": "https://www.facebook.com/reel/1684394573229534/",
-     "views": 210,
-     "likes": 3,
+     "views": 212,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -527,7 +547,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 2545,
+     "views": 2690,
      "likes": 28,
      "comments": 0,
      "since_yesterday": null
@@ -537,10 +557,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4068,
+     "views": 4069,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 4064
+     "since_yesterday": 4065
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -567,10 +587,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5479,
+     "views": 5480,
      "likes": 56,
      "comments": 1,
-     "since_yesterday": 2407
+     "since_yesterday": 2408
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -657,19 +677,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 38782,
-    "followers": 18
+    "views": 39177,
+    "followers": 21
    },
    "tiktok": {
-    "views": 6166,
+    "views": 6182,
     "followers": 3
    },
    "instagram": {
-    "views": 55406,
+    "views": 55709,
     "followers": 7
    },
    "facebook": {
-    "views": 29192,
+    "views": 29345,
     "followers": 21
    }
   }
@@ -2949,6 +2969,29 @@
    "facebook": [
     29192,
     251,
+    21
+   ]
+  },
+  {
+   "t": "2026-12-20T04:01:50Z",
+   "youtube": [
+    39177,
+    173,
+    21
+   ],
+   "tiktok": [
+    6182,
+    167,
+    3
+   ],
+   "instagram": [
+    55709,
+    663,
+    7
+   ],
+   "facebook": [
+    29345,
+    252,
     21
    ]
   }
