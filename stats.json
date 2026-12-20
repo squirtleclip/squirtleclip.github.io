@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T04:42:41Z",
+ "checked": "2026-12-20T04:52:40Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 22,
-   "updated": "2026-12-20T04:42:41Z",
+   "updated": "2026-12-20T04:52:40Z",
    "failing": false,
    "videos": [
     {
@@ -23,9 +23,9 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 685,
+     "views": 736,
      "likes": 25,
-     "comments": 0,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -34,7 +34,7 @@
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
      "views": 608,
-     "likes": 20,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,7 +63,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 1894,
+     "views": 1935,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -73,7 +73,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 2014,
+     "views": 2028,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -103,10 +103,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:57:38Z",
      "url": "https://youtube.com/shorts/bagg8N9fFlA",
-     "views": 40,
+     "views": 42,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 27
     },
     {
      "title": "The Chest Trap Your Friend Can't Escape",
@@ -123,10 +123,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 24047,
+     "views": 24098,
      "likes": 29,
      "comments": 6,
-     "since_yesterday": 22312
+     "since_yesterday": 22363
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -153,17 +153,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2782,
+     "views": 2783,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 628
+     "since_yesterday": 629
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T04:42:41Z",
+   "updated": "2026-12-20T04:52:40Z",
    "failing": false,
    "videos": [
     {
@@ -191,7 +191,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 194,
+     "views": 196,
      "likes": 12,
      "comments": 0,
      "since_yesterday": null
@@ -201,7 +201,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 112,
+     "views": 113,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 7,
-   "updated": "2026-12-20T04:42:41Z",
+   "updated": "2026-12-20T04:52:40Z",
    "failing": false,
    "videos": [
     {
@@ -329,8 +329,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 1463,
-     "likes": 20,
+     "views": 1935,
+     "likes": 29,
      "comments": 0,
      "since_yesterday": null
     },
@@ -339,8 +339,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 5004,
-     "likes": 61,
+     "views": 5505,
+     "likes": 69,
      "comments": 0,
      "since_yesterday": null
     },
@@ -349,8 +349,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 2239,
-     "likes": 48,
+     "views": 2278,
+     "likes": 50,
      "comments": 0,
      "since_yesterday": null
     },
@@ -369,7 +369,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1917,
+     "views": 1919,
      "likes": 35,
      "comments": 0,
      "since_yesterday": null
@@ -399,10 +399,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2247,
+     "views": 2249,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2247
+     "since_yesterday": 2249
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -449,10 +449,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7450,
+     "views": 7451,
      "likes": 54,
      "comments": 1,
-     "since_yesterday": 111
+     "since_yesterday": 112
     },
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊",
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 21,
-   "updated": "2026-12-20T04:42:41Z",
+   "updated": "2026-12-20T04:52:40Z",
    "failing": false,
    "videos": [
     {
@@ -497,7 +497,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 232,
+     "views": 234,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -507,7 +507,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 290,
+     "views": 294,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -517,7 +517,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:59Z",
      "url": "https://www.facebook.com/reel/1684394573229534/",
-     "views": 214,
+     "views": 216,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -537,7 +537,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 263,
+     "views": 264,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -547,8 +547,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 3057,
-     "likes": 33,
+     "views": 3164,
+     "likes": 35,
      "comments": 0,
      "since_yesterday": null
     },
@@ -557,10 +557,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4072,
+     "views": 4074,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 4068
+     "since_yesterday": 4070
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -677,19 +677,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 39880,
+    "views": 40040,
     "followers": 22
    },
    "tiktok": {
-    "views": 6199,
+    "views": 6202,
     "followers": 3
    },
    "instagram": {
-    "views": 59683,
+    "views": 60700,
     "followers": 7
    },
    "facebook": {
-    "views": 29734,
+    "views": 29852,
     "followers": 21
    }
   }
@@ -3084,6 +3084,29 @@
    "facebook": [
     29734,
     257,
+    21
+   ]
+  },
+  {
+   "t": "2026-12-20T04:52:40Z",
+   "youtube": [
+    40040,
+    183,
+    22
+   ],
+   "tiktok": [
+    6202,
+    168,
+    3
+   ],
+   "instagram": [
+    60700,
+    730,
+    7
+   ],
+   "facebook": [
+    29852,
+    259,
     21
    ]
   }
