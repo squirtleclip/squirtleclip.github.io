@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T19:23:45Z",
+ "checked": "2026-12-20T19:36:36Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 59,
-   "updated": "2026-12-20T19:23:45Z",
+   "updated": "2026-12-20T19:36:36Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -23,30 +23,30 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 11,
+     "views": 12,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 22175,
-     "likes": 519,
+     "views": 22787,
+     "likes": 521,
      "comments": 3,
-     "since_yesterday": 21439
+     "since_yesterday": 22051
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1383,
+     "views": 1387,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 775
+     "since_yesterday": 779
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
@@ -63,50 +63,50 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:33:46Z",
      "url": "https://youtube.com/shorts/og67ZXoVvXs",
-     "views": 15,
+     "views": 16,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 9601,
-     "likes": 137,
+     "views": 9905,
+     "likes": 139,
      "comments": 0,
-     "since_yesterday": 7666
+     "since_yesterday": 7970
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3271,
+     "views": 3274,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 1243
+     "since_yesterday": 1246
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1629,
+     "views": 1633,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 39
+     "since_yesterday": 43
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 83,
+     "views": 85,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 27
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -143,10 +143,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1859,
-     "likes": 19,
+     "views": 1863,
+     "likes": 20,
      "comments": 1,
-     "since_yesterday": 33
+     "since_yesterday": 37
     },
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
@@ -173,7 +173,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T19:23:45Z",
+   "updated": "2026-12-20T19:36:36Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 226,
+     "views": 239,
      "likes": 16,
      "comments": 1,
      "since_yesterday": null
@@ -211,10 +211,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 262,
+     "views": 263,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 66
+     "since_yesterday": 67
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -261,10 +261,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-19T04:41:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720870673417063693",
-     "views": 135,
-     "likes": 1,
+     "views": 136,
+     "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "I gave piglins 1,000 gold... they gave me 925 gravel. Only 90 ender pearls (about 1 per 11",
@@ -301,10 +301,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:56:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
-     "views": 259,
+     "views": 260,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Never throw snowballs at the Warden. The first one distracts it, but every throw puts YOU ",
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 9,
-   "updated": "2026-12-20T19:23:45Z",
+   "updated": "2026-12-20T19:36:36Z",
    "failing": false,
    "videos": [
     {
@@ -349,7 +349,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:42:26Z",
      "url": "https://www.instagram.com/reel/DhLdsEqh1xF/",
-     "views": 1903,
+     "views": 1906,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -359,30 +359,30 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2723,
+     "views": 2728,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 788
+     "since_yesterday": 793
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 36394,
-     "likes": 448,
+     "views": 36553,
+     "likes": 450,
      "comments": 0,
-     "since_yesterday": 30889
+     "since_yesterday": 31048
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3480,
+     "views": 3493,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 1202
+     "since_yesterday": 1215
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -399,10 +399,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 2271,
+     "views": 2272,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 352
+     "since_yesterday": 353
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Which gun would you pick?",
@@ -419,10 +419,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 3305,
+     "views": 3307,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 321
+     "since_yesterday": 323
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄",
@@ -499,17 +499,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22157,
+     "views": 22160,
      "likes": 255,
      "comments": 2,
-     "since_yesterday": 210
+     "since_yesterday": 213
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 24,
-   "updated": "2026-12-20T19:23:45Z",
+   "updated": "2026-12-20T19:36:36Z",
    "failing": false,
    "videos": [
     {
@@ -517,7 +517,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 269,
+     "views": 270,
      "likes": 4,
      "comments": 1,
      "since_yesterday": null
@@ -537,20 +537,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 4911,
+     "views": 4912,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4677
+     "since_yesterday": 4678
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4741,
+     "views": 4742,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4447
+     "since_yesterday": 4448
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -567,20 +567,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 298,
+     "views": 299,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 64
+     "since_yesterday": 65
     },
     {
      "title": "I tested over 40 guns from the Guns++ mod on a Warden. One needs 1,000 shots, the AWP need",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 384,
+     "views": 385,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 120
+     "since_yesterday": 121
     },
     {
      "title": "Your dropped items vanish after 5 minutes... unless you run 250 blocks away. The timer onl",
@@ -736,19 +736,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 78572,
+    "views": 79508,
     "followers": 59
    },
    "tiktok": {
-    "views": 6581,
+    "views": 6597,
     "followers": 3
    },
    "instagram": {
-    "views": 96458,
+    "views": 96644,
     "followers": 9
    },
    "facebook": {
-    "views": 41277,
+    "views": 41282,
     "followers": 24
    }
   }
@@ -5074,6 +5074,29 @@
    ],
    "facebook": [
     41277,
+    358,
+    24
+   ]
+  },
+  {
+   "t": "2026-12-20T19:36:36Z",
+   "youtube": [
+    79508,
+    829,
+    59
+   ],
+   "tiktok": [
+    6597,
+    190,
+    3
+   ],
+   "instagram": [
+    96644,
+    1185,
+    9
+   ],
+   "facebook": [
+    41282,
     358,
     24
    ]
