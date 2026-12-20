@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T05:42:57Z",
+ "checked": "2026-12-20T06:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 12,
-   "updated": "2026-12-20T05:42:57Z",
+   "updated": "2026-12-20T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
      "views": 645,
-     "likes": 18,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": 1
     },
@@ -23,10 +23,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 613,
+     "views": 719,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 50
+     "since_yesterday": 156
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -63,7 +63,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T05:42:57Z",
+   "updated": "2026-12-20T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -81,10 +81,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 185,
+     "views": 186,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -121,7 +121,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 11,
-   "updated": "2026-12-20T05:42:57Z",
+   "updated": "2026-12-20T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -129,10 +129,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 2864,
+     "views": 2883,
      "likes": 92,
      "comments": 0,
-     "since_yesterday": 71
+     "since_yesterday": 90
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -178,8 +178,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 3,
-   "updated": "2026-12-20T05:42:57Z",
+   "followers": 4,
+   "updated": "2026-12-20T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -187,10 +187,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 238,
+     "views": 241,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 48
+     "since_yesterday": 51
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -277,20 +277,20 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 4042,
+    "views": 4148,
     "followers": 12
    },
    "tiktok": {
-    "views": 883,
+    "views": 884,
     "followers": 0
    },
    "instagram": {
-    "views": 8275,
+    "views": 8294,
     "followers": 11
    },
    "facebook": {
-    "views": 1297,
-    "followers": 3
+    "views": 1300,
+    "followers": 4
    }
   }
  ],
@@ -2179,6 +2179,29 @@
     1297,
     10,
     3
+   ]
+  },
+  {
+   "t": "2026-12-20T06:02:57Z",
+   "youtube": [
+    4148,
+    81,
+    12
+   ],
+   "tiktok": [
+    884,
+    61,
+    0
+   ],
+   "instagram": [
+    8294,
+    405,
+    11
+   ],
+   "facebook": [
+    1300,
+    10,
+    4
    ]
   }
  ]
