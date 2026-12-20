@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T14:02:57Z",
+ "checked": "2026-12-20T14:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-20T14:02:57Z",
+   "updated": "2026-12-20T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -73,7 +73,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T14:02:57Z",
+   "updated": "2026-12-20T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -81,8 +81,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721359458152107278",
-     "views": 164,
-     "likes": 8,
+     "views": 188,
+     "likes": 9,
      "comments": 0,
      "since_yesterday": null
     },
@@ -91,10 +91,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721209931235380493",
-     "views": 105,
+     "views": 107,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 21
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -121,10 +121,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 193,
+     "views": 194,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -141,7 +141,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 11,
-   "updated": "2026-12-20T14:02:57Z",
+   "updated": "2026-12-20T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -149,8 +149,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 358,
-     "likes": 7,
+     "views": 1175,
+     "likes": 38,
      "comments": 0,
      "since_yesterday": null
     },
@@ -159,10 +159,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 2956,
-     "likes": 96,
+     "views": 2960,
+     "likes": 97,
      "comments": 0,
-     "since_yesterday": 163
+     "since_yesterday": 167
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -189,10 +189,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1767,
+     "views": 1768,
      "likes": 125,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -209,7 +209,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T14:02:57Z",
+   "updated": "2026-12-20T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -217,8 +217,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29653696730961370/",
-     "views": 30,
-     "likes": 0,
+     "views": 184,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -227,20 +227,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 370,
+     "views": 373,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 180
+     "since_yesterday": 183
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 292,
+     "views": 293,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -321,15 +321,15 @@
     "followers": 13
    },
    "tiktok": {
-    "views": 1066,
+    "views": 1093,
     "followers": 0
    },
    "instagram": {
-    "views": 8798,
+    "views": 9620,
     "followers": 11
    },
    "facebook": {
-    "views": 1494,
+    "views": 1652,
     "followers": 4
    }
   }
@@ -2793,6 +2793,29 @@
    "facebook": [
     1494,
     12,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T14:22:57Z",
+   "youtube": [
+    5596,
+    89,
+    13
+   ],
+   "tiktok": [
+    1093,
+    74,
+    0
+   ],
+   "instagram": [
+    9620,
+    452,
+    11
+   ],
+   "facebook": [
+    1652,
+    15,
     4
    ]
   }
