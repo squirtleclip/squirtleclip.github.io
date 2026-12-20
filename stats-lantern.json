@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T10:42:58Z",
+ "checked": "2026-12-20T11:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 12,
-   "updated": "2026-12-20T10:42:58Z",
+   "updated": "2026-12-20T11:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1126,
+     "views": 1131,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 482
+     "since_yesterday": 487
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -53,17 +53,17 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/MDSNyHFHH1I",
-     "views": 203,
+     "views": 205,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 7
     }
    ]
   },
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T10:42:58Z",
+   "updated": "2026-12-20T11:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -121,7 +121,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 11,
-   "updated": "2026-12-20T10:42:58Z",
+   "updated": "2026-12-20T11:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -129,10 +129,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 2936,
+     "views": 2938,
      "likes": 95,
      "comments": 0,
-     "since_yesterday": 143
+     "since_yesterday": 145
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -149,10 +149,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1623,
+     "views": 1624,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 31
+     "since_yesterday": 32
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -179,7 +179,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T10:42:58Z",
+   "updated": "2026-12-20T11:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -187,10 +187,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 358,
+     "views": 360,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 168
+     "since_yesterday": 170
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -277,7 +277,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 4993,
+    "views": 5000,
     "followers": 12
    },
    "tiktok": {
@@ -285,11 +285,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 8397,
+    "views": 8400,
     "followers": 11
    },
    "facebook": {
-    "views": 1437,
+    "views": 1439,
     "followers": 4
    }
   }
@@ -2522,6 +2522,29 @@
    ],
    "facebook": [
     1437,
+    12,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T11:02:58Z",
+   "youtube": [
+    5000,
+    81,
+    12
+   ],
+   "tiktok": [
+    890,
+    63,
+    0
+   ],
+   "instagram": [
+    8400,
+    412,
+    11
+   ],
+   "facebook": [
+    1439,
     12,
     4
    ]
