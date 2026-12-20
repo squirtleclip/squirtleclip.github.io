@@ -1,20 +1,30 @@
 {
  "label": "",
- "checked": "2026-12-20T03:38:06Z",
+ "checked": "2026-12-20T03:48:06Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 18,
-   "updated": "2026-12-20T03:38:06Z",
+   "updated": "2026-12-20T03:48:06Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Golem Robs Your Friend While They Guard The Door",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-20T03:45:04Z",
+     "url": "https://youtube.com/shorts/q73l9kOLPF0",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 306,
-     "likes": 11,
+     "views": 481,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -53,7 +63,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 1493,
+     "views": 1597,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -63,7 +73,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1931,
+     "views": 1942,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -73,20 +83,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1588,
+     "views": 1590,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 1403
+     "since_yesterday": 1405
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 53,
+     "views": 58,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 48
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -113,10 +123,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 23586,
+     "views": 23695,
      "likes": 29,
      "comments": 6,
-     "since_yesterday": 21851
+     "since_yesterday": 21960
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -153,7 +163,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T03:38:06Z",
+   "updated": "2026-12-20T03:48:06Z",
    "failing": false,
    "videos": [
     {
@@ -171,8 +181,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 162,
-     "likes": 9,
+     "views": 167,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -211,7 +221,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:14:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
-     "views": 275,
+     "views": 276,
      "likes": 9,
      "comments": 0,
      "since_yesterday": null
@@ -301,16 +311,26 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 7,
-   "updated": "2026-12-20T03:38:06Z",
+   "updated": "2026-12-20T03:48:06Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-20T03:46:55Z",
+     "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 2200,
-     "likes": 33,
+     "views": 2470,
+     "likes": 35,
      "comments": 0,
      "since_yesterday": null
     },
@@ -319,8 +339,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 1952,
-     "likes": 43,
+     "views": 2000,
+     "likes": 44,
      "comments": 0,
      "since_yesterday": null
     },
@@ -329,8 +349,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1256,
-     "likes": 18,
+     "views": 1258,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -359,7 +379,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2975,
+     "views": 2977,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -399,10 +419,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:08:09Z",
      "url": "https://www.instagram.com/reel/DhGrrCMhvvO/",
-     "views": 2017,
+     "views": 2019,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 65
+     "since_yesterday": 67
     },
     {
      "title": "The chest trap your friend can't escape 💎",
@@ -449,7 +469,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 21,
-   "updated": "2026-12-20T03:38:06Z",
+   "updated": "2026-12-20T03:48:06Z",
    "failing": false,
    "videos": [
     {
@@ -457,7 +477,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 226,
+     "views": 227,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -467,7 +487,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 281,
+     "views": 282,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -507,7 +527,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 2431,
+     "views": 2545,
      "likes": 28,
      "comments": 0,
      "since_yesterday": null
@@ -517,10 +537,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4066,
-     "likes": 52,
+     "views": 4068,
+     "likes": 53,
      "comments": 0,
-     "since_yesterday": 4062
+     "since_yesterday": 4064
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -637,19 +657,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 38376,
+    "views": 38782,
     "followers": 18
    },
    "tiktok": {
-    "views": 6160,
+    "views": 6166,
     "followers": 3
    },
    "instagram": {
-    "views": 55082,
+    "views": 55406,
     "followers": 7
    },
    "facebook": {
-    "views": 29074,
+    "views": 29192,
     "followers": 21
    }
   }
@@ -2906,6 +2926,29 @@
    "facebook": [
     29074,
     250,
+    21
+   ]
+  },
+  {
+   "t": "2026-12-20T03:48:06Z",
+   "youtube": [
+    38782,
+    162,
+    18
+   ],
+   "tiktok": [
+    6166,
+    167,
+    3
+   ],
+   "instagram": [
+    55406,
+    661,
+    7
+   ],
+   "facebook": [
+    29192,
+    251,
     21
    ]
   }
