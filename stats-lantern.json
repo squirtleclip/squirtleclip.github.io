@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T20:22:58Z",
+ "checked": "2026-12-20T20:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-20T20:22:58Z",
+   "updated": "2026-12-20T20:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 758,
+     "views": 787,
      "likes": 14,
      "comments": 0,
      "since_yesterday": null
@@ -33,30 +33,30 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1136,
+     "views": 1135,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 492
+     "since_yesterday": 491
     },
     {
      "title": "He Only Stands There When It Rains",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1064,
+     "views": 1062,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 501
+     "since_yesterday": 499
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1162,
+     "views": 1161,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 65
+     "since_yesterday": 64
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T20:22:58Z",
+   "updated": "2026-12-20T20:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T20:22:58Z",
+   "updated": "2026-12-20T20:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -169,8 +169,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2175,
-     "likes": 70,
+     "views": 2213,
+     "likes": 71,
      "comments": 0,
      "since_yesterday": null
     },
@@ -189,20 +189,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3003,
+     "views": 3004,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 210
+     "since_yesterday": 211
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2098,
+     "views": 2099,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 55
+     "since_yesterday": 56
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T20:22:58Z",
+   "updated": "2026-12-20T20:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 149,
+     "views": 181,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -357,7 +357,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 6911,
+    "views": 6936,
     "followers": 15
    },
    "tiktok": {
@@ -365,11 +365,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13185,
+    "views": 13225,
     "followers": 15
    },
    "facebook": {
-    "views": 1870,
+    "views": 1902,
     "followers": 4
    }
   }
@@ -3269,6 +3269,29 @@
    ],
    "facebook": [
     1870,
+    18,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T20:42:58Z",
+   "youtube": [
+    6936,
+    118,
+    15
+   ],
+   "tiktok": [
+    1370,
+    96,
+    0
+   ],
+   "instagram": [
+    13225,
+    573,
+    15
+   ],
+   "facebook": [
+    1902,
     18,
     4
    ]
