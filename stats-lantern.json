@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T23:02:57Z",
+ "checked": "2026-12-20T23:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-20T23:02:57Z",
+   "updated": "2026-12-20T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1141,
+     "views": 1143,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 497
+     "since_yesterday": 499
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -53,10 +53,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1173,
+     "views": 1174,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 76
+     "since_yesterday": 77
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T23:02:57Z",
+   "updated": "2026-12-20T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T23:02:57Z",
+   "updated": "2026-12-20T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -179,7 +179,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2475,
+     "views": 2476,
      "likes": 84,
      "comments": 0,
      "since_yesterday": null
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T23:02:57Z",
+   "updated": "2026-12-20T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 225,
+     "views": 231,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -277,10 +277,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 297,
+     "views": 298,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -357,7 +357,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 7280,
+    "views": 7283,
     "followers": 15
    },
    "tiktok": {
@@ -365,11 +365,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13259,
+    "views": 13260,
     "followers": 15
    },
    "facebook": {
-    "views": 1952,
+    "views": 1959,
     "followers": 4
    }
   }
@@ -3453,6 +3453,29 @@
    ],
    "facebook": [
     1952,
+    20,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T23:22:57Z",
+   "youtube": [
+    7283,
+    115,
+    15
+   ],
+   "tiktok": [
+    1370,
+    96,
+    0
+   ],
+   "instagram": [
+    13260,
+    574,
+    15
+   ],
+   "facebook": [
+    1959,
     20,
     4
    ]
