@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T03:18:06Z",
+ "checked": "2026-12-20T03:28:07Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 18,
-   "updated": "2026-12-20T03:18:06Z",
+   "updated": "2026-12-20T03:28:07Z",
    "failing": false,
    "videos": [
     {
@@ -23,8 +23,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 479,
-     "likes": 10,
+     "views": 486,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 561,
+     "views": 590,
      "likes": 12,
      "comments": 0,
      "since_yesterday": null
@@ -53,8 +53,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 1297,
-     "likes": 20,
+     "views": 1388,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,7 +63,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1906,
+     "views": 1914,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -73,20 +73,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1578,
+     "views": 1588,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 1393
+     "since_yesterday": 1403
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 53,
+     "views": 58,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 48
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -113,10 +113,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 23394,
+     "views": 23471,
      "likes": 29,
      "comments": 6,
-     "since_yesterday": 21659
+     "since_yesterday": 21736
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T03:18:06Z",
+   "updated": "2026-12-20T03:28:07Z",
    "failing": false,
    "videos": [
     {
@@ -171,8 +171,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 148,
-     "likes": 6,
+     "views": 155,
+     "likes": 9,
      "comments": 0,
      "since_yesterday": null
     },
@@ -251,10 +251,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:06:32Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
-     "views": 232,
+     "views": 233,
      "likes": 12,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator.",
@@ -300,8 +300,8 @@
   },
   "instagram": {
    "account": "@squirtleclip",
-   "followers": 6,
-   "updated": "2026-12-20T03:18:06Z",
+   "followers": 7,
+   "updated": "2026-12-20T03:28:07Z",
    "failing": false,
    "videos": [
     {
@@ -309,8 +309,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 486,
-     "likes": 10,
+     "views": 1463,
+     "likes": 23,
      "comments": 0,
      "since_yesterday": null
     },
@@ -319,7 +319,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 1891,
+     "views": 1910,
      "likes": 42,
      "comments": 0,
      "since_yesterday": null
@@ -329,7 +329,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1255,
+     "views": 1256,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -339,7 +339,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1906,
+     "views": 1907,
      "likes": 35,
      "comments": 0,
      "since_yesterday": null
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 21,
-   "updated": "2026-12-20T03:18:06Z",
+   "updated": "2026-12-20T03:28:07Z",
    "failing": false,
    "videos": [
     {
@@ -457,7 +457,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 218,
+     "views": 226,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -467,7 +467,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 276,
+     "views": 280,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -497,7 +497,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 261,
+     "views": 263,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -507,8 +507,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 2241,
-     "likes": 26,
+     "views": 2331,
+     "likes": 27,
      "comments": 0,
      "since_yesterday": null
     },
@@ -547,10 +547,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5476,
+     "views": 5477,
      "likes": 56,
      "comments": 1,
-     "since_yesterday": 2404
+     "since_yesterday": 2405
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -637,19 +637,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 37894,
+    "views": 38121,
     "followers": 18
    },
    "tiktok": {
-    "views": 6144,
+    "views": 6152,
     "followers": 3
    },
    "instagram": {
-    "views": 53301,
-    "followers": 6
+    "views": 54299,
+    "followers": 7
    },
    "facebook": {
-    "views": 28863,
+    "views": 28968,
     "followers": 21
    }
   }
@@ -2860,6 +2860,29 @@
    "facebook": [
     28863,
     248,
+    21
+   ]
+  },
+  {
+   "t": "2026-12-20T03:28:07Z",
+   "youtube": [
+    38121,
+    159,
+    18
+   ],
+   "tiktok": [
+    6152,
+    165,
+    3
+   ],
+   "instagram": [
+    54299,
+    646,
+    7
+   ],
+   "facebook": [
+    28968,
+    249,
     21
    ]
   }
