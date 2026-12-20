@@ -1,20 +1,30 @@
 {
  "label": "",
- "checked": "2026-12-20T01:44:22Z",
+ "checked": "2026-12-20T01:54:21Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 9,
-   "updated": "2026-12-20T01:44:22Z",
+   "followers": 10,
+   "updated": "2026-12-20T01:54:21Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Minecraft Trap Kills The Same Friend Twice",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-20T01:50:36Z",
+     "url": "https://youtube.com/shorts/uNeKBonHgbU",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Something Was Watching Me in Minecraft...",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 316,
-     "likes": 1,
+     "views": 351,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,7 +53,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1690,
+     "views": 1718,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -93,10 +103,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 22638,
+     "views": 22746,
      "likes": 26,
      "comments": 6,
-     "since_yesterday": 20903
+     "since_yesterday": 21011
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -113,10 +123,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 3694,
+     "views": 3707,
      "likes": 23,
      "comments": 1,
-     "since_yesterday": 1264
+     "since_yesterday": 1277
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -133,7 +143,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T01:44:22Z",
+   "updated": "2026-12-20T01:54:21Z",
    "failing": false,
    "videos": [
     {
@@ -251,25 +261,35 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3795,
+     "views": 3796,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 22
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-20T01:44:22Z",
+   "updated": "2026-12-20T01:54:21Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-20T01:54:19Z",
+     "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1020,
+     "views": 1099,
      "likes": 14,
      "comments": 0,
      "since_yesterday": null
@@ -299,7 +319,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2961,
+     "views": 2964,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -389,15 +409,25 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-20T01:44:22Z",
+   "updated": "2026-12-20T01:54:21Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-20T01:52:05Z",
+     "url": "https://www.facebook.com/reel/4738854939727005/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:59Z",
      "url": "https://www.facebook.com/reel/1684394573229534/",
-     "views": 201,
+     "views": 204,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -407,7 +437,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 229,
+     "views": 230,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -427,8 +457,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 1167,
-     "likes": 17,
+     "views": 1284,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -437,10 +467,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4056,
+     "views": 4057,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 4052
+     "since_yesterday": 4053
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -477,10 +507,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4947,
+     "views": 4948,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 1768
+     "since_yesterday": 1769
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -557,19 +587,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 35668,
-    "followers": 9
+    "views": 35854,
+    "followers": 10
    },
    "tiktok": {
-    "views": 5984,
+    "views": 5985,
     "followers": 3
    },
    "instagram": {
-    "views": 50653,
+    "views": 50735,
     "followers": 4
    },
    "facebook": {
-    "views": 27252,
+    "views": 27375,
     "followers": 20
    }
   }
@@ -2573,6 +2603,29 @@
    "facebook": [
     27252,
     233,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-20T01:54:21Z",
+   "youtube": [
+    35854,
+    125,
+    10
+   ],
+   "tiktok": [
+    5985,
+    156,
+    3
+   ],
+   "instagram": [
+    50735,
+    577,
+    4
+   ],
+   "facebook": [
+    27375,
+    234,
     20
    ]
   }
