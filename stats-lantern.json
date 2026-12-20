@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T18:22:57Z",
+ "checked": "2026-12-20T18:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-20T18:22:57Z",
+   "updated": "2026-12-20T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 802,
+     "views": 819,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T18:22:57Z",
+   "updated": "2026-12-20T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -91,8 +91,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721443308769119501",
-     "views": 87,
-     "likes": 2,
+     "views": 151,
+     "likes": 14,
      "comments": 0,
      "since_yesterday": null
     },
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T18:22:57Z",
+   "updated": "2026-12-20T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -169,8 +169,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 167,
-     "likes": 6,
+     "views": 965,
+     "likes": 31,
      "comments": 0,
      "since_yesterday": null
     },
@@ -179,7 +179,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2448,
+     "views": 2449,
      "likes": 83,
      "comments": 0,
      "since_yesterday": null
@@ -189,40 +189,40 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 2985,
+     "views": 2987,
      "likes": 99,
      "comments": 0,
-     "since_yesterday": 192
+     "since_yesterday": 194
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2083,
+     "views": 2085,
      "likes": 130,
      "comments": 1,
-     "since_yesterday": 40
+     "since_yesterday": 42
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1649,
+     "views": 1650,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 57
+     "since_yesterday": 58
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1770,
+     "views": 1771,
      "likes": 125,
      "comments": 0,
-     "since_yesterday": 20
+     "since_yesterday": 21
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T18:22:57Z",
+   "updated": "2026-12-20T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 3,
+     "views": 31,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -267,10 +267,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 386,
+     "views": 387,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 196
+     "since_yesterday": 197
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -357,19 +357,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 6142,
+    "views": 6159,
     "followers": 15
    },
    "tiktok": {
-    "views": 1271,
+    "views": 1335,
     "followers": 0
    },
    "instagram": {
-    "views": 11102,
+    "views": 11907,
     "followers": 15
    },
    "facebook": {
-    "views": 1714,
+    "views": 1743,
     "followers": 4
    }
   }
@@ -3131,6 +3131,29 @@
    ],
    "facebook": [
     1714,
+    17,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T18:42:57Z",
+   "youtube": [
+    6159,
+    114,
+    15
+   ],
+   "tiktok": [
+    1335,
+    94,
+    0
+   ],
+   "instagram": [
+    11907,
+    531,
+    15
+   ],
+   "facebook": [
+    1743,
     17,
     4
    ]
