@@ -1,20 +1,30 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T02:22:57Z",
+ "checked": "2026-12-20T02:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 12,
-   "updated": "2026-12-20T02:22:57Z",
+   "updated": "2026-12-20T02:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Let Them In After Dark",
+     "posted": "2026-12-20",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/trnrFDe7cx8",
+     "views": 123,
+     "likes": 5,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "He Only Stands There When It Rains",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 481,
-     "likes": 14,
+     "views": 563,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +33,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1095,
-     "likes": 16,
+     "views": 1097,
+     "likes": 15,
      "comments": 0,
      "since_yesterday": null
     },
@@ -53,16 +63,26 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T02:22:57Z",
+   "updated": "2026-12-20T02:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
+     "posted": "2026-12-19",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7721209931235380493",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 175,
-     "likes": 16,
+     "views": 180,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -101,16 +121,26 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 9,
-   "updated": "2026-12-20T02:22:57Z",
+   "updated": "2026-12-20T02:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
+     "posted": "2026-12-20",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 1963,
-     "likes": 125,
+     "views": 1998,
+     "likes": 126,
      "comments": 1,
      "since_yesterday": null
     },
@@ -119,8 +149,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1145,
-     "likes": 38,
+     "views": 1192,
+     "likes": 41,
      "comments": 0,
      "since_yesterday": null
     },
@@ -129,10 +159,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1711,
-     "likes": 118,
+     "views": 1723,
+     "likes": 120,
      "comments": 0,
-     "since_yesterday": 821
+     "since_yesterday": 833
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -149,15 +179,25 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-20T02:22:57Z",
+   "updated": "2026-12-20T02:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
+     "posted": "2026-12-20",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/1015102837881245/",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 261,
+     "views": 267,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -218,19 +258,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 3240,
+    "views": 3447,
     "followers": 12
    },
    "tiktok": {
-    "views": 781,
+    "views": 786,
     "followers": 0
    },
    "instagram": {
-    "views": 4819,
+    "views": 4913,
     "followers": 9
    },
    "facebook": {
-    "views": 1033,
+    "views": 1040,
     "followers": 3
    }
   }
@@ -1888,6 +1928,29 @@
    ],
    "facebook": [
     1033,
+    10,
+    3
+   ]
+  },
+  {
+   "t": "2026-12-20T02:42:57Z",
+   "youtube": [
+    3447,
+    71,
+    12
+   ],
+   "tiktok": [
+    786,
+    56,
+    0
+   ],
+   "instagram": [
+    4913,
+    296,
+    9
+   ],
+   "facebook": [
+    1040,
     10,
     3
    ]
