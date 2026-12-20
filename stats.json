@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T01:54:21Z",
+ "checked": "2026-12-20T02:04:21Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 10,
-   "updated": "2026-12-20T01:54:21Z",
+   "updated": "2026-12-20T02:04:21Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 2,
+     "views": 150,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -23,8 +23,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 351,
-     "likes": 3,
+     "views": 370,
+     "likes": 5,
      "comments": 0,
      "since_yesterday": null
     },
@@ -44,7 +44,7 @@
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
      "views": 1174,
-     "likes": 17,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -53,7 +53,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1718,
+     "views": 1728,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -103,10 +103,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 22746,
+     "views": 22832,
      "likes": 26,
      "comments": 6,
-     "since_yesterday": 21011
+     "since_yesterday": 21097
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -123,10 +123,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 3707,
+     "views": 3714,
      "likes": 23,
      "comments": 1,
-     "since_yesterday": 1277
+     "since_yesterday": 1284
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -143,15 +143,25 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T01:54:21Z",
+   "updated": "2026-12-20T02:04:21Z",
    "failing": false,
    "videos": [
+    {
+     "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
+     "posted": "2026-12-19",
+     "posted_at": "2026-12-20T01:53:35Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
+     "views": 34,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 104,
+     "views": 106,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -271,7 +281,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-20T01:54:21Z",
+   "updated": "2026-12-20T02:04:21Z",
    "failing": false,
    "videos": [
     {
@@ -289,8 +299,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1099,
-     "likes": 14,
+     "views": 1159,
+     "likes": 15,
      "comments": 0,
      "since_yesterday": null
     },
@@ -319,7 +329,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 2964,
+     "views": 2965,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -409,7 +419,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-20T01:54:21Z",
+   "updated": "2026-12-20T02:04:21Z",
    "failing": false,
    "videos": [
     {
@@ -417,8 +427,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 0,
-     "likes": 0,
+     "views": 99,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -427,7 +437,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:59Z",
      "url": "https://www.facebook.com/reel/1684394573229534/",
-     "views": 204,
+     "views": 205,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -437,7 +447,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 230,
+     "views": 231,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -447,7 +457,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:45:35Z",
      "url": "https://www.facebook.com/reel/1709991110632177/",
-     "views": 251,
+     "views": 253,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -457,8 +467,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 1284,
-     "likes": 18,
+     "views": 1406,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -467,10 +477,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4057,
+     "views": 4059,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 4053
+     "since_yesterday": 4055
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -497,10 +507,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5469,
+     "views": 5472,
      "likes": 56,
      "comments": 1,
-     "since_yesterday": 2397
+     "since_yesterday": 2400
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -517,10 +527,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4874,
+     "views": 4875,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -587,19 +597,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 35854,
+    "views": 36124,
     "followers": 10
    },
    "tiktok": {
-    "views": 5985,
+    "views": 6021,
     "followers": 3
    },
    "instagram": {
-    "views": 50735,
+    "views": 50796,
     "followers": 4
    },
    "facebook": {
-    "views": 27375,
+    "views": 27606,
     "followers": 20
    }
   }
@@ -2626,6 +2636,29 @@
    "facebook": [
     27375,
     234,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-20T02:04:21Z",
+   "youtube": [
+    36124,
+    128,
+    10
+   ],
+   "tiktok": [
+    6021,
+    157,
+    3
+   ],
+   "instagram": [
+    50796,
+    578,
+    4
+   ],
+   "facebook": [
+    27606,
+    237,
     20
    ]
   }
