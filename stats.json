@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T22:53:28Z",
+ "checked": "2026-12-20T23:03:28Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-20T22:53:28Z",
+   "updated": "2026-12-20T23:03:28Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 25820,
-     "likes": 529,
+     "views": 25906,
+     "likes": 530,
      "comments": 3,
-     "since_yesterday": 25084
+     "since_yesterday": 25170
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -73,10 +73,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 13087,
+     "views": 13149,
      "likes": 131,
      "comments": 0,
-     "since_yesterday": 11152
+     "since_yesterday": 11214
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -173,7 +173,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T22:53:28Z",
+   "updated": "2026-12-20T23:03:28Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 345,
+     "views": 346,
      "likes": 22,
      "comments": 2,
      "since_yesterday": null
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 9,
-   "updated": "2026-12-20T22:53:28Z",
+   "updated": "2026-12-20T23:03:28Z",
    "failing": false,
    "videos": [
     {
@@ -369,20 +369,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38219,
-     "likes": 483,
+     "views": 38248,
+     "likes": 484,
      "comments": 0,
-     "since_yesterday": 32714
+     "since_yesterday": 32743
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3612,
+     "views": 3614,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 1334
+     "since_yesterday": 1336
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -509,7 +509,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 25,
-   "updated": "2026-12-20T22:53:28Z",
+   "updated": "2026-12-20T23:03:28Z",
    "failing": false,
    "videos": [
     {
@@ -517,8 +517,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 1285,
-     "likes": 21,
+     "views": 1432,
+     "likes": 24,
      "comments": 1,
      "since_yesterday": null
     },
@@ -547,10 +547,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4765,
+     "views": 4767,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4471
+     "since_yesterday": 4473
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -597,10 +597,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4110,
+     "views": 4111,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 36
+     "since_yesterday": 37
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -637,10 +637,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4970,
+     "views": 4971,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -736,19 +736,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 86004,
+    "views": 86152,
     "followers": 52
    },
    "tiktok": {
-    "views": 6739,
+    "views": 6740,
     "followers": 3
    },
    "instagram": {
-    "views": 98547,
+    "views": 98578,
     "followers": 9
    },
    "facebook": {
-    "views": 42361,
+    "views": 42512,
     "followers": 25
    }
   }
@@ -5558,6 +5558,29 @@
    "facebook": [
     42361,
     375,
+    25
+   ]
+  },
+  {
+   "t": "2026-12-20T23:03:28Z",
+   "youtube": [
+    86152,
+    831,
+    52
+   ],
+   "tiktok": [
+    6740,
+    197,
+    3
+   ],
+   "instagram": [
+    98578,
+    1239,
+    9
+   ],
+   "facebook": [
+    42512,
+    378,
     25
    ]
   }
