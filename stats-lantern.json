@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T20:02:58Z",
+ "checked": "2026-12-20T20:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-20T20:02:58Z",
+   "updated": "2026-12-20T20:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 733,
+     "views": 758,
      "likes": 14,
      "comments": 0,
      "since_yesterday": null
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T20:02:58Z",
+   "updated": "2026-12-20T20:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -91,7 +91,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721443308769119501",
-     "views": 181,
+     "views": 182,
      "likes": 16,
      "comments": 0,
      "since_yesterday": null
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T20:02:58Z",
+   "updated": "2026-12-20T20:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -169,8 +169,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2082,
-     "likes": 68,
+     "views": 2175,
+     "likes": 70,
      "comments": 0,
      "since_yesterday": null
     },
@@ -179,7 +179,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2468,
+     "views": 2470,
      "likes": 83,
      "comments": 0,
      "since_yesterday": null
@@ -199,10 +199,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2097,
+     "views": 2098,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 54
+     "since_yesterday": 55
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T20:02:58Z",
+   "updated": "2026-12-20T20:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -247,8 +247,8 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 130,
-     "likes": 0,
+     "views": 149,
+     "likes": 1,
      "comments": 0,
      "since_yesterday": null
     },
@@ -257,7 +257,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29653696730961370/",
-     "views": 228,
+     "views": 229,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -267,10 +267,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 391,
+     "views": 392,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 201
+     "since_yesterday": 202
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -357,19 +357,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 6886,
+    "views": 6911,
     "followers": 15
    },
    "tiktok": {
-    "views": 1369,
+    "views": 1370,
     "followers": 0
    },
    "instagram": {
-    "views": 13089,
+    "views": 13185,
     "followers": 15
    },
    "facebook": {
-    "views": 1849,
+    "views": 1870,
     "followers": 4
    }
   }
@@ -3247,6 +3247,29 @@
    "facebook": [
     1849,
     17,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T20:22:58Z",
+   "youtube": [
+    6911,
+    118,
+    15
+   ],
+   "tiktok": [
+    1370,
+    96,
+    0
+   ],
+   "instagram": [
+    13185,
+    572,
+    15
+   ],
+   "facebook": [
+    1870,
+    18,
     4
    ]
   }
