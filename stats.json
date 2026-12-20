@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T01:03:54Z",
+ "checked": "2026-12-20T01:13:54Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-20T01:03:54Z",
+   "updated": "2026-12-20T01:13:54Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 225,
+     "views": 232,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -43,7 +43,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1612,
+     "views": 1624,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -53,20 +53,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1572,
+     "views": 1578,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 1387
+     "since_yesterday": 1393
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 51,
+     "views": 54,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 41
+     "since_yesterday": 44
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -93,10 +93,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 21994,
+     "views": 22245,
      "likes": 26,
      "comments": 6,
-     "since_yesterday": 20259
+     "since_yesterday": 20510
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -113,10 +113,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 3652,
+     "views": 3659,
      "likes": 23,
      "comments": 1,
-     "since_yesterday": 1222
+     "since_yesterday": 1229
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T01:03:54Z",
+   "updated": "2026-12-20T01:13:54Z",
    "failing": false,
    "videos": [
     {
@@ -141,7 +141,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 99,
+     "views": 102,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 4,
-   "updated": "2026-12-20T01:03:54Z",
+   "updated": "2026-12-20T01:13:54Z",
    "failing": false,
    "videos": [
     {
@@ -269,8 +269,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 476,
-     "likes": 4,
+     "views": 650,
+     "likes": 5,
      "comments": 0,
      "since_yesterday": null
     },
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2026-12-20T01:03:54Z",
+   "updated": "2026-12-20T01:13:54Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:59Z",
      "url": "https://www.facebook.com/reel/1684394573229534/",
-     "views": 165,
+     "views": 181,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -427,7 +427,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 702,
+     "views": 792,
      "likes": 13,
      "comments": 0,
      "since_yesterday": null
@@ -477,10 +477,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4944,
+     "views": 4945,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 1765
+     "since_yesterday": 1766
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -557,19 +557,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 34802,
+    "views": 35088,
     "followers": 9
    },
    "tiktok": {
-    "views": 5978,
+    "views": 5981,
     "followers": 3
    },
    "instagram": {
-    "views": 50096,
+    "views": 50270,
     "followers": 4
    },
    "facebook": {
-    "views": 26742,
+    "views": 26849,
     "followers": 20
    }
   }
@@ -2480,6 +2480,29 @@
    ],
    "facebook": [
     26742,
+    229,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-20T01:13:54Z",
+   "youtube": [
+    35088,
+    120,
+    9
+   ],
+   "tiktok": [
+    5981,
+    156,
+    3
+   ],
+   "instagram": [
+    50270,
+    567,
+    4
+   ],
+   "facebook": [
+    26849,
     229,
     20
    ]
