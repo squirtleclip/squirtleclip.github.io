@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-20T04:11:50Z",
+ "checked": "2026-12-20T04:21:49Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 21,
-   "updated": "2026-12-20T04:11:50Z",
+   "updated": "2026-12-20T04:21:49Z",
    "failing": false,
    "videos": [
     {
@@ -33,8 +33,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 586,
-     "likes": 19,
+     "views": 608,
+     "likes": 20,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,7 +63,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 1763,
+     "views": 1790,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -73,7 +73,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 1979,
+     "views": 1986,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -93,10 +93,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 54,
+     "views": 65,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 44
+     "since_yesterday": 55
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -123,10 +123,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 23914,
+     "views": 23968,
      "likes": 29,
      "comments": 6,
-     "since_yesterday": 22179
+     "since_yesterday": 22233
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-20T04:11:50Z",
+   "updated": "2026-12-20T04:21:49Z",
    "failing": false,
    "videos": [
     {
@@ -171,7 +171,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T03:49:42Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721228353180536095",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -191,8 +191,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 186,
-     "likes": 11,
+     "views": 194,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -201,7 +201,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 111,
+     "views": 112,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -211,7 +211,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 5,
+     "views": 6,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 7,
-   "updated": "2026-12-20T04:11:50Z",
+   "updated": "2026-12-20T04:21:49Z",
    "failing": false,
    "videos": [
     {
@@ -329,8 +329,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 75,
-     "likes": 2,
+     "views": 157,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -339,8 +339,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 3147,
-     "likes": 44,
+     "views": 4032,
+     "likes": 55,
      "comments": 0,
      "since_yesterday": null
     },
@@ -349,7 +349,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 2094,
+     "views": 2146,
      "likes": 45,
      "comments": 0,
      "since_yesterday": null
@@ -359,7 +359,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:25Z",
      "url": "https://www.instagram.com/reel/DhJk-zWhVu9/",
-     "views": 1262,
+     "views": 1264,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -369,7 +369,7 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 1911,
+     "views": 1912,
      "likes": 35,
      "comments": 0,
      "since_yesterday": null
@@ -399,10 +399,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2241,
+     "views": 2243,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 2241
+     "since_yesterday": 2243
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -469,17 +469,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 21941,
+     "views": 21945,
      "likes": 254,
      "comments": 2,
-     "since_yesterday": 476
+     "since_yesterday": 480
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 21,
-   "updated": "2026-12-20T04:11:50Z",
+   "updated": "2026-12-20T04:21:49Z",
    "failing": false,
    "videos": [
     {
@@ -487,7 +487,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:48:28Z",
      "url": "https://www.facebook.com/reel/3626365604185040/",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -497,7 +497,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 228,
+     "views": 229,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -507,7 +507,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 285,
+     "views": 286,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -517,7 +517,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:07:59Z",
      "url": "https://www.facebook.com/reel/1684394573229534/",
-     "views": 213,
+     "views": 214,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -547,8 +547,8 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 2790,
-     "likes": 30,
+     "views": 2881,
+     "likes": 31,
      "comments": 0,
      "since_yesterday": null
     },
@@ -577,20 +577,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:00:37Z",
      "url": "https://www.facebook.com/reel/3338639152995152/",
-     "views": 341,
+     "views": 342,
      "likes": 4,
      "comments": 2,
-     "since_yesterday": 55
+     "since_yesterday": 56
     },
     {
      "title": "Your friend can't hide from these game rules: name tags, subtitles, invisibility… and phan",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5480,
+     "views": 5482,
      "likes": 56,
      "comments": 1,
-     "since_yesterday": 2408
+     "since_yesterday": 2410
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -607,10 +607,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4876,
+     "views": 4877,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -677,19 +677,19 @@
   {
    "date": "2026-12-19",
    "youtube": {
-    "views": 39343,
+    "views": 39464,
     "followers": 21
    },
    "tiktok": {
-    "views": 6186,
+    "views": 6197,
     "followers": 3
    },
    "instagram": {
-    "views": 56267,
+    "views": 57295,
     "followers": 7
    },
    "facebook": {
-    "views": 29448,
+    "views": 29547,
     "followers": 21
    }
   }
@@ -3015,6 +3015,29 @@
    "facebook": [
     29448,
     254,
+    21
+   ]
+  },
+  {
+   "t": "2026-12-20T04:21:49Z",
+   "youtube": [
+    39464,
+    174,
+    21
+   ],
+   "tiktok": [
+    6197,
+    168,
+    3
+   ],
+   "instagram": [
+    57295,
+    685,
+    7
+   ],
+   "facebook": [
+    29547,
+    255,
     21
    ]
   }
