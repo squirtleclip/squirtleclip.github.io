@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-20T16:42:57Z",
+ "checked": "2026-12-20T17:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-20T16:42:57Z",
+   "updated": "2026-12-20T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1130,
+     "views": 1131,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 486
+     "since_yesterday": 487
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -43,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1159,
+     "views": 1157,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 62
+     "since_yesterday": 60
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -73,7 +73,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-20T16:42:57Z",
+   "updated": "2026-12-20T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -141,7 +141,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-20T16:42:57Z",
+   "updated": "2026-12-20T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -149,7 +149,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2415,
+     "views": 2422,
      "likes": 83,
      "comments": 0,
      "since_yesterday": null
@@ -169,10 +169,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2082,
+     "views": 2083,
      "likes": 130,
      "comments": 1,
-     "since_yesterday": 39
+     "since_yesterday": 40
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -209,7 +209,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-20T16:42:57Z",
+   "updated": "2026-12-20T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -317,7 +317,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 5686,
+    "views": 5685,
     "followers": 13
    },
    "tiktok": {
@@ -325,7 +325,7 @@
     "followers": 0
    },
    "instagram": {
-    "views": 10898,
+    "views": 10906,
     "followers": 15
    },
    "facebook": {
@@ -2971,6 +2971,29 @@
    ],
    "instagram": [
     10898,
+    499,
+    15
+   ],
+   "facebook": [
+    1707,
+    17,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-20T17:02:57Z",
+   "youtube": [
+    5685,
+    98,
+    13
+   ],
+   "tiktok": [
+    1183,
+    80,
+    0
+   ],
+   "instagram": [
+    10906,
     499,
     15
    ],
