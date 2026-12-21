@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T08:02:58Z",
+ "checked": "2026-12-21T08:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 16,
-   "updated": "2026-12-21T08:02:58Z",
+   "followers": 17,
+   "updated": "2026-12-21T08:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,50 +13,50 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 1102,
+     "views": 1105,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 5
     },
     {
      "title": "He Asked for Two Blankets",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1109,
+     "views": 1110,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Don't Let Them In After Dark",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1144,
-     "likes": 19,
+     "views": 1147,
+     "likes": 21,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 3
     },
     {
      "title": "He Only Stands There When It Rains",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1336,
+     "views": 1335,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 8
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1445,
+     "views": 1439,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T08:02:58Z",
+   "updated": "2026-12-21T08:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T08:02:58Z",
+   "updated": "2026-12-21T08:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -169,10 +169,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2258,
+     "views": 2259,
      "likes": 72,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T08:02:58Z",
+   "updated": "2026-12-21T08:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -247,10 +247,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 304,
+     "views": 306,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 30
+     "since_yesterday": 32
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -377,18 +377,18 @@
    "date": "2026-12-21",
    "youtube": {
     "views": 7827,
-    "followers": 16
+    "followers": 17
    },
    "tiktok": {
     "views": 1373,
     "followers": 0
    },
    "instagram": {
-    "views": 13302,
+    "views": 13303,
     "followers": 15
    },
    "facebook": {
-    "views": 2059,
+    "views": 2061,
     "followers": 4
    }
   }
@@ -551,29 +551,6 @@
    ],
    "facebook": [
     520,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T08:22:57Z",
-   "youtube": [
-    1532,
-    29,
-    5
-   ],
-   "tiktok": [
-    357,
-    17,
-    0
-   ],
-   "instagram": [
-    1254,
-    83,
-    3
-   ],
-   "facebook": [
-    521,
     4,
     1
    ]
@@ -3840,6 +3817,29 @@
    ],
    "facebook": [
     2059,
+    22,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T08:22:58Z",
+   "youtube": [
+    7827,
+    122,
+    17
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13303,
+    575,
+    15
+   ],
+   "facebook": [
+    2061,
     22,
     4
    ]
