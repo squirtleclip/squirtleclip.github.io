@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T17:02:57Z",
+ "checked": "2026-12-21T17:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T17:02:57Z",
+   "updated": "2026-12-21T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1107,
+     "views": 1114,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": -2
+     "since_yesterday": 5
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T17:02:57Z",
+   "updated": "2026-12-21T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T17:02:57Z",
+   "updated": "2026-12-21T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -189,10 +189,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3025,
+     "views": 3026,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T17:02:57Z",
+   "updated": "2026-12-21T17:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8128,
+    "views": 8135,
     "followers": 17
    },
    "tiktok": {
@@ -384,7 +384,7 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13354,
+    "views": 13355,
     "followers": 15
    },
    "facebook": {
@@ -758,29 +758,6 @@
    ],
    "facebook": [
     550,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T17:22:58Z",
-   "youtube": [
-    1649,
-    30,
-    5
-   ],
-   "tiktok": [
-    388,
-    20,
-    0
-   ],
-   "instagram": [
-    1575,
-    112,
-    5
-   ],
-   "facebook": [
-    551,
     4,
     1
    ]
@@ -4042,6 +4019,29 @@
    ],
    "instagram": [
     13354,
+    578,
+    15
+   ],
+   "facebook": [
+    2893,
+    31,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T17:22:57Z",
+   "youtube": [
+    8135,
+    122,
+    17
+   ],
+   "tiktok": [
+    1374,
+    96,
+    0
+   ],
+   "instagram": [
+    13355,
     578,
     15
    ],
