@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T18:07:33Z",
+ "checked": "2026-12-21T18:17:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T18:07:33Z",
+   "updated": "2026-12-21T18:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6122,
+     "views": 6134,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5064
+     "since_yesterday": 5076
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -173,10 +173,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 4888,
+     "views": 4890,
      "likes": 25,
      "comments": 1,
-     "since_yesterday": 203
+     "since_yesterday": 205
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T18:07:33Z",
+   "updated": "2026-12-21T18:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T18:07:33Z",
+   "updated": "2026-12-21T18:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4172,
+     "views": 4180,
      "likes": 58,
      "comments": 0,
-     "since_yesterday": 3222
+     "since_yesterday": 3230
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -429,10 +429,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40151,
+     "views": 40153,
      "likes": 523,
      "comments": 0,
-     "since_yesterday": 1040
+     "since_yesterday": 1042
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -479,10 +479,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 3316,
-     "likes": 52,
+     "views": 3321,
+     "likes": 53,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 8
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄",
@@ -559,17 +559,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22368,
+     "views": 22369,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 146
+     "since_yesterday": 147
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T18:07:33Z",
+   "updated": "2026-12-21T18:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -577,10 +577,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1299,
+     "views": 1302,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1085
+     "since_yesterday": 1088
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -597,10 +597,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4942,
+     "views": 4943,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 135
+     "since_yesterday": 136
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -835,7 +835,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 98872,
+    "views": 98886,
     "followers": 57
    },
    "tiktok": {
@@ -843,11 +843,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 107519,
+    "views": 107535,
     "followers": 12
    },
    "facebook": {
-    "views": 52633,
+    "views": 52637,
     "followers": 38
    }
   }
@@ -7496,6 +7496,29 @@
    ],
    "facebook": [
     52633,
+    529,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T18:17:33Z",
+   "youtube": [
+    98886,
+    948,
+    57
+   ],
+   "tiktok": [
+    7037,
+    200,
+    3
+   ],
+   "instagram": [
+    107535,
+    1380,
+    12
+   ],
+   "facebook": [
+    52637,
     529,
     38
    ]
