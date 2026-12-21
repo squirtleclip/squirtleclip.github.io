@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T23:22:57Z",
+ "checked": "2026-12-21T23:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 23,
-   "updated": "2026-12-21T23:22:57Z",
+   "updated": "2026-12-21T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,9 +13,9 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 267,
-     "likes": 10,
-     "comments": 0,
+     "views": 485,
+     "likes": 15,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -103,7 +103,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T23:22:57Z",
+   "updated": "2026-12-21T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -111,8 +111,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721895992911744270",
-     "views": 35,
-     "likes": 2,
+     "views": 80,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -131,10 +131,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721443308769119501",
-     "views": 198,
+     "views": 201,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 18
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -201,7 +201,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-21T23:22:57Z",
+   "updated": "2026-12-21T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -209,8 +209,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 0,
-     "likes": 0,
+     "views": 164,
+     "likes": 1,
      "comments": 0,
      "since_yesterday": null
     },
@@ -219,8 +219,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1692,
-     "likes": 54,
+     "views": 1734,
+     "likes": 56,
      "comments": 0,
      "since_yesterday": null
     },
@@ -299,7 +299,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T23:22:57Z",
+   "updated": "2026-12-21T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -307,7 +307,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 2,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -317,7 +317,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 222,
+     "views": 223,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -456,19 +456,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 9516,
+    "views": 9734,
     "followers": 23
    },
    "tiktok": {
-    "views": 1610,
+    "views": 1658,
     "followers": 0
    },
    "instagram": {
-    "views": 15068,
+    "views": 15274,
     "followers": 16
    },
    "facebook": {
-    "views": 3144,
+    "views": 3152,
     "followers": 4
    }
   }
@@ -977,29 +977,6 @@
    "facebook": [
     768,
     6,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T23:42:58Z",
-   "youtube": [
-    2534,
-    50,
-    9
-   ],
-   "tiktok": [
-    645,
-    41,
-    0
-   ],
-   "instagram": [
-    2548,
-    157,
-    8
-   ],
-   "facebook": [
-    773,
-    7,
     1
    ]
   },
@@ -4265,6 +4242,29 @@
    ],
    "facebook": [
     3144,
+    35,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T23:42:57Z",
+   "youtube": [
+    9734,
+    155,
+    23
+   ],
+   "tiktok": [
+    1658,
+    112,
+    0
+   ],
+   "instagram": [
+    15274,
+    635,
+    16
+   ],
+   "facebook": [
+    3152,
     35,
     4
    ]
