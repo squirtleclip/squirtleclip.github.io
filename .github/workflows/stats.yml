@@ -1,6 +1,6 @@
 # Updates the page from GitHub's computers every 10 minutes (no PC needed).
-# GitHub's own timer often runs 20-60 minutes late, so each run stays on for about 50 minutes
-# and updates every 10 minutes itself; the timer just starts the next run.
+# GitHub's own timer often runs 20-60 minutes late, so each run stays on for about 5.5 hours
+# and updates every 10 minutes itself, then starts the next run; the timer is only a backup.
 # 1. unlock the saved state (sign-in tokens + number history), kept encrypted on the cloud-state branch
 # 2. fetch YouTube, TikTok, Instagram and Facebook numbers   (cloud/stats.py)
 # 3. build the page (index.html + img/) and publish it with stats.json   (cloud/template.html, scripts/publish.py)
@@ -12,13 +12,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write          # lets a run start the next one
 concurrency:
   group: stats            # never two runs at once: both would refresh the same tokens
   cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 58
+    timeout-minutes: 350
     env:
       TZ: America/New_York   # days roll over at midnight Eastern, like on the PC
       STATE_KEY: ${{ secrets.STATE_KEY }}
@@ -60,7 +61,7 @@ jobs:
               git -c user.name=squirtleclip -c user.email=370880991+squirtleclip@users.noreply.github.com commit -q -m "Saved state" &&
               git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cloud-state )
           }
-          end=$(( $(date +%s) + 50*60 ))
+          end=$(( $(date +%s) + 330*60 ))
           while :; do
             start=$(date +%s)
             echo "== update at $(date +%H:%M)"
@@ -71,7 +72,10 @@ jobs:
             PUBLISH_ALSO="index.html lantern.html all.html img" python3 scripts/publish.py cloud/data/history.json || echo "publish had a problem"
             tail -n 2 scripts/publish.log || true
             next=$(( start + 600 ))
-            [ $(( next + 120 )) -gt $end ] && break        # leave the rest to the next run
+            if [ $(( next + 120 )) -gt $end ]; then       # hand over to a new run (it waits until this one ends)
+              gh workflow run stats.yml --repo "$GITHUB_REPOSITORY" || true
+              break
+            fi
             wait_s=$(( next - $(date +%s) )); [ $wait_s -gt 0 ] && sleep $wait_s || true
           done
 
