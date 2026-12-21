@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T17:26:55Z",
+ "checked": "2026-12-21T17:36:55Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T17:26:55Z",
+   "updated": "2026-12-21T17:36:55Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 5956,
+     "views": 6024,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 4898
+     "since_yesterday": 4966
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T17:26:55Z",
+   "updated": "2026-12-21T17:36:55Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T17:26:55Z",
+   "updated": "2026-12-21T17:36:55Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4120,
+     "views": 4127,
      "likes": 58,
      "comments": 0,
-     "since_yesterday": 3170
+     "since_yesterday": 3177
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -429,10 +429,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40115,
+     "views": 40123,
      "likes": 523,
      "comments": 0,
-     "since_yesterday": 1004
+     "since_yesterday": 1012
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -559,17 +559,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22359,
+     "views": 22362,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 137
+     "since_yesterday": 140
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T17:26:55Z",
+   "updated": "2026-12-21T17:36:55Z",
    "failing": false,
    "videos": [
     {
@@ -597,10 +597,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4940,
+     "views": 4941,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 133
+     "since_yesterday": 134
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -835,7 +835,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 98653,
+    "views": 98721,
     "followers": 57
    },
    "tiktok": {
@@ -843,11 +843,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 107419,
+    "views": 107437,
     "followers": 12
    },
    "facebook": {
-    "views": 52622,
+    "views": 52623,
     "followers": 38
    }
   }
@@ -1102,29 +1102,6 @@
    ],
    "facebook": [
     25483,
-    207,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T17:30:52Z",
-   "youtube": [
-    19923,
-    94,
-    5
-   ],
-   "tiktok": [
-    5814,
-    152,
-    3
-   ],
-   "instagram": [
-    46315,
-    518,
-    4
-   ],
-   "facebook": [
-    25517,
     207,
     20
    ]
@@ -7473,6 +7450,29 @@
    ],
    "facebook": [
     52622,
+    529,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T17:36:55Z",
+   "youtube": [
+    98721,
+    950,
+    57
+   ],
+   "tiktok": [
+    7036,
+    200,
+    3
+   ],
+   "instagram": [
+    107437,
+    1378,
+    12
+   ],
+   "facebook": [
+    52623,
     529,
     38
    ]
