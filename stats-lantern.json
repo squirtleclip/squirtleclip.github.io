@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T20:22:57Z",
+ "checked": "2026-12-21T20:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 21,
-   "updated": "2026-12-21T20:22:57Z",
+   "updated": "2026-12-21T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -93,7 +93,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T20:22:57Z",
+   "updated": "2026-12-21T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-21T20:22:57Z",
+   "updated": "2026-12-21T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -189,8 +189,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1230,
-     "likes": 38,
+     "views": 1344,
+     "likes": 41,
      "comments": 0,
      "since_yesterday": null
     },
@@ -269,7 +269,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T20:22:57Z",
+   "updated": "2026-12-21T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -277,7 +277,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 47,
+     "views": 56,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -424,11 +424,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 14593,
+    "views": 14707,
     "followers": 16
    },
    "facebook": {
-    "views": 2954,
+    "views": 2963,
     "followers": 4
    }
   }
@@ -868,29 +868,6 @@
    "facebook": [
     607,
     5,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T20:42:57Z",
-   "youtube": [
-    2154,
-    41,
-    8
-   ],
-   "tiktok": [
-    598,
-    38,
-    0
-   ],
-   "instagram": [
-    1967,
-    130,
-    5
-   ],
-   "facebook": [
-    685,
-    6,
     1
    ]
   },
@@ -4156,6 +4133,29 @@
    ],
    "facebook": [
     2954,
+    31,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T20:42:57Z",
+   "youtube": [
+    8963,
+    141,
+    21
+   ],
+   "tiktok": [
+    1561,
+    107,
+    0
+   ],
+   "instagram": [
+    14707,
+    619,
+    16
+   ],
+   "facebook": [
+    2963,
     31,
     4
    ]
