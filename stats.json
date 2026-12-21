@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T23:38:10Z",
+ "checked": "2026-12-21T23:48:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T23:38:10Z",
+   "updated": "2026-12-21T23:48:11Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 841,
+     "views": 846,
      "likes": 11,
      "comments": 0,
      "since_yesterday": null
@@ -33,30 +33,30 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7108,
+     "views": 7118,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 6050
+     "since_yesterday": 6060
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 601,
+     "views": 673,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 594
+     "since_yesterday": 666
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 505,
-     "likes": 6,
+     "views": 639,
+     "likes": 8,
      "comments": 0,
-     "since_yesterday": 491
+     "since_yesterday": 625
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -123,10 +123,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1792,
+     "views": 1793,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 107
+     "since_yesterday": 108
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -163,10 +163,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31276,
+     "views": 31283,
      "likes": 49,
      "comments": 6,
-     "since_yesterday": 1052
+     "since_yesterday": 1059
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T23:38:10Z",
+   "updated": "2026-12-21T23:48:11Z",
    "failing": false,
    "videos": [
     {
@@ -211,7 +211,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 262,
+     "views": 263,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T23:38:10Z",
+   "updated": "2026-12-21T23:48:11Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4372,
+     "views": 4377,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3422
+     "since_yesterday": 3427
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40286,
+     "views": 40288,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1175
+     "since_yesterday": 1177
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T23:38:10Z",
+   "updated": "2026-12-21T23:48:11Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 1779,
-     "likes": 30,
+     "views": 1906,
+     "likes": 33,
      "comments": 0,
      "since_yesterday": null
     },
@@ -627,10 +627,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5021,
+     "views": 5022,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3952
+     "since_yesterday": 3953
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 102365,
+    "views": 102594,
     "followers": 57
    },
    "tiktok": {
-    "views": 7315,
+    "views": 7316,
     "followers": 4
    },
    "instagram": {
-    "views": 109617,
+    "views": 109624,
     "followers": 12
    },
    "facebook": {
-    "views": 54497,
+    "views": 54625,
     "followers": 38
    }
   }
@@ -1280,29 +1280,6 @@
    ],
    "facebook": [
     26107,
-    216,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T23:43:05Z",
-   "youtube": [
-    32322,
-    113,
-    9
-   ],
-   "tiktok": [
-    5872,
-    154,
-    3
-   ],
-   "instagram": [
-    49569,
-    558,
-    4
-   ],
-   "facebook": [
-    26130,
     216,
     20
    ]
@@ -7744,6 +7721,29 @@
    "facebook": [
     54497,
     558,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T23:48:11Z",
+   "youtube": [
+    102594,
+    977,
+    57
+   ],
+   "tiktok": [
+    7316,
+    217,
+    4
+   ],
+   "instagram": [
+    109624,
+    1409,
+    12
+   ],
+   "facebook": [
+    54625,
+    561,
     38
    ]
   }
