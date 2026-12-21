@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T12:02:57Z",
+ "checked": "2026-12-21T12:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T12:02:57Z",
+   "updated": "2026-12-21T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T12:02:57Z",
+   "updated": "2026-12-21T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T12:02:57Z",
+   "updated": "2026-12-21T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T12:02:57Z",
+   "updated": "2026-12-21T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -643,29 +643,6 @@
    ],
    "facebook": [
     533,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T12:22:57Z",
-   "youtube": [
-    1609,
-    30,
-    5
-   ],
-   "tiktok": [
-    361,
-    17,
-    0
-   ],
-   "instagram": [
-    1448,
-    95,
-    4
-   ],
-   "facebook": [
-    535,
     4,
     1
    ]
