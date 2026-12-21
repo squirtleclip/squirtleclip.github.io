@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T19:47:33Z",
+ "checked": "2026-12-21T19:57:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T19:47:33Z",
+   "updated": "2026-12-21T19:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 229,
+     "views": 232,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6447,
+     "views": 6492,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5389
+     "since_yesterday": 5434
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -123,10 +123,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1774,
+     "views": 1787,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 89
+     "since_yesterday": 102
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T19:47:33Z",
+   "updated": "2026-12-21T19:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -211,8 +211,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 0,
-     "likes": 0,
+     "views": 98,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -221,187 +221,187 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-21T04:07:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721603991590702349",
-     "views": 0,
+     "views": 102,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": -89
+     "since_yesterday": 13
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay bales leave you on half a heart... drip",
      "posted": "2026-12-20",
      "posted_at": "2026-12-21T01:00:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721555858731044110",
-     "views": 0,
-     "likes": 0,
+     "views": 100,
+     "likes": 3,
      "comments": 0,
-     "since_yesterday": -97
+     "since_yesterday": 3
     },
     {
      "title": "bro followed my dot all the way to my bedroom... A creeper head takes you off the locator ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 0,
-     "likes": 0,
+     "views": 375,
+     "likes": 22,
      "comments": 2,
-     "since_yesterday": -370
+     "since_yesterday": 5
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T03:49:42Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721228353180536095",
-     "views": 0,
+     "views": 9,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": -9
+     "since_yesterday": 0
     },
     {
      "title": "Lightning does something different to every Minecraft mob, and turtles get the worst deal.",
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T02:33:23Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721208708163767582",
-     "views": 0,
-     "likes": 0,
+     "views": 4,
+     "likes": 1,
      "comments": 0,
-     "since_yesterday": -4
+     "since_yesterday": 0
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 0,
-     "likes": 0,
+     "views": 280,
+     "likes": 15,
      "comments": 0,
-     "since_yesterday": -272
+     "since_yesterday": 8
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 0,
-     "likes": 0,
+     "views": 162,
+     "likes": 2,
      "comments": 0,
-     "since_yesterday": -153
+     "since_yesterday": 9
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 0,
+     "views": 21,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": -16
+     "since_yesterday": 5
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 0,
+     "views": 23,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": -21
+     "since_yesterday": 2
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:14:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
-     "views": 0,
-     "likes": 0,
+     "views": 311,
+     "likes": 11,
      "comments": 0,
-     "since_yesterday": -306
+     "since_yesterday": 5
     },
     {
      "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
      "posted": "2026-12-18",
      "posted_at": "2026-12-19T04:41:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720870673417063693",
-     "views": 0,
-     "likes": 0,
+     "views": 139,
+     "likes": 2,
      "comments": 0,
-     "since_yesterday": -139
+     "since_yesterday": 0
     },
     {
      "title": "I gave piglins 1,000 gold... they gave me 925 gravel. Only 90 ender pearls (about 1 per 11",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:23:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720788677911235871",
-     "views": 0,
+     "views": 13,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": -13
+     "since_yesterday": 0
     },
     {
      "title": "I crashed a plane into the Ender Dragon. The scarier the mob, the less it cares. (Immersiv",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:58:27Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
-     "views": 0,
-     "likes": 0,
+     "views": 226,
+     "likes": 10,
      "comments": 0,
-     "since_yesterday": -219
+     "since_yesterday": 7
     },
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:06:32Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
-     "views": 0,
-     "likes": 0,
+     "views": 235,
+     "likes": 12,
      "comments": 1,
-     "since_yesterday": -235
+     "since_yesterday": 0
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator.",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:56:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
-     "views": 0,
-     "likes": 0,
+     "views": 263,
+     "likes": 16,
      "comments": 0,
-     "since_yesterday": -263
+     "since_yesterday": 0
     },
     {
      "title": "Never throw snowballs at the Warden. The first one distracts it, but every throw puts YOU ",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:10:33Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720615195571244318",
-     "views": 0,
-     "likes": 0,
+     "views": 230,
+     "likes": 10,
      "comments": 0,
-     "since_yesterday": -228
+     "since_yesterday": 2
     },
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊 Sneaking doesn't save you, sprinting does. ",
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 0,
-     "likes": 0,
+     "views": 748,
+     "likes": 22,
      "comments": 0,
-     "since_yesterday": -747
+     "since_yesterday": 1
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 0,
-     "likes": 0,
+     "views": 3802,
+     "likes": 74,
      "comments": 1,
-     "since_yesterday": -3800
+     "since_yesterday": 2
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T19:47:33Z",
+   "updated": "2026-12-21T19:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -409,8 +409,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 101,
-     "likes": 1,
+     "views": 197,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4245,
+     "views": 4254,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3295
+     "since_yesterday": 3304
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -439,30 +439,30 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:42:26Z",
      "url": "https://www.instagram.com/reel/DhLdsEqh1xF/",
-     "views": 1947,
+     "views": 1949,
      "likes": 28,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2830,
+     "views": 2831,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40183,
+     "views": 40187,
      "likes": 523,
      "comments": 0,
-     "since_yesterday": 1072
+     "since_yesterday": 1076
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -569,10 +569,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7478,
+     "views": 7479,
      "likes": 55,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T19:47:33Z",
+   "updated": "2026-12-21T19:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 18,
-     "likes": 0,
+     "views": 85,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -637,10 +637,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4946,
+     "views": 4947,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 139
+     "since_yesterday": 140
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -657,10 +657,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5028,
+     "views": 5029,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 42
+     "since_yesterday": 43
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -757,10 +757,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4978,
+     "views": 4979,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99464,
+    "views": 99525,
     "followers": 57
    },
    "tiktok": {
-    "views": 0,
+    "views": 7141,
     "followers": 3
    },
    "instagram": {
-    "views": 107771,
+    "views": 107884,
     "followers": 12
    },
    "facebook": {
-    "views": 52674,
+    "views": 52744,
     "followers": 38
    }
   }
@@ -1189,29 +1189,6 @@
    "facebook": [
     25797,
     213,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T19:49:51Z",
-   "youtube": [
-    26911,
-    107,
-    9
-   ],
-   "tiktok": [
-    5845,
-    152,
-    3
-   ],
-   "instagram": [
-    49194,
-    552,
-    4
-   ],
-   "facebook": [
-    25891,
-    214,
     20
    ]
   },
@@ -7652,6 +7629,29 @@
    "facebook": [
     52674,
     529,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T19:57:34Z",
+   "youtube": [
+    99525,
+    952,
+    57
+   ],
+   "tiktok": [
+    7141,
+    204,
+    3
+   ],
+   "instagram": [
+    107884,
+    1384,
+    12
+   ],
+   "facebook": [
+    52744,
+    531,
     38
    ]
   }
