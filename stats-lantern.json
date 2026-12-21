@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T13:02:57Z",
+ "checked": "2026-12-21T13:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T13:02:57Z",
+   "updated": "2026-12-21T13:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1110,
+     "views": 1114,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 5
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T13:02:57Z",
+   "updated": "2026-12-21T13:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T13:02:57Z",
+   "updated": "2026-12-21T13:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T13:02:57Z",
+   "updated": "2026-12-21T13:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8131,
+    "views": 8135,
     "followers": 17
    },
    "tiktok": {
@@ -666,29 +666,6 @@
    ],
    "facebook": [
     537,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T13:22:57Z",
-   "youtube": [
-    1609,
-    30,
-    5
-   ],
-   "tiktok": [
-    361,
-    17,
-    0
-   ],
-   "instagram": [
-    1485,
-    101,
-    5
-   ],
-   "facebook": [
-    538,
     4,
     1
    ]
@@ -3917,6 +3894,29 @@
    "t": "2026-12-21T13:02:57Z",
    "youtube": [
     8131,
+    122,
+    17
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13331,
+    577,
+    15
+   ],
+   "facebook": [
+    2081,
+    24,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T13:22:57Z",
+   "youtube": [
+    8135,
     122,
     17
    ],
