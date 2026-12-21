@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T18:42:58Z",
+ "checked": "2026-12-21T19:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 17,
-   "updated": "2026-12-21T18:42:58Z",
+   "followers": 18,
+   "updated": "2026-12-21T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 191,
-     "likes": 0,
+     "views": 378,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -93,7 +93,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T18:42:58Z",
+   "updated": "2026-12-21T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -101,9 +101,9 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 3,
+     "views": 27,
      "likes": 0,
-     "comments": 0,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -181,7 +181,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T18:42:58Z",
+   "updated": "2026-12-21T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -189,7 +189,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 0,
+     "views": 98,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -199,10 +199,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2288,
+     "views": 2289,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 35
+     "since_yesterday": 36
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -229,10 +229,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2102,
+     "views": 2103,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -249,10 +249,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1780,
+     "views": 1783,
      "likes": 125,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 3
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -269,7 +269,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T18:42:58Z",
+   "updated": "2026-12-21T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -277,7 +277,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 1,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -287,10 +287,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1133,
+     "views": 1134,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 859
+     "since_yesterday": 860
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -307,10 +307,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 392,
+     "views": 393,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -416,19 +416,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8317,
-    "followers": 17
+    "views": 8504,
+    "followers": 18
    },
    "tiktok": {
-    "views": 1386,
+    "views": 1410,
     "followers": 0
    },
    "instagram": {
-    "views": 13357,
+    "views": 13460,
     "followers": 15
    },
    "facebook": {
-    "views": 2903,
+    "views": 2907,
     "followers": 4
    }
   }
@@ -4110,6 +4110,29 @@
    ],
    "facebook": [
     2903,
+    31,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T19:02:58Z",
+   "youtube": [
+    8504,
+    124,
+    18
+   ],
+   "tiktok": [
+    1410,
+    97,
+    0
+   ],
+   "instagram": [
+    13460,
+    578,
+    15
+   ],
+   "facebook": [
+    2907,
     31,
     4
    ]
