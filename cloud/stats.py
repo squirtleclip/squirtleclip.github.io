@@ -558,8 +558,19 @@ def words(t):
     return {w for w in re.sub(r"[^a-z0-9 ]", " ", re.sub(r"['’]", "", (t or "").lower())).split() if w not in STOP}
 
 
-def match_shorts(latest, cfg):
-    """Group the same Short across the four platforms by title words and posting date.
+def minutes_apart(v1, v2):
+    """Minutes between two posts, or None when a post time isn't known (Lantern Legends only sends dates)."""
+    try:
+        a, b = (dt.datetime.fromisoformat(v["posted_at"].replace("Z", "+00:00")) for v in (v1, v2))
+        return abs((a - b).total_seconds()) / 60
+    except (KeyError, AttributeError, ValueError):
+        return None
+
+
+def match_shorts(latest, cfg, chan_of=None):
+    """Group the same Short across the four platforms by title words and posting time. Titles differ per platform, so
+    posts minutes apart count as the same Short even with other words, and posts hours apart need nearly the same title.
+    Two channels are never mixed (chan_of: "platform:id" -> channel).
     Wrong or missing matches can be fixed in config.json: "same_short": [["youtube:ID", "tiktok:ID", ...], ...]"""
     items = [(p, v) for p, d in latest.items() for v in d.get("videos", [])]
     group = {f"{p}:{v['id']}": i for i, (p, v) in enumerate(items)}
@@ -586,18 +597,23 @@ def match_shorts(latest, cfg):
         for p2, v2 in items[i + 1:]:
             if p1 == p2:
                 continue
-            w2 = words(v2["title"])
-            if not w1 or not w2:
+            k1, k2 = f"{p1}:{v1['id']}", f"{p2}:{v2['id']}"
+            if chan_of and chan_of.get(k1) != chan_of.get(k2):
                 continue
-            score = len(w1 & w2) / min(len(w1), len(w2))
-            try:
-                gap = abs((dt.date.fromisoformat(v1["posted"]) - dt.date.fromisoformat(v2["posted"])).days)
-            except ValueError:
-                gap = 0
-            if gap > 3:
-                score *= 0.5
-            if score >= 0.5:
-                pairs.append((score, f"{p1}:{v1['id']}", f"{p2}:{v2['id']}"))
+            w2 = words(v2["title"])
+            score = len(w1 & w2) / min(len(w1), len(w2)) if w1 and w2 else 0
+            mins = minutes_apart(v1, v2)
+            if mins is None:     # only dates known
+                try:
+                    gap = abs((dt.date.fromisoformat(v1["posted"]) - dt.date.fromisoformat(v2["posted"])).days)
+                except ValueError:
+                    gap = 0
+                ok = score * (0.5 if gap > 3 else 1) >= 0.5
+            else:
+                ok = mins <= 10 or (mins <= 90 and score >= 0.25) or (mins <= 3 * 1440 and score >= 0.7) or score >= 0.95
+                score += 1 / (1 + mins / 10)     # best title first; closer posts win ties
+            if ok:
+                pairs.append((score, k1, k2))
     for _, a, b in sorted(pairs, reverse=True):
         merge(a, b)
     by_key = {f"{p}:{v['id']}": (p, v) for p, v in items}
@@ -794,7 +810,7 @@ def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_o
     for d in sorted(hist["days"]):
         latest.update(hist["days"][d])
     hist = dict(hist)
-    hist["shorts"] = match_shorts(latest, cfg)
+    hist["shorts"] = match_shorts(latest, cfg, chan_of)
     if chan_of:   # all channels page: say which channel each Short is from
         for sh in hist["shorts"]:
             sh["ch"] = next((chan_of[f"{p}:{i}"] for p, i in sh["on"].items() if f"{p}:{i}" in chan_of), None)
