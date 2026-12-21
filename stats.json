@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T13:26:55Z",
+ "checked": "2026-12-21T13:36:56Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 56,
-   "updated": "2026-12-21T13:26:55Z",
+   "updated": "2026-12-21T13:36:56Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 4360,
+     "views": 4434,
      "likes": 77,
      "comments": 2,
-     "since_yesterday": 3302
+     "since_yesterday": 3376
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -54,7 +54,7 @@
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
      "views": 27613,
-     "likes": 535,
+     "likes": 536,
      "comments": 3,
      "since_yesterday": 115
     },
@@ -153,10 +153,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 30288,
+     "views": 30289,
      "likes": 47,
      "comments": 6,
-     "since_yesterday": 64
+     "since_yesterday": 65
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T13:26:55Z",
+   "updated": "2026-12-21T13:36:56Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 11,
-   "updated": "2026-12-21T13:26:55Z",
+   "updated": "2026-12-21T13:36:56Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 3834,
+     "views": 3845,
      "likes": 55,
      "comments": 0,
-     "since_yesterday": 2884
+     "since_yesterday": 2895
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -429,20 +429,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 39845,
+     "views": 39857,
      "likes": 520,
      "comments": 0,
-     "since_yesterday": 734
+     "since_yesterday": 746
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3718,
+     "views": 3719,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 37,
-   "updated": "2026-12-21T13:26:55Z",
+   "updated": "2026-12-21T13:36:56Z",
    "failing": false,
    "videos": [
     {
@@ -577,30 +577,30 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1207,
+     "views": 1218,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 993
+     "since_yesterday": 1004
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 4966,
+     "views": 4979,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3897
+     "since_yesterday": 3910
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4921,
+     "views": 4922,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 114
+     "since_yesterday": 115
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -727,10 +727,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4889,
+     "views": 4890,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -835,7 +835,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 96223,
+    "views": 96298,
     "followers": 56
    },
    "tiktok": {
@@ -843,11 +843,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 106730,
+    "views": 106754,
     "followers": 11
    },
    "facebook": {
-    "views": 52439,
+    "views": 52465,
     "followers": 37
    }
   }
@@ -1011,29 +1011,6 @@
    "facebook": [
     23959,
     193,
-    19
-   ]
-  },
-  {
-   "t": "2026-12-19T13:30:02Z",
-   "youtube": [
-    13250,
-    72,
-    3
-   ],
-   "tiktok": [
-    5546,
-    142,
-    3
-   ],
-   "instagram": [
-    42635,
-    461,
-    4
-   ],
-   "facebook": [
-    24038,
-    197,
     19
    ]
   },
@@ -7105,6 +7082,29 @@
    ],
    "facebook": [
     52439,
+    527,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-21T13:36:56Z",
+   "youtube": [
+    96298,
+    938,
+    56
+   ],
+   "tiktok": [
+    7017,
+    200,
+    3
+   ],
+   "instagram": [
+    106754,
+    1369,
+    11
+   ],
+   "facebook": [
+    52465,
     527,
     37
    ]
