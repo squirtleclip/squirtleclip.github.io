@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T00:42:57Z",
+ "checked": "2026-12-21T01:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-21T00:42:57Z",
+   "updated": "2026-12-21T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -43,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1078,
-     "likes": 18,
+     "views": 1079,
+     "likes": 19,
      "comments": 0,
-     "since_yesterday": 515
+     "since_yesterday": 516
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T00:42:57Z",
+   "updated": "2026-12-21T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T00:42:57Z",
+   "updated": "2026-12-21T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -189,10 +189,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3008,
+     "views": 3010,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 215
+     "since_yesterday": 217
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T00:42:57Z",
+   "updated": "2026-12-21T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 244,
+     "views": 246,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -357,7 +357,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 7283,
+    "views": 7284,
     "followers": 15
    },
    "tiktok": {
@@ -365,11 +365,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13263,
+    "views": 13265,
     "followers": 15
    },
    "facebook": {
-    "views": 1976,
+    "views": 1978,
     "followers": 4
    }
   }
@@ -3568,6 +3568,29 @@
    ],
    "facebook": [
     1976,
+    20,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T01:02:57Z",
+   "youtube": [
+    7284,
+    116,
+    15
+   ],
+   "tiktok": [
+    1370,
+    96,
+    0
+   ],
+   "instagram": [
+    13265,
+    574,
+    15
+   ],
+   "facebook": [
+    1978,
     20,
     4
    ]
