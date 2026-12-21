@@ -1,20 +1,20 @@
 {
  "label": "",
- "checked": "2026-12-21T04:05:35Z",
+ "checked": "2026-12-21T04:15:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T04:05:35Z",
+   "updated": "2026-12-21T04:15:34Z",
    "failing": false,
    "videos": [
     {
-     "title": "short upload",
+     "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
      "posted": "2026-12-21",
-     "posted_at": "2026-12-21T04:05:24Z",
+     "posted_at": "2026-12-21T04:07:35Z",
      "url": "https://youtube.com/shorts/BIrz57H68FI",
-     "views": 0,
-     "likes": 0,
+     "views": 156,
+     "likes": 5,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 760,
-     "likes": 20,
+     "views": 842,
+     "likes": 21,
      "comments": 1,
      "since_yesterday": null
     },
@@ -93,10 +93,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 14672,
+     "views": 14692,
      "likes": 132,
      "comments": 1,
-     "since_yesterday": 12737
+     "since_yesterday": 12757
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -113,10 +113,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1676,
-     "likes": 15,
+     "views": 1680,
+     "likes": 16,
      "comments": 0,
-     "since_yesterday": 86
+     "since_yesterday": 90
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -193,9 +193,19 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T04:05:35Z",
+   "updated": "2026-12-21T04:15:34Z",
    "failing": false,
    "videos": [
+    {
+     "title": "For three days a year, your friend can't tell which Minecraft present is a trap. Tested in",
+     "posted": "2026-12-20",
+     "posted_at": "2026-12-21T04:07:19Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7721603991590702349",
+     "views": 20,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay bales leave you on half a heart... drip",
      "posted": "2026-12-20",
@@ -211,7 +221,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 369,
+     "views": 370,
      "likes": 22,
      "comments": 2,
      "since_yesterday": null
@@ -281,10 +291,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:14:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
-     "views": 304,
+     "views": 305,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 27
+     "since_yesterday": 28
     },
     {
      "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
@@ -361,26 +371,36 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3799,
+     "views": 3800,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 10,
-   "updated": "2026-12-21T04:05:35Z",
+   "updated": "2026-12-21T04:15:34Z",
    "failing": false,
    "videos": [
+    {
+     "title": "For three days a year, your friend can't tell which present is a trap 🎁 Would you have ope",
+     "posted": "2026-12-21",
+     "posted_at": "2026-12-21T04:09:18Z",
+     "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2283,
-     "likes": 33,
+     "views": 2322,
+     "likes": 34,
      "comments": 1,
      "since_yesterday": null
     },
@@ -389,7 +409,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:42:26Z",
      "url": "https://www.instagram.com/reel/DhLdsEqh1xF/",
-     "views": 1933,
+     "views": 1934,
      "likes": 27,
      "comments": 1,
      "since_yesterday": null
@@ -409,20 +429,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 39009,
+     "views": 39040,
      "likes": 507,
      "comments": 0,
-     "since_yesterday": 33504
+     "since_yesterday": 33535
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3708,
+     "views": 3709,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 1430
+     "since_yesterday": 1431
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -529,10 +549,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:21:47Z",
      "url": "https://www.instagram.com/reel/DhEqxi7BfZj/",
-     "views": 3672,
+     "views": 3674,
      "likes": 53,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 11
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -549,15 +569,25 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 27,
-   "updated": "2026-12-21T04:05:35Z",
+   "updated": "2026-12-21T04:15:34Z",
    "failing": false,
    "videos": [
+    {
+     "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
+     "posted": "2026-12-21",
+     "posted_at": "2026-12-21T04:09:46Z",
+     "url": "https://www.facebook.com/reel/1776843647194782/",
+     "views": 3,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 646,
+     "views": 690,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -567,7 +597,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4783,
+     "views": 4791,
      "likes": 102,
      "comments": 2,
      "since_yesterday": null
@@ -597,10 +627,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4806,
+     "views": 4807,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4512
+     "since_yesterday": 4513
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -647,10 +677,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4118,
+     "views": 4119,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 44
+     "since_yesterday": 45
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -786,19 +816,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 90224,
+    "views": 90486,
     "followers": 52
    },
    "tiktok": {
-    "views": 6887,
+    "views": 6910,
     "followers": 3
    },
    "instagram": {
-    "views": 101836,
+    "views": 101914,
     "followers": 10
    },
    "facebook": {
-    "views": 46627,
+    "views": 46684,
     "followers": 27
    }
   }
@@ -893,29 +923,6 @@
    "facebook": [
     15606,
     103,
-    9
-   ]
-  },
-  {
-   "t": "2026-12-19T04:10:02Z",
-   "youtube": [
-    7394,
-    60,
-    3
-   ],
-   "tiktok": [
-    5393,
-    140,
-    3
-   ],
-   "instagram": [
-    39827,
-    443,
-    3
-   ],
-   "facebook": [
-    15861,
-    106,
     9
    ]
   },
@@ -5999,6 +6006,29 @@
    "facebook": [
     46627,
     464,
+    27
+   ]
+  },
+  {
+   "t": "2026-12-21T04:15:34Z",
+   "youtube": [
+    90486,
+    873,
+    52
+   ],
+   "tiktok": [
+    6910,
+    200,
+    3
+   ],
+   "instagram": [
+    101914,
+    1297,
+    10
+   ],
+   "facebook": [
+    46684,
+    465,
     27
    ]
   }
