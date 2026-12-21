@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T23:02:57Z",
+ "checked": "2026-12-21T23:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 21,
-   "updated": "2026-12-21T23:02:57Z",
+   "followers": 23,
+   "updated": "2026-12-21T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 0,
-     "likes": 0,
+     "views": 267,
+     "likes": 10,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,10 +63,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1337,
+     "views": 1338,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -103,7 +103,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T23:02:57Z",
+   "updated": "2026-12-21T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -111,8 +111,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721895992911744270",
-     "views": 0,
-     "likes": 0,
+     "views": 35,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -201,7 +201,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-21T23:02:57Z",
+   "updated": "2026-12-21T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -219,8 +219,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1669,
-     "likes": 53,
+     "views": 1692,
+     "likes": 54,
      "comments": 0,
      "since_yesterday": null
     },
@@ -299,9 +299,19 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T23:02:57Z",
+   "updated": "2026-12-21T23:22:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
+     "posted": "2026-12-21",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/1487010389591691/",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
@@ -357,10 +367,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 258,
+     "views": 260,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 16
+     "since_yesterday": 18
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -446,19 +456,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 9248,
-    "followers": 21
+    "views": 9516,
+    "followers": 23
    },
    "tiktok": {
-    "views": 1575,
+    "views": 1610,
     "followers": 0
    },
    "instagram": {
-    "views": 15045,
+    "views": 15068,
     "followers": 16
    },
    "facebook": {
-    "views": 3140,
+    "views": 3144,
     "followers": 4
    }
   }
@@ -967,29 +977,6 @@
    "facebook": [
     768,
     6,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T23:22:58Z",
-   "youtube": [
-    2480,
-    48,
-    8
-   ],
-   "tiktok": [
-    604,
-    38,
-    0
-   ],
-   "instagram": [
-    2386,
-    147,
-    7
-   ],
-   "facebook": [
-    770,
-    7,
     1
    ]
   },
@@ -4255,6 +4242,29 @@
    ],
    "facebook": [
     3140,
+    35,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T23:22:57Z",
+   "youtube": [
+    9516,
+    150,
+    23
+   ],
+   "tiktok": [
+    1610,
+    111,
+    0
+   ],
+   "instagram": [
+    15068,
+    632,
+    16
+   ],
+   "facebook": [
+    3144,
     35,
     4
    ]
