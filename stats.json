@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T11:16:11Z",
+ "checked": "2026-12-21T11:26:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 56,
-   "updated": "2026-12-21T11:16:11Z",
+   "updated": "2026-12-21T11:26:11Z",
    "failing": false,
    "videos": [
     {
@@ -23,20 +23,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 3250,
+     "views": 3371,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 2192
+     "since_yesterday": 2313
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 8,
+     "views": 12,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 5
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
@@ -153,10 +153,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 30254,
+     "views": 30259,
      "likes": 45,
      "comments": 6,
-     "since_yesterday": 30
+     "since_yesterday": 35
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -173,10 +173,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 4716,
+     "views": 4802,
      "likes": 24,
      "comments": 1,
-     "since_yesterday": 31
+     "since_yesterday": 117
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T11:16:11Z",
+   "updated": "2026-12-21T11:26:11Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T11:16:11Z",
+   "updated": "2026-12-21T11:26:11Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 3629,
+     "views": 3633,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 2679
+     "since_yesterday": 2683
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -429,10 +429,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 39691,
+     "views": 39702,
      "likes": 518,
      "comments": 0,
-     "since_yesterday": 580
+     "since_yesterday": 591
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -499,10 +499,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:24:41Z",
      "url": "https://www.instagram.com/reel/DhG7TR-B2mG/",
-     "views": 1727,
+     "views": 1728,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "I crashed a plane into the Ender Dragon ✈️🐉",
@@ -559,17 +559,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22258,
+     "views": 22263,
      "likes": 258,
      "comments": 2,
-     "since_yesterday": 36
+     "since_yesterday": 41
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 36,
-   "updated": "2026-12-21T11:16:11Z",
+   "updated": "2026-12-21T11:26:11Z",
    "failing": false,
    "videos": [
     {
@@ -577,30 +577,30 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 929,
+     "views": 936,
      "likes": 11,
      "comments": 1,
-     "since_yesterday": 715
+     "since_yesterday": 722
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 4745,
-     "likes": 50,
+     "views": 4768,
+     "likes": 51,
      "comments": 0,
-     "since_yesterday": 3676
+     "since_yesterday": 3699
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4911,
+     "views": 4912,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 104
+     "since_yesterday": 105
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -677,10 +677,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4139,
+     "views": 4140,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 20
+     "since_yesterday": 21
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -835,7 +835,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 94848,
+    "views": 95064,
     "followers": 56
    },
    "tiktok": {
@@ -843,11 +843,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 106322,
+    "views": 106343,
     "followers": 12
    },
    "facebook": {
-    "views": 51899,
+    "views": 51931,
     "followers": 36
    }
   }
@@ -6899,6 +6899,29 @@
    "facebook": [
     51899,
     518,
+    36
+   ]
+  },
+  {
+   "t": "2026-12-21T11:26:11Z",
+   "youtube": [
+    95064,
+    942,
+    56
+   ],
+   "tiktok": [
+    7012,
+    200,
+    3
+   ],
+   "instagram": [
+    106343,
+    1363,
+    12
+   ],
+   "facebook": [
+    51931,
+    519,
     36
    ]
   }
