@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T21:22:57Z",
+ "checked": "2026-12-21T21:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 21,
-   "updated": "2026-12-21T21:22:57Z",
+   "updated": "2026-12-21T21:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 952,
+     "views": 1090,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -93,7 +93,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T21:22:57Z",
+   "updated": "2026-12-21T21:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-21T21:22:57Z",
+   "updated": "2026-12-21T21:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -189,8 +189,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1476,
-     "likes": 48,
+     "views": 1536,
+     "likes": 49,
      "comments": 0,
      "since_yesterday": null
     },
@@ -269,7 +269,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T21:22:57Z",
+   "updated": "2026-12-21T21:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -277,7 +277,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 216,
+     "views": 217,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -416,7 +416,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 9078,
+    "views": 9216,
     "followers": 21
    },
    "tiktok": {
@@ -424,11 +424,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 14840,
+    "views": 14900,
     "followers": 16
    },
    "facebook": {
-    "views": 3125,
+    "views": 3126,
     "followers": 4
    }
   }
@@ -890,29 +890,6 @@
    ],
    "facebook": [
     695,
-    6,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T21:42:57Z",
-   "youtube": [
-    2303,
-    45,
-    8
-   ],
-   "tiktok": [
-    600,
-    38,
-    0
-   ],
-   "instagram": [
-    2104,
-    136,
-    6
-   ],
-   "facebook": [
-    765,
     6,
     1
    ]
@@ -4179,6 +4156,29 @@
    ],
    "facebook": [
     3125,
+    34,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T21:42:57Z",
+   "youtube": [
+    9216,
+    140,
+    21
+   ],
+   "tiktok": [
+    1565,
+    109,
+    0
+   ],
+   "instagram": [
+    14900,
+    627,
+    16
+   ],
+   "facebook": [
+    3126,
     34,
     4
    ]
