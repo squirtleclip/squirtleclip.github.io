@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T11:42:57Z",
+ "checked": "2026-12-21T12:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T11:42:57Z",
+   "updated": "2026-12-21T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -43,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1336,
+     "views": 1337,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T11:42:57Z",
+   "updated": "2026-12-21T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T11:42:57Z",
+   "updated": "2026-12-21T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T11:42:57Z",
+   "updated": "2026-12-21T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,10 +247,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 319,
-     "likes": 4,
+     "views": 322,
+     "likes": 5,
      "comments": 0,
-     "since_yesterday": 45
+     "since_yesterday": 48
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8129,
+    "views": 8130,
     "followers": 17
    },
    "tiktok": {
@@ -388,7 +388,7 @@
     "followers": 15
    },
    "facebook": {
-    "views": 2077,
+    "views": 2080,
     "followers": 4
    }
   }
@@ -3910,6 +3910,29 @@
    "facebook": [
     2077,
     23,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T12:02:57Z",
+   "youtube": [
+    8130,
+    122,
+    17
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13326,
+    576,
+    15
+   ],
+   "facebook": [
+    2080,
+    24,
     4
    ]
   }
