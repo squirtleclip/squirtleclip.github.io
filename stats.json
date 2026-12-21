@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T23:28:11Z",
+ "checked": "2026-12-21T23:38:10Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T23:28:11Z",
+   "updated": "2026-12-21T23:38:10Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 814,
-     "likes": 10,
+     "views": 841,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,30 +33,30 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7082,
+     "views": 7108,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 6024
+     "since_yesterday": 6050
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 445,
-     "likes": 6,
+     "views": 601,
+     "likes": 8,
      "comments": 0,
-     "since_yesterday": 438
+     "since_yesterday": 594
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 416,
-     "likes": 4,
+     "views": 505,
+     "likes": 6,
      "comments": 0,
-     "since_yesterday": 402
+     "since_yesterday": 491
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -123,10 +123,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1793,
+     "views": 1792,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 108
+     "since_yesterday": 107
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -163,10 +163,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31270,
-     "likes": 48,
+     "views": 31276,
+     "likes": 49,
      "comments": 6,
-     "since_yesterday": 1046
+     "since_yesterday": 1052
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T23:28:11Z",
+   "updated": "2026-12-21T23:38:10Z",
    "failing": false,
    "videos": [
     {
@@ -211,7 +211,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 261,
+     "views": 262,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T23:28:11Z",
+   "updated": "2026-12-21T23:38:10Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4368,
+     "views": 4372,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3418
+     "since_yesterday": 3422
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40279,
+     "views": 40286,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1168
+     "since_yesterday": 1175
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T23:28:11Z",
+   "updated": "2026-12-21T23:38:10Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 1636,
-     "likes": 26,
+     "views": 1779,
+     "likes": 30,
      "comments": 0,
      "since_yesterday": null
     },
@@ -637,10 +637,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4952,
+     "views": 4953,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 145
+     "since_yesterday": 146
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 102062,
+    "views": 102365,
     "followers": 57
    },
    "tiktok": {
-    "views": 7314,
+    "views": 7315,
     "followers": 4
    },
    "instagram": {
-    "views": 109606,
+    "views": 109617,
     "followers": 12
    },
    "facebook": {
-    "views": 54353,
+    "views": 54497,
     "followers": 38
    }
   }
@@ -1280,29 +1280,6 @@
    ],
    "facebook": [
     26107,
-    216,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T23:32:34Z",
-   "youtube": [
-    31852,
-    113,
-    9
-   ],
-   "tiktok": [
-    5872,
-    154,
-    3
-   ],
-   "instagram": [
-    49566,
-    558,
-    4
-   ],
-   "facebook": [
-    26123,
     216,
     20
    ]
@@ -7744,6 +7721,29 @@
    "facebook": [
     54353,
     554,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T23:38:10Z",
+   "youtube": [
+    102365,
+    975,
+    57
+   ],
+   "tiktok": [
+    7315,
+    217,
+    4
+   ],
+   "instagram": [
+    109617,
+    1409,
+    12
+   ],
+   "facebook": [
+    54497,
+    558,
     38
    ]
   }
