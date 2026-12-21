@@ -42,6 +42,14 @@ jobs:
           test -s ~/.squirtle-dashboard/tokens.json
           echo "ready=yes" >> "$GITHUB_OUTPUT"
 
+      - name: Add new sign-ins
+        # IRIS_TOKENS is a temporary secret holding only iris_meta / iris_tiktok. An entry is added once, and only if the
+        # saved state has none yet: after that the state's own copy is the newest one (TikTok swaps its token).
+        if: steps.load.outputs.ready == 'yes'
+        env:
+          IRIS_TOKENS: ${{ secrets.IRIS_TOKENS }}
+        run: python3 scripts/add_signins.py || echo "new sign-ins were not added"
+
       - name: Update every 10 minutes
         if: steps.load.outputs.ready == 'yes'
         env:
