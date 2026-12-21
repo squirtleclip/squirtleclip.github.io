@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T07:22:57Z",
+ "checked": "2026-12-21T07:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 16,
-   "updated": "2026-12-21T07:22:57Z",
+   "updated": "2026-12-21T07:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T07:22:57Z",
+   "updated": "2026-12-21T07:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T07:22:57Z",
+   "updated": "2026-12-21T07:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -169,10 +169,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2257,
+     "views": 2258,
      "likes": 72,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T07:22:57Z",
+   "updated": "2026-12-21T07:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -247,10 +247,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 297,
+     "views": 299,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 23
+     "since_yesterday": 25
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -384,11 +384,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13301,
+    "views": 13302,
     "followers": 15
    },
    "facebook": {
-    "views": 2052,
+    "views": 2054,
     "followers": 4
    }
   }
@@ -528,29 +528,6 @@
    ],
    "facebook": [
     516,
-    4,
-    0
-   ]
-  },
-  {
-   "t": "2026-12-19T07:42:57Z",
-   "youtube": [
-    1532,
-    29,
-    5
-   ],
-   "tiktok": [
-    355,
-    17,
-    0
-   ],
-   "instagram": [
-    1217,
-    79,
-    3
-   ],
-   "facebook": [
-    518,
     4,
     0
    ]
@@ -3817,6 +3794,29 @@
    ],
    "facebook": [
     2052,
+    21,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T07:42:58Z",
+   "youtube": [
+    7822,
+    120,
+    16
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13302,
+    575,
+    15
+   ],
+   "facebook": [
+    2054,
     21,
     4
    ]
