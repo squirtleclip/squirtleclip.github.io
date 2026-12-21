@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T02:25:35Z",
+ "checked": "2026-12-21T02:35:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T02:25:35Z",
+   "updated": "2026-12-21T02:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 497,
-     "likes": 8,
+     "views": 505,
+     "likes": 9,
      "comments": 1,
      "since_yesterday": null
     },
@@ -53,10 +53,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1413,
+     "views": 1411,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 805
+     "since_yesterday": 803
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
@@ -83,20 +83,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 14391,
+     "views": 14417,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 12456
+     "since_yesterday": 12482
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3355,
+     "views": 3362,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 1327
+     "since_yesterday": 1334
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -163,27 +163,27 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 4635,
+     "views": 4631,
      "likes": 24,
      "comments": 1,
-     "since_yesterday": 909
+     "since_yesterday": 905
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2897,
+     "views": 2898,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 114
+     "since_yesterday": 115
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T02:25:35Z",
+   "updated": "2026-12-21T02:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -261,10 +261,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 20,
+     "views": 21,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 10,
-   "updated": "2026-12-21T02:25:35Z",
+   "updated": "2026-12-21T02:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -369,8 +369,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2061,
-     "likes": 27,
+     "views": 2085,
+     "likes": 29,
      "comments": 1,
      "since_yesterday": null
     },
@@ -389,30 +389,30 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2794,
+     "views": 2797,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 859
+     "since_yesterday": 862
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38792,
-     "likes": 499,
+     "views": 38815,
+     "likes": 501,
      "comments": 0,
-     "since_yesterday": 33287
+     "since_yesterday": 33310
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3691,
+     "views": 3693,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 1413
+     "since_yesterday": 1415
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 27,
-   "updated": "2026-12-21T02:25:35Z",
+   "updated": "2026-12-21T02:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -547,7 +547,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 327,
+     "views": 339,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -557,8 +557,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4013,
-     "likes": 88,
+     "views": 4139,
+     "likes": 91,
      "comments": 2,
      "since_yesterday": null
     },
@@ -577,20 +577,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 4972,
+     "views": 4974,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4738
+     "since_yesterday": 4740
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4798,
+     "views": 4799,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4504
+     "since_yesterday": 4505
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -687,20 +687,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4885,
+     "views": 4886,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4927,
+     "views": 4928,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -776,19 +776,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 89653,
+    "views": 89689,
     "followers": 52
    },
    "tiktok": {
-    "views": 6872,
+    "views": 6873,
     "followers": 3
    },
    "instagram": {
-    "views": 101342,
+    "views": 101394,
     "followers": 10
    },
    "facebook": {
-    "views": 45505,
+    "views": 45648,
     "followers": 27
    }
   }
@@ -837,29 +837,6 @@
    "facebook": [
     12263,
     72,
-    7
-   ]
-  },
-  {
-   "t": "2026-12-19T02:30:01Z",
-   "youtube": [
-    7187,
-    59,
-    3
-   ],
-   "tiktok": [
-    5375,
-    139,
-    3
-   ],
-   "instagram": [
-    39673,
-    442,
-    3
-   ],
-   "facebook": [
-    13170,
-    78,
     7
    ]
   },
@@ -5943,6 +5920,29 @@
    "facebook": [
     45505,
     448,
+    27
+   ]
+  },
+  {
+   "t": "2026-12-21T02:35:34Z",
+   "youtube": [
+    89689,
+    854,
+    52
+   ],
+   "tiktok": [
+    6873,
+    200,
+    3
+   ],
+   "instagram": [
+    101394,
+    1285,
+    10
+   ],
+   "facebook": [
+    45648,
+    451,
     27
    ]
   }
