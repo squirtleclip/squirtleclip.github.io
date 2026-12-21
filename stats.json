@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T03:25:34Z",
+ "checked": "2026-12-21T03:35:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T03:25:34Z",
+   "updated": "2026-12-21T03:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 735,
+     "views": 737,
      "likes": 20,
      "comments": 1,
      "since_yesterday": null
@@ -83,10 +83,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 14574,
+     "views": 14590,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 12639
+     "since_yesterday": 12655
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1673,
+     "views": 1676,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 83
+     "since_yesterday": 86
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T03:25:34Z",
+   "updated": "2026-12-21T03:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -191,7 +191,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-21T01:00:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721555858731044110",
-     "views": 94,
+     "views": 96,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 10,
-   "updated": "2026-12-21T03:25:34Z",
+   "updated": "2026-12-21T03:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2194,
+     "views": 2213,
      "likes": 31,
      "comments": 1,
      "since_yesterday": null
@@ -389,30 +389,30 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2816,
+     "views": 2817,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 881
+     "since_yesterday": 882
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38917,
+     "views": 38940,
      "likes": 506,
      "comments": 0,
-     "since_yesterday": 33412
+     "since_yesterday": 33435
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3702,
+     "views": 3704,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 1424
+     "since_yesterday": 1426
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -529,17 +529,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22216,
+     "views": 22217,
      "likes": 258,
      "comments": 2,
-     "since_yesterday": 269
+     "since_yesterday": 270
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 27,
-   "updated": "2026-12-21T03:25:34Z",
+   "updated": "2026-12-21T03:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -547,7 +547,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 488,
+     "views": 519,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -557,7 +557,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4740,
+     "views": 4756,
      "likes": 101,
      "comments": 2,
      "since_yesterday": null
@@ -587,10 +587,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4804,
+     "views": 4805,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4510
+     "since_yesterday": 4511
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -667,10 +667,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5527,
+     "views": 5528,
      "likes": 57,
      "comments": 1,
-     "since_yesterday": 44
+     "since_yesterday": 45
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -776,19 +776,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 90098,
+    "views": 90119,
     "followers": 52
    },
    "tiktok": {
-    "views": 6876,
+    "views": 6878,
     "followers": 3
    },
    "instagram": {
-    "views": 101638,
+    "views": 101684,
     "followers": 10
    },
    "facebook": {
-    "views": 46416,
+    "views": 46465,
     "followers": 27
    }
   }
@@ -860,29 +860,6 @@
    "facebook": [
     14018,
     88,
-    7
-   ]
-  },
-  {
-   "t": "2026-12-19T03:30:01Z",
-   "youtube": [
-    7187,
-    59,
-    3
-   ],
-   "tiktok": [
-    5386,
-    140,
-    3
-   ],
-   "instagram": [
-    39772,
-    443,
-    3
-   ],
-   "facebook": [
-    14810,
-    94,
     7
    ]
   },
@@ -5965,6 +5942,29 @@
    ],
    "facebook": [
     46416,
+    463,
+    27
+   ]
+  },
+  {
+   "t": "2026-12-21T03:35:34Z",
+   "youtube": [
+    90119,
+    865,
+    52
+   ],
+   "tiktok": [
+    6878,
+    200,
+    3
+   ],
+   "instagram": [
+    101684,
+    1292,
+    10
+   ],
+   "facebook": [
+    46465,
     463,
     27
    ]
