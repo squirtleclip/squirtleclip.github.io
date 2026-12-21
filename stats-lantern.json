@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T22:22:57Z",
+ "checked": "2026-12-21T22:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 21,
-   "updated": "2026-12-21T22:22:57Z",
+   "updated": "2026-12-21T22:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -93,7 +93,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T22:22:57Z",
+   "updated": "2026-12-21T22:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -111,10 +111,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721443308769119501",
-     "views": 195,
+     "views": 197,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -181,7 +181,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-21T22:22:57Z",
+   "updated": "2026-12-21T22:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -189,8 +189,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1619,
-     "likes": 51,
+     "views": 1647,
+     "likes": 52,
      "comments": 0,
      "since_yesterday": null
     },
@@ -199,60 +199,60 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2290,
+     "views": 2292,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2500,
+     "views": 2502,
      "likes": 85,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 20
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3026,
+     "views": 3028,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 11
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2103,
+     "views": 2105,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 6
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1662,
+     "views": 1664,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 5
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1783,
+     "views": 1785,
      "likes": 125,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 5
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -269,7 +269,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T22:22:57Z",
+   "updated": "2026-12-21T22:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -277,7 +277,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 219,
+     "views": 221,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -287,10 +287,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1136,
+     "views": 1137,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 862
+     "since_yesterday": 863
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -327,10 +327,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 254,
+     "views": 256,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -420,15 +420,15 @@
     "followers": 21
    },
    "tiktok": {
-    "views": 1570,
+    "views": 1572,
     "followers": 0
    },
    "instagram": {
-    "views": 14983,
+    "views": 15023,
     "followers": 16
    },
    "facebook": {
-    "views": 3130,
+    "views": 3135,
     "followers": 4
    }
   }
@@ -909,29 +909,6 @@
    "instagram": [
     2153,
     137,
-    6
-   ],
-   "facebook": [
-    767,
-    6,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T22:42:57Z",
-   "youtube": [
-    2306,
-    46,
-    8
-   ],
-   "tiktok": [
-    600,
-    38,
-    0
-   ],
-   "instagram": [
-    2271,
-    143,
     6
    ],
    "facebook": [
@@ -4202,6 +4179,29 @@
    ],
    "facebook": [
     3130,
+    35,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T22:42:57Z",
+   "youtube": [
+    9248,
+    140,
+    21
+   ],
+   "tiktok": [
+    1572,
+    109,
+    0
+   ],
+   "instagram": [
+    15023,
+    630,
+    16
+   ],
+   "facebook": [
+    3135,
     35,
     4
    ]
