@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T03:45:35Z",
+ "checked": "2026-12-21T03:55:35Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T03:45:35Z",
+   "updated": "2026-12-21T03:55:35Z",
    "failing": false,
    "videos": [
     {
@@ -83,10 +83,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 14618,
+     "views": 14644,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 12683
+     "since_yesterday": 12709
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T03:45:35Z",
+   "updated": "2026-12-21T03:55:35Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 368,
+     "views": 369,
      "likes": 22,
      "comments": 2,
      "since_yesterday": null
@@ -231,10 +231,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 271,
+     "views": 272,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 75
+     "since_yesterday": 76
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -271,10 +271,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:14:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
-     "views": 302,
+     "views": 303,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 10,
-   "updated": "2026-12-21T03:45:35Z",
+   "updated": "2026-12-21T03:55:35Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2223,
+     "views": 2250,
      "likes": 31,
      "comments": 1,
      "since_yesterday": null
@@ -399,10 +399,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38973,
+     "views": 38987,
      "likes": 507,
      "comments": 0,
-     "since_yesterday": 33468
+     "since_yesterday": 33482
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -529,17 +529,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22219,
+     "views": 22220,
      "likes": 258,
      "comments": 2,
-     "since_yesterday": 272
+     "since_yesterday": 273
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 27,
-   "updated": "2026-12-21T03:45:35Z",
+   "updated": "2026-12-21T03:55:35Z",
    "failing": false,
    "videos": [
     {
@@ -547,7 +547,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 545,
+     "views": 590,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -557,7 +557,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4769,
+     "views": 4779,
      "likes": 101,
      "comments": 2,
      "since_yesterday": null
@@ -577,20 +577,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 4980,
+     "views": 4982,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4746
+     "since_yesterday": 4748
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4805,
+     "views": 4806,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4511
+     "since_yesterday": 4512
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -637,10 +637,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4117,
+     "views": 4118,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 43
+     "since_yesterday": 44
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -776,19 +776,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 90147,
+    "views": 90173,
     "followers": 52
    },
    "tiktok": {
-    "views": 6881,
+    "views": 6884,
     "followers": 3
    },
    "instagram": {
-    "views": 101732,
+    "views": 101774,
     "followers": 10
    },
    "facebook": {
-    "views": 46505,
+    "views": 46564,
     "followers": 27
    }
   }
@@ -860,29 +860,6 @@
    "facebook": [
     14018,
     88,
-    7
-   ]
-  },
-  {
-   "t": "2026-12-19T03:50:01Z",
-   "youtube": [
-    7187,
-    59,
-    3
-   ],
-   "tiktok": [
-    5389,
-    140,
-    3
-   ],
-   "instagram": [
-    39790,
-    443,
-    3
-   ],
-   "facebook": [
-    15304,
-    99,
     7
    ]
   },
@@ -5965,6 +5942,29 @@
    ],
    "facebook": [
     46505,
+    463,
+    27
+   ]
+  },
+  {
+   "t": "2026-12-21T03:55:35Z",
+   "youtube": [
+    90173,
+    865,
+    52
+   ],
+   "tiktok": [
+    6884,
+    200,
+    3
+   ],
+   "instagram": [
+    101774,
+    1293,
+    10
+   ],
+   "facebook": [
+    46564,
     463,
     27
    ]
