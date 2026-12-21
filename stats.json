@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T22:47:33Z",
+ "checked": "2026-12-21T22:57:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T22:47:33Z",
+   "updated": "2026-12-21T22:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 655,
+     "views": 658,
      "likes": 10,
      "comments": 0,
      "since_yesterday": null
@@ -33,20 +33,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6975,
+     "views": 7000,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5917
+     "since_yesterday": 5942
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 31,
+     "views": 34,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 24
+     "since_yesterday": 27
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
@@ -83,20 +83,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1281,
+     "views": 1280,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 275
+     "since_yesterday": 274
     },
     {
      "title": "How to Find Your Friend's Secret Base",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:33:46Z",
      "url": "https://youtube.com/shorts/og67ZXoVvXs",
-     "views": 28,
+     "views": 29,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
@@ -113,20 +113,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3377,
+     "views": 3379,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 17
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1787,
+     "views": 1792,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 102
+     "since_yesterday": 107
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -163,20 +163,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31139,
+     "views": 31187,
      "likes": 48,
      "comments": 6,
-     "since_yesterday": 915
+     "since_yesterday": 963
     },
     {
      "title": "Never Throw Snowballs at the Warden",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1908,
+     "views": 1910,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 31
+     "since_yesterday": 33
     },
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T22:47:33Z",
+   "updated": "2026-12-21T22:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T22:47:33Z",
+   "updated": "2026-12-21T22:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40273,
+     "views": 40276,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1162
+     "since_yesterday": 1165
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T22:47:33Z",
+   "updated": "2026-12-21T22:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -607,7 +607,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 1141,
+     "views": 1233,
      "likes": 24,
      "comments": 0,
      "since_yesterday": null
@@ -667,10 +667,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4857,
+     "views": 4858,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 48
+     "since_yesterday": 49
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -875,7 +875,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 100795,
+    "views": 100883,
     "followers": 57
    },
    "tiktok": {
@@ -883,11 +883,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 109585,
+    "views": 109588,
     "followers": 12
    },
    "facebook": {
-    "views": 53849,
+    "views": 53942,
     "followers": 38
    }
   }
@@ -1257,29 +1257,6 @@
    ],
    "facebook": [
     26083,
-    216,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T22:52:07Z",
-   "youtube": [
-    29016,
-    111,
-    9
-   ],
-   "tiktok": [
-    5867,
-    153,
-    3
-   ],
-   "instagram": [
-    49547,
-    558,
-    4
-   ],
-   "facebook": [
-    26100,
     216,
     20
    ]
@@ -7720,6 +7697,29 @@
    ],
    "facebook": [
     53849,
+    553,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T22:57:34Z",
+   "youtube": [
+    100883,
+    959,
+    57
+   ],
+   "tiktok": [
+    7312,
+    217,
+    4
+   ],
+   "instagram": [
+    109588,
+    1408,
+    12
+   ],
+   "facebook": [
+    53942,
     553,
     38
    ]
