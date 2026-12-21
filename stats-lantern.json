@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T12:42:57Z",
+ "checked": "2026-12-21T13:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T12:42:57Z",
+   "updated": "2026-12-21T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -43,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1336,
+     "views": 1337,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T12:42:57Z",
+   "updated": "2026-12-21T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T12:42:57Z",
+   "updated": "2026-12-21T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T12:42:57Z",
+   "updated": "2026-12-21T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -277,10 +277,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 310,
+     "views": 311,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8130,
+    "views": 8131,
     "followers": 17
    },
    "tiktok": {
@@ -388,7 +388,7 @@
     "followers": 15
    },
    "facebook": {
-    "views": 2080,
+    "views": 2081,
     "followers": 4
    }
   }
@@ -3909,6 +3909,29 @@
    ],
    "facebook": [
     2080,
+    24,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T13:02:57Z",
+   "youtube": [
+    8131,
+    122,
+    17
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13331,
+    577,
+    15
+   ],
+   "facebook": [
+    2081,
     24,
     4
    ]
