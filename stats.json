@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T19:57:34Z",
+ "checked": "2026-12-21T20:07:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T19:57:34Z",
+   "updated": "2026-12-21T20:07:33Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6492,
+     "views": 6522,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5434
+     "since_yesterday": 5464
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T19:57:34Z",
+   "updated": "2026-12-21T20:07:33Z",
    "failing": false,
    "videos": [
     {
@@ -211,7 +211,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 98,
+     "views": 100,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T19:57:34Z",
+   "updated": "2026-12-21T20:07:33Z",
    "failing": false,
    "videos": [
     {
@@ -409,8 +409,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 197,
-     "likes": 2,
+     "views": 897,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4254,
+     "views": 4270,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3304
+     "since_yesterday": 3320
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40187,
-     "likes": 523,
+     "views": 40195,
+     "likes": 524,
      "comments": 0,
-     "since_yesterday": 1076
+     "since_yesterday": 1084
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T19:57:34Z",
+   "updated": "2026-12-21T20:07:33Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 85,
-     "likes": 2,
+     "views": 121,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -617,20 +617,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1313,
+     "views": 1314,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1099
+     "since_yesterday": 1100
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5014,
+     "views": 5015,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3945
+     "since_yesterday": 3946
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -657,10 +657,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5029,
+     "views": 5030,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 43
+     "since_yesterday": 44
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -687,10 +687,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 310,
+     "views": 311,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "I tested over 40 guns from the Guns++ mod on a Warden. One needs 1,000 shots, the AWP need",
@@ -717,10 +717,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4155,
+     "views": 4156,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 36
+     "since_yesterday": 37
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99525,
+    "views": 99555,
     "followers": 57
    },
    "tiktok": {
-    "views": 7141,
+    "views": 7143,
     "followers": 3
    },
    "instagram": {
-    "views": 107884,
+    "views": 108608,
     "followers": 12
    },
    "facebook": {
-    "views": 52744,
+    "views": 52785,
     "followers": 38
    }
   }
@@ -1189,29 +1189,6 @@
    "facebook": [
     25797,
     213,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T19:59:50Z",
-   "youtube": [
-    27195,
-    106,
-    9
-   ],
-   "tiktok": [
-    5846,
-    152,
-    3
-   ],
-   "instagram": [
-    49233,
-    552,
-    4
-   ],
-   "facebook": [
-    25903,
-    214,
     20
    ]
   },
@@ -7652,6 +7629,29 @@
    "facebook": [
     52744,
     531,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T20:07:33Z",
+   "youtube": [
+    99555,
+    952,
+    57
+   ],
+   "tiktok": [
+    7143,
+    204,
+    3
+   ],
+   "instagram": [
+    108608,
+    1395,
+    12
+   ],
+   "facebook": [
+    52785,
+    532,
     38
    ]
   }
