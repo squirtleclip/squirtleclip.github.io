@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T23:48:11Z",
+ "checked": "2026-12-21T23:58:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T23:48:11Z",
+   "updated": "2026-12-21T23:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 846,
-     "likes": 11,
+     "views": 848,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,30 +33,30 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7118,
+     "views": 7143,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 6060
+     "since_yesterday": 6085
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 673,
-     "likes": 8,
+     "views": 848,
+     "likes": 12,
      "comments": 0,
-     "since_yesterday": 666
+     "since_yesterday": 841
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 639,
+     "views": 809,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 625
+     "since_yesterday": 795
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -113,10 +113,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3383,
+     "views": 3382,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 20
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T23:48:11Z",
+   "updated": "2026-12-21T23:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T03:49:42Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721228353180536095",
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Lightning does something different to every Minecraft mob, and turtles get the worst deal.",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 164,
+     "views": 165,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T23:48:11Z",
+   "updated": "2026-12-21T23:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4377,
+     "views": 4381,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3427
+     "since_yesterday": 3431
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40288,
+     "views": 40291,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1177
+     "since_yesterday": 1180
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22431,
+     "views": 22434,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 209
+     "since_yesterday": 212
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T23:48:11Z",
+   "updated": "2026-12-21T23:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 1906,
-     "likes": 33,
+     "views": 2040,
+     "likes": 36,
      "comments": 0,
      "since_yesterday": null
     },
@@ -617,10 +617,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1332,
+     "views": 1333,
      "likes": 21,
      "comments": 1,
-     "since_yesterday": 1118
+     "since_yesterday": 1119
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -717,10 +717,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4159,
+     "views": 4160,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 40
+     "since_yesterday": 41
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 102594,
+    "views": 102965,
     "followers": 57
    },
    "tiktok": {
-    "views": 7316,
+    "views": 7318,
     "followers": 4
    },
    "instagram": {
-    "views": 109624,
+    "views": 109634,
     "followers": 12
    },
    "facebook": {
-    "views": 54625,
+    "views": 54761,
     "followers": 38
    }
   }
@@ -1281,29 +1281,6 @@
    "facebook": [
     26107,
     216,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T23:53:04Z",
-   "youtube": [
-    32839,
-    113,
-    9
-   ],
-   "tiktok": [
-    5873,
-    154,
-    3
-   ],
-   "instagram": [
-    49576,
-    558,
-    4
-   ],
-   "facebook": [
-    26133,
-    217,
     20
    ]
   },
@@ -7744,6 +7721,29 @@
    "facebook": [
     54625,
     561,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T23:58:11Z",
+   "youtube": [
+    102965,
+    978,
+    57
+   ],
+   "tiktok": [
+    7318,
+    217,
+    4
+   ],
+   "instagram": [
+    109634,
+    1409,
+    12
+   ],
+   "facebook": [
+    54761,
+    564,
     38
    ]
   }
