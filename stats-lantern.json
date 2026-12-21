@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T18:02:58Z",
+ "checked": "2026-12-21T18:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T18:02:58Z",
+   "updated": "2026-12-21T18:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1107,
+     "views": 1114,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": -2
+     "since_yesterday": 5
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T18:02:58Z",
+   "updated": "2026-12-21T18:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -121,10 +121,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 193,
+     "views": 195,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T18:02:58Z",
+   "updated": "2026-12-21T18:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T18:02:58Z",
+   "updated": "2026-12-21T18:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -287,10 +287,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 247,
+     "views": 249,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 7
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -376,11 +376,11 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8126,
+    "views": 8133,
     "followers": 17
    },
    "tiktok": {
-    "views": 1376,
+    "views": 1378,
     "followers": 0
    },
    "instagram": {
@@ -388,7 +388,7 @@
     "followers": 15
    },
    "facebook": {
-    "views": 2899,
+    "views": 2901,
     "followers": 4
    }
   }
@@ -777,29 +777,6 @@
    "instagram": [
     1592,
     115,
-    5
-   ],
-   "facebook": [
-    555,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T18:22:57Z",
-   "youtube": [
-    1645,
-    30,
-    5
-   ],
-   "tiktok": [
-    409,
-    30,
-    0
-   ],
-   "instagram": [
-    1597,
-    116,
     5
    ],
    "facebook": [
@@ -4070,6 +4047,29 @@
    ],
    "facebook": [
     2899,
+    31,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T18:22:58Z",
+   "youtube": [
+    8133,
+    122,
+    17
+   ],
+   "tiktok": [
+    1378,
+    96,
+    0
+   ],
+   "instagram": [
+    13356,
+    578,
+    15
+   ],
+   "facebook": [
+    2901,
     31,
     4
    ]
