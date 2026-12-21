@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T20:37:33Z",
+ "checked": "2026-12-21T20:47:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T20:37:33Z",
+   "updated": "2026-12-21T20:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 417,
+     "views": 452,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6591,
+     "views": 6601,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5533
+     "since_yesterday": 5543
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -73,20 +73,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1427,
+     "views": 1426,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 13
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1278,
+     "views": 1274,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 272
+     "since_yesterday": 268
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -103,20 +103,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 15335,
+     "views": 15336,
      "likes": 133,
      "comments": 1,
-     "since_yesterday": 603
+     "since_yesterday": 604
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3377,
+     "views": 3376,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 14
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T20:37:33Z",
+   "updated": "2026-12-21T20:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -211,8 +211,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 166,
-     "likes": 7,
+     "views": 174,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T20:37:33Z",
+   "updated": "2026-12-21T20:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -409,7 +409,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1613,
+     "views": 1637,
      "likes": 23,
      "comments": 0,
      "since_yesterday": null
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4296,
+     "views": 4300,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3346
+     "since_yesterday": 3350
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40213,
+     "views": 40219,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1102
+     "since_yesterday": 1108
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T20:37:33Z",
+   "updated": "2026-12-21T20:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -607,7 +607,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 201,
+     "views": 205,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -617,10 +617,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1316,
+     "views": 1317,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1102
+     "since_yesterday": 1103
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99833,
+    "views": 99873,
     "followers": 57
    },
    "tiktok": {
-    "views": 7212,
+    "views": 7220,
     "followers": 4
    },
    "instagram": {
-    "views": 109378,
+    "views": 109412,
     "followers": 12
    },
    "facebook": {
-    "views": 52877,
+    "views": 52882,
     "followers": 38
    }
   }
@@ -1211,29 +1211,6 @@
    ],
    "facebook": [
     25921,
-    214,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T20:40:29Z",
-   "youtube": [
-    27542,
-    106,
-    9
-   ],
-   "tiktok": [
-    5855,
-    152,
-    3
-   ],
-   "instagram": [
-    49364,
-    555,
-    4
-   ],
-   "facebook": [
-    25950,
     214,
     20
    ]
@@ -7674,6 +7651,29 @@
    ],
    "facebook": [
     52877,
+    532,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T20:47:33Z",
+   "youtube": [
+    99873,
+    955,
+    57
+   ],
+   "tiktok": [
+    7220,
+    208,
+    4
+   ],
+   "instagram": [
+    109412,
+    1406,
+    12
+   ],
+   "facebook": [
+    52882,
     532,
     38
    ]
