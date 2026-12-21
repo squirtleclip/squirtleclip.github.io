@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T00:21:52Z",
+ "checked": "2026-12-21T00:31:51Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T00:21:52Z",
+   "updated": "2026-12-21T00:31:51Z",
    "failing": false,
    "videos": [
     {
@@ -23,20 +23,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 13,
+     "views": 14,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 26346,
+     "views": 26403,
      "likes": 540,
      "comments": 3,
-     "since_yesterday": 25610
+     "since_yesterday": 25667
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -73,10 +73,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 13879,
+     "views": 13937,
      "likes": 132,
      "comments": 0,
-     "since_yesterday": 11944
+     "since_yesterday": 12002
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -133,10 +133,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 30182,
+     "views": 30192,
      "likes": 44,
      "comments": 6,
-     "since_yesterday": 6084
+     "since_yesterday": 6094
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -173,7 +173,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T00:21:52Z",
+   "updated": "2026-12-21T00:31:51Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T18:33:46Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721456162629029151",
-     "views": 355,
+     "views": 356,
      "likes": 22,
      "comments": 2,
      "since_yesterday": null
@@ -191,10 +191,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T03:49:42Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721228353180536095",
-     "views": 8,
+     "views": 9,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Lightning does something different to every Minecraft mob, and turtles get the worst deal.",
@@ -231,20 +231,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 13,
+     "views": 14,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 19,
+     "views": 20,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 9,
-   "updated": "2026-12-21T00:21:52Z",
+   "updated": "2026-12-21T00:31:51Z",
    "failing": false,
    "videos": [
     {
@@ -369,20 +369,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38484,
+     "views": 38510,
      "likes": 492,
      "comments": 0,
-     "since_yesterday": 32979
+     "since_yesterday": 33005
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3658,
+     "views": 3664,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 1380
+     "since_yesterday": 1386
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -509,7 +509,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 25,
-   "updated": "2026-12-21T00:21:52Z",
+   "updated": "2026-12-21T00:31:51Z",
    "failing": false,
    "videos": [
     {
@@ -517,8 +517,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 2549,
-     "likes": 44,
+     "views": 2654,
+     "likes": 48,
      "comments": 1,
      "since_yesterday": null
     },
@@ -537,10 +537,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 4946,
+     "views": 4947,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4712
+     "since_yesterday": 4713
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -587,10 +587,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 4846,
+     "views": 4847,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 1682
+     "since_yesterday": 1683
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
@@ -637,10 +637,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4971,
+     "views": 4972,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 22
+     "since_yesterday": 23
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -736,19 +736,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 87398,
+    "views": 87524,
     "followers": 52
    },
    "tiktok": {
-    "views": 6753,
+    "views": 6757,
     "followers": 3
    },
    "instagram": {
-    "views": 98895,
+    "views": 98927,
     "followers": 9
    },
    "facebook": {
-    "views": 43662,
+    "views": 43770,
     "followers": 25
    }
   }
@@ -5765,6 +5765,29 @@
    "facebook": [
     43662,
     398,
+    25
+   ]
+  },
+  {
+   "t": "2026-12-21T00:31:51Z",
+   "youtube": [
+    87524,
+    845,
+    52
+   ],
+   "tiktok": [
+    6757,
+    197,
+    3
+   ],
+   "instagram": [
+    98927,
+    1247,
+    9
+   ],
+   "facebook": [
+    43770,
+    402,
     25
    ]
   }
