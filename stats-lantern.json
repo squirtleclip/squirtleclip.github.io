@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T10:22:57Z",
+ "checked": "2026-12-21T10:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T10:22:57Z",
+   "updated": "2026-12-21T10:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -33,20 +33,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1431,
+     "views": 1440,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 287
+     "since_yesterday": 296
     },
     {
      "title": "He Only Stands There When It Rains",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1337,
+     "views": 1336,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 9
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T10:22:57Z",
+   "updated": "2026-12-21T10:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T10:22:57Z",
+   "updated": "2026-12-21T10:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -169,20 +169,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2267,
+     "views": 2270,
      "likes": 72,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 17
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2486,
-     "likes": 84,
+     "views": 2489,
+     "likes": 85,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 7
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T10:22:57Z",
+   "updated": "2026-12-21T10:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,10 +247,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 311,
+     "views": 313,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -277,10 +277,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 309,
+     "views": 310,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8120,
+    "views": 8128,
     "followers": 17
    },
    "tiktok": {
@@ -384,11 +384,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13313,
+    "views": 13319,
     "followers": 15
    },
    "facebook": {
-    "views": 2068,
+    "views": 2071,
     "followers": 4
    }
   }
@@ -597,29 +597,6 @@
    ],
    "facebook": [
     525,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T10:42:57Z",
-   "youtube": [
-    1608,
-    29,
-    5
-   ],
-   "tiktok": [
-    359,
-    17,
-    0
-   ],
-   "instagram": [
-    1413,
-    92,
-    4
-   ],
-   "facebook": [
-    526,
     4,
     1
    ]
@@ -3886,6 +3863,29 @@
    ],
    "facebook": [
     2068,
+    23,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T10:42:57Z",
+   "youtube": [
+    8128,
+    122,
+    17
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13319,
+    576,
+    15
+   ],
+   "facebook": [
+    2071,
     23,
     4
    ]
