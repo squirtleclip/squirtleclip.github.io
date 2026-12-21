@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T21:37:34Z",
+ "checked": "2026-12-21T21:47:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T21:37:34Z",
+   "updated": "2026-12-21T21:47:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 593,
-     "likes": 11,
+     "views": 622,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6746,
+     "views": 6765,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5688
+     "since_yesterday": 5707
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -83,10 +83,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1274,
+     "views": 1280,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 268
+     "since_yesterday": 274
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -113,10 +113,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3376,
+     "views": 3379,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 17
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -173,10 +173,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:09:48Z",
      "url": "https://youtube.com/shorts/0rHq9XP39fk",
-     "views": 1903,
+     "views": 1910,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 26
+     "since_yesterday": 33
     },
     {
      "title": "Brittle Ice Drops Your Friend in 3.6 Seconds",
@@ -193,17 +193,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2899,
+     "views": 2901,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 3
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T21:37:34Z",
+   "updated": "2026-12-21T21:47:34Z",
    "failing": false,
    "videos": [
     {
@@ -211,7 +211,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 255,
+     "views": 256,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T21:37:34Z",
+   "updated": "2026-12-21T21:47:34Z",
    "failing": false,
    "videos": [
     {
@@ -410,7 +410,7 @@
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
      "views": 1657,
-     "likes": 23,
+     "likes": 24,
      "comments": 0,
      "since_yesterday": null
     },
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4326,
+     "views": 4329,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3376
+     "since_yesterday": 3379
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40244,
+     "views": 40251,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1133
+     "since_yesterday": 1140
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -529,10 +529,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:24:41Z",
      "url": "https://www.instagram.com/reel/DhG7TR-B2mG/",
-     "views": 1728,
+     "views": 1730,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "I crashed a plane into the Ender Dragon ✈️🐉",
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22415,
+     "views": 22416,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 193
+     "since_yesterday": 194
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T21:37:34Z",
+   "updated": "2026-12-21T21:47:34Z",
    "failing": false,
    "videos": [
     {
@@ -607,7 +607,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 291,
+     "views": 380,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -617,20 +617,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1323,
+     "views": 1325,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1109
+     "since_yesterday": 1111
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5016,
+     "views": 5018,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3947
+     "since_yesterday": 3949
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -667,10 +667,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4855,
+     "views": 4856,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 46
+     "since_yesterday": 47
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -757,10 +757,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4980,
+     "views": 4982,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 6
+     "since_yesterday": 8
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 100279,
+    "views": 100345,
     "followers": 57
    },
    "tiktok": {
-    "views": 7302,
+    "views": 7303,
     "followers": 4
    },
    "instagram": {
-    "views": 109498,
+    "views": 109511,
     "followers": 12
    },
    "facebook": {
-    "views": 52979,
+    "views": 53075,
     "followers": 38
    }
   }
@@ -1235,29 +1235,6 @@
    "facebook": [
     25972,
     214,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T21:41:38Z",
-   "youtube": [
-    28073,
-    114,
-    9
-   ],
-   "tiktok": [
-    5862,
-    152,
-    3
-   ],
-   "instagram": [
-    49481,
-    558,
-    4
-   ],
-   "facebook": [
-    26063,
-    215,
     20
    ]
   },
@@ -7697,6 +7674,29 @@
    ],
    "facebook": [
     52979,
+    537,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T21:47:34Z",
+   "youtube": [
+    100345,
+    962,
+    57
+   ],
+   "tiktok": [
+    7303,
+    217,
+    4
+   ],
+   "instagram": [
+    109511,
+    1408,
+    12
+   ],
+   "facebook": [
+    53075,
     537,
     38
    ]
