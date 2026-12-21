@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T05:42:57Z",
+ "checked": "2026-12-21T06:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 16,
-   "updated": "2026-12-21T05:42:57Z",
+   "updated": "2026-12-21T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T05:42:57Z",
+   "updated": "2026-12-21T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T05:42:57Z",
+   "updated": "2026-12-21T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -169,20 +169,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2255,
+     "views": 2257,
      "likes": 72,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2482,
+     "views": 2483,
      "likes": 84,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T05:42:57Z",
+   "updated": "2026-12-21T06:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,10 +247,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 276,
+     "views": 279,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 5
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -384,11 +384,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13297,
+    "views": 13300,
     "followers": 15
    },
    "facebook": {
-    "views": 2029,
+    "views": 2032,
     "followers": 4
    }
   }
@@ -3771,6 +3771,29 @@
    ],
    "facebook": [
     2029,
+    20,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T06:02:57Z",
+   "youtube": [
+    7811,
+    120,
+    16
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13300,
+    575,
+    15
+   ],
+   "facebook": [
+    2032,
     20,
     4
    ]
