@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T03:15:34Z",
+ "checked": "2026-12-21T03:25:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T03:15:34Z",
+   "updated": "2026-12-21T03:25:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 700,
+     "views": 735,
      "likes": 20,
      "comments": 1,
      "since_yesterday": null
@@ -83,10 +83,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 14548,
+     "views": 14574,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 12613
+     "since_yesterday": 12639
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1672,
+     "views": 1673,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 82
+     "since_yesterday": 83
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T03:15:34Z",
+   "updated": "2026-12-21T03:25:34Z",
    "failing": false,
    "videos": [
     {
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 10,
-   "updated": "2026-12-21T03:15:34Z",
+   "updated": "2026-12-21T03:25:34Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2177,
+     "views": 2194,
      "likes": 31,
      "comments": 1,
      "since_yesterday": null
@@ -389,20 +389,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2812,
+     "views": 2816,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 877
+     "since_yesterday": 881
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 38897,
-     "likes": 505,
+     "views": 38917,
+     "likes": 506,
      "comments": 0,
-     "since_yesterday": 33392
+     "since_yesterday": 33412
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -499,10 +499,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2334,
+     "views": 2335,
      "likes": 27,
      "comments": 2,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 27,
-   "updated": "2026-12-21T03:15:34Z",
+   "updated": "2026-12-21T03:25:34Z",
    "failing": false,
    "videos": [
     {
@@ -547,8 +547,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 447,
-     "likes": 7,
+     "views": 488,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -557,8 +557,8 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4681,
-     "likes": 100,
+     "views": 4740,
+     "likes": 101,
      "comments": 2,
      "since_yesterday": null
     },
@@ -577,20 +577,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 4978,
+     "views": 4979,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4744
+     "since_yesterday": 4745
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4802,
+     "views": 4804,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4508
+     "since_yesterday": 4510
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -776,7 +776,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 90036,
+    "views": 90098,
     "followers": 52
    },
    "tiktok": {
@@ -784,11 +784,11 @@
     "followers": 3
    },
    "instagram": {
-    "views": 101596,
+    "views": 101638,
     "followers": 10
    },
    "facebook": {
-    "views": 46313,
+    "views": 46416,
     "followers": 27
    }
   }
@@ -860,29 +860,6 @@
    "facebook": [
     14018,
     88,
-    7
-   ]
-  },
-  {
-   "t": "2026-12-19T03:20:01Z",
-   "youtube": [
-    7187,
-    59,
-    3
-   ],
-   "tiktok": [
-    5385,
-    140,
-    3
-   ],
-   "instagram": [
-    39753,
-    443,
-    3
-   ],
-   "facebook": [
-    14531,
-    93,
     7
    ]
   },
@@ -5966,6 +5943,29 @@
    "facebook": [
     46313,
     461,
+    27
+   ]
+  },
+  {
+   "t": "2026-12-21T03:25:34Z",
+   "youtube": [
+    90098,
+    865,
+    52
+   ],
+   "tiktok": [
+    6876,
+    200,
+    3
+   ],
+   "instagram": [
+    101638,
+    1292,
+    10
+   ],
+   "facebook": [
+    46416,
+    463,
     27
    ]
   }
