@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T05:02:57Z",
+ "checked": "2026-12-21T05:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 16,
-   "updated": "2026-12-21T05:02:57Z",
+   "updated": "2026-12-21T05:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -43,10 +43,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1310,
+     "views": 1327,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": -17
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T05:02:57Z",
+   "updated": "2026-12-21T05:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T05:02:57Z",
+   "updated": "2026-12-21T05:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -169,10 +169,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2253,
-     "likes": 71,
+     "views": 2255,
+     "likes": 72,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -189,10 +189,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3017,
+     "views": 3019,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T05:02:57Z",
+   "updated": "2026-12-21T05:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,10 +247,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 274,
+     "views": 275,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -277,10 +277,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 306,
+     "views": 307,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 7792,
+    "views": 7809,
     "followers": 16
    },
    "tiktok": {
@@ -384,11 +384,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13290,
+    "views": 13294,
     "followers": 15
    },
    "facebook": {
-    "views": 2024,
+    "views": 2026,
     "followers": 4
    }
   }
@@ -478,29 +478,6 @@
    "instagram": [
     899,
     56,
-    3
-   ],
-   "facebook": [
-    513,
-    4,
-    0
-   ]
-  },
-  {
-   "t": "2026-12-19T05:22:58Z",
-   "youtube": [
-    1517,
-    29,
-    5
-   ],
-   "tiktok": [
-    349,
-    15,
-    0
-   ],
-   "instagram": [
-    923,
-    58,
     3
    ],
    "facebook": [
@@ -3771,6 +3748,29 @@
    ],
    "facebook": [
     2024,
+    20,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T05:22:57Z",
+   "youtube": [
+    7809,
+    120,
+    16
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13294,
+    575,
+    15
+   ],
+   "facebook": [
+    2026,
     20,
     4
    ]
