@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T04:42:57Z",
+ "checked": "2026-12-21T05:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 16,
-   "updated": "2026-12-21T04:42:57Z",
+   "updated": "2026-12-21T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -16,7 +16,7 @@
      "views": 1100,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "He Asked for Two Blankets",
@@ -26,7 +26,7 @@
      "views": 1109,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -36,17 +36,17 @@
      "views": 1144,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 500
+     "since_yesterday": 0
     },
     {
      "title": "He Only Stands There When It Rains",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1327,
+     "views": 1310,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 764
+     "since_yesterday": -17
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -56,7 +56,7 @@
      "views": 1439,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 342
+     "since_yesterday": 0
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -66,7 +66,7 @@
      "views": 1479,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -76,14 +76,14 @@
      "views": 211,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 0
     }
    ]
   },
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T04:42:57Z",
+   "updated": "2026-12-21T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -94,7 +94,7 @@
      "views": 183,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -104,7 +104,7 @@
      "views": 204,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -114,7 +114,7 @@
      "views": 178,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 92
+     "since_yesterday": 0
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -124,7 +124,7 @@
      "views": 193,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -134,7 +134,7 @@
      "views": 197,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -144,7 +144,7 @@
      "views": 198,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T04:42:57Z",
+   "updated": "2026-12-21T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -172,7 +172,7 @@
      "views": 2253,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -182,7 +182,7 @@
      "views": 2482,
      "likes": 84,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -192,7 +192,7 @@
      "views": 3017,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 224
+     "since_yesterday": 0
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -202,7 +202,7 @@
      "views": 2099,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 56
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -212,7 +212,7 @@
      "views": 1659,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 67
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -222,7 +222,7 @@
      "views": 1780,
      "likes": 125,
      "comments": 0,
-     "since_yesterday": 30
+     "since_yesterday": 0
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T04:42:57Z",
+   "updated": "2026-12-21T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -250,17 +250,17 @@
      "views": 274,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29653696730961370/",
-     "views": 244,
+     "views": 246,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 1
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -270,7 +270,7 @@
      "views": 392,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 202
+     "since_yesterday": 0
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -280,17 +280,17 @@
      "views": 306,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 22
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 241,
+     "views": 242,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 28
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -300,7 +300,7 @@
      "views": 232,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -310,7 +310,7 @@
      "views": 332,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     }
    ]
   }
@@ -369,7 +369,26 @@
     "followers": 15
    },
    "facebook": {
-    "views": 2021,
+    "views": 2023,
+    "followers": 4
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "youtube": {
+    "views": 7792,
+    "followers": 16
+   },
+   "tiktok": {
+    "views": 1373,
+    "followers": 0
+   },
+   "instagram": {
+    "views": 13290,
+    "followers": 15
+   },
+   "facebook": {
+    "views": 2024,
     "followers": 4
    }
   }
@@ -3729,6 +3748,29 @@
    ],
    "facebook": [
     2021,
+    20,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T05:02:57Z",
+   "youtube": [
+    7792,
+    120,
+    16
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13290,
+    574,
+    15
+   ],
+   "facebook": [
+    2024,
     20,
     4
    ]
