@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T20:47:33Z",
+ "checked": "2026-12-21T20:57:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T20:47:33Z",
+   "updated": "2026-12-21T20:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6601,
+     "views": 6629,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5543
+     "since_yesterday": 5571
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -73,10 +73,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1426,
+     "views": 1529,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 116
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T20:47:33Z",
+   "updated": "2026-12-21T20:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -211,8 +211,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 174,
-     "likes": 8,
+     "views": 189,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T20:47:33Z",
+   "updated": "2026-12-21T20:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -409,7 +409,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1637,
+     "views": 1640,
      "likes": 23,
      "comments": 0,
      "since_yesterday": null
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4300,
+     "views": 4303,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3350
+     "since_yesterday": 3353
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40219,
+     "views": 40222,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1108
+     "since_yesterday": 1111
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -489,10 +489,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 2297,
+     "views": 2298,
      "likes": 43,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Which gun would you pick?",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T20:47:33Z",
+   "updated": "2026-12-21T20:57:34Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 205,
-     "likes": 3,
+     "views": 214,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -617,10 +617,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1317,
+     "views": 1318,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1103
+     "since_yesterday": 1104
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -717,10 +717,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4156,
+     "views": 4157,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 37
+     "since_yesterday": 38
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99873,
+    "views": 100004,
     "followers": 57
    },
    "tiktok": {
-    "views": 7220,
+    "views": 7235,
     "followers": 4
    },
    "instagram": {
-    "views": 109412,
+    "views": 109422,
     "followers": 12
    },
    "facebook": {
-    "views": 52882,
+    "views": 52893,
     "followers": 38
    }
   }
@@ -1211,29 +1211,6 @@
    ],
    "facebook": [
     25921,
-    214,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T20:50:30Z",
-   "youtube": [
-    27677,
-    107,
-    9
-   ],
-   "tiktok": [
-    5857,
-    152,
-    3
-   ],
-   "instagram": [
-    49395,
-    555,
-    4
-   ],
-   "facebook": [
-    25959,
     214,
     20
    ]
@@ -7675,6 +7652,29 @@
    "facebook": [
     52882,
     532,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T20:57:34Z",
+   "youtube": [
+    100004,
+    955,
+    57
+   ],
+   "tiktok": [
+    7235,
+    211,
+    4
+   ],
+   "instagram": [
+    109422,
+    1406,
+    12
+   ],
+   "facebook": [
+    52893,
+    533,
     38
    ]
   }
