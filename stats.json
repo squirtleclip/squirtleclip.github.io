@@ -1,13 +1,23 @@
 {
  "label": "",
- "checked": "2026-12-21T19:07:33Z",
+ "checked": "2026-12-21T19:17:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T19:07:33Z",
+   "updated": "2026-12-21T19:17:33Z",
    "failing": false,
    "videos": [
+    {
+     "title": "What Block Can Survive a Wither in Minecraft?",
+     "posted": "2026-12-21",
+     "posted_at": "2026-12-21T19:16:45Z",
+     "url": "https://youtube.com/shorts/wCJcXApMHqM",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
      "posted": "2026-12-21",
@@ -23,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6329,
+     "views": 6343,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5271
+     "since_yesterday": 5285
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -63,20 +73,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1427,
+     "views": 1426,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 13
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1271,
+     "views": 1274,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 265
+     "since_yesterday": 268
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -93,20 +103,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 15335,
+     "views": 15336,
      "likes": 133,
      "comments": 1,
-     "since_yesterday": 603
+     "since_yesterday": 604
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3374,
+     "views": 3376,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -193,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T19:07:33Z",
+   "updated": "2026-12-21T19:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +391,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T19:07:33Z",
+   "updated": "2026-12-21T19:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -389,20 +399,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4223,
+     "views": 4230,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3273
+     "since_yesterday": 3280
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2439,
+     "views": 2440,
      "likes": 37,
      "comments": 1,
-     "since_yesterday": 73
+     "since_yesterday": 74
     },
     {
      "title": "bro followed my dot all the way to my bedroom 💀",
@@ -429,10 +439,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40176,
+     "views": 40178,
      "likes": 523,
      "comments": 0,
-     "since_yesterday": 1065
+     "since_yesterday": 1067
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -559,17 +569,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22387,
+     "views": 22391,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 165
+     "since_yesterday": 169
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T19:07:33Z",
+   "updated": "2026-12-21T19:17:33Z",
    "failing": false,
    "videos": [
     {
@@ -835,7 +845,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99112,
+    "views": 99131,
     "followers": 57
    },
    "tiktok": {
@@ -843,7 +853,7 @@
     "followers": 3
    },
    "instagram": {
-    "views": 107625,
+    "views": 107639,
     "followers": 12
    },
    "facebook": {
@@ -7583,6 +7593,29 @@
    ],
    "instagram": [
     107625,
+    1382,
+    12
+   ],
+   "facebook": [
+    52650,
+    529,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T19:17:33Z",
+   "youtube": [
+    99131,
+    949,
+    57
+   ],
+   "tiktok": [
+    7040,
+    200,
+    3
+   ],
+   "instagram": [
+    107639,
     1382,
     12
    ],
