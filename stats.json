@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T04:25:34Z",
+ "checked": "2026-12-21T04:35:34Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 52,
-   "updated": "2026-12-21T04:25:34Z",
+   "updated": "2026-12-21T04:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:07:35Z",
      "url": "https://youtube.com/shorts/BIrz57H68FI",
-     "views": 208,
-     "likes": 5,
+     "views": 270,
+     "likes": 6,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 908,
-     "likes": 23,
+     "views": 963,
+     "likes": 25,
      "comments": 1,
      "since_yesterday": null
     },
@@ -73,10 +73,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1005,
+     "views": 1006,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 415
+     "since_yesterday": 416
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -93,30 +93,30 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 14702,
+     "views": 14718,
      "likes": 132,
      "comments": 1,
-     "since_yesterday": 12767
+     "since_yesterday": 12783
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3359,
+     "views": 3362,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 1331
+     "since_yesterday": 1334
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1680,
+     "views": 1682,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 90
+     "since_yesterday": 92
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -173,10 +173,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:20:14Z",
      "url": "https://youtube.com/shorts/T6sC3duHYjQ",
-     "views": 4686,
+     "views": 4685,
      "likes": 24,
      "comments": 1,
-     "since_yesterday": 960
+     "since_yesterday": 959
     },
     {
      "title": "You Don't Get Your XP Back When You Die",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T04:25:34Z",
+   "updated": "2026-12-21T04:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-21T04:07:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721603991590702349",
-     "views": 76,
+     "views": 87,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 10,
-   "updated": "2026-12-21T04:25:34Z",
+   "updated": "2026-12-21T04:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -389,8 +389,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 8,
-     "likes": 0,
+     "views": 93,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -399,7 +399,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:02:37Z",
      "url": "https://www.instagram.com/reel/DhMQF0MhJen/",
-     "views": 2341,
+     "views": 2358,
      "likes": 34,
      "comments": 1,
      "since_yesterday": null
@@ -429,10 +429,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 39060,
+     "views": 39082,
      "likes": 507,
      "comments": 0,
-     "since_yesterday": 33555
+     "since_yesterday": 33577
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -489,10 +489,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:15Z",
      "url": "https://www.instagram.com/reel/DhHfwTWBQcE/",
-     "views": 2260,
+     "views": 2261,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "I gave piglins 1,000 gold… they gave me 925 gravel 💀",
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 27,
-   "updated": "2026-12-21T04:25:34Z",
+   "updated": "2026-12-21T04:35:34Z",
    "failing": false,
    "videos": [
     {
@@ -577,7 +577,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 20,
+     "views": 90,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -587,8 +587,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 743,
-     "likes": 11,
+     "views": 838,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -597,7 +597,7 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4793,
+     "views": 4796,
      "likes": 102,
      "comments": 2,
      "since_yesterday": null
@@ -627,10 +627,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4807,
+     "views": 4809,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 4513
+     "since_yesterday": 4515
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -816,19 +816,19 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 90663,
+    "views": 90801,
     "followers": 52
    },
    "tiktok": {
-    "views": 6967,
+    "views": 6978,
     "followers": 3
    },
    "instagram": {
-    "views": 101957,
+    "views": 102082,
     "followers": 10
    },
    "facebook": {
-    "views": 46757,
+    "views": 46927,
     "followers": 27
    }
   }
@@ -923,29 +923,6 @@
    "facebook": [
     15606,
     103,
-    9
-   ]
-  },
-  {
-   "t": "2026-12-19T04:30:01Z",
-   "youtube": [
-    7507,
-    60,
-    3
-   ],
-   "tiktok": [
-    5398,
-    140,
-    3
-   ],
-   "instagram": [
-    39862,
-    443,
-    3
-   ],
-   "facebook": [
-    16333,
-    108,
     9
    ]
   },
@@ -6029,6 +6006,29 @@
    "facebook": [
     46757,
     468,
+    27
+   ]
+  },
+  {
+   "t": "2026-12-21T04:35:34Z",
+   "youtube": [
+    90801,
+    878,
+    52
+   ],
+   "tiktok": [
+    6978,
+    200,
+    3
+   ],
+   "instagram": [
+    102082,
+    1300,
+    10
+   ],
+   "facebook": [
+    46927,
+    469,
     27
    ]
   }
