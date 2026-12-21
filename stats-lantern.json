@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T01:42:57Z",
+ "checked": "2026-12-21T02:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 15,
-   "updated": "2026-12-21T01:42:57Z",
+   "updated": "2026-12-21T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -53,10 +53,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1174,
+     "views": 1176,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 77
+     "since_yesterday": 79
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T01:42:57Z",
+   "updated": "2026-12-21T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T01:42:57Z",
+   "updated": "2026-12-21T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T01:42:57Z",
+   "updated": "2026-12-21T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -247,7 +247,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 252,
+     "views": 258,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -277,10 +277,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 298,
+     "views": 299,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -357,7 +357,7 @@
   {
    "date": "2026-12-20",
    "youtube": {
-    "views": 7284,
+    "views": 7286,
     "followers": 15
    },
    "tiktok": {
@@ -369,7 +369,7 @@
     "followers": 15
    },
    "facebook": {
-    "views": 1985,
+    "views": 1992,
     "followers": 4
    }
   }
@@ -3637,6 +3637,29 @@
    ],
    "facebook": [
     1985,
+    20,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T02:02:57Z",
+   "youtube": [
+    7286,
+    118,
+    15
+   ],
+   "tiktok": [
+    1371,
+    96,
+    0
+   ],
+   "instagram": [
+    13268,
+    574,
+    15
+   ],
+   "facebook": [
+    1992,
     20,
     4
    ]
