@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T20:27:34Z",
+ "checked": "2026-12-21T20:37:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T20:27:34Z",
+   "updated": "2026-12-21T20:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 371,
+     "views": 417,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -23,20 +23,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:07:35Z",
      "url": "https://youtube.com/shorts/BIrz57H68FI",
-     "views": 1120,
+     "views": 1139,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 844
+     "since_yesterday": 863
     },
     {
      "title": "Which Block Saves You From a 100 Block Fall? (Minecraft Tier List)",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6566,
+     "views": 6591,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5508
+     "since_yesterday": 5533
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -73,20 +73,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1426,
+     "views": 1427,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1274,
+     "views": 1278,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 268
+     "since_yesterday": 272
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -103,20 +103,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 15336,
+     "views": 15335,
      "likes": 133,
      "comments": 1,
-     "since_yesterday": 604
+     "since_yesterday": 603
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3376,
+     "views": 3377,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -202,8 +202,8 @@
   },
   "tiktok": {
    "account": "Squirtle Clips",
-   "followers": 3,
-   "updated": "2026-12-21T20:27:34Z",
+   "followers": 4,
+   "updated": "2026-12-21T20:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -211,8 +211,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 142,
-     "likes": 5,
+     "views": 166,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -391,17 +391,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3802,
+     "views": 3803,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T20:27:34Z",
+   "updated": "2026-12-21T20:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -409,8 +409,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1591,
-     "likes": 22,
+     "views": 1613,
+     "likes": 23,
      "comments": 0,
      "since_yesterday": null
     },
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4284,
+     "views": 4296,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3334
+     "since_yesterday": 3346
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40207,
+     "views": 40213,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1096
+     "since_yesterday": 1102
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22408,
+     "views": 22409,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 186
+     "since_yesterday": 187
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T20:27:34Z",
+   "updated": "2026-12-21T20:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -607,7 +607,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 181,
+     "views": 201,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -617,10 +617,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1315,
+     "views": 1316,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1101
+     "since_yesterday": 1102
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -637,10 +637,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4947,
+     "views": 4948,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 140
+     "since_yesterday": 141
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -707,10 +707,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 4857,
+     "views": 4859,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 10
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
@@ -767,10 +767,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4893,
+     "views": 4894,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99738,
+    "views": 99833,
     "followers": 57
    },
    "tiktok": {
-    "views": 7187,
-    "followers": 3
+    "views": 7212,
+    "followers": 4
    },
    "instagram": {
-    "views": 109337,
+    "views": 109378,
     "followers": 12
    },
    "facebook": {
-    "views": 52852,
+    "views": 52877,
     "followers": 38
    }
   }
@@ -1211,29 +1211,6 @@
    ],
    "facebook": [
     25921,
-    214,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T20:30:30Z",
-   "youtube": [
-    27455,
-    106,
-    9
-   ],
-   "tiktok": [
-    5852,
-    152,
-    3
-   ],
-   "instagram": [
-    49319,
-    554,
-    4
-   ],
-   "facebook": [
-    25940,
     214,
     20
    ]
@@ -7674,6 +7651,29 @@
    ],
    "facebook": [
     52852,
+    532,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T20:37:33Z",
+   "youtube": [
+    99833,
+    955,
+    57
+   ],
+   "tiktok": [
+    7212,
+    207,
+    4
+   ],
+   "instagram": [
+    109378,
+    1406,
+    12
+   ],
+   "facebook": [
+    52877,
     532,
     38
    ]
