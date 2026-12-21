@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-21T13:22:57Z",
+ "checked": "2026-12-21T13:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 17,
-   "updated": "2026-12-21T13:22:57Z",
+   "updated": "2026-12-21T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1114,
+     "views": 1110,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 1
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -83,7 +83,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-21T13:22:57Z",
+   "updated": "2026-12-21T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,7 +161,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 15,
-   "updated": "2026-12-21T13:22:57Z",
+   "updated": "2026-12-21T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -169,10 +169,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2273,
+     "views": 2275,
      "likes": 73,
      "comments": 0,
-     "since_yesterday": 20
+     "since_yesterday": 22
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -239,7 +239,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-21T13:22:57Z",
+   "updated": "2026-12-21T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -277,10 +277,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1514643543951601/",
-     "views": 311,
+     "views": 312,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -376,7 +376,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 8135,
+    "views": 8131,
     "followers": 17
    },
    "tiktok": {
@@ -384,11 +384,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 13331,
+    "views": 13333,
     "followers": 15
    },
    "facebook": {
-    "views": 2081,
+    "views": 2082,
     "followers": 4
    }
   }
@@ -666,29 +666,6 @@
    ],
    "facebook": [
     537,
-    4,
-    1
-   ]
-  },
-  {
-   "t": "2026-12-19T13:42:57Z",
-   "youtube": [
-    1631,
-    30,
-    5
-   ],
-   "tiktok": [
-    362,
-    17,
-    0
-   ],
-   "instagram": [
-    1485,
-    101,
-    5
-   ],
-   "facebook": [
-    538,
     4,
     1
    ]
@@ -3932,6 +3909,29 @@
    ],
    "facebook": [
     2081,
+    24,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-21T13:42:57Z",
+   "youtube": [
+    8131,
+    122,
+    17
+   ],
+   "tiktok": [
+    1373,
+    96,
+    0
+   ],
+   "instagram": [
+    13333,
+    577,
+    15
+   ],
+   "facebook": [
+    2082,
     24,
     4
    ]
