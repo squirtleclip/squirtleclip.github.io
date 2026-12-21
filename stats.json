@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T19:27:33Z",
+ "checked": "2026-12-21T19:37:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T19:27:33Z",
+   "updated": "2026-12-21T19:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 161,
+     "views": 197,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6382,
+     "views": 6422,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5324
+     "since_yesterday": 5364
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 3,
-   "updated": "2026-12-21T19:27:33Z",
+   "updated": "2026-12-21T19:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -211,8 +211,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 7,
-     "likes": 1,
+     "views": 43,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -381,10 +381,10 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 747,
+     "views": 748,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T19:27:33Z",
+   "updated": "2026-12-21T19:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4233,
+     "views": 4237,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3283
+     "since_yesterday": 3287
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40181,
+     "views": 40182,
      "likes": 523,
      "comments": 0,
-     "since_yesterday": 1070
+     "since_yesterday": 1071
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22398,
+     "views": 22399,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 176
+     "since_yesterday": 177
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T19:27:33Z",
+   "updated": "2026-12-21T19:37:33Z",
    "failing": false,
    "videos": [
     {
@@ -607,7 +607,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2,
+     "views": 5,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -617,10 +617,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1311,
+     "views": 1312,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1097
+     "since_yesterday": 1098
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 99331,
+    "views": 99407,
     "followers": 57
    },
    "tiktok": {
-    "views": 7048,
+    "views": 7085,
     "followers": 3
    },
    "instagram": {
-    "views": 107653,
+    "views": 107659,
     "followers": 12
    },
    "facebook": {
-    "views": 52656,
+    "views": 52660,
     "followers": 38
    }
   }
@@ -1188,29 +1188,6 @@
    ],
    "facebook": [
     25797,
-    213,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T19:29:25Z",
-   "youtube": [
-    26038,
-    105,
-    9
-   ],
-   "tiktok": [
-    5843,
-    152,
-    3
-   ],
-   "instagram": [
-    48558,
-    539,
-    4
-   ],
-   "facebook": [
-    25873,
     213,
     20
    ]
@@ -7651,6 +7628,29 @@
    ],
    "facebook": [
     52656,
+    529,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T19:37:33Z",
+   "youtube": [
+    99407,
+    952,
+    57
+   ],
+   "tiktok": [
+    7085,
+    203,
+    3
+   ],
+   "instagram": [
+    107659,
+    1382,
+    12
+   ],
+   "facebook": [
+    52660,
     529,
     38
    ]
