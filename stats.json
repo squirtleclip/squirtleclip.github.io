@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-21T22:37:34Z",
+ "checked": "2026-12-21T22:47:33Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-21T22:37:34Z",
+   "updated": "2026-12-21T22:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 653,
-     "likes": 11,
+     "views": 655,
+     "likes": 10,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 6950,
+     "views": 6975,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 5892
+     "since_yesterday": 5917
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-21T22:37:34Z",
+   "updated": "2026-12-21T22:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 163,
+     "views": 164,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-21T22:37:34Z",
+   "updated": "2026-12-21T22:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4357,
+     "views": 4361,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3407
+     "since_yesterday": 3411
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40271,
+     "views": 40273,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1160
+     "since_yesterday": 1162
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22423,
+     "views": 22424,
      "likes": 259,
      "comments": 2,
-     "since_yesterday": 201
+     "since_yesterday": 202
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-21T22:37:34Z",
+   "updated": "2026-12-21T22:47:33Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 1031,
-     "likes": 21,
+     "views": 1141,
+     "likes": 24,
      "comments": 0,
      "since_yesterday": null
     },
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 100768,
+    "views": 100795,
     "followers": 57
    },
    "tiktok": {
-    "views": 7311,
+    "views": 7312,
     "followers": 4
    },
    "instagram": {
-    "views": 109578,
+    "views": 109585,
     "followers": 12
    },
    "facebook": {
-    "views": 53739,
+    "views": 53849,
     "followers": 38
    }
   }
@@ -1257,29 +1257,6 @@
    ],
    "facebook": [
     26083,
-    216,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-19T22:42:06Z",
-   "youtube": [
-    28575,
-    113,
-    9
-   ],
-   "tiktok": [
-    5866,
-    153,
-    3
-   ],
-   "instagram": [
-    49543,
-    558,
-    4
-   ],
-   "facebook": [
-    26097,
     216,
     20
    ]
@@ -7721,6 +7698,29 @@
    "facebook": [
     53739,
     550,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-21T22:47:33Z",
+   "youtube": [
+    100795,
+    959,
+    57
+   ],
+   "tiktok": [
+    7312,
+    217,
+    4
+   ],
+   "instagram": [
+    109585,
+    1408,
+    12
+   ],
+   "facebook": [
+    53849,
+    553,
     38
    ]
   }
