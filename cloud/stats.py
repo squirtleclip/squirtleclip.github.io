@@ -5,6 +5,7 @@ Python 3.10+, standard library only.
   python stats.py setup youtube|meta|tiktok   save an app's id and secret (asks for them)
   python stats.py setup youtube FILE.json     or read them from Google's downloaded client file
   python stats.py login youtube|meta|tiktok   sign in once in the browser; keeps the token
+  python stats.py login iris-tiktok|iris-meta sign in to the Iris Explains It accounts (YouTube needs none)
   python stats.py fetch                       read today's numbers from every platform that is due
   python stats.py fetch --all                 ignore the per-platform intervals and read every platform now
   python stats.py build                       write out/dashboard.html from the saved history
@@ -185,7 +186,8 @@ def yt_login(cfg, tok):
     tok["youtube"] = {"refresh_token": t["refresh_token"]}
 
 
-def yt_fetch(cfg, tok):
+def yt_fetch(cfg, tok, channel=None):
+    """The signed-in channel, or any other channel by its id (its public numbers need no sign-in of their own)."""
     c = need(cfg, "youtube", "client_id", "client_secret")
     y = tok["youtube"]
     if not y.get("access_token") or time.time() > y.get("expires_at", 0):
@@ -198,7 +200,8 @@ def yt_fetch(cfg, tok):
             y["refresh_token"] = t["refresh_token"]
     h = {"Authorization": "Bearer " + y["access_token"]}
     api = "https://www.googleapis.com/youtube/v3/"
-    ch = call("GET", api + "channels", {"part": "snippet,statistics,contentDetails", "mine": "true"}, headers=h)["items"][0]
+    ch = call("GET", api + "channels", {"part": "snippet,statistics,contentDetails", **({"id": channel} if channel else {"mine": "true"})},
+              headers=h)["items"][0]
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
     ids, page = [], None
     while True:
@@ -419,6 +422,7 @@ def tt_fetch(cfg, tok):
 
 
 # ---------- commands ----------
+IRIS_LOGIN = {"iris-tiktok": ("tiktok", tt_login), "iris-meta": ("meta", meta_login)}
 SETUP_FIELDS = {"youtube": ["client_id", "client_secret"], "meta": ["app_id", "app_secret"],
                 "tiktok": ["client_key", "client_secret"]}
 LOGIN = {"youtube": yt_login, "meta": meta_login, "tiktok": tt_login}
@@ -448,7 +452,24 @@ def cmd_setup(name, json_file=None):
     print(f"Saved to {CONFIG}. Next: python stats.py login {name}")
 
 
+def iris_login(name):
+    """Sign in to an Iris account with the same apps. Its token is kept beside the main one, never over it."""
+    cfg, tok, one = load(CONFIG, {}), load(TOKENS, {}), {}
+    key, fn = IRIS_LOGIN[name]
+    if key == "meta":
+        cfg["meta"] = {**cfg.get("meta", {}), "page_name": "Iris Explains It"}
+        cfg["meta"].pop("page_id", None)
+    fn(cfg, one)
+    if key == "meta" and one["meta"]["page_name"] != "Iris Explains It":
+        raise SystemExit("That sign-in didn't include the Iris Explains It page; nothing was saved.")
+    tok["iris_" + key] = one[key]
+    save(TOKENS, tok)
+    print(f"{name}: signed in")
+
+
 def cmd_login(name):
+    if name in IRIS_LOGIN:
+        return iris_login(name)
     cfg, tok = load(CONFIG, {}), load(TOKENS, {})
     LOGIN[name](cfg, tok)
     save(TOKENS, tok)
@@ -457,6 +478,9 @@ def cmd_login(name):
 
 IMG = HERE / "data" / "img"
 LIVE = HERE / "data" / "live.json"
+IRIS_YOUTUBE = "UCgtXcZ37GGWDH1LqNpggWfw"
+IRIS_HISTORY = HERE / "data" / "iris-history.json"
+IRIS_LIVE = HERE / "data" / "iris-live.json"
 
 
 def grab_picture(url, dest, tall=False):
@@ -485,11 +509,11 @@ def grab_picture(url, dest, tall=False):
     os.replace(tmp, dest)
 
 
-def keep_pictures(plat, res):
+def keep_pictures(plat, res, avatar="avatar"):
     """Pull the temporary picture links out of a fetch result and save the pictures under data/img."""
     jobs = []
     av = res.pop("_avatar", None)
-    a = IMG / f"avatar_{plat}.jpg"
+    a = IMG / f"{avatar}_{plat}.jpg"
     if av and (not a.exists() or time.time() - a.stat().st_mtime > 86400):
         jobs.append((av, a, False))
     for v in res.get("videos", []):
@@ -504,9 +528,9 @@ def keep_pictures(plat, res):
             print(f"{plat}: picture {f.name} not saved ({str(e)[:80]})")
 
 
-def add_live_point(day, stamp):
+def add_live_point(day, stamp, path=LIVE):
     """One point per fetch: views and followers per platform. Every point for 2 days, then one per hour, 60 days."""
-    live = load(LIVE, [])
+    live = load(path, [])
     live.append({"t": stamp, **{p: [sum(v["views"] for v in d.get("videos", [])), d.get("followers", 0)]
                                 for p, d in day.items()}})
     now = dt.datetime.now()
@@ -522,7 +546,7 @@ def add_live_point(day, stamp):
                 continue
             hours.add(h)
         kept.append(pt)
-    save(LIVE, kept)
+    save(path, kept)
 
 
 STOP = set("the a an to of in on at and or your you is it its this that for with from can be my i we they so just "
@@ -620,6 +644,10 @@ def cmd_fetch(force=False):
         return False
     try:
         _fetch(force)
+        try:
+            iris_fetch()
+        except Exception as e:   # Iris must never stop the other channels
+            print(f"iris: FAILED, {e}")
     finally:
         LOCK.unlink(missing_ok=True)
     return True
@@ -734,6 +762,7 @@ def cmd_build():
 CHANNELS = [  # the page tabs: (file, name)
     ("index.html", "Squirtle Clips"),
     ("lantern.html", "Lantern Legends"),
+    ("iris.html", "Iris Explains It"),
     ("all.html", "All channels"),
 ]
 
@@ -778,7 +807,7 @@ def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_o
     hist["moves"] = recent_moves(latest, page)
     hist["channel"] = name
     hist["page"] = page
-    hist["tabs"] = CHANNELS
+    hist["tabs"] = [c for c in CHANNELS if c[0] != "iris.html" or load(IRIS_HISTORY, {}).get("days")]
     hist["built"] = int(time.time())
     out_img = site / "img"
     out_img.mkdir(parents=True, exist_ok=True)
@@ -877,6 +906,44 @@ def lantern_history(site):
     return hist, live
 
 
+def iris_fetch():
+    """Iris Explains It. YouTube's numbers are public, so the main YouTube sign-in can read them.
+    TikTok, Instagram and Facebook join in once they are signed in (python stats.py login iris-tiktok / iris-meta)."""
+    cfg, tok = load(CONFIG, {}), load(TOKENS, {})
+    jobs = {"youtube": lambda: yt_fetch(cfg, tok, IRIS_YOUTUBE)} if "youtube" in tok else {}
+    if "iris_tiktok" in tok:
+        jobs["tiktok"] = lambda: tt_fetch(cfg, {"tiktok": tok["iris_tiktok"]})
+    if "iris_meta" in tok:
+        jobs["facebook"] = lambda: fb_fetch(cfg, {"meta": tok["iris_meta"]})
+        if tok["iris_meta"].get("ig_id"):
+            jobs["instagram"] = lambda: ig_fetch(cfg, {"meta": tok["iris_meta"]})
+    hist = load(IRIS_HISTORY, {"days": {}})
+    today, stamp = dt.date.today().isoformat(), dt.datetime.now().isoformat(timespec="seconds")
+    day, status = hist["days"].get(today, {}), hist.setdefault("status", {})
+    for plat, fn in jobs.items():
+        st = status.setdefault(plat, {})
+        try:
+            res = fn()
+            keep_pictures(plat, res, "iavatar")
+            day[plat] = res
+            st.update(ok=stamp, error=None)
+            print(f"iris {plat}: {len(res['videos'])} videos, {sum(v['views'] for v in res['videos'])} views")
+        except Exception as e:
+            st["error"] = str(e)[:300]
+            print(f"iris {plat}: FAILED, {e}")
+            if plat not in day:
+                d, good = last_good(hist, plat, today)
+                if good:
+                    day[plat] = {**good, "stale_from": good.get("stale_from") or d}
+        finally:
+            save(TOKENS, tok)   # TikTok swaps its token on every refresh
+    if day:
+        hist["days"][today] = day
+        hist["updated"] = hist["checked"] = stamp
+        save(IRIS_HISTORY, hist)
+        add_live_point(day, stamp, IRIS_LIVE)
+
+
 def snap(hist, day):
     """A channel's numbers as they stood on a day: its last snapshot on or before it."""
     ds = [d for d in hist["days"] if d <= day]
@@ -910,9 +977,12 @@ def merge_channels(chans):
         merged = {}
         for name, h in chans:
             for p, x in (snap(h, day) or {}).items():
-                t = merged.setdefault(p, {"account": f"{len(chans)} channels", "followers": 0, "videos": []})
+                t = merged.setdefault(p, {"account": 0, "followers": 0, "videos": []})
+                t["account"] += 1
                 t["followers"] += x.get("followers") or 0
                 t["videos"] = t["videos"] + x.get("videos", [])
+        for t in merged.values():
+            t["account"] = f"{t['account']} channel{'s' if t['account'] != 1 else ''}"
         out["days"][day] = merged
     return out, chan_of
 
@@ -943,8 +1013,16 @@ def cmd_build_site(site):
                    avatars={f"avatar_{p}": "lavatar_youtube" for p in ("youtube", "instagram", "tiktok", "facebook")})
         chans.append(("Lantern Legends", lh))
         cards.append(channel_card("Lantern Legends", "lantern.html", lh, "lavatar_youtube"))
+    live = merge_live(mlive, ll if lh else [])
+    ih, il = load(IRIS_HISTORY, {"days": {}}), load(IRIS_LIVE, [])
+    if ih["days"]:
+        write_page(site, ih, il, "iris.html", "Iris Explains It",
+                   avatars={f"avatar_{p}": "iavatar_youtube" for p in PLATFORMS})
+        chans.append(("Iris Explains It", ih))
+        cards.append(channel_card("Iris Explains It", "iris.html", ih, "iavatar_youtube"))
+        live = merge_live(live, il)
     allh, chan_of = merge_channels(chans)
-    write_page(site, allh, merge_live(mlive, ll if lh else []), "all.html", "All channels",
+    write_page(site, allh, live, "all.html", "All channels",
                avatars={c["avatar"]: c["avatar"] for c in cards if c["avatar"]}, channels=cards, chan_of=chan_of)
 
 
@@ -969,7 +1047,7 @@ def main():
         print(__doc__)
     elif a[0] == "setup" and len(a) == 3 and a[1] == "youtube":
         cmd_setup("youtube", a[2])
-    elif a[0] in ("setup", "login") and len(a) == 2 and a[1] in SETUP_FIELDS:
+    elif a[0] in ("setup", "login") and len(a) == 2 and a[1] in (SETUP_FIELDS if a[0] == "setup" else {**SETUP_FIELDS, **IRIS_LOGIN}):
         (cmd_setup if a[0] == "setup" else cmd_login)(a[1])
     elif a[0] == "fetch":
         if cmd_fetch(force="--all" in a):

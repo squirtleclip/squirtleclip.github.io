@@ -181,7 +181,10 @@ def main():
         f.write("\n")
 
     git("pull", "-q", "--rebase", "--autostash")
-    git("add", name, *[x for x in os.environ.get("PUBLISH_ALSO", "").split() if os.path.exists(os.path.join(SITE, x))])
+    also = os.environ.get("PUBLISH_ALSO", "").split()
+    if also:   # the cloud run builds the pages: publish every one, so a new channel's page needs no workflow change
+        also = sorted({*also, *[f for f in os.listdir(SITE) if f.endswith(".html")]})
+    git("add", name, *[x for x in also if os.path.exists(os.path.join(SITE, x))])
     r = git("commit", "-q", "-m", f"Update {name}")
     if r.returncode != 0:
         log("commit: " + (r.stdout + r.stderr).strip()[:300])

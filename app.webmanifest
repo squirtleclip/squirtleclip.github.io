@@ -1,0 +1,43 @@
+{
+ "name": "Channel stats",
+ "short_name": "Channel stats",
+ "description": "Views, likes and followers for every channel.",
+ "id": "/",
+ "start_url": "/all.html",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#0a0c10",
+ "theme_color": "#0a0c10",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Squirtle Clips",
+   "url": "/index.html"
+  },
+  {
+   "name": "Lantern Legends",
+   "url": "/lantern.html"
+  },
+  {
+   "name": "Iris Explains It",
+   "url": "/iris.html"
+  }
+ ]
+}
