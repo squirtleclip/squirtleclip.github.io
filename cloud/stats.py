@@ -5,7 +5,7 @@ Python 3.10+, standard library only.
   python stats.py setup youtube|meta|tiktok   save an app's id and secret (asks for them)
   python stats.py setup youtube FILE.json     or read them from Google's downloaded client file
   python stats.py login youtube|meta|tiktok   sign in once in the browser; keeps the token
-  python stats.py login iris-tiktok|iris-meta sign in to the Iris Explains It accounts (YouTube needs none)
+  python stats.py login KEY-tiktok|KEY-meta   sign in to an extra channel's accounts, KEY = iris or rue (YouTube needs none)
   python stats.py fetch                       read today's numbers from every platform that is due
   python stats.py fetch --all                 ignore the per-platform intervals and read every platform now
   python stats.py build                       write out/dashboard.html from the saved history
@@ -18,7 +18,7 @@ Numbers are saved per day in data/history.json, so the page can draw views over 
 A scheduled task runs fetch every 5 minutes (each platform has its own minimum interval, see INTERVALS);
 when a platform fails, its last good numbers stay on the page, marked with when they're from.
 """
-import base64, datetime as dt, hashlib, html, http.server, json, os, pathlib, random, secrets
+import base64, datetime as dt, hashlib, html, http.server, json, os, pathlib, random, re, secrets
 import sys, threading, time, urllib.error, urllib.parse, urllib.request, webbrowser
 
 
@@ -203,12 +203,17 @@ def yt_fetch(cfg, tok, channel=None):
     ch = call("GET", api + "channels", {"part": "snippet,statistics,contentDetails", **({"id": channel} if channel else {"mine": "true"})},
               headers=h)["items"][0]
     uploads = ch["contentDetails"]["relatedPlaylists"]["uploads"]
-    ids, page = [], None
+    ids, page, st = [], None, ch["statistics"]
     while True:
         p = {"part": "contentDetails", "playlistId": uploads, "maxResults": 50}
         if page:
             p["pageToken"] = page
-        r = call("GET", api + "playlistItems", p, headers=h)
+        try:
+            r = call("GET", api + "playlistItems", p, headers=h)
+        except RuntimeError as e:   # a channel with no videos yet has no uploads list
+            if "404" in str(e) and st.get("videoCount", "0") == "0":
+                break
+            raise
         ids += [i["contentDetails"]["videoId"] for i in r.get("items", [])]
         page = r.get("nextPageToken")
         if not page:
@@ -224,7 +229,6 @@ def yt_fetch(cfg, tok, channel=None):
                            "url": f"https://youtube.com/shorts/{v['id']}", "views": int(s.get("viewCount", 0)),
                            "likes": int(s.get("likeCount", 0)), "comments": int(s.get("commentCount", 0)),
                            "_img": (th.get("high") or th.get("medium") or th.get("default") or {}).get("url")})
-    st = ch["statistics"]
     av = ch["snippet"].get("thumbnails", {})
     return {"account": ch["snippet"]["title"], "followers": int(st.get("subscriberCount", 0)), "videos": videos,
             "_avatar": (av.get("medium") or av.get("default") or {}).get("url")}
@@ -422,7 +426,15 @@ def tt_fetch(cfg, tok):
 
 
 # ---------- commands ----------
-IRIS_LOGIN = {"iris-tiktok": ("tiktok", tt_login), "iris-meta": ("meta", meta_login)}
+# Extra channels that use this computer's own apps. Their sign-ins are kept as KEY_meta / KEY_tiktok beside the main ones.
+# page_id is public: Facebook doesn't list these pages, so they are asked for by id.
+EXTRAS = {
+    "iris": {"name": "Iris Explains It", "page": "iris.html", "handle": "irisexplainsit", "avatar": "iavatar",
+             "youtube": "UCgtXcZ37GGWDH1LqNpggWfw", "page_id": "1518060128058154"},
+    "rue": {"name": "Cozy Rue", "page": "rue.html", "handle": "itscozyrue", "avatar": "ravatar",
+            "youtube": "UCPPsrKM6GCwz_p2H-sPL-jQ", "page_id": "1438504232690191"},
+}
+EXTRA_LOGIN = {f"{k}-{p}": (k, p) for k in EXTRAS for p in ("tiktok", "meta")}
 SETUP_FIELDS = {"youtube": ["client_id", "client_secret"], "meta": ["app_id", "app_secret"],
                 "tiktok": ["client_key", "client_secret"]}
 LOGIN = {"youtube": yt_login, "meta": meta_login, "tiktok": tt_login}
@@ -452,31 +464,32 @@ def cmd_setup(name, json_file=None):
     print(f"Saved to {CONFIG}. Next: python stats.py login {name}")
 
 
-def iris_login(name):
-    """Sign in to an Iris account with the same apps. Its token is kept beside the main one, never over it."""
+def extra_login(name):
+    """Sign in to an extra channel's account with the same apps. Its token is kept beside the main one, never over it."""
     cfg, tok, one = load(CONFIG, {}), load(TOKENS, {}), {}
-    key, fn = IRIS_LOGIN[name]
+    who, key = EXTRA_LOGIN[name]
+    x = EXTRAS[who]
     if key == "meta":
-        cfg["meta"] = {**cfg.get("meta", {}), "page_name": "Iris Explains It"}
-        cfg["meta"]["page_id"] = "1518060128058154"   # public id; Facebook doesn't list this page, so ask for it by id
-    fn(cfg, one)
-    if key == "meta" and one["meta"]["page_name"] != "Iris Explains It":
-        raise SystemExit("That sign-in didn't include the Iris Explains It page; nothing was saved.")
+        cfg["meta"] = {**cfg.get("meta", {}), "page_name": x["name"], "page_id": x["page_id"]}
+    LOGIN[key](cfg, one)
+    if key == "meta" and one["meta"]["page_id"] != x["page_id"]:
+        raise SystemExit(f"That sign-in didn't include the {x['name']} page; nothing was saved.")
     if key == "tiktok":      # a browser already signed in to TikTok can approve the wrong account by itself
         got = tt_fetch(cfg, one)
         urls = [v["url"] or "" for v in got["videos"]]
-        ok = all("/@irisexplainsit/" in u for u in urls) if urls else "iris" in got["account"].lower()
+        same = {re.sub(r"\W", "", n).lower() for n in (x["name"], x["handle"])}
+        ok = all(f"/@{x['handle']}/" in u for u in urls) if urls else re.sub(r"\W", "", got["account"]).lower() in same
         if not ok:
-            raise SystemExit(f"That was the TikTok account {got['account']!r}, not @irisexplainsit; nothing was saved.")
+            raise SystemExit(f"That was the TikTok account {got['account']!r}, not @{x['handle']}; nothing was saved.")
         print(f"TikTok account: {got['account']}, {len(urls)} videos")
-    tok["iris_" + key] = one[key]
+    tok[f"{who}_{key}"] = one[key]
     save(TOKENS, tok)
     print(f"{name}: signed in")
 
 
 def cmd_login(name):
-    if name in IRIS_LOGIN:
-        return iris_login(name)
+    if name in EXTRA_LOGIN:
+        return extra_login(name)
     cfg, tok = load(CONFIG, {}), load(TOKENS, {})
     LOGIN[name](cfg, tok)
     save(TOKENS, tok)
@@ -485,9 +498,10 @@ def cmd_login(name):
 
 IMG = HERE / "data" / "img"
 LIVE = HERE / "data" / "live.json"
-IRIS_YOUTUBE = "UCgtXcZ37GGWDH1LqNpggWfw"
-IRIS_HISTORY = HERE / "data" / "iris-history.json"
-IRIS_LIVE = HERE / "data" / "iris-live.json"
+
+
+def extra_files(who):
+    return HERE / "data" / f"{who}-history.json", HERE / "data" / f"{who}-live.json"
 
 
 def grab_picture(url, dest, tall=False):
@@ -667,10 +681,11 @@ def cmd_fetch(force=False):
         return False
     try:
         _fetch(force)
-        try:
-            iris_fetch()
-        except Exception as e:   # Iris must never stop the other channels
-            print(f"iris: FAILED, {e}")
+        for who in EXTRAS:
+            try:
+                extra_fetch(who)
+            except Exception as e:   # an extra channel must never stop the others
+                print(f"{who}: FAILED, {e}")
     finally:
         LOCK.unlink(missing_ok=True)
     return True
@@ -785,7 +800,7 @@ def cmd_build():
 CHANNELS = [  # the page tabs: (file, name)
     ("index.html", "Squirtle Clips"),
     ("lantern.html", "Lantern Legends"),
-    ("iris.html", "Iris Explains It"),
+    *[(x["page"], x["name"]) for x in EXTRAS.values()],
     ("all.html", "All channels"),
 ]
 
@@ -830,7 +845,8 @@ def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_o
     hist["moves"] = recent_moves(latest, page)
     hist["channel"] = name
     hist["page"] = page
-    hist["tabs"] = [c for c in CHANNELS if c[0] != "iris.html" or load(IRIS_HISTORY, {}).get("days")]
+    empty = {x["page"] for k, x in EXTRAS.items() if not load(extra_files(k)[0], {}).get("days")}
+    hist["tabs"] = [c for c in CHANNELS if c[0] not in empty]
     hist["built"] = int(time.time())
     out_img = site / "img"
     out_img.mkdir(parents=True, exist_ok=True)
@@ -929,31 +945,42 @@ def lantern_history(site):
     return hist, live
 
 
-def iris_fetch():
-    """Iris Explains It. YouTube's numbers are public, so the main YouTube sign-in can read them.
-    TikTok, Instagram and Facebook join in once they are signed in (python stats.py login iris-tiktok / iris-meta)."""
+def extra_fetch(who):
+    """An extra channel. YouTube's numbers are public, so the main YouTube sign-in can read them.
+    TikTok, Instagram and Facebook join in once they are signed in (python stats.py login KEY-tiktok / KEY-meta)."""
+    x, (history, live) = EXTRAS[who], extra_files(who)
     cfg, tok = load(CONFIG, {}), load(TOKENS, {})
-    jobs = {"youtube": lambda: yt_fetch(cfg, tok, IRIS_YOUTUBE)} if "youtube" in tok else {}
-    if "iris_tiktok" in tok:
-        jobs["tiktok"] = lambda: tt_fetch(cfg, {"tiktok": tok["iris_tiktok"]})
-    if "iris_meta" in tok:
-        jobs["facebook"] = lambda: fb_fetch(cfg, {"meta": tok["iris_meta"]})
-        if tok["iris_meta"].get("ig_id"):
-            jobs["instagram"] = lambda: ig_fetch(cfg, {"meta": tok["iris_meta"]})
-    hist = load(IRIS_HISTORY, {"days": {}})
+    jobs = {"youtube": lambda: yt_fetch(cfg, tok, x["youtube"])} if "youtube" in tok else {}
+    if f"{who}_tiktok" in tok:
+        jobs["tiktok"] = lambda: tt_fetch(cfg, {"tiktok": tok[f"{who}_tiktok"]})
+    if f"{who}_meta" in tok:
+        m = tok[f"{who}_meta"]
+        jobs["facebook"] = lambda: fb_fetch(cfg, {"meta": m})
+        if not m.get("ig_id"):   # Instagram was linked to the page after the sign-in
+            try:
+                ig = call("GET", f"{GRAPH}/{m['page_id']}", {"fields": "instagram_business_account{id,username}",
+                                                             "access_token": m["page_token"]}).get("instagram_business_account")
+                if ig and ig.get("username") == x["handle"]:
+                    m.update(ig_id=ig["id"], ig_username=ig["username"])
+                    save(TOKENS, tok)
+            except Exception:
+                print(f"{who}: could not look for a linked Instagram")
+        if m.get("ig_id"):
+            jobs["instagram"] = lambda: ig_fetch(cfg, {"meta": m})
+    hist = load(history, {"days": {}})
     today, stamp = dt.date.today().isoformat(), dt.datetime.now().isoformat(timespec="seconds")
     day, status = hist["days"].get(today, {}), hist.setdefault("status", {})
     for plat, fn in jobs.items():
         st = status.setdefault(plat, {})
         try:
             res = fn()
-            keep_pictures(plat, res, "iavatar")
+            keep_pictures(plat, res, x["avatar"])
             day[plat] = res
             st.update(ok=stamp, error=None)
-            print(f"iris {plat}: {len(res['videos'])} videos, {sum(v['views'] for v in res['videos'])} views")
+            print(f"{who} {plat}: {len(res['videos'])} videos, {sum(v['views'] for v in res['videos'])} views")
         except Exception as e:
             st["error"] = str(e)[:300]
-            print(f"iris {plat}: FAILED, {e}")
+            print(f"{who} {plat}: FAILED, {e}")
             if plat not in day:
                 d, good = last_good(hist, plat, today)
                 if good:
@@ -963,8 +990,8 @@ def iris_fetch():
     if day:
         hist["days"][today] = day
         hist["updated"] = hist["checked"] = stamp
-        save(IRIS_HISTORY, hist)
-        add_live_point(day, stamp, IRIS_LIVE)
+        save(history, hist)
+        add_live_point(day, stamp, live)
 
 
 def snap(hist, day):
@@ -1037,13 +1064,15 @@ def cmd_build_site(site):
         chans.append(("Lantern Legends", lh))
         cards.append(channel_card("Lantern Legends", "lantern.html", lh, "lavatar_youtube"))
     live = merge_live(mlive, ll if lh else [])
-    ih, il = load(IRIS_HISTORY, {"days": {}}), load(IRIS_LIVE, [])
-    if ih["days"]:
-        write_page(site, ih, il, "iris.html", "Iris Explains It",
-                   avatars={f"avatar_{p}": "iavatar_youtube" for p in PLATFORMS})
-        chans.append(("Iris Explains It", ih))
-        cards.append(channel_card("Iris Explains It", "iris.html", ih, "iavatar_youtube"))
-        live = merge_live(live, il)
+    for who, x in EXTRAS.items():
+        xh, xl = (load(f, d) for f, d in zip(extra_files(who), ({"days": {}}, [])))
+        if xh["days"]:
+            pic = next((f"{x['avatar']}_{p}" for p in ("youtube", "instagram", "facebook", "tiktok")
+                        if (IMG / f"{x['avatar']}_{p}.jpg").exists()), f"{x['avatar']}_youtube")
+            write_page(site, xh, xl, x["page"], x["name"], avatars={f"avatar_{p}": pic for p in PLATFORMS})
+            chans.append((x["name"], xh))
+            cards.append(channel_card(x["name"], x["page"], xh, pic))
+            live = merge_live(live, xl)
     allh, chan_of = merge_channels(chans)
     write_page(site, allh, live, "all.html", "All channels",
                avatars={c["avatar"]: c["avatar"] for c in cards if c["avatar"]}, channels=cards, chan_of=chan_of)
@@ -1070,7 +1099,7 @@ def main():
         print(__doc__)
     elif a[0] == "setup" and len(a) == 3 and a[1] == "youtube":
         cmd_setup("youtube", a[2])
-    elif a[0] in ("setup", "login") and len(a) == 2 and a[1] in (SETUP_FIELDS if a[0] == "setup" else {**SETUP_FIELDS, **IRIS_LOGIN}):
+    elif a[0] in ("setup", "login") and len(a) == 2 and a[1] in (SETUP_FIELDS if a[0] == "setup" else {**SETUP_FIELDS, **EXTRA_LOGIN}):
         (cmd_setup if a[0] == "setup" else cmd_login)(a[1])
     elif a[0] == "fetch":
         if cmd_fetch(force="--all" in a):

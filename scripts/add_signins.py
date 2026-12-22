@@ -1,10 +1,10 @@
-"""Cloud only: adds the Iris sign-ins from the IRIS_TOKENS secret to tokens.json, if they are not there yet.
+"""Cloud only: adds an extra channel's sign-ins from the IRIS_TOKENS secret to tokens.json, if they are not there yet.
 Never changes an entry that exists, and prints names only."""
 import json
 import os
 import pathlib
 
-ALLOWED = ("iris_meta", "iris_tiktok")
+ALLOWED = ("iris_meta", "iris_tiktok", "rue_meta", "rue_tiktok")
 
 
 def main():
