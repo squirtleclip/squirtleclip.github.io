@@ -1,13 +1,23 @@
 {
  "label": "",
- "checked": "2026-12-22T00:58:11Z",
+ "checked": "2026-12-22T01:08:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 58,
-   "updated": "2026-12-22T00:58:11Z",
+   "updated": "2026-12-22T01:08:11Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your Wheat Farm Is Growing at Half Speed in Minecraft",
+     "posted": "2026-12-22",
+     "posted_at": "2026-12-22T00:59:22Z",
+     "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
+     "views": 94,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
      "posted": "2026-12-21",
@@ -33,10 +43,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7257,
+     "views": 7265,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6199
+     "since_yesterday": 6207
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -44,7 +54,7 @@
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
      "views": 863,
-     "likes": 13,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": 856
     },
@@ -53,10 +63,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 856,
+     "views": 872,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 842
+     "since_yesterday": 858
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -83,10 +93,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1282,
+     "views": 1281,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 276
+     "since_yesterday": 275
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -113,20 +123,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3383,
+     "views": 3382,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 20
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1793,
+     "views": 1792,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 108
+     "since_yesterday": 107
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -153,10 +163,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 17,
+     "views": 15,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Your Friend Can't Hide From These Game Rules",
@@ -203,9 +213,19 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T00:58:11Z",
+   "updated": "2026-12-22T01:08:11Z",
    "failing": false,
    "videos": [
+    {
+     "title": "bro's wheat was done and mine was still grass... A checkerboard doesn't fix it. Bees barel",
+     "posted": "2026-12-21",
+     "posted_at": "2026-12-22T01:03:25Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "bro brought a wither to my obsidian vault... Obsidian, ancient debris, even netherite. One",
      "posted": "2026-12-21",
@@ -301,10 +321,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 23,
+     "views": 24,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -401,15 +421,25 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-22T00:58:11Z",
+   "updated": "2026-12-22T01:08:11Z",
    "failing": false,
    "videos": [
+    {
+     "title": "bro's wheat was done and mine was still grass 💀",
+     "posted": "2026-12-22",
+     "posted_at": "2026-12-22T01:00:49Z",
+     "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "bro brought a wither to my obsidian vault 💀",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1669,
+     "views": 1670,
      "likes": 24,
      "comments": 0,
      "since_yesterday": null
@@ -419,10 +449,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4393,
+     "views": 4394,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3443
+     "since_yesterday": 3444
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -589,26 +619,36 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22440,
+     "views": 22442,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 218
+     "since_yesterday": 220
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 38,
-   "updated": "2026-12-22T00:58:11Z",
+   "followers": 39,
+   "updated": "2026-12-22T01:08:11Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
+     "posted": "2026-12-22",
+     "posted_at": "2026-12-22T01:01:18Z",
+     "url": "https://www.facebook.com/reel/1186812907177944/",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Obsidian won't save your vault from a wither in Minecraft, and neither will netherite.",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2715,
-     "likes": 49,
+     "views": 2757,
+     "likes": 51,
      "comments": 0,
      "since_yesterday": null
     },
@@ -627,10 +667,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5026,
+     "views": 5027,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3957
+     "since_yesterday": 3958
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -717,10 +757,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4162,
+     "views": 4163,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 43
+     "since_yesterday": 44
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -875,20 +915,20 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 103161,
+    "views": 103274,
     "followers": 58
    },
    "tiktok": {
-    "views": 7321,
+    "views": 7323,
     "followers": 4
    },
    "instagram": {
-    "views": 109672,
+    "views": 109676,
     "followers": 12
    },
    "facebook": {
-    "views": 55453,
-    "followers": 38
+    "views": 55500,
+    "followers": 39
    }
   }
  ],
@@ -7768,6 +7808,29 @@
     55453,
     577,
     38
+   ]
+  },
+  {
+   "t": "2026-12-22T01:08:11Z",
+   "youtube": [
+    103274,
+    980,
+    58
+   ],
+   "tiktok": [
+    7323,
+    217,
+    4
+   ],
+   "instagram": [
+    109676,
+    1409,
+    12
+   ],
+   "facebook": [
+    55500,
+    579,
+    39
    ]
   }
  ]
