@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T16:42:57Z",
+ "checked": "2026-12-22T17:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T16:42:57Z",
+   "updated": "2026-12-22T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 0,
-     "likes": 0,
+     "views": 33,
+     "likes": 1,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1180,
+     "views": 1164,
      "likes": 17,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": -14
     },
     {
      "title": "I Found a Well Behind My House",
@@ -123,9 +123,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T16:42:57Z",
+   "updated": "2026-12-22T17:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7722173936615640333",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-21",
@@ -151,10 +161,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 196,
+     "views": 197,
      "likes": 10,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -231,9 +241,19 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T16:42:57Z",
+   "updated": "2026-12-22T17:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-22",
@@ -269,10 +289,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2301,
+     "views": 2302,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -338,10 +358,20 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 15,
-   "updated": "2026-12-22T16:42:57Z",
+   "followers": 17,
+   "updated": "2026-12-22T17:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/1653058392758502/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-22",
@@ -357,20 +387,20 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 979,
+     "views": 981,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 737
+     "since_yesterday": 739
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6323,
-     "likes": 66,
+     "views": 6376,
+     "likes": 69,
      "comments": 0,
-     "since_yesterday": 6035
+     "since_yesterday": 6088
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -525,20 +555,20 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 12040,
+    "views": 12057,
     "followers": 26
    },
    "tiktok": {
-    "views": 1771,
+    "views": 1772,
     "followers": 0
    },
    "instagram": {
-    "views": 20413,
+    "views": 20414,
     "followers": 18
    },
    "facebook": {
-    "views": 10567,
-    "followers": 15
+    "views": 10622,
+    "followers": 17
    }
   }
  ],
@@ -4681,6 +4711,29 @@
     10567,
     104,
     15
+   ]
+  },
+  {
+   "t": "2026-12-22T17:02:57Z",
+   "youtube": [
+    12057,
+    174,
+    26
+   ],
+   "tiktok": [
+    1772,
+    114,
+    0
+   ],
+   "instagram": [
+    20414,
+    767,
+    18
+   ],
+   "facebook": [
+    10622,
+    107,
+    17
    ]
   }
  ]
