@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T00:18:11Z",
+ "checked": "2026-12-22T00:28:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-22T00:18:11Z",
+   "updated": "2026-12-22T00:28:11Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7195,
+     "views": 7208,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 6137
+     "since_yesterday": 6150
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T00:18:11Z",
+   "updated": "2026-12-22T00:28:11Z",
    "failing": false,
    "videos": [
     {
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-22T00:18:11Z",
+   "updated": "2026-12-22T00:28:11Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4386,
+     "views": 4388,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3436
+     "since_yesterday": 3438
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40295,
+     "views": 40297,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1184
+     "since_yesterday": 1186
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22436,
+     "views": 22439,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 214
+     "since_yesterday": 217
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-22T00:18:11Z",
+   "updated": "2026-12-22T00:28:11Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2271,
-     "likes": 39,
+     "views": 2396,
+     "likes": 44,
      "comments": 0,
      "since_yesterday": null
     },
@@ -637,10 +637,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4956,
+     "views": 4957,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 149
+     "since_yesterday": 150
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -875,7 +875,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 103099,
+    "views": 103112,
     "followers": 57
    },
    "tiktok": {
@@ -883,11 +883,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 109648,
+    "views": 109655,
     "followers": 12
    },
    "facebook": {
-    "views": 55001,
+    "views": 55127,
     "followers": 38
    }
   }
@@ -1304,29 +1304,6 @@
    "facebook": [
     26140,
     217,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-20T00:23:31Z",
-   "youtube": [
-    33828,
-    115,
-    9
-   ],
-   "tiktok": [
-    5950,
-    154,
-    3
-   ],
-   "instagram": [
-    49601,
-    558,
-    4
-   ],
-   "facebook": [
-    26212,
-    220,
     20
    ]
   },
@@ -7767,6 +7744,29 @@
    "facebook": [
     55001,
     567,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-22T00:28:11Z",
+   "youtube": [
+    103112,
+    980,
+    57
+   ],
+   "tiktok": [
+    7320,
+    217,
+    4
+   ],
+   "instagram": [
+    109655,
+    1409,
+    12
+   ],
+   "facebook": [
+    55127,
+    572,
     38
    ]
   }
