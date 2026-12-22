@@ -679,6 +679,60 @@ def take_lock():
     return True
 
 
+def steady(res, *earlier):
+    """TikTok now and then answers with 0 views for every video, and is right again 10 minutes later. Views never go
+    back to 0, so keep the last known numbers for such a video. earlier: older results, newest first."""
+    for v in res.get("videos", []):
+        if v.get("views"):
+            continue
+        for old in earlier:
+            o = next((o for o in (old or {}).get("videos", []) if o["id"] == v["id"] and o.get("views")), None)
+            if o:
+                v.update({k: o.get(k) or 0 for k in ("views", "likes", "comments")})
+                break
+    return res
+
+
+def local_day(v):
+    """The day a video went up in our time zone; the apps give UTC, where late evening is already tomorrow."""
+    try:
+        return dt.datetime.fromisoformat(v["posted_at"].replace("Z", "+00:00")).astimezone().date().isoformat()
+    except (KeyError, AttributeError, ValueError):
+        return v.get("posted")
+
+
+def tidy(hist):
+    """The history as the pages should show it: no false zeros, and posting days in our time zone. The saved file is
+    not changed. repairs.json holds last good numbers for days that ended on a false zero."""
+    fixes, days, last = load(HERE / "repairs.json", {}), {}, {}
+    for d in sorted(hist["days"]):
+        days[d] = {}
+        for p, x in hist["days"][d].items():
+            x = {**x, "videos": [{**v, "posted": local_day(v)} for v in x.get("videos", [])]}
+            for v in x["videos"]:
+                fix = fixes.get(d, {}).get(p, {}).get(v["id"])
+                if fix and not v.get("views"):
+                    v.update(zip(("views", "likes", "comments"), fix))
+            days[d][p] = last[p] = steady(x, last.get(p))
+    return {**hist, "days": days}
+
+
+def tidy_live(live):
+    """Take dips out of the points when the views come back afterwards; a lasting drop (deleted video) stays."""
+    out = [dict(pt) for pt in live]
+    for p in PLATFORMS:
+        pts = [pt for pt in out if p in pt]
+        ahead, best = [0] * len(pts), 0
+        for i in range(len(pts) - 1, -1, -1):
+            ahead[i] = best
+            best = max(best, pts[i][p][0])
+        for i in range(1, len(pts)):
+            prev = pts[i - 1][p][0]
+            if pts[i][p][0] < prev * 0.97 and ahead[i] >= prev * 0.97:
+                pts[i][p] = [prev, pts[i][p][1]]
+    return out
+
+
 def last_good(hist, plat, before):
     for d in sorted(hist["days"], reverse=True):
         if d < before and plat in hist["days"][d]:
@@ -729,7 +783,7 @@ def _fetch(force):
             continue
         st["tried"] = stamp
         try:
-            res = fn(cfg, tok)
+            res = steady(fn(cfg, tok), day.get(plat), last_good(hist, plat, today)[1])
             keep_pictures(plat, res)
             day[plat] = res
             st.update(ok=stamp, ok_ts=now, error=None)
@@ -936,6 +990,24 @@ def lantern_avatar(day):
         print(f"lantern: profile picture not saved ({str(e)[:80]})")
 
 
+def lantern_ig_views(videos):
+    """Instagram gives Lantern Legends no views for reels posted before its account was professional; its public
+    lookup has them, and any professional account may ask."""
+    m = load(TOKENS, {}).get("meta") or {}
+    if not m.get("ig_id") or all(v.get("views") for v in videos):
+        return
+    code = lambda url: (url or "").rstrip("/").split("/")[-1]
+    try:
+        r = call("GET", f"{GRAPH}/{m['ig_id']}", {"access_token": m["page_token"], "fields":
+                 "business_discovery.username(thelanternlegends){media.limit(50){permalink,view_count}}"})
+        seen = {code(x.get("permalink")): x.get("view_count") or 0
+                for x in r["business_discovery"].get("media", {}).get("data", [])}
+        for v in videos:
+            v["views"] = v.get("views") or seen.get(code(v.get("url")), 0)
+    except Exception:
+        print("lantern: no public Instagram view counts this time")
+
+
 def lantern_history(site):
     """Lantern Legends publishes only its latest numbers (stats-lantern.json, from the friend's PC).
     Keep them day by day here (data/lantern-history.json), so its page can show days, calendar and Top 5 too."""
@@ -952,6 +1024,8 @@ def lantern_history(site):
         day[p] = {"account": x.get("account", ""), "followers": x.get("followers", 0),
                   "videos": [{"id": lantern_id(v), **{k: v.get(k) for k in keep}} for v in x.get("videos", [])]}
         status[p] = {"ok": x.get("updated"), "error": "failed" if x.get("failing") else None}
+    if "instagram" in day:
+        lantern_ig_views(day["instagram"]["videos"])
     if not any(d < last for d in hist["days"]):   # first time: rebuild the day before from "since yesterday"
         prev = (dt.date.fromisoformat(last) - dt.timedelta(days=1)).isoformat()
         pday = {}
@@ -1014,7 +1088,7 @@ def extra_fetch(who):
     for plat, fn in jobs.items():
         st = status.setdefault(plat, {})
         try:
-            res = fn()
+            res = steady(fn(), day.get(plat), last_good(hist, plat, today)[1])
             keep_pictures(plat, res, x["avatar"])
             day[plat] = res
             st.update(ok=stamp, error=None)
@@ -1095,11 +1169,12 @@ def merge_live(main, other):
 
 def cmd_build_site(site):
     site = pathlib.Path(site)
-    main, mlive = load(HISTORY, {"days": {}}), load(LIVE, [])
+    main, mlive = tidy(load(HISTORY, {"days": {}})), tidy_live(load(LIVE, []))
     write_page(site, main, mlive, "index.html", "Squirtle Clips")
     chans, cards = [("Squirtle Clips", main)], [channel_card("Squirtle Clips", "index.html", main, "avatar_youtube")]
     lh, ll = lantern_history(site)
     if lh:
+        lh, ll = tidy(lh), tidy_live(ll)
         write_page(site, lh, ll, "lantern.html", "Lantern Legends",
                    avatars={f"avatar_{p}": "lavatar_youtube" for p in ("youtube", "instagram", "tiktok", "facebook")})
         chans.append(("Lantern Legends", lh))
@@ -1108,6 +1183,7 @@ def cmd_build_site(site):
     for who, x in EXTRAS.items():
         xh, xl = (load(f, d) for f, d in zip(extra_files(who), ({"days": {}}, [])))
         if xh["days"]:
+            xh, xl = tidy(xh), tidy_live(xl)
             pic = next((f"{x['avatar']}_{p}" for p in ("youtube", "instagram", "facebook", "tiktok")
                         if (IMG / f"{x['avatar']}_{p}.jpg").exists()), f"{x['avatar']}_youtube")
             write_page(site, xh, xl, x["page"], x["name"], avatars={f"avatar_{p}": pic for p in PLATFORMS})

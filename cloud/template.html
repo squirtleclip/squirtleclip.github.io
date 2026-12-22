@@ -99,7 +99,7 @@
   .col { display:flex; flex-direction:column; gap:16px; min-width:0; }
   .pulse-dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc84; margin-right:8px; vertical-align:2px; box-shadow:0 0 0 0 #3ddc8466; animation:pd 2s infinite; }
   @keyframes pd { 70% { box-shadow:0 0 0 7px #3ddc8400; } 100% { box-shadow:0 0 0 0 #3ddc8400; } }
-  .mvgrid { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:6px; }
+  .mvgrid { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:6px; align-items:start; }
   .mvt { padding:0; border:0; background:none; cursor:pointer; text-align:center; min-width:0; color:var(--text); font:inherit; }
   .mvt .th { position:relative; display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; aspect-ratio:9/16; background:var(--surface-2); transition:transform .15s, border-color .15s; }
   .mvt:hover .th { transform:translateY(-2px); border-color:var(--line-2); }
@@ -385,11 +385,10 @@ function vid(p, id) { return latest[p]?.videos.find(v => v.id === id); }
 // views one video gained on one day (null = unknown)
 function gain(p, id, date) {
   const ds = datesFor[p]; if (!ds.length || date > ds.at(-1) || date < ds[0]) return null;
-  const v = vid(p, id); if (v && v.posted > date) return 0;
-  const cur = vmap[snapOn(p, date)][p][id]?.views;
+  const v = vid(p, id), cur = vmap[snapOn(p, date)][p][id]?.views;   // counted from the day it shows up, whatever its posting date says
   if (cur == null) return 0;
   const prevD = snapOn(p, addDays(date, -1));
-  if (!prevD) return v && v.posted === date ? cur : null;   // first day we have: only known for Shorts posted that day
+  if (!prevD) return v && v.posted >= date ? cur : null;   // first day we have: only known for Shorts posted that day
   return cur - (vmap[prevD][p][id]?.views ?? 0);
 }
 const S = (D.shorts || []).map((s, i) => {
@@ -542,7 +541,7 @@ function spark() {
   }
   svg.style.display = pts.length < 2 ? "none" : "";
   if (pts.length < 2) { svg.innerHTML = ""; return; }
-  const max = Math.max(1, ...pts.map(p => p.v)), X = x => 2 + x * (W - 4), Y = v => H - 4 - (H - 10) * v / max;
+  const max = Math.max(1, ...pts.map(p => p.v)), X = x => 2 + x * (W - 4), Y = v => H - 4 - (H - 24) * v / max;   // top 14px stay free for the label
   const line = pts.map(p => `${X(p.x)},${Y(p.v)}`).join(" ");
   svg.innerHTML = `<polygon points="${X(pts[0].x)},${H - 4} ${line} ${X(pts.at(-1).x)},${H - 4}" fill="rgba(127,184,255,.12)"/>
     <polyline points="${line}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
