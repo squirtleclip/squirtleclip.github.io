@@ -458,7 +458,7 @@ def iris_login(name):
     key, fn = IRIS_LOGIN[name]
     if key == "meta":
         cfg["meta"] = {**cfg.get("meta", {}), "page_name": "Iris Explains It"}
-        cfg["meta"].pop("page_id", None)
+        cfg["meta"]["page_id"] = "1518060128058154"   # public id; Facebook doesn't list this page, so ask for it by id
     fn(cfg, one)
     if key == "meta" and one["meta"]["page_name"] != "Iris Explains It":
         raise SystemExit("That sign-in didn't include the Iris Explains It page; nothing was saved.")
