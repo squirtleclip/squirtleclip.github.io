@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T13:42:57Z",
+ "checked": "2026-12-22T14:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T13:42:57Z",
+   "updated": "2026-12-22T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1031,
+     "views": 1040,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 271
+     "since_yesterday": 280
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T13:42:57Z",
+   "updated": "2026-12-22T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -220,8 +220,8 @@
   },
   "instagram": {
    "account": "@thelanternlegends",
-   "followers": 17,
-   "updated": "2026-12-22T13:42:57Z",
+   "followers": 18,
+   "updated": "2026-12-22T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -229,20 +229,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
-     "views": 2316,
+     "views": 2318,
      "likes": 63,
      "comments": 0,
-     "since_yesterday": 1418
+     "since_yesterday": 1420
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2714,
+     "views": 2715,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 38
+     "since_yesterday": 39
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
@@ -329,7 +329,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-22T13:42:57Z",
+   "updated": "2026-12-22T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -337,10 +337,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 301,
+     "views": 302,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 66
+     "since_yesterday": 67
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -357,10 +357,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 5848,
-     "likes": 58,
+     "views": 5907,
+     "likes": 60,
      "comments": 0,
-     "since_yesterday": 5560
+     "since_yesterday": 5619
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -515,7 +515,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 12041,
+    "views": 12050,
     "followers": 26
    },
    "tiktok": {
@@ -523,11 +523,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 20398,
-    "followers": 17
+    "views": 20401,
+    "followers": 18
    },
    "facebook": {
-    "views": 10058,
+    "views": 10118,
     "followers": 13
    }
   }
@@ -4601,6 +4601,29 @@
    "facebook": [
     10058,
     96,
+    13
+   ]
+  },
+  {
+   "t": "2026-12-22T14:02:57Z",
+   "youtube": [
+    12050,
+    173,
+    26
+   ],
+   "tiktok": [
+    1768,
+    115,
+    0
+   ],
+   "instagram": [
+    20401,
+    767,
+    18
+   ],
+   "facebook": [
+    10118,
+    98,
     13
    ]
   }
