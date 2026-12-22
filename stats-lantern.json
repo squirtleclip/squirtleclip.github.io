@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T04:22:57Z",
+ "checked": "2026-12-22T04:32:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T04:22:57Z",
+   "updated": "2026-12-22T04:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 610,
-     "likes": 8,
+     "views": 760,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 1371,
+     "views": 1379,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 271
+     "since_yesterday": 279
     },
     {
      "title": "He Asked for Two Blankets",
@@ -93,27 +93,27 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 1480,
+     "views": 1482,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 3
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/MDSNyHFHH1I",
-     "views": 212,
+     "views": 213,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     }
    ]
   },
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T04:22:57Z",
+   "updated": "2026-12-22T04:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -121,7 +121,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721963100961803533",
-     "views": 69,
+     "views": 71,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 17,
-   "updated": "2026-12-22T04:22:57Z",
+   "updated": "2026-12-22T04:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -229,8 +229,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
-     "views": 625,
-     "likes": 12,
+     "views": 898,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -239,7 +239,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2674,
+     "views": 2676,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -329,7 +329,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-22T04:22:57Z",
+   "updated": "2026-12-22T04:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -337,7 +337,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 234,
+     "views": 235,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -347,7 +347,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 240,
+     "views": 242,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -357,7 +357,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 269,
+     "views": 288,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -496,19 +496,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 11330,
+    "views": 11491,
     "followers": 26
    },
    "tiktok": {
-    "views": 1757,
+    "views": 1759,
     "followers": 0
    },
    "instagram": {
-    "views": 18614,
+    "views": 18889,
     "followers": 17
    },
    "facebook": {
-    "views": 3672,
+    "views": 3694,
     "followers": 4
    }
   }
@@ -1136,29 +1136,6 @@
    ]
   },
   {
-   "t": "2026-12-20T04:42:57Z",
-   "youtube": [
-    3810,
-    78,
-    11
-   ],
-   "tiktok": [
-    863,
-    59,
-    0
-   ],
-   "instagram": [
-    8136,
-    399,
-    11
-   ],
-   "facebook": [
-    1170,
-    10,
-    3
-   ]
-  },
-  {
    "t": "2026-12-20T05:02:57Z",
    "youtube": [
     3977,
@@ -1177,29 +1154,6 @@
    ],
    "facebook": [
     1280,
-    10,
-    3
-   ]
-  },
-  {
-   "t": "2026-12-20T05:22:57Z",
-   "youtube": [
-    3995,
-    83,
-    12
-   ],
-   "tiktok": [
-    879,
-    60,
-    0
-   ],
-   "instagram": [
-    8232,
-    402,
-    11
-   ],
-   "facebook": [
-    1295,
     10,
     3
    ]
@@ -4420,6 +4374,29 @@
    ],
    "facebook": [
     3672,
+    37,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-22T04:32:57Z",
+   "youtube": [
+    11491,
+    172,
+    26
+   ],
+   "tiktok": [
+    1759,
+    115,
+    0
+   ],
+   "instagram": [
+    18889,
+    722,
+    17
+   ],
+   "facebook": [
+    3694,
     37,
     4
    ]
