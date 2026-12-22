@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T03:06:29Z",
+ "checked": "2026-12-22T03:12:49Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T03:06:29Z",
+   "updated": "2026-12-22T03:12:49Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 930,
-     "likes": 37,
+     "views": 981,
+     "likes": 41,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7488,
+     "views": 7489,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6430
+     "since_yesterday": 6431
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:33:46Z",
      "url": "https://youtube.com/shorts/og67ZXoVvXs",
-     "views": 29,
+     "views": 31,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 10
     },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
@@ -133,10 +133,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1792,
+     "views": 1797,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 107
+     "since_yesterday": 112
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -163,20 +163,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 15,
+     "views": 17,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Your Friend Can't Hide From These Game Rules",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31283,
+     "views": 31394,
      "likes": 49,
      "comments": 6,
-     "since_yesterday": 1059
+     "since_yesterday": 1170
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T03:06:29Z",
+   "updated": "2026-12-22T03:12:49Z",
    "failing": false,
    "videos": [
     {
@@ -221,8 +221,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 224,
-     "likes": 18,
+     "views": 227,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 13,
-   "updated": "2026-12-22T03:06:29Z",
+   "updated": "2026-12-22T03:12:49Z",
    "failing": false,
    "videos": [
     {
@@ -429,7 +429,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 2007,
+     "views": 2023,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -439,7 +439,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1672,
+     "views": 1673,
      "likes": 24,
      "comments": 0,
      "since_yesterday": null
@@ -619,17 +619,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22461,
+     "views": 22462,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 239
+     "since_yesterday": 240
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 40,
-   "updated": "2026-12-22T03:06:29Z",
+   "updated": "2026-12-22T03:12:49Z",
    "failing": false,
    "videos": [
     {
@@ -637,7 +637,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 553,
+     "views": 567,
      "likes": 12,
      "comments": 0,
      "since_yesterday": null
@@ -647,7 +647,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 3147,
+     "views": 3159,
      "likes": 60,
      "comments": 0,
      "since_yesterday": null
@@ -667,10 +667,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5031,
+     "views": 5032,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3962
+     "since_yesterday": 3963
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -915,19 +915,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 105082,
+    "views": 105254,
     "followers": 60
    },
    "tiktok": {
-    "views": 7554,
+    "views": 7557,
     "followers": 4
    },
    "instagram": {
-    "views": 111758,
+    "views": 111776,
     "followers": 13
    },
    "facebook": {
-    "views": 56461,
+    "views": 56488,
     "followers": 40
    }
   }
@@ -7875,6 +7875,29 @@
    ],
    "facebook": [
     56461,
+    600,
+    40
+   ]
+  },
+  {
+   "t": "2026-12-22T03:12:49Z",
+   "youtube": [
+    105254,
+    1019,
+    60
+   ],
+   "tiktok": [
+    7557,
+    236,
+    4
+   ],
+   "instagram": [
+    111776,
+    1438,
+    13
+   ],
+   "facebook": [
+    56488,
     600,
     40
    ]
