@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T02:58:11Z",
+ "checked": "2026-12-22T03:06:29Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T02:58:11Z",
+   "updated": "2026-12-22T03:06:29Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 875,
-     "likes": 30,
+     "views": 930,
+     "likes": 37,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7468,
+     "views": 7488,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6410
+     "since_yesterday": 6430
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:33:46Z",
      "url": "https://youtube.com/shorts/og67ZXoVvXs",
-     "views": 31,
+     "views": 29,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 8
     },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
@@ -133,10 +133,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1815,
+     "views": 1792,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 130
+     "since_yesterday": 107
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -163,10 +163,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 17,
+     "views": 15,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Your Friend Can't Hide From These Game Rules",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T02:58:11Z",
+   "updated": "2026-12-22T03:06:29Z",
    "failing": false,
    "videos": [
     {
@@ -221,8 +221,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 213,
-     "likes": 16,
+     "views": 224,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -321,10 +321,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 25,
+     "views": 26,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -411,17 +411,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3804,
+     "views": 3805,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 5
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 13,
-   "updated": "2026-12-22T02:58:11Z",
+   "updated": "2026-12-22T03:06:29Z",
    "failing": false,
    "videos": [
     {
@@ -429,7 +429,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 1990,
+     "views": 2007,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -439,7 +439,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1671,
+     "views": 1672,
      "likes": 24,
      "comments": 0,
      "since_yesterday": null
@@ -449,10 +449,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4412,
+     "views": 4413,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3462
+     "since_yesterday": 3463
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -469,40 +469,40 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:42:26Z",
      "url": "https://www.instagram.com/reel/DhLdsEqh1xF/",
-     "views": 1950,
+     "views": 1951,
      "likes": 28,
      "comments": 1,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:46:55Z",
      "url": "https://www.instagram.com/reel/DhJ-GuThEsO/",
-     "views": 2832,
+     "views": 2833,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Lightning does something different to every Minecraft mob ⚡ Which one surprised you?",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40325,
+     "views": 40327,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1214
+     "since_yesterday": 1216
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3730,
+     "views": 3731,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -619,17 +619,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22460,
+     "views": 22461,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 238
+     "since_yesterday": 239
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 40,
-   "updated": "2026-12-22T02:58:11Z",
+   "updated": "2026-12-22T03:06:29Z",
    "failing": false,
    "videos": [
     {
@@ -637,7 +637,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 530,
+     "views": 553,
      "likes": 12,
      "comments": 0,
      "since_yesterday": null
@@ -647,8 +647,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 3061,
-     "likes": 59,
+     "views": 3147,
+     "likes": 60,
      "comments": 0,
      "since_yesterday": null
     },
@@ -747,10 +747,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 4863,
+     "views": 4864,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
@@ -915,19 +915,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 105034,
+    "views": 105082,
     "followers": 60
    },
    "tiktok": {
-    "views": 7541,
+    "views": 7554,
     "followers": 4
    },
    "instagram": {
-    "views": 111733,
+    "views": 111758,
     "followers": 13
    },
    "facebook": {
-    "views": 56351,
+    "views": 56461,
     "followers": 40
    }
   }
@@ -7853,6 +7853,29 @@
    "facebook": [
     56351,
     599,
+    40
+   ]
+  },
+  {
+   "t": "2026-12-22T03:06:29Z",
+   "youtube": [
+    105082,
+    1015,
+    60
+   ],
+   "tiktok": [
+    7554,
+    235,
+    4
+   ],
+   "instagram": [
+    111758,
+    1438,
+    13
+   ],
+   "facebook": [
+    56461,
+    600,
     40
    ]
   }
