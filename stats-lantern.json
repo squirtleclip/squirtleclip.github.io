@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T19:42:57Z",
+ "checked": "2026-12-22T20:03:01Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 29,
-   "updated": "2026-12-22T19:42:57Z",
+   "updated": "2026-12-22T20:03:01Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 961,
-     "likes": 15,
+     "views": 1040,
+     "likes": 16,
      "comments": 2,
      "since_yesterday": null
     },
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1038,
+     "views": 1053,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 278
+     "since_yesterday": 293
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T19:42:57Z",
+   "updated": "2026-12-22T20:03:01Z",
    "failing": false,
    "videos": [
     {
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T19:42:57Z",
+   "updated": "2026-12-22T20:03:01Z",
    "failing": false,
    "videos": [
     {
@@ -249,8 +249,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1028,
-     "likes": 21,
+     "views": 1117,
+     "likes": 27,
      "comments": 0,
      "since_yesterday": null
     },
@@ -279,10 +279,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1986,
+     "views": 1988,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 53
+     "since_yesterday": 55
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -359,7 +359,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 19,
-   "updated": "2026-12-22T19:42:57Z",
+   "updated": "2026-12-22T20:03:01Z",
    "failing": false,
    "videos": [
     {
@@ -367,7 +367,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 216,
+     "views": 217,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -377,10 +377,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 369,
+     "views": 371,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 134
+     "since_yesterday": 136
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -397,10 +397,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6471,
+     "views": 6476,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 6183
+     "since_yesterday": 6188
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -555,7 +555,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 12988,
+    "views": 13082,
     "followers": 29
    },
    "tiktok": {
@@ -563,11 +563,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 21450,
+    "views": 21541,
     "followers": 18
    },
    "facebook": {
-    "views": 10982,
+    "views": 10990,
     "followers": 19
    }
   }
@@ -4778,6 +4778,29 @@
    ],
    "facebook": [
     10982,
+    110,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-22T20:03:01Z",
+   "youtube": [
+    13082,
+    189,
+    29
+   ],
+   "tiktok": [
+    1861,
+    115,
+    0
+   ],
+   "instagram": [
+    21541,
+    794,
+    18
+   ],
+   "facebook": [
+    10990,
     110,
     19
    ]
