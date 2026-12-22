@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T15:02:57Z",
+ "checked": "2026-12-22T15:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T15:02:57Z",
+   "updated": "2026-12-22T15:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T15:02:57Z",
+   "updated": "2026-12-22T15:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T15:02:57Z",
+   "updated": "2026-12-22T15:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -249,10 +249,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1973,
+     "views": 1975,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 40
+     "since_yesterday": 42
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -279,10 +279,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3034,
+     "views": 3035,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -328,8 +328,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 14,
-   "updated": "2026-12-22T15:02:57Z",
+   "followers": 15,
+   "updated": "2026-12-22T15:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -337,40 +337,40 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 320,
+     "views": 322,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 85
+     "since_yesterday": 87
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 973,
+     "views": 974,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 731
+     "since_yesterday": 732
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6073,
+     "views": 6128,
      "likes": 62,
      "comments": 0,
-     "since_yesterday": 5785
+     "since_yesterday": 5840
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1152,
+     "views": 1153,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -523,12 +523,12 @@
     "followers": 0
    },
    "instagram": {
-    "views": 20403,
+    "views": 20406,
     "followers": 18
    },
    "facebook": {
-    "views": 10303,
-    "followers": 14
+    "views": 10362,
+    "followers": 15
    }
   }
  ],
@@ -1403,29 +1403,6 @@
    ],
    "facebook": [
     1693,
-    15,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T15:22:58Z",
-   "youtube": [
-    5686,
-    99,
-    13
-   ],
-   "tiktok": [
-    1174,
-    80,
-    0
-   ],
-   "instagram": [
-    10796,
-    495,
-    14
-   ],
-   "facebook": [
-    1698,
     15,
     4
    ]
@@ -4648,6 +4625,29 @@
     10303,
     100,
     14
+   ]
+  },
+  {
+   "t": "2026-12-22T15:22:57Z",
+   "youtube": [
+    12048,
+    173,
+    26
+   ],
+   "tiktok": [
+    1769,
+    114,
+    0
+   ],
+   "instagram": [
+    20406,
+    767,
+    18
+   ],
+   "facebook": [
+    10362,
+    100,
+    15
    ]
   }
  ]
