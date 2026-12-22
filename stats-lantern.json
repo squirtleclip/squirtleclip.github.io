@@ -1,13 +1,23 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T03:02:57Z",
+ "checked": "2026-12-22T03:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 24,
-   "updated": "2026-12-22T03:02:57Z",
+   "updated": "2026-12-22T03:22:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Open Door 24",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/pDipYo95vWU",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
@@ -103,9 +113,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T03:02:57Z",
+   "updated": "2026-12-22T03:22:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
+     "posted": "2026-12-21",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7721963100961803533",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
@@ -201,15 +221,25 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-22T03:02:57Z",
+   "updated": "2026-12-22T03:22:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2653,
+     "views": 2657,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -219,7 +249,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1924,
+     "views": 1929,
      "likes": 61,
      "comments": 0,
      "since_yesterday": null
@@ -299,7 +329,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-22T03:02:57Z",
+   "updated": "2026-12-22T03:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -317,7 +347,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 257,
+     "views": 260,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -327,10 +357,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1146,
+     "views": 1147,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 872
+     "since_yesterday": 873
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -464,11 +494,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 17958,
+    "views": 17967,
     "followers": 16
    },
    "facebook": {
-    "views": 3422,
+    "views": 3426,
     "followers": 4
    }
   }
@@ -1068,29 +1098,6 @@
    ],
    "facebook": [
     1060,
-    10,
-    3
-   ]
-  },
-  {
-   "t": "2026-12-20T03:22:57Z",
-   "youtube": [
-    3584,
-    72,
-    11
-   ],
-   "tiktok": [
-    829,
-    56,
-    0
-   ],
-   "instagram": [
-    5424,
-    316,
-    10
-   ],
-   "facebook": [
-    1081,
     10,
     3
    ]
@@ -4357,6 +4364,29 @@
    ],
    "facebook": [
     3422,
+    36,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-22T03:22:58Z",
+   "youtube": [
+    10433,
+    158,
+    24
+   ],
+   "tiktok": [
+    1686,
+    115,
+    0
+   ],
+   "instagram": [
+    17967,
+    703,
+    16
+   ],
+   "facebook": [
+    3426,
     36,
     4
    ]
