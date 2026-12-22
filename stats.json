@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T00:28:11Z",
+ "checked": "2026-12-22T00:38:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 57,
-   "updated": "2026-12-22T00:28:11Z",
+   "updated": "2026-12-22T00:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7208,
+     "views": 7221,
      "likes": 81,
      "comments": 2,
-     "since_yesterday": 6150
+     "since_yesterday": 6163
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -123,10 +123,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1793,
+     "views": 1792,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 108
+     "since_yesterday": 107
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -153,10 +153,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 17,
+     "views": 15,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Your Friend Can't Hide From These Game Rules",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T00:28:11Z",
+   "updated": "2026-12-22T00:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-22T00:28:11Z",
+   "updated": "2026-12-22T00:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -419,10 +419,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4388,
+     "views": 4392,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 3438
+     "since_yesterday": 3442
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -459,10 +459,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40297,
+     "views": 40299,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1186
+     "since_yesterday": 1188
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-22T00:28:11Z",
+   "updated": "2026-12-22T00:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2396,
-     "likes": 44,
+     "views": 2503,
+     "likes": 46,
      "comments": 0,
      "since_yesterday": null
     },
@@ -707,10 +707,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 4860,
+     "views": 4861,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
@@ -875,7 +875,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 103112,
+    "views": 103122,
     "followers": 57
    },
    "tiktok": {
@@ -883,11 +883,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 109655,
+    "views": 109661,
     "followers": 12
    },
    "facebook": {
-    "views": 55127,
+    "views": 55235,
     "followers": 38
    }
   }
@@ -1304,29 +1304,6 @@
    "facebook": [
     26140,
     217,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-20T00:33:30Z",
-   "youtube": [
-    34099,
-    117,
-    9
-   ],
-   "tiktok": [
-    5961,
-    154,
-    3
-   ],
-   "instagram": [
-    49694,
-    560,
-    4
-   ],
-   "facebook": [
-    26336,
-    222,
     20
    ]
   },
@@ -7767,6 +7744,29 @@
    "facebook": [
     55127,
     572,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-22T00:38:11Z",
+   "youtube": [
+    103122,
+    980,
+    57
+   ],
+   "tiktok": [
+    7320,
+    217,
+    4
+   ],
+   "instagram": [
+    109661,
+    1409,
+    12
+   ],
+   "facebook": [
+    55235,
+    574,
     38
    ]
   }
