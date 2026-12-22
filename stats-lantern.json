@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T14:22:57Z",
+ "checked": "2026-12-22T14:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T14:22:57Z",
+   "updated": "2026-12-22T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T14:22:57Z",
+   "updated": "2026-12-22T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -141,10 +141,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 195,
-     "likes": 11,
+     "views": 196,
+     "likes": 10,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T14:22:57Z",
+   "updated": "2026-12-22T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -329,7 +329,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-22T14:22:57Z",
+   "updated": "2026-12-22T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -337,30 +337,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 302,
+     "views": 315,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 67
+     "since_yesterday": 80
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 972,
+     "views": 973,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 730
+     "since_yesterday": 731
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 5976,
+     "views": 6026,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 5688
+     "since_yesterday": 5738
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -519,7 +519,7 @@
     "followers": 26
    },
    "tiktok": {
-    "views": 1768,
+    "views": 1769,
     "followers": 0
    },
    "instagram": {
@@ -527,7 +527,7 @@
     "followers": 18
    },
    "facebook": {
-    "views": 10187,
+    "views": 10251,
     "followers": 13
    }
   }
@@ -1381,29 +1381,6 @@
    "facebook": [
     1494,
     12,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T14:42:57Z",
-   "youtube": [
-    5678,
-    99,
-    13
-   ],
-   "tiktok": [
-    1110,
-    76,
-    0
-   ],
-   "instagram": [
-    10247,
-    473,
-    13
-   ],
-   "facebook": [
-    1690,
-    15,
     4
    ]
   },
@@ -4623,6 +4600,29 @@
    ],
    "facebook": [
     10187,
+    99,
+    13
+   ]
+  },
+  {
+   "t": "2026-12-22T14:42:57Z",
+   "youtube": [
+    12050,
+    173,
+    26
+   ],
+   "tiktok": [
+    1769,
+    114,
+    0
+   ],
+   "instagram": [
+    20403,
+    767,
+    18
+   ],
+   "facebook": [
+    10251,
     99,
     13
    ]
