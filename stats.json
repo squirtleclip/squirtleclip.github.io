@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T02:28:11Z",
+ "checked": "2026-12-22T02:38:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T02:28:11Z",
+   "updated": "2026-12-22T02:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 823,
+     "views": 826,
      "likes": 27,
      "comments": 0,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7412,
+     "views": 7430,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6354
+     "since_yesterday": 6372
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -63,10 +63,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 1206,
+     "views": 1208,
      "likes": 7,
      "comments": 0,
-     "since_yesterday": 1192
+     "since_yesterday": 1194
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T02:28:11Z",
+   "updated": "2026-12-22T02:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -221,8 +221,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 175,
-     "likes": 11,
+     "views": 182,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -381,10 +381,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:56:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
-     "views": 263,
+     "views": 264,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Never throw snowballs at the Warden. The first one distracts it, but every throw puts YOU ",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 13,
-   "updated": "2026-12-22T02:28:11Z",
+   "updated": "2026-12-22T02:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -429,7 +429,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 1911,
+     "views": 1933,
      "likes": 28,
      "comments": 0,
      "since_yesterday": null
@@ -439,7 +439,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1670,
+     "views": 1671,
      "likes": 24,
      "comments": 0,
      "since_yesterday": null
@@ -489,10 +489,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40323,
+     "views": 40324,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1212
+     "since_yesterday": 1213
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -619,17 +619,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22456,
+     "views": 22457,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 234
+     "since_yesterday": 235
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 40,
-   "updated": "2026-12-22T02:28:11Z",
+   "updated": "2026-12-22T02:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -637,8 +637,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 460,
-     "likes": 11,
+     "views": 488,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -647,7 +647,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2938,
+     "views": 2959,
      "likes": 59,
      "comments": 0,
      "since_yesterday": null
@@ -667,10 +667,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5028,
+     "views": 5030,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 3959
+     "since_yesterday": 3961
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -747,20 +747,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:19:09Z",
      "url": "https://www.facebook.com/reel/2068510427146011/",
-     "views": 4862,
+     "views": 4863,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4164,
+     "views": 4165,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 45
+     "since_yesterday": 46
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -797,10 +797,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4983,
+     "views": 4984,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -915,19 +915,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 104872,
+    "views": 104895,
     "followers": 60
    },
    "tiktok": {
-    "views": 7501,
+    "views": 7509,
     "followers": 4
    },
    "instagram": {
-    "views": 111641,
+    "views": 111666,
     "followers": 13
    },
    "facebook": {
-    "views": 56150,
+    "views": 56204,
     "followers": 40
    }
   }
@@ -1390,29 +1390,6 @@
    "facebook": [
     27606,
     237,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-20T02:38:09Z",
-   "youtube": [
-    36737,
-    143,
-    15
-   ],
-   "tiktok": [
-    6097,
-    157,
-    3
-   ],
-   "instagram": [
-    51349,
-    591,
-    5
-   ],
-   "facebook": [
-    28132,
-    244,
     20
    ]
   },
@@ -7853,6 +7830,29 @@
    "facebook": [
     56150,
     598,
+    40
+   ]
+  },
+  {
+   "t": "2026-12-22T02:38:11Z",
+   "youtube": [
+    104895,
+    1005,
+    60
+   ],
+   "tiktok": [
+    7509,
+    229,
+    4
+   ],
+   "instagram": [
+    111666,
+    1437,
+    13
+   ],
+   "facebook": [
+    56204,
+    599,
     40
    ]
   }
