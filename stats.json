@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T00:48:12Z",
+ "checked": "2026-12-22T00:58:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 58,
-   "updated": "2026-12-22T00:48:12Z",
+   "updated": "2026-12-22T00:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7232,
+     "views": 7257,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6174
+     "since_yesterday": 6199
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -53,10 +53,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 838,
+     "views": 856,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 824
+     "since_yesterday": 842
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -83,10 +83,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T00:06:22Z",
      "url": "https://youtube.com/shorts/FOb-eit1EjU",
-     "views": 1281,
+     "views": 1282,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 275
+     "since_yesterday": 276
     },
     {
      "title": "How to Find Your Friend's Secret Base",
@@ -113,20 +113,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3382,
+     "views": 3383,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 20
+     "since_yesterday": 21
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1792,
+     "views": 1793,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 107
+     "since_yesterday": 108
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
@@ -153,10 +153,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:34:59Z",
      "url": "https://youtube.com/shorts/hxnRp-1SdDI",
-     "views": 15,
+     "views": 17,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Your Friend Can't Hide From These Game Rules",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T00:48:12Z",
+   "updated": "2026-12-22T00:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-21T01:00:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721555858731044110",
-     "views": 101,
+     "views": 102,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "bro followed my dot all the way to my bedroom... A creeper head takes you off the locator ",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-22T00:48:12Z",
+   "updated": "2026-12-22T00:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -589,17 +589,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22439,
+     "views": 22440,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 217
+     "since_yesterday": 218
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 38,
-   "updated": "2026-12-22T00:48:12Z",
+   "updated": "2026-12-22T00:58:11Z",
    "failing": false,
    "videos": [
     {
@@ -607,8 +607,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2635,
-     "likes": 48,
+     "views": 2715,
+     "likes": 49,
      "comments": 0,
      "since_yesterday": null
     },
@@ -767,10 +767,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4895,
+     "views": 4896,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -875,19 +875,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 103113,
+    "views": 103161,
     "followers": 58
    },
    "tiktok": {
-    "views": 7320,
+    "views": 7321,
     "followers": 4
    },
    "instagram": {
-    "views": 109671,
+    "views": 109672,
     "followers": 12
    },
    "facebook": {
-    "views": 55372,
+    "views": 55453,
     "followers": 38
    }
   }
@@ -1304,29 +1304,6 @@
    "facebook": [
     26140,
     217,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-20T00:53:30Z",
-   "youtube": [
-    34540,
-    120,
-    9
-   ],
-   "tiktok": [
-    5968,
-    155,
-    3
-   ],
-   "instagram": [
-    49828,
-    564,
-    4
-   ],
-   "facebook": [
-    26619,
-    226,
     20
    ]
   },
@@ -7767,6 +7744,29 @@
    "facebook": [
     55372,
     576,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-22T00:58:11Z",
+   "youtube": [
+    103161,
+    980,
+    58
+   ],
+   "tiktok": [
+    7321,
+    217,
+    4
+   ],
+   "instagram": [
+    109672,
+    1409,
+    12
+   ],
+   "facebook": [
+    55453,
+    577,
     38
    ]
   }
