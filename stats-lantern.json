@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T19:22:57Z",
+ "checked": "2026-12-22T19:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 29,
-   "updated": "2026-12-22T19:22:57Z",
+   "updated": "2026-12-22T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 922,
+     "views": 961,
      "likes": 15,
      "comments": 2,
      "since_yesterday": null
@@ -83,10 +83,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1340,
+     "views": 1342,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T19:22:57Z",
+   "updated": "2026-12-22T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 202,
+     "views": 203,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T19:22:57Z",
+   "updated": "2026-12-22T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -249,8 +249,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 924,
-     "likes": 19,
+     "views": 1028,
+     "likes": 21,
      "comments": 0,
      "since_yesterday": null
     },
@@ -359,7 +359,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 19,
-   "updated": "2026-12-22T19:22:57Z",
+   "updated": "2026-12-22T19:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -377,10 +377,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 355,
+     "views": 369,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 120
+     "since_yesterday": 134
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -397,10 +397,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6466,
+     "views": 6471,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 6178
+     "since_yesterday": 6183
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -555,19 +555,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 12947,
+    "views": 12988,
     "followers": 29
    },
    "tiktok": {
-    "views": 1860,
+    "views": 1861,
     "followers": 0
    },
    "instagram": {
-    "views": 21346,
+    "views": 21450,
     "followers": 18
    },
    "facebook": {
-    "views": 10963,
+    "views": 10982,
     "followers": 19
    }
   }
@@ -1535,29 +1535,6 @@
    ],
    "facebook": [
     1788,
-    17,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T19:42:57Z",
-   "youtube": [
-    6698,
-    116,
-    15
-   ],
-   "tiktok": [
-    1368,
-    96,
-    0
-   ],
-   "instagram": [
-    12828,
-    563,
-    15
-   ],
-   "facebook": [
-    1839,
     17,
     4
    ]
@@ -4778,6 +4755,29 @@
    ],
    "facebook": [
     10963,
+    110,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-22T19:42:57Z",
+   "youtube": [
+    12988,
+    188,
+    29
+   ],
+   "tiktok": [
+    1861,
+    115,
+    0
+   ],
+   "instagram": [
+    21450,
+    788,
+    18
+   ],
+   "facebook": [
+    10982,
     110,
     19
    ]
