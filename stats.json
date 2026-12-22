@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T01:28:11Z",
+ "checked": "2026-12-22T01:38:11Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 58,
-   "updated": "2026-12-22T01:28:11Z",
+   "updated": "2026-12-22T01:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 284,
-     "likes": 6,
+     "views": 335,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,30 +43,30 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7291,
+     "views": 7302,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6233
+     "since_yesterday": 6244
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 931,
+     "views": 950,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 924
+     "since_yesterday": 943
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 928,
+     "views": 955,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 914
+     "since_yesterday": 941
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:33:46Z",
      "url": "https://youtube.com/shorts/og67ZXoVvXs",
-     "views": 29,
+     "views": 30,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "It Takes 1,000 Shots to Kill a Warden With This Gun",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T01:28:11Z",
+   "updated": "2026-12-22T01:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -221,8 +221,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 88,
-     "likes": 6,
+     "views": 101,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 12,
-   "updated": "2026-12-22T01:28:11Z",
+   "updated": "2026-12-22T01:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -429,7 +429,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 103,
+     "views": 157,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -489,20 +489,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40310,
+     "views": 40314,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1199
+     "since_yesterday": 1203
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3728,
+     "views": 3729,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 20
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -619,17 +619,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22448,
+     "views": 22451,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 226
+     "since_yesterday": 229
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 39,
-   "updated": "2026-12-22T01:28:11Z",
+   "updated": "2026-12-22T01:38:11Z",
    "failing": false,
    "videos": [
     {
@@ -637,8 +637,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 136,
-     "likes": 2,
+     "views": 232,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -647,8 +647,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 2842,
-     "likes": 55,
+     "views": 2870,
+     "likes": 56,
      "comments": 0,
      "since_yesterday": null
     },
@@ -707,10 +707,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4861,
+     "views": 4862,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 52
+     "since_yesterday": 53
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -915,19 +915,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 103617,
+    "views": 103726,
     "followers": 58
    },
    "tiktok": {
-    "views": 7411,
+    "views": 7424,
     "followers": 4
    },
    "instagram": {
-    "views": 109798,
+    "views": 109860,
     "followers": 12
    },
    "facebook": {
-    "views": 55721,
+    "views": 55846,
     "followers": 39
    }
   }
@@ -1367,29 +1367,6 @@
    "facebook": [
     26742,
     229,
-    20
-   ]
-  },
-  {
-   "t": "2026-12-20T01:33:54Z",
-   "youtube": [
-    35512,
-    120,
-    9
-   ],
-   "tiktok": [
-    5984,
-    156,
-    3
-   ],
-   "instagram": [
-    50521,
-    571,
-    4
-   ],
-   "facebook": [
-    27104,
-    230,
     20
    ]
   },
@@ -7830,6 +7807,29 @@
    "facebook": [
     55721,
     585,
+    39
+   ]
+  },
+  {
+   "t": "2026-12-22T01:38:11Z",
+   "youtube": [
+    103726,
+    987,
+    58
+   ],
+   "tiktok": [
+    7424,
+    225,
+    4
+   ],
+   "instagram": [
+    109860,
+    1410,
+    12
+   ],
+   "facebook": [
+    55846,
+    588,
     39
    ]
   }
