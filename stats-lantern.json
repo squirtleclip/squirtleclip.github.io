@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T13:22:57Z",
+ "checked": "2026-12-22T13:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T13:22:57Z",
+   "updated": "2026-12-22T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T13:22:57Z",
+   "updated": "2026-12-22T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 17,
-   "updated": "2026-12-22T13:22:57Z",
+   "updated": "2026-12-22T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -329,7 +329,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-22T13:22:57Z",
+   "updated": "2026-12-22T13:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -337,10 +337,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 299,
+     "views": 301,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 64
+     "since_yesterday": 66
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -357,10 +357,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 5762,
-     "likes": 54,
+     "views": 5848,
+     "likes": 58,
      "comments": 0,
-     "since_yesterday": 5474
+     "since_yesterday": 5560
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -527,7 +527,7 @@
     "followers": 17
    },
    "facebook": {
-    "views": 9970,
+    "views": 10058,
     "followers": 13
    }
   }
@@ -1357,29 +1357,6 @@
    ],
    "facebook": [
     1460,
-    12,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T13:42:57Z",
-   "youtube": [
-    5596,
-    89,
-    13
-   ],
-   "tiktok": [
-    1020,
-    71,
-    0
-   ],
-   "instagram": [
-    8572,
-    414,
-    11
-   ],
-   "facebook": [
-    1465,
     12,
     4
    ]
@@ -4601,6 +4578,29 @@
    "facebook": [
     9970,
     92,
+    13
+   ]
+  },
+  {
+   "t": "2026-12-22T13:42:57Z",
+   "youtube": [
+    12041,
+    173,
+    26
+   ],
+   "tiktok": [
+    1768,
+    115,
+    0
+   ],
+   "instagram": [
+    20398,
+    767,
+    17
+   ],
+   "facebook": [
+    10058,
+    96,
     13
    ]
   }
