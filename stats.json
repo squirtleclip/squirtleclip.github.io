@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T04:16:29Z",
+ "checked": "2026-12-22T04:26:28Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T04:16:29Z",
+   "updated": "2026-12-22T04:26:28Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:25Z",
      "url": "https://youtube.com/shorts/r-iP8syOf9o",
-     "views": 7,
-     "likes": 1,
+     "views": 187,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 1465,
-     "likes": 58,
+     "views": 1526,
+     "likes": 60,
      "comments": 0,
      "since_yesterday": null
     },
@@ -53,10 +53,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7581,
+     "views": 7591,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6523
+     "since_yesterday": 6533
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -93,10 +93,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1530,
-     "likes": 22,
+     "views": 1531,
+     "likes": 23,
      "comments": 0,
-     "since_yesterday": 117
+     "since_yesterday": 118
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T04:16:29Z",
+   "updated": "2026-12-22T04:26:28Z",
    "failing": false,
    "videos": [
     {
@@ -231,7 +231,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 255,
+     "views": 257,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -261,10 +261,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-21T01:00:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721555858731044110",
-     "views": 102,
+     "views": 103,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "bro followed my dot all the way to my bedroom... A creeper head takes you off the locator ",
@@ -431,7 +431,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 13,
-   "updated": "2026-12-22T04:16:29Z",
+   "updated": "2026-12-22T04:26:28Z",
    "failing": false,
    "videos": [
     {
@@ -449,7 +449,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 2133,
+     "views": 2145,
      "likes": 30,
      "comments": 0,
      "since_yesterday": null
@@ -649,7 +649,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 40,
-   "updated": "2026-12-22T04:16:29Z",
+   "updated": "2026-12-22T04:26:28Z",
    "failing": false,
    "videos": [
     {
@@ -657,7 +657,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 0,
+     "views": 11,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -667,7 +667,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 761,
+     "views": 774,
      "likes": 15,
      "comments": 0,
      "since_yesterday": null
@@ -677,8 +677,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 3246,
-     "likes": 60,
+     "views": 3268,
+     "likes": 61,
      "comments": 0,
      "since_yesterday": null
     },
@@ -687,10 +687,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1336,
+     "views": 1337,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 1122
+     "since_yesterday": 1123
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -945,19 +945,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 105878,
+    "views": 106130,
     "followers": 60
    },
    "tiktok": {
-    "views": 7595,
+    "views": 7598,
     "followers": 4
    },
    "instagram": {
-    "views": 111913,
+    "views": 111925,
     "followers": 13
    },
    "facebook": {
-    "views": 56778,
+    "views": 56825,
     "followers": 40
    }
   }
@@ -1466,29 +1466,6 @@
    "facebook": [
     29345,
     252,
-    21
-   ]
-  },
-  {
-   "t": "2026-12-20T04:21:49Z",
-   "youtube": [
-    39464,
-    174,
-    21
-   ],
-   "tiktok": [
-    6197,
-    168,
-    3
-   ],
-   "instagram": [
-    57295,
-    685,
-    7
-   ],
-   "facebook": [
-    29547,
-    255,
     21
    ]
   },
@@ -7952,6 +7929,29 @@
    "facebook": [
     56778,
     604,
+    40
+   ]
+  },
+  {
+   "t": "2026-12-22T04:26:28Z",
+   "youtube": [
+    106130,
+    1043,
+    60
+   ],
+   "tiktok": [
+    7598,
+    236,
+    4
+   ],
+   "instagram": [
+    111925,
+    1439,
+    13
+   ],
+   "facebook": [
+    56825,
+    605,
     40
    ]
   }
