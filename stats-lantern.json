@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T23:22:58Z",
+ "checked": "2026-12-22T23:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 30,
-   "updated": "2026-12-22T23:22:58Z",
+   "followers": 32,
+   "updated": "2026-12-22T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 323,
-     "likes": 6,
+     "views": 474,
+     "likes": 9,
      "comments": 0,
      "since_yesterday": null
     },
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T23:22:58Z",
+   "updated": "2026-12-22T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -141,7 +141,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722263921972776206",
-     "views": 24,
+     "views": 86,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T23:22:58Z",
+   "updated": "2026-12-22T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,8 +269,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 106,
-     "likes": 1,
+     "views": 336,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -279,7 +279,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1748,
+     "views": 1750,
      "likes": 47,
      "comments": 0,
      "since_yesterday": null
@@ -388,8 +388,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 19,
-   "updated": "2026-12-22T23:22:58Z",
+   "followers": 20,
+   "updated": "2026-12-22T23:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 7,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -407,8 +407,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 227,
-     "likes": 2,
+     "views": 281,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -417,50 +417,50 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 638,
+     "views": 709,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 403
+     "since_yesterday": 474
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 988,
+     "views": 989,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 746
+     "since_yesterday": 747
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6498,
+     "views": 6499,
      "likes": 72,
      "comments": 0,
-     "since_yesterday": 6210
+     "since_yesterday": 6211
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1156,
+     "views": 1157,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29653696730961370/",
-     "views": 253,
+     "views": 254,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -595,20 +595,20 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 13599,
-    "followers": 30
+    "views": 13750,
+    "followers": 32
    },
    "tiktok": {
-    "views": 1886,
+    "views": 1948,
     "followers": 0
    },
    "instagram": {
-    "views": 22283,
+    "views": 22515,
     "followers": 18
    },
    "facebook": {
-    "views": 11307,
-    "followers": 19
+    "views": 11438,
+    "followers": 20
    }
   }
  ],
@@ -1667,29 +1667,6 @@
    ],
    "facebook": [
     1952,
-    20,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T23:42:57Z",
-   "youtube": [
-    7283,
-    115,
-    15
-   ],
-   "tiktok": [
-    1370,
-    96,
-    0
-   ],
-   "instagram": [
-    13260,
-    574,
-    15
-   ],
-   "facebook": [
-    1967,
     20,
     4
    ]
@@ -4912,6 +4889,29 @@
     11307,
     115,
     19
+   ]
+  },
+  {
+   "t": "2026-12-22T23:42:57Z",
+   "youtube": [
+    13750,
+    199,
+    32
+   ],
+   "tiktok": [
+    1948,
+    115,
+    0
+   ],
+   "instagram": [
+    22515,
+    817,
+    18
+   ],
+   "facebook": [
+    11438,
+    116,
+    20
    ]
   }
  ]
