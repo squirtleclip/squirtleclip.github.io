@@ -487,10 +487,25 @@ function countUp(el, to) {
   const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = full(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
+// yesterday's views up to the time of today's newest numbers, so a day that has just begun isn't held against a full one
+function yesterdaySoFar() {
+  const now = (D.live || []).filter(pt => pt.t.slice(0, 10) === TODAY).at(-1); if (!now) return null;
+  const y = addDays(TODAY, -1), want = new Date(y + now.t.slice(10)), off = pt => Math.abs(new Date(pt.t) - want);
+  const pt = (D.live || []).filter(pt => pt.t.slice(0, 10) === y).sort((a, b) => off(a) - off(b))[0];
+  if (!pt || off(pt) > 45 * 60e3) return null;
+  let tot = 0;
+  for (const p of P) {
+    if (!latest[p]) continue;
+    const d = snapOn(p, addDays(y, -1)); if (!d || !pt[p]) return null;   // no numbers to start from
+    tot += pt[p][0] - D.days[d][p].videos.reduce((a, v) => a + v.views, 0);
+  }
+  return Math.max(0, tot);
+}
 function hero() {
   const t = dayTotals(sel), y = dayTotals(addDays(sel, -1)), isToday = sel === TODAY;
   const label = isToday ? "Views today" : "Views on " + nice(sel, {weekday:"long", month:"short", day:"numeric"});
-  const diff = t.known && y.known ? t.total - y.total : null;
+  const soFar = isToday ? yesterdaySoFar() : null, than = isToday ? soFar : y.known ? y.total : null;
+  const diff = t.known && than != null ? t.total - than : null;
   const posted = postedOn(sel);
   const wk = (() => { let a = 0; for (let i = 0; i < 7; i++) a += dayTotals(addDays(sel, -i)).total; return a; })();
   const best = S.map(s => ({s, g: shortGain(s, sel, sel)})).filter(x => x.g.known && x.g.total > 0).sort((a, b) => b.g.total - a.g.total)[0];
@@ -505,8 +520,8 @@ function hero() {
     <div class="hero-top"><div>
       <div class="hero-k">${label}${isToday ? ' <span class="pulse" title="live"></span>' : ""}</div>
       <div class="hero-v num" id="hero-v">${t.known ? full(t.total) : "–"}</div>
-      <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? "YouTube, TikTok, Instagram and Facebook together" :
-        `<span class="pill ${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> vs ${isToday ? "yesterday" : "the day before"}`}</div>
+      <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? (isToday && y.known ? `Yesterday: ${full(y.total)} views all day` : "YouTube, TikTok, Instagram and Facebook together") :
+        `<span class="pill ${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> ${isToday ? `<span title="${full(than)} views by this time yesterday, ${full(y.total)} all day">vs this time yesterday</span>` : "vs the day before"}`}</div>
       </div><svg class="spark" id="spark" aria-hidden="true"></svg></div>
     <div class="minis">
       <div class="mini"><div class="k">${KI.week}Last 7 days</div><div class="v num">${fmt(wk)}</div></div>

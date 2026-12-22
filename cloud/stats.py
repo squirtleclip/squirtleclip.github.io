@@ -1057,6 +1057,12 @@ def lantern_history(site):
             continue
         live.append({"t": t.isoformat(timespec="seconds"),
                      **{p: [x[0], x[2]] for p, x in pt.items() if p != "t" and isinstance(x, list) and len(x) >= 3}})
+    # views found by the public lookup are missing from the friend's points: add them on the days that have them
+    none = {lantern_id(v) for v in plats.get("instagram", {}).get("videos", []) if not v.get("views")}
+    for pt in live:
+        if "instagram" in pt:
+            pt["instagram"][0] += sum(v.get("views") or 0 for v in hist["days"].get(pt["t"][:10], {}).get("instagram", {})
+                                      .get("videos", []) if v["id"] in none)
     return hist, live
 
 
