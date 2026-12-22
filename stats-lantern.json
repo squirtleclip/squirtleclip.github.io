@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T03:22:58Z",
+ "checked": "2026-12-22T03:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 24,
-   "updated": "2026-12-22T03:22:58Z",
+   "followers": 26,
+   "updated": "2026-12-22T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 0,
-     "likes": 0,
+     "views": 240,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 1097,
+     "views": 1114,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": -3
+     "since_yesterday": 14
     },
     {
      "title": "He Asked for Two Blankets",
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T03:22:58Z",
+   "updated": "2026-12-22T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -121,7 +121,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721963100961803533",
-     "views": 0,
+     "views": 9,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -141,7 +141,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 193,
+     "views": 195,
      "likes": 11,
      "comments": 1,
      "since_yesterday": null
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-22T03:22:58Z",
+   "updated": "2026-12-22T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,7 +239,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2657,
+     "views": 2663,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -249,7 +249,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1929,
+     "views": 1930,
      "likes": 61,
      "comments": 0,
      "since_yesterday": null
@@ -259,10 +259,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2294,
+     "views": 2295,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 41
+     "since_yesterday": 42
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -329,15 +329,25 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-22T03:22:58Z",
+   "updated": "2026-12-22T03:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/2149172022707414/",
+     "views": 30,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 238,
+     "views": 239,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -347,7 +357,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 260,
+     "views": 263,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -486,19 +496,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 10433,
-    "followers": 24
+    "views": 10690,
+    "followers": 26
    },
    "tiktok": {
-    "views": 1686,
+    "views": 1697,
     "followers": 0
    },
    "instagram": {
-    "views": 17967,
+    "views": 17975,
     "followers": 16
    },
    "facebook": {
-    "views": 3426,
+    "views": 3460,
     "followers": 4
    }
   }
@@ -1098,29 +1108,6 @@
    ],
    "facebook": [
     1060,
-    10,
-    3
-   ]
-  },
-  {
-   "t": "2026-12-20T03:42:57Z",
-   "youtube": [
-    3647,
-    73,
-    11
-   ],
-   "tiktok": [
-    836,
-    56,
-    0
-   ],
-   "instagram": [
-    6852,
-    354,
-    10
-   ],
-   "facebook": [
-    1088,
     10,
     3
    ]
@@ -4387,6 +4374,29 @@
    ],
    "facebook": [
     3426,
+    36,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-22T03:42:57Z",
+   "youtube": [
+    10690,
+    160,
+    26
+   ],
+   "tiktok": [
+    1697,
+    115,
+    0
+   ],
+   "instagram": [
+    17975,
+    703,
+    16
+   ],
+   "facebook": [
+    3460,
     36,
     4
    ]
