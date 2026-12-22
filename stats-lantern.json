@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T14:02:57Z",
+ "checked": "2026-12-22T14:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T14:02:57Z",
+   "updated": "2026-12-22T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T14:02:57Z",
+   "updated": "2026-12-22T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T14:02:57Z",
+   "updated": "2026-12-22T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -279,10 +279,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3032,
+     "views": 3034,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -329,7 +329,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 13,
-   "updated": "2026-12-22T14:02:57Z",
+   "updated": "2026-12-22T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -357,10 +357,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 5907,
-     "likes": 60,
+     "views": 5976,
+     "likes": 61,
      "comments": 0,
-     "since_yesterday": 5619
+     "since_yesterday": 5688
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -523,11 +523,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 20401,
+    "views": 20403,
     "followers": 18
    },
    "facebook": {
-    "views": 10118,
+    "views": 10187,
     "followers": 13
    }
   }
@@ -1381,29 +1381,6 @@
    "facebook": [
     1494,
     12,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T14:22:57Z",
-   "youtube": [
-    5596,
-    89,
-    13
-   ],
-   "tiktok": [
-    1093,
-    74,
-    0
-   ],
-   "instagram": [
-    9620,
-    452,
-    11
-   ],
-   "facebook": [
-    1652,
-    15,
     4
    ]
   },
@@ -4624,6 +4601,29 @@
    "facebook": [
     10118,
     98,
+    13
+   ]
+  },
+  {
+   "t": "2026-12-22T14:22:57Z",
+   "youtube": [
+    12050,
+    173,
+    26
+   ],
+   "tiktok": [
+    1768,
+    115,
+    0
+   ],
+   "instagram": [
+    20403,
+    767,
+    18
+   ],
+   "facebook": [
+    10187,
+    99,
     13
    ]
   }
