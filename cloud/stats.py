@@ -335,6 +335,17 @@ def ig_fetch(cfg, tok):
                        "views": ig_views(x["id"], t),
                        "likes": x.get("like_count", 0), "comments": x.get("comments_count", 0),
                        "_img": x.get("thumbnail_url") or (x.get("media_url") if x.get("media_type") == "IMAGE" else None)})
+    if any(not v["views"] for v in videos):
+        # Instagram gives no insights for reels posted before the account became Creator/Business;
+        # its public lookup (Business Discovery) has their view counts, and it works on the account itself too
+        try:
+            pub = call("GET", f"{GRAPH}/{m['ig_id']}", {"access_token": t, "fields":
+                       f"business_discovery.username({acct['username']}){{media.limit(50){{id,view_count}}}}"})
+            seen = {x["id"]: x.get("view_count") or 0 for x in pub["business_discovery"].get("media", {}).get("data", [])}
+            for v in videos:
+                v["views"] = v["views"] or seen.get(v["id"], 0)
+        except (RuntimeError, KeyError):
+            print("instagram: no public view counts this time")
     return {"account": "@" + acct.get("username", ""), "followers": acct.get("followers_count", 0), "videos": videos,
             "_avatar": acct.get("profile_picture_url")}
 
