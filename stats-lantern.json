@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T08:42:57Z",
+ "checked": "2026-12-22T09:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 26,
-   "updated": "2026-12-22T08:42:57Z",
+   "updated": "2026-12-22T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -63,10 +63,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1453,
+     "views": 1452,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 3
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -113,7 +113,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T08:42:57Z",
+   "updated": "2026-12-22T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 17,
-   "updated": "2026-12-22T08:42:57Z",
+   "updated": "2026-12-22T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -239,20 +239,20 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2705,
+     "views": 2707,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 29
+     "since_yesterday": 31
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1959,
+     "views": 1963,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 26
+     "since_yesterday": 30
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -328,8 +328,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 5,
-   "updated": "2026-12-22T08:42:57Z",
+   "followers": 7,
+   "updated": "2026-12-22T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -347,20 +347,20 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 397,
+     "views": 411,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 155
+     "since_yesterday": 169
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 2512,
-     "likes": 17,
+     "views": 2662,
+     "likes": 21,
      "comments": 0,
-     "since_yesterday": 2224
+     "since_yesterday": 2374
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -515,7 +515,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 12014,
+    "views": 12013,
     "followers": 26
    },
    "tiktok": {
@@ -523,12 +523,12 @@
     "followers": 0
    },
    "instagram": {
-    "views": 20357,
+    "views": 20363,
     "followers": 17
    },
    "facebook": {
-    "views": 6097,
-    "followers": 5
+    "views": 6261,
+    "followers": 7
    }
   }
  ],
@@ -4487,6 +4487,29 @@
     6097,
     50,
     5
+   ]
+  },
+  {
+   "t": "2026-12-22T09:02:57Z",
+   "youtube": [
+    12013,
+    173,
+    26
+   ],
+   "tiktok": [
+    1767,
+    115,
+    0
+   ],
+   "instagram": [
+    20363,
+    766,
+    17
+   ],
+   "facebook": [
+    6261,
+    54,
+    7
    ]
   }
  ]
