@@ -172,7 +172,8 @@ def main():
     def numbers(d):
         return {k: v for k, v in d.items() if k != "checked"}
 
-    if numbers(old) == numbers(new):
+    # the cloud run also publishes the other channels' pages, which can change when these numbers don't
+    if numbers(old) == numbers(new) and not os.environ.get("PUBLISH_ALSO"):
         log("no change")
         return
 
