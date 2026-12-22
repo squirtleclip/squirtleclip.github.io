@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T23:49:27Z",
+ "checked": "2026-12-22T23:59:28Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 115,
-   "updated": "2026-12-22T23:49:27Z",
+   "followers": 114,
+   "updated": "2026-12-22T23:59:28Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 626,
+     "views": 797,
      "likes": 10,
      "comments": 0,
      "since_yesterday": null
@@ -43,8 +43,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 6599,
-     "likes": 83,
+     "views": 6609,
+     "likes": 84,
      "comments": 1,
      "since_yesterday": null
     },
@@ -53,7 +53,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 8371,
+     "views": 8400,
      "likes": 133,
      "comments": 1,
      "since_yesterday": null
@@ -63,10 +63,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 29275,
-     "likes": 783,
+     "views": 29295,
+     "likes": 784,
      "comments": 3,
-     "since_yesterday": 29063
+     "since_yesterday": 29083
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -283,7 +283,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T23:49:27Z",
+   "updated": "2026-12-22T23:59:28Z",
    "failing": false,
    "videos": [
     {
@@ -301,7 +301,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:55:15Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722234801427729695",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -331,8 +331,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:09:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722099316281675038",
-     "views": 3787,
-     "likes": 92,
+     "views": 4224,
+     "likes": 102,
      "comments": 3,
      "since_yesterday": null
     },
@@ -341,10 +341,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 730,
+     "views": 735,
      "likes": 38,
      "comments": 0,
-     "since_yesterday": 730
+     "since_yesterday": 735
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -371,10 +371,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 285,
+     "views": 286,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 285
+     "since_yesterday": 286
     },
     {
      "title": "For three days a year, your friend can't tell which Minecraft present is a trap. Tested in",
@@ -491,10 +491,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:23:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720788677911235871",
-     "views": 15,
+     "views": 16,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "I crashed a plane into the Ender Dragon. The scarier the mob, the less it cares. (Immersiv",
@@ -551,17 +551,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3820,
+     "views": 3822,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 16
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 17,
-   "updated": "2026-12-22T23:49:27Z",
+   "updated": "2026-12-22T23:59:28Z",
    "failing": false,
    "videos": [
     {
@@ -569,8 +569,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:05:24Z",
      "url": "https://www.instagram.com/reel/DhRMRgUhbeH/",
-     "views": 823,
-     "likes": 4,
+     "views": 1525,
+     "likes": 10,
      "comments": 0,
      "since_yesterday": null
     },
@@ -589,7 +589,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:36Z",
      "url": "https://www.instagram.com/reel/DhQjqUFhet6/",
-     "views": 2232,
+     "views": 2238,
      "likes": 39,
      "comments": 0,
      "since_yesterday": null
@@ -599,8 +599,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 7697,
-     "likes": 109,
+     "views": 7782,
+     "likes": 110,
      "comments": 0,
      "since_yesterday": null
     },
@@ -619,10 +619,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 16204,
-     "likes": 411,
+     "views": 16279,
+     "likes": 413,
      "comments": 0,
-     "since_yesterday": 16202
+     "since_yesterday": 16277
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -839,7 +839,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T23:49:27Z",
+   "updated": "2026-12-22T23:59:28Z",
    "failing": false,
    "videos": [
     {
@@ -847,7 +847,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 280,
+     "views": 315,
      "likes": 3,
      "comments": 1,
      "since_yesterday": null
@@ -857,7 +857,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:35Z",
      "url": "https://www.facebook.com/reel/1509888221083806/",
-     "views": 926,
+     "views": 994,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -867,8 +867,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 2133,
-     "likes": 38,
+     "views": 2248,
+     "likes": 41,
      "comments": 0,
      "since_yesterday": null
     },
@@ -877,7 +877,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 1906,
+     "views": 1946,
      "likes": 27,
      "comments": 0,
      "since_yesterday": null
@@ -887,7 +887,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 6190,
+     "views": 6229,
      "likes": 67,
      "comments": 1,
      "since_yesterday": null
@@ -897,30 +897,30 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7436,
+     "views": 7444,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 7424
+     "since_yesterday": 7432
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 4835,
+     "views": 4838,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 4733
+     "since_yesterday": 4736
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 4090,
+     "views": 4092,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 3258
+     "since_yesterday": 3260
     },
     {
      "title": "Obsidian won't save your vault from a wither in Minecraft, and neither will netherite.",
@@ -1067,10 +1067,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5595,
+     "views": 5596,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 37
+     "since_yesterday": 38
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -1214,19 +1214,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 160945,
-    "followers": 115
+    "views": 161175,
+    "followers": 114
    },
    "tiktok": {
-    "views": 12649,
+    "views": 13096,
     "followers": 4
    },
    "instagram": {
-    "views": 146210,
+    "views": 147078,
     "followers": 17
    },
    "facebook": {
-    "views": 85760,
+    "views": 86071,
     "followers": 60
    }
   }
@@ -2172,29 +2172,6 @@
    "facebook": [
     42512,
     378,
-    25
-   ]
-  },
-  {
-   "t": "2026-12-20T23:51:08Z",
-   "youtube": [
-    86888,
-    838,
-    52
-   ],
-   "tiktok": [
-    6750,
-    197,
-    3
-   ],
-   "instagram": [
-    98783,
-    1246,
-    9
-   ],
-   "facebook": [
-    43259,
-    388,
     25
    ]
   },
@@ -8750,6 +8727,29 @@
    "facebook": [
     85760,
     977,
+    60
+   ]
+  },
+  {
+   "t": "2026-12-22T23:59:28Z",
+   "youtube": [
+    161175,
+    2235,
+    114
+   ],
+   "tiktok": [
+    13096,
+    397,
+    4
+   ],
+   "instagram": [
+    147078,
+    2140,
+    17
+   ],
+   "facebook": [
+    86071,
+    980,
     60
    ]
   }
