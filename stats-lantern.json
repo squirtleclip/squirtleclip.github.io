@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T19:02:57Z",
+ "checked": "2026-12-22T19:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 29,
-   "updated": "2026-12-22T19:02:57Z",
+   "updated": "2026-12-22T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -63,10 +63,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1367,
+     "views": 1369,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 258
+     "since_yesterday": 260
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T19:02:57Z",
+   "updated": "2026-12-22T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T19:02:57Z",
+   "updated": "2026-12-22T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -249,8 +249,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 796,
-     "likes": 17,
+     "views": 924,
+     "likes": 19,
      "comments": 0,
      "since_yesterday": null
     },
@@ -358,8 +358,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 18,
-   "updated": "2026-12-22T19:02:57Z",
+   "followers": 19,
+   "updated": "2026-12-22T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -367,7 +367,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 214,
+     "views": 216,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -377,30 +377,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 341,
+     "views": 355,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 106
+     "since_yesterday": 120
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 982,
+     "views": 984,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 740
+     "since_yesterday": 742
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6461,
+     "views": 6466,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 6173
+     "since_yesterday": 6178
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -447,30 +447,30 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 262,
+     "views": 263,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4734554430147410/",
-     "views": 233,
+     "views": 234,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/3579279795582904/",
-     "views": 334,
+     "views": 335,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     }
    ]
   }
@@ -555,7 +555,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 12945,
+    "views": 12947,
     "followers": 29
    },
    "tiktok": {
@@ -563,12 +563,12 @@
     "followers": 0
    },
    "instagram": {
-    "views": 21218,
+    "views": 21346,
     "followers": 18
    },
    "facebook": {
-    "views": 10937,
-    "followers": 18
+    "views": 10963,
+    "followers": 19
    }
   }
  ],
@@ -1535,29 +1535,6 @@
    ],
    "facebook": [
     1788,
-    17,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T19:22:57Z",
-   "youtube": [
-    6684,
-    116,
-    15
-   ],
-   "tiktok": [
-    1368,
-    96,
-    0
-   ],
-   "instagram": [
-    12644,
-    556,
-    15
-   ],
-   "facebook": [
-    1821,
     17,
     4
    ]
@@ -4780,6 +4757,29 @@
     10937,
     110,
     18
+   ]
+  },
+  {
+   "t": "2026-12-22T19:22:57Z",
+   "youtube": [
+    12947,
+    188,
+    29
+   ],
+   "tiktok": [
+    1860,
+    115,
+    0
+   ],
+   "instagram": [
+    21346,
+    786,
+    18
+   ],
+   "facebook": [
+    10963,
+    110,
+    19
    ]
   }
  ]
