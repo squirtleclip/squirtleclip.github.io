@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T03:22:50Z",
+ "checked": "2026-12-22T03:32:49Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T03:22:50Z",
+   "updated": "2026-12-22T03:32:49Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 1069,
-     "likes": 46,
+     "views": 1139,
+     "likes": 49,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7508,
+     "views": 7521,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6450
+     "since_yesterday": 6463
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T03:22:50Z",
+   "updated": "2026-12-22T03:32:49Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 241,
+     "views": 245,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -231,7 +231,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 265,
+     "views": 266,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 13,
-   "updated": "2026-12-22T03:22:50Z",
+   "updated": "2026-12-22T03:32:49Z",
    "failing": false,
    "videos": [
     {
@@ -429,8 +429,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 2034,
-     "likes": 29,
+     "views": 2058,
+     "likes": 30,
      "comments": 0,
      "since_yesterday": null
     },
@@ -489,10 +489,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40327,
+     "views": 40329,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1216
+     "since_yesterday": 1218
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -589,10 +589,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2341,
+     "views": 2343,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 6
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -619,17 +619,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22463,
+     "views": 22464,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 241
+     "since_yesterday": 242
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 40,
-   "updated": "2026-12-22T03:22:50Z",
+   "updated": "2026-12-22T03:32:49Z",
    "failing": false,
    "videos": [
     {
@@ -637,8 +637,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 592,
-     "likes": 12,
+     "views": 637,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -647,7 +647,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 3171,
+     "views": 3189,
      "likes": 60,
      "comments": 0,
      "since_yesterday": null
@@ -658,7 +658,7 @@
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
      "views": 1334,
-     "likes": 21,
+     "likes": 22,
      "comments": 1,
      "since_yesterday": 1120
     },
@@ -915,19 +915,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 105361,
+    "views": 105444,
     "followers": 60
    },
    "tiktok": {
-    "views": 7571,
+    "views": 7576,
     "followers": 4
    },
    "instagram": {
-    "views": 111789,
+    "views": 111818,
     "followers": 13
    },
    "facebook": {
-    "views": 56525,
+    "views": 56588,
     "followers": 40
    }
   }
@@ -1413,29 +1413,6 @@
    "facebook": [
     28751,
     247,
-    21
-   ]
-  },
-  {
-   "t": "2026-12-20T03:28:07Z",
-   "youtube": [
-    38121,
-    159,
-    18
-   ],
-   "tiktok": [
-    6152,
-    165,
-    3
-   ],
-   "instagram": [
-    54299,
-    646,
-    7
-   ],
-   "facebook": [
-    28968,
-    249,
     21
    ]
   },
@@ -7899,6 +7876,29 @@
    "facebook": [
     56525,
     600,
+    40
+   ]
+  },
+  {
+   "t": "2026-12-22T03:32:49Z",
+   "youtube": [
+    105444,
+    1027,
+    60
+   ],
+   "tiktok": [
+    7576,
+    236,
+    4
+   ],
+   "instagram": [
+    111818,
+    1439,
+    13
+   ],
+   "facebook": [
+    56588,
+    602,
     40
    ]
   }

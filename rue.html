@@ -49,6 +49,7 @@
   .accts { display:flex; gap:5px; margin-top:4px; flex-wrap:wrap; }
   .acct { display:flex; align-items:center; gap:5px; font-size:11.5px; color:var(--text-2); background:var(--surface);
           border:1px solid var(--line); border-radius:999px; padding:2px 8px 2px 2px; }
+  .acct.ic { gap:3px; padding:2px 4px 2px 2px; }
   .acct img, .acct .ph { width:18px; height:18px; border-radius:50%; object-fit:cover; display:grid; place-items:center; }
   .tabs { display:inline-flex; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:4px; gap:2px; }
   .tabs a { text-decoration:none; color:var(--text-2); font-size:13.5px; font-weight:600; padding:7px 16px; border-radius:10px; white-space:nowrap; transition:background .15s,color .15s; }
@@ -99,14 +100,19 @@
   .pulse-dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc84; margin-right:8px; vertical-align:2px; box-shadow:0 0 0 0 #3ddc8466; animation:pd 2s infinite; }
   @keyframes pd { 70% { box-shadow:0 0 0 7px #3ddc8400; } 100% { box-shadow:0 0 0 0 #3ddc8400; } }
   .mvgrid { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:6px; }
-  .mvt { position:relative; padding:0; border:1px solid var(--line); border-radius:8px; overflow:hidden; aspect-ratio:9/16; background:var(--surface-2); cursor:pointer; transition:transform .15s, border-color .15s; }
-  .mvt:hover { transform:translateY(-2px); border-color:var(--line-2); }
+  .mvt { padding:0; border:0; background:none; cursor:pointer; text-align:center; min-width:0; color:var(--text); font:inherit; }
+  .mvt .th { position:relative; display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; aspect-ratio:9/16; background:var(--surface-2); transition:transform .15s, border-color .15s; }
+  .mvt:hover .th { transform:translateY(-2px); border-color:var(--line-2); }
   .mvt img, .mvt .noimg { width:100%; height:100%; object-fit:cover; display:block; }
-  .mvt .gv { position:absolute; top:3px; right:3px; background:#1f9d55; color:#fff; font-size:10.5px; font-weight:750; padding:1px 4px; border-radius:5px; font-variant-numeric:tabular-nums; box-shadow:0 2px 6px rgba(0,0,0,.45); }
-  .mvt .gl { position:absolute; bottom:3px; left:3px; background:rgba(0,0,0,.72); color:#fff; font-size:9.5px; font-weight:650; padding:0 3px; border-radius:4px; }
-  .mvt .gp { position:absolute; bottom:3px; right:3px; display:flex; flex-direction:column; gap:2px; }
-  .mvt .gp .badge { width:13px; height:13px; border-radius:4px; box-shadow:0 1px 3px rgba(0,0,0,.5); } .mvt .gp .badge .ico { width:8px; height:8px; }
-  @media (max-width:560px) { .mvgrid { grid-template-columns:repeat(5,minmax(0,1fr)); } }
+  .mvt .gv { position:absolute; top:3px; right:3px; background:#1f7d46; color:#fff; font-size:10.5px; font-weight:750; padding:1px 4px; border-radius:5px; font-variant-numeric:tabular-nums; box-shadow:0 2px 6px rgba(0,0,0,.45); }
+  .mvt .ap { display:flex; flex-wrap:wrap; justify-content:center; gap:3px 7px; margin-top:5px; }
+  .mvt .ap span.a, .folls span.a { display:inline-flex; align-items:center; gap:3px; font-size:10.5px; font-weight:650; color:var(--text-2); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .mvt .ap .badge { width:14px; height:14px; border-radius:4px; } .mvt .ap .badge .ico { width:9px; height:9px; }
+  .folls { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; margin:0 0 10px; font-size:12px; color:var(--text-2); }
+  .folls span.a { font-size:12px; } .folls .badge { width:16px; height:16px; border-radius:5px; } .folls .badge .ico { width:10px; height:10px; }
+  .mvgrid.big { grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px 8px; }
+  .mvgrid.big .gv { font-size:12px; padding:2px 6px; top:5px; right:5px; border-radius:6px; }
+  @media (max-width:560px) { .mvgrid { grid-template-columns:repeat(5,minmax(0,1fr)); } .mvgrid.big { grid-template-columns:repeat(3,minmax(0,1fr)); } }
   .insights { display:flex; flex-direction:column; gap:7px; margin-top:16px; }
   .insight { display:flex; gap:10px; align-items:center; font-size:13.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:9px 12px; }
   .insight b { font-weight:600; }
@@ -344,7 +350,7 @@
 <div id="tip"></div>
 
 <script>
-const D = {"days": {"2026-12-21": {"youtube": {"account": "Cozy Rue", "followers": 0, "videos": []}}}, "status": {"youtube": {"ok": "2026-12-21T22:23:07", "error": null}}, "updated": "2026-12-21T22:23:07", "checked": "2026-12-21T22:23:07", "shorts": [], "live": [{"t": "2026-12-21T22:23:07", "youtube": [0, 0]}], "moves": null, "channel": "Cozy Rue", "page": "rue.html", "tabs": [["index.html", "Squirtle Clips"], ["lantern.html", "Lantern Legends"], ["iris.html", "Iris Explains It"], ["rue.html", "Cozy Rue"], ["all.html", "All channels"]], "built": 1797909789, "pics": {"avatar_youtube": "img/ravatar_youtube.jpg?v=1797909787", "avatar_tiktok": "img/ravatar_youtube.jpg?v=1797909787", "avatar_instagram": "img/ravatar_youtube.jpg?v=1797909787", "avatar_facebook": "img/ravatar_youtube.jpg?v=1797909787"}} || {days:{}};
+const D = {"days": {"2026-12-21": {"youtube": {"account": "Cozy Rue", "followers": 0, "videos": [{"id": "pRE9vgLtudE", "title": "Don't yawn. I bet you can't. \ud83e\udd71", "posted": "2026-12-22", "posted_at": "2026-12-22T03:24:02Z", "url": "https://youtube.com/shorts/pRE9vgLtudE", "views": 2, "likes": 0, "comments": 0}]}}}, "status": {"youtube": {"ok": "2026-12-21T22:33:13", "error": null}}, "updated": "2026-12-21T22:33:13", "checked": "2026-12-21T22:33:13", "shorts": [{"title": "Don't yawn. I bet you can't. \ud83e\udd71", "posted": "2026-12-22", "pic": "youtube_pRE9vgLtudE", "on": {"youtube": "pRE9vgLtudE"}}], "live": [{"t": "2026-12-21T22:23:07", "youtube": [0, 0]}, {"t": "2026-12-21T22:33:13", "youtube": [2, 0]}], "fgain": {}, "moves": {"from": 1797909789, "to": 1797910396, "v": {}, "f": {}}, "channel": "Cozy Rue", "page": "rue.html", "tabs": [["index.html", "Squirtle Clips"], ["lantern.html", "Lantern Legends"], ["iris.html", "Iris Explains It"], ["rue.html", "Cozy Rue"], ["all.html", "All channels"]], "built": 1797910396, "pics": {"youtube_pRE9vgLtudE": "img/youtube_pRE9vgLtudE.jpg", "avatar_youtube": "img/ravatar_youtube.jpg?v=1797909787", "avatar_tiktok": "img/ravatar_youtube.jpg?v=1797909787", "avatar_instagram": "img/ravatar_youtube.jpg?v=1797909787", "avatar_facebook": "img/ravatar_youtube.jpg?v=1797909787"}} || {days:{}};
 const P = ["youtube", "instagram", "tiktok", "facebook"];          // fixed order: colors were validated in this order
 const NAME = {youtube:"YouTube", instagram:"Instagram", tiktok:"TikTok", facebook:"Facebook"};
 const ICON = {
@@ -458,9 +464,9 @@ function header() {
   { const t = document.getElementById("tabs"), on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - t.offsetLeft - (t.clientWidth - on.offsetWidth) / 2; }
   const mine = pic("avatar_youtube") || pic("avatar_instagram") || pic("avatar_facebook") || pic("avatar_tiktok");
   document.getElementById("me-box").innerHTML = mine && !D.channels ? `<img class="me" src="${mine}" alt="">` : avatarFor(D.page, name);
-  if (D.channels) { document.getElementById("accts").innerHTML = `<span class="acct" style="padding:2px 9px">${D.channels.map(c => esc(c.name)).join(" + ")}</span>`; return; }
+  if (D.channels) { document.getElementById("accts").innerHTML = `<span class="acct" style="padding:2px 9px">${D.channels.length} channels together</span>`; return; }
   document.getElementById("accts").innerHTML = P.filter(p => latest[p]).map(p =>
-    `<span class="acct">${pic("avatar_" + p) ? `<img src="${pic("avatar_" + p)}" alt="">` : PH(p)}${badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"')}${esc(latest[p].account)}</span>`).join("");
+    `<span class="acct ic" title="${NAME[p]}: ${esc(latest[p].account)}">${pic("avatar_" + p) ? `<img src="${pic("avatar_" + p)}" alt="">` : PH(p)}${badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"')}</span>`).join("");
 }
 const okTimes = P.map(p => ST[p]?.ok).filter(Boolean).map(t => new Date(t)).sort((a, b) => b - a);
 const newest = okTimes[0] || (D.updated ? new Date(D.updated) : null);
@@ -573,7 +579,8 @@ function calendar() {
   document.getElementById("ramp").innerHTML = [0.15, 0.3, 0.45, 0.6, 0.72].map(a => `<i style="background:rgba(var(--heat),${a})"></i>`).join("");
   const ps = postedOn(sel);
   document.getElementById("posted").innerHTML = `<div class="sub">${ps.length ? `Posted ${sel === TODAY ? "today" : "on " + nice(sel)}` : `Nothing posted ${sel === TODAY ? "today" : "on " + nice(sel)}`}</div>` +
-    ps.map(s => srow(s, shortGain(s, sel, sel), null, sel === TODAY ? "today" : "that day")).join("");
+    folls(D.fgain?.[sel]) + (ps.length ? `<div class="mvgrid big">${ps.map(s => ({s, g: shortGain(s, sel, sel)})).sort((a, b) => b.g.total - a.g.total).map(({s, g}) =>
+      tile(s, g.total, s.on.map(p => ({p, likes: vmap[snapOn(p, sel)]?.[p]?.[s.per[p].id]?.likes || 0})), sel === TODAY ? "today" : "that day")).join("")}</div>` : "");
   wireRows(document.getElementById("posted"));
 }
 function select(d) { sel = d; calMonth = d.slice(0, 7); keep(); renderDay(); }
@@ -690,22 +697,31 @@ function wireRows(root) {
     b.onclick = () => openShort(S.find(s => s.i === +b.dataset.s));
   });
 }
+// a Short as a small picture: green views in the corner, each app's icon with its likes underneath
+function tile(s, views, apps, when) {
+  const say = apps.filter(a => a.likes > 0).map(a => `${NAME[a.p]} ${full(a.likes)}`).join(", ");
+  return `<button class="mvt" data-s="${s.i}" title="${esc(s.title)}: +${full(views)} views ${when}${say ? `. Likes: ${say}` : ""}"><span class="th">
+      ${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="">` : `<span class="noimg"></span>`}${views > 0 ? `<b class="gv">+${fmt(views)}</b>` : ""}</span>
+      <span class="ap">${apps.map(a => `<span class="a">${badge(a.p)}${a.likes > 0 ? `♥${fmt(a.likes)}` : ""}</span>`).join("")}</span></button>`;
+}
+// new followers next to each app's icon; apps don't say which Short they came from
+function folls(f) {
+  const on = P.filter(p => f?.[p] > 0);
+  return on.length ? `<div class="folls">${on.map(p => `<span class="a">${badge(p)}<b class="up">+${full(f[p])}</b> follower${f[p] === 1 ? "" : "s"}</span>`).join("")}</div>` : "";
+}
 function moves() {
   const M = D.moves, box = document.getElementById("moves"), sub = document.getElementById("moves-sub");
   const clock = t => new Date(t * 1000).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"});
   if (!M || !M.from) { sub.textContent = "Since the last update"; box.innerHTML = `<div class="empty">Gains show here after the next update.</div>`; return; }
-  sub.textContent = `Views and likes gained from ${clock(M.from)} to ${clock(M.to)}`;
+  sub.textContent = `Gained from ${clock(M.from)} to ${clock(M.to)}`;
   const list = S.map(s => {
-    const g = {total: 0, likes: 0, known: true};
-    for (const p of s.on) { const d = M.v[`${p}:${s.per[p].id}`]; if (d) { g[p] = d[0]; g.total += d[0]; g.likes += d[1]; } }
-    return {s, g};
-  }).filter(x => x.g.total > 0 || x.g.likes > 0).sort((a, b) => b.g.total - a.g.total || b.g.likes - a.g.likes);
-  if (!list.length) { box.innerHTML = `<div class="empty">No new views or likes in the last update. Check back in 10 minutes.</div>`; return; }
-  const tv = list.reduce((a, x) => a + x.g.total, 0), tl = list.reduce((a, x) => a + x.g.likes, 0);
+    const apps = s.on.map(p => { const d = M.v[`${p}:${s.per[p].id}`] || [0, 0]; return {p, views: Math.max(0, d[0]), likes: Math.max(0, d[1])}; }).filter(a => a.views || a.likes);
+    return {s, apps, total: apps.reduce((a, x) => a + x.views, 0), likes: apps.reduce((a, x) => a + x.likes, 0)};
+  }).filter(x => x.apps.length).sort((a, b) => b.total - a.total || b.likes - a.likes);
+  if (!list.length) { box.innerHTML = folls(M.f) || `<div class="empty">Nothing new in the last update. Check back in 10 minutes.</div>`; return; }
+  const tv = list.reduce((a, x) => a + x.total, 0), tl = list.reduce((a, x) => a + x.likes, 0);
   box.innerHTML = `<div class="sub" style="margin:-4px 0 10px"><b class="up">+${full(tv)}</b> views and <b class="up">+${full(tl)}</b> likes across ${list.length} Short${list.length === 1 ? "" : "s"}</div>
-    <div class="mvgrid">${list.map(x => `<button class="mvt" data-s="${x.s.i}" title="${esc(x.s.title)}: +${full(x.g.total)} views, +${full(x.g.likes)} likes">
-      ${pic(x.s.pic) ? `<img src="${pic(x.s.pic)}" alt="">` : `<span class="noimg"></span>`}
-      ${x.g.total ? `<b class="gv">+${fmt(x.g.total)}</b>` : ""}${x.g.likes ? `<b class="gl">♥${fmt(x.g.likes)}</b>` : ""}<span class="gp">${x.s.on.filter(p => x.g[p] > 0).map(badge).join("")}</span></button>`).join("")}</div>`;
+    ${folls(M.f)}<div class="mvgrid">${list.map(x => tile(x.s, x.total, x.apps, "in the last 10 minutes")).join("")}</div>`;
   wireRows(box);
 }
 function top5() {
