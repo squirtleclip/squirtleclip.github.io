@@ -431,7 +431,7 @@ def tt_fetch(cfg, tok):
 EXTRAS = {
     "iris": {"name": "Iris Explains It", "page": "iris.html", "handle": "irisexplainsit", "avatar": "iavatar",
              "youtube": "UCgtXcZ37GGWDH1LqNpggWfw", "page_id": "1518060128058154"},
-    "rue": {"name": "Cozy Rue", "page": "rue.html", "handle": "itscozyrue", "avatar": "ravatar",
+    "rue": {"name": "Cozy Rue", "page": "rue.html", "handle": "itscozyrue", "tiktok_name": "Rue", "avatar": "ravatar",
             "youtube": "UCPPsrKM6GCwz_p2H-sPL-jQ", "page_id": "1438504232690191"},
 }
 EXTRA_LOGIN = {f"{k}-{p}": (k, p) for k in EXTRAS for p in ("tiktok", "meta")}
@@ -477,7 +477,7 @@ def extra_login(name):
     if key == "tiktok":      # a browser already signed in to TikTok can approve the wrong account by itself
         got = tt_fetch(cfg, one)
         urls = [v["url"] or "" for v in got["videos"]]
-        same = {re.sub(r"\W", "", n).lower() for n in (x["name"], x["handle"])}
+        same = {re.sub(r"\W", "", n).lower() for n in (x["name"], x["handle"], x.get("tiktok_name", x["name"]))}
         ok = all(f"/@{x['handle']}/" in u for u in urls) if urls else re.sub(r"\W", "", got["account"]).lower() in same
         if not ok:
             raise SystemExit(f"That was the TikTok account {got['account']!r}, not @{x['handle']}; nothing was saved.")
@@ -805,25 +805,42 @@ CHANNELS = [  # the page tabs: (file, name)
 ]
 
 
-def recent_moves(latest, page):
-    """Views and likes each video gained since the previous update (about 10 minutes).
+def follower_gains(hist):
+    """New followers per day and platform, only where the day before is known: {day: {platform: gained}}."""
+    out, last = {}, {}
+    for d in sorted(hist["days"]):
+        for p, x in hist["days"][d].items():
+            n = x.get("followers") or 0
+            if p in last and n > last[p]:
+                out.setdefault(d, {})[p] = n - last[p]
+            last[p] = n
+    return out
+
+
+def recent_moves(latest, page, fol):
+    """Views and likes each video gained since the previous update (about 10 minutes), and new followers per platform.
+    fol: {"platform" or "platform:channel": followers}; a channel seen for the first time is not counted as new followers.
     The last result is kept until the numbers change again, so a page built twice in a row still shows it."""
     f = HERE / "data" / f"moves-{page}.json"
     old = load(f, {})
     cur = {f"{p}:{v['id']}": [v.get("views") or 0, v.get("likes") or 0]
            for p, d in latest.items() for v in d.get("videos", [])}
-    if old.get("cur") == cur:
+    if old.get("cur") == cur and old.get("fol") == fol:
         return old.get("moves")
     now = int(time.time())
     moves = None
-    if old.get("cur"):
+    if "cur" in old:
         v = {k: [n[0] - old["cur"][k][0], n[1] - old["cur"][k][1]] for k, n in cur.items() if k in old["cur"]}
-        moves = {"from": old.get("t"), "to": now, "v": {k: d for k, d in v.items() if d[0] > 0 or d[1] > 0}}
-    write_atomic(f, json.dumps({"cur": cur, "t": now, "moves": moves}))
+        moves = {"from": old.get("t"), "to": now, "v": {k: d for k, d in v.items() if d[0] > 0 or d[1] > 0}, "f": {}}
+        for k, n in fol.items():
+            up = n - (old.get("fol") or {}).get(k, n)
+            if up > 0:
+                moves["f"][k.split(":")[0]] = moves["f"].get(k.split(":")[0], 0) + up
+    write_atomic(f, json.dumps({"cur": cur, "fol": fol, "t": now, "moves": moves}))
     return moves
 
 
-def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_of=None):
+def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_of=None, chans=None):
     """One channel's page from template.html; pictures sit next to it as files (img/NAME.jpg) instead of inside it,
     so each 10-minute update only changes the page's numbers."""
     import shutil
@@ -842,7 +859,20 @@ def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_o
     hist["status"] = {p: {**st, "error": "failed" if st.get("error") else None}   # never show API error details
                       for p, st in hist.get("status", {}).items()}
     hist.pop("meta_usage", None)
-    hist["moves"] = recent_moves(latest, page)
+    if chans:   # all channels: add up each channel's own new followers, so adding a channel isn't counted as a jump
+        fol, gains = {}, {}
+        for n, h in chans:
+            for p in PLATFORMS:
+                x = next((h["days"][d][p] for d in sorted(h["days"], reverse=True) if p in h["days"][d]), None)
+                if x:
+                    fol[f"{p}:{n}"] = x.get("followers") or 0
+            for d, g in follower_gains(h).items():
+                for p, up in g.items():
+                    gains.setdefault(d, {})[p] = gains.get(d, {}).get(p, 0) + up
+    else:
+        fol, gains = {p: x.get("followers") or 0 for p, x in latest.items()}, follower_gains(hist)
+    hist["fgain"] = gains
+    hist["moves"] = recent_moves(latest, page, fol)
     hist["channel"] = name
     hist["page"] = page
     empty = {x["page"] for k, x in EXTRAS.items() if not load(extra_files(k)[0], {}).get("days")}
@@ -1075,7 +1105,7 @@ def cmd_build_site(site):
             live = merge_live(live, xl)
     allh, chan_of = merge_channels(chans)
     write_page(site, allh, live, "all.html", "All channels",
-               avatars={c["avatar"]: c["avatar"] for c in cards if c["avatar"]}, channels=cards, chan_of=chan_of)
+               avatars={c["avatar"]: c["avatar"] for c in cards if c["avatar"]}, channels=cards, chan_of=chan_of, chans=chans)
 
 
 def cmd_status():
