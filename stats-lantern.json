@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T01:42:57Z",
+ "checked": "2026-12-22T02:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 24,
-   "updated": "2026-12-22T01:42:57Z",
+   "updated": "2026-12-22T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 893,
-     "likes": 18,
+     "views": 1129,
+     "likes": 17,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,7 +23,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1136,
+     "views": 1131,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -73,10 +73,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1446,
+     "views": 1447,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -103,7 +103,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T01:42:57Z",
+   "updated": "2026-12-22T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -111,7 +111,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721895992911744270",
-     "views": 89,
+     "views": 90,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -121,7 +121,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 184,
+     "views": 187,
      "likes": 11,
      "comments": 1,
      "since_yesterday": null
@@ -201,7 +201,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-22T01:42:57Z",
+   "updated": "2026-12-22T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -209,7 +209,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2605,
+     "views": 2631,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -219,7 +219,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1917,
+     "views": 1919,
      "likes": 61,
      "comments": 0,
      "since_yesterday": null
@@ -299,7 +299,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-22T01:42:57Z",
+   "updated": "2026-12-22T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -307,7 +307,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 232,
+     "views": 234,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -317,7 +317,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 236,
+     "views": 239,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -327,10 +327,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1142,
+     "views": 1144,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 868
+     "since_yesterday": 870
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -456,19 +456,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 10158,
+    "views": 10390,
     "followers": 24
    },
    "tiktok": {
-    "views": 1675,
+    "views": 1679,
     "followers": 0
    },
    "instagram": {
-    "views": 17903,
+    "views": 17931,
     "followers": 16
    },
    "facebook": {
-    "views": 3391,
+    "views": 3398,
     "followers": 4
    }
   }
@@ -4311,6 +4311,29 @@
    ],
    "facebook": [
     3391,
+    36,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-22T02:02:57Z",
+   "youtube": [
+    10390,
+    157,
+    24
+   ],
+   "tiktok": [
+    1679,
+    114,
+    0
+   ],
+   "instagram": [
+    17931,
+    703,
+    16
+   ],
+   "facebook": [
+    3398,
     36,
     4
    ]
