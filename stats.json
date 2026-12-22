@@ -1,20 +1,20 @@
 {
  "label": "",
- "checked": "2026-12-22T04:36:28Z",
+ "checked": "2026-12-22T04:46:28Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 60,
-   "updated": "2026-12-22T04:36:28Z",
+   "updated": "2026-12-22T04:46:28Z",
    "failing": false,
    "videos": [
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
      "posted": "2026-12-22",
-     "posted_at": "2026-12-22T04:35:20Z",
+     "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 0,
-     "likes": 0,
+     "views": 155,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:25Z",
      "url": "https://youtube.com/shorts/r-iP8syOf9o",
-     "views": 243,
-     "likes": 4,
+     "views": 372,
+     "likes": 6,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,8 +33,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 1576,
-     "likes": 65,
+     "views": 1640,
+     "likes": 64,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,10 +63,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 7609,
+     "views": 7614,
      "likes": 82,
      "comments": 2,
-     "since_yesterday": 6551
+     "since_yesterday": 6556
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -233,16 +233,26 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T04:36:28Z",
+   "updated": "2026-12-22T04:46:28Z",
    "failing": false,
    "videos": [
+    {
+     "title": "flooded my base for protection and lost my best friend... Water does something different t",
+     "posted": "2026-12-21",
+     "posted_at": "2026-12-22T04:39:49Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
+     "views": 11,
+     "likes": 2,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:31:37Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721981308708080927",
-     "views": 7,
-     "likes": 0,
+     "views": 68,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -251,7 +261,7 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 258,
+     "views": 259,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -431,10 +441,10 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 749,
+     "views": 752,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 5
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -451,16 +461,26 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 13,
-   "updated": "2026-12-22T04:36:28Z",
+   "updated": "2026-12-22T04:46:28Z",
    "failing": false,
    "videos": [
+    {
+     "title": "flooded my base for protection and lost my best friend 💀",
+     "posted": "2026-12-22",
+     "posted_at": "2026-12-22T04:38:41Z",
+     "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:40Z",
      "url": "https://www.instagram.com/reel/DhPKwP2B69-/",
-     "views": 34,
-     "likes": 1,
+     "views": 100,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -469,7 +489,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 2156,
+     "views": 2157,
      "likes": 32,
      "comments": 0,
      "since_yesterday": null
@@ -529,10 +549,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40333,
+     "views": 40335,
      "likes": 524,
      "comments": 0,
-     "since_yesterday": 1222
+     "since_yesterday": 1224
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -669,16 +689,26 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 40,
-   "updated": "2026-12-22T04:36:28Z",
+   "updated": "2026-12-22T04:46:28Z",
    "failing": false,
    "videos": [
+    {
+     "title": "One bucket of water does something different to every Minecraft mob.",
+     "posted": "2026-12-22",
+     "posted_at": "2026-12-22T04:36:47Z",
+     "url": "https://www.facebook.com/reel/1235204155672411/",
+     "views": 4,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 27,
-     "likes": 3,
+     "views": 60,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -687,7 +717,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 786,
+     "views": 809,
      "likes": 15,
      "comments": 0,
      "since_yesterday": null
@@ -697,8 +727,8 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 3284,
-     "likes": 62,
+     "views": 3301,
+     "likes": 63,
      "comments": 0,
      "since_yesterday": null
     },
@@ -747,10 +777,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5033,
+     "views": 5034,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 47
+     "since_yesterday": 48
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -965,19 +995,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 106258,
+    "views": 106611,
     "followers": 60
    },
    "tiktok": {
-    "views": 7606,
+    "views": 7682,
     "followers": 4
    },
    "instagram": {
-    "views": 111969,
+    "views": 112040,
     "followers": 13
    },
    "facebook": {
-    "views": 56870,
+    "views": 56948,
     "followers": 40
    }
   }
@@ -1486,29 +1516,6 @@
    "facebook": [
     29345,
     252,
-    21
-   ]
-  },
-  {
-   "t": "2026-12-20T04:42:41Z",
-   "youtube": [
-    39880,
-    184,
-    22
-   ],
-   "tiktok": [
-    6199,
-    168,
-    3
-   ],
-   "instagram": [
-    59683,
-    711,
-    7
-   ],
-   "facebook": [
-    29734,
-    257,
     21
    ]
   },
@@ -7972,6 +7979,29 @@
    "facebook": [
     56870,
     609,
+    40
+   ]
+  },
+  {
+   "t": "2026-12-22T04:46:28Z",
+   "youtube": [
+    106611,
+    1053,
+    60
+   ],
+   "tiktok": [
+    7682,
+    240,
+    4
+   ],
+   "instagram": [
+    112040,
+    1443,
+    13
+   ],
+   "facebook": [
+    56948,
+    611,
     40
    ]
   }
