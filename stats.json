@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-22T22:49:28Z",
+ "checked": "2026-12-22T22:59:27Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 114,
-   "updated": "2026-12-22T22:49:28Z",
+   "updated": "2026-12-22T22:59:27Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 891,
+     "views": 910,
      "likes": 8,
      "comments": 2,
      "since_yesterday": null
@@ -33,7 +33,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 6573,
+     "views": 6580,
      "likes": 82,
      "comments": 1,
      "since_yesterday": null
@@ -43,7 +43,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 8220,
+     "views": 8272,
      "likes": 133,
      "comments": 1,
      "since_yesterday": null
@@ -53,10 +53,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 29184,
+     "views": 29203,
      "likes": 784,
      "comments": 3,
-     "since_yesterday": 28972
+     "since_yesterday": 28991
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -103,10 +103,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 8363,
+     "views": 8440,
      "likes": 85,
      "comments": 2,
-     "since_yesterday": 738
+     "since_yesterday": 815
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -173,20 +173,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 15474,
+     "views": 15478,
      "likes": 135,
      "comments": 1,
-     "since_yesterday": 97
+     "since_yesterday": 101
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3494,
+     "views": 3506,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 110
+     "since_yesterday": 122
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -203,10 +203,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 92,
+     "views": 90,
      "likes": 1,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 2
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -263,17 +263,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2910,
+     "views": 2911,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 9
+     "since_yesterday": 10
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-22T22:49:28Z",
+   "updated": "2026-12-22T22:59:27Z",
    "failing": false,
    "videos": [
     {
@@ -311,8 +311,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:09:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722099316281675038",
-     "views": 2101,
-     "likes": 51,
+     "views": 2265,
+     "likes": 56,
      "comments": 3,
      "since_yesterday": null
     },
@@ -321,10 +321,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 694,
+     "views": 698,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 694
+     "since_yesterday": 698
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -541,7 +541,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 17,
-   "updated": "2026-12-22T22:49:28Z",
+   "updated": "2026-12-22T22:59:27Z",
    "failing": false,
    "videos": [
     {
@@ -549,7 +549,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:02:31Z",
      "url": "https://www.instagram.com/reel/DhQ3UCVBiQg/",
-     "views": 1935,
+     "views": 1940,
      "likes": 37,
      "comments": 0,
      "since_yesterday": null
@@ -559,7 +559,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:36Z",
      "url": "https://www.instagram.com/reel/DhQjqUFhet6/",
-     "views": 2200,
+     "views": 2208,
      "likes": 39,
      "comments": 0,
      "since_yesterday": null
@@ -569,8 +569,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 7219,
-     "likes": 101,
+     "views": 7353,
+     "likes": 105,
      "comments": 0,
      "since_yesterday": null
     },
@@ -589,20 +589,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 15852,
-     "likes": 408,
+     "views": 15919,
+     "likes": 409,
      "comments": 0,
-     "since_yesterday": 15850
+     "since_yesterday": 15917
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:40Z",
      "url": "https://www.instagram.com/reel/DhPKwP2B69-/",
-     "views": 2452,
+     "views": 2454,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 2188
+     "since_yesterday": 2190
     },
     {
      "title": "bro's wheat was done and mine was still grass 💀",
@@ -669,10 +669,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40541,
+     "views": 40549,
      "likes": 527,
      "comments": 0,
-     "since_yesterday": 205
+     "since_yesterday": 213
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -809,7 +809,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 58,
-   "updated": "2026-12-22T22:49:28Z",
+   "updated": "2026-12-22T22:59:27Z",
    "failing": false,
    "videos": [
     {
@@ -817,7 +817,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:35Z",
      "url": "https://www.facebook.com/reel/1509888221083806/",
-     "views": 464,
+     "views": 570,
      "likes": 5,
      "comments": 0,
      "since_yesterday": null
@@ -827,8 +827,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 1495,
-     "likes": 25,
+     "views": 1589,
+     "likes": 26,
      "comments": 0,
      "since_yesterday": null
     },
@@ -837,8 +837,8 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 1573,
-     "likes": 22,
+     "views": 1601,
+     "likes": 23,
      "comments": 0,
      "since_yesterday": null
     },
@@ -847,7 +847,7 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 5815,
+     "views": 5906,
      "likes": 65,
      "comments": 1,
      "since_yesterday": null
@@ -857,50 +857,50 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7377,
+     "views": 7388,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 7365
+     "since_yesterday": 7376
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 4797,
+     "views": 4807,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 4695
+     "since_yesterday": 4705
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 4085,
+     "views": 4087,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 3253
+     "since_yesterday": 3255
     },
     {
      "title": "Obsidian won't save your vault from a wither in Minecraft, and neither will netherite.",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 4966,
+     "views": 4968,
      "likes": 93,
      "comments": 0,
-     "since_yesterday": 1649
+     "since_yesterday": 1651
     },
     {
      "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1346,
+     "views": 1347,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -917,10 +917,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 4989,
+     "views": 4991,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 29
+     "since_yesterday": 31
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -937,10 +937,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5060,
+     "views": 5061,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1037,10 +1037,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 4989,
+     "views": 4990,
      "likes": 45,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -1174,19 +1174,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 159878,
+    "views": 160067,
     "followers": 114
    },
    "tiktok": {
-    "views": 10911,
+    "views": 11079,
     "followers": 4
    },
    "instagram": {
-    "views": 144470,
+    "views": 144694,
     "followers": 17
    },
    "facebook": {
-    "views": 83545,
+    "views": 83894,
     "followers": 58
    }
   }
@@ -2110,29 +2110,6 @@
     41632,
     364,
     24
-   ]
-  },
-  {
-   "t": "2026-12-20T22:53:28Z",
-   "youtube": [
-    86004,
-    830,
-    52
-   ],
-   "tiktok": [
-    6739,
-    197,
-    3
-   ],
-   "instagram": [
-    98547,
-    1238,
-    9
-   ],
-   "facebook": [
-    42361,
-    375,
-    25
    ]
   },
   {
@@ -8687,6 +8664,29 @@
    "facebook": [
     83545,
     951,
+    58
+   ]
+  },
+  {
+   "t": "2026-12-22T22:59:27Z",
+   "youtube": [
+    160067,
+    2223,
+    114
+   ],
+   "tiktok": [
+    11079,
+    348,
+    4
+   ],
+   "instagram": [
+    144694,
+    2121,
+    17
+   ],
+   "facebook": [
+    83894,
+    953,
     58
    ]
   }
