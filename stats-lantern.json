@@ -1,13 +1,23 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T22:42:58Z",
+ "checked": "2026-12-22T23:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 29,
-   "updated": "2026-12-22T22:42:58Z",
+   "updated": "2026-12-22T23:02:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Everyone Stopped at Midnight Except Me",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/Kk1tOReJuxI",
+     "views": 175,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Doll I Won Was Warm",
      "posted": "2026-12-22",
@@ -123,9 +133,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T22:42:58Z",
+   "updated": "2026-12-22T23:02:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7722263921972776206",
+     "views": 11,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
@@ -241,15 +261,25 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T22:42:58Z",
+   "updated": "2026-12-22T23:02:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1737,
+     "views": 1743,
      "likes": 47,
      "comments": 0,
      "since_yesterday": null
@@ -359,16 +389,26 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 19,
-   "updated": "2026-12-22T22:42:58Z",
+   "updated": "2026-12-22T23:02:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
+     "posted": "2026-12-22",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/1782776736151873/",
+     "views": 1,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 224,
-     "likes": 1,
+     "views": 226,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -377,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 424,
+     "views": 471,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 189
+     "since_yesterday": 236
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -397,10 +437,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6493,
+     "views": 6495,
      "likes": 72,
      "comments": 0,
-     "since_yesterday": 6205
+     "since_yesterday": 6207
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -555,19 +595,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 13276,
+    "views": 13451,
     "followers": 29
    },
    "tiktok": {
-    "views": 1862,
+    "views": 1873,
     "followers": 0
    },
    "instagram": {
-    "views": 22166,
+    "views": 22172,
     "followers": 18
    },
    "facebook": {
-    "views": 11074,
+    "views": 11126,
     "followers": 19
    }
   }
@@ -4848,6 +4888,29 @@
    "facebook": [
     11074,
     112,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-22T23:02:58Z",
+   "youtube": [
+    13451,
+    190,
+    29
+   ],
+   "tiktok": [
+    1873,
+    115,
+    0
+   ],
+   "instagram": [
+    22172,
+    814,
+    18
+   ],
+   "facebook": [
+    11126,
+    113,
     19
    ]
   }
