@@ -78,6 +78,18 @@
 
   /* layout */
   .top { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr); gap:16px; align-items:start; }
+  .last { display:flex; align-items:center; gap:14px; width:100%; margin-bottom:16px; padding:10px 16px 10px 10px; text-align:left; color:var(--text); font:inherit; cursor:pointer; transition:border-color .15s; }
+  .last:hover { border-color:var(--line-2); }
+  .last[hidden] { display:none; }
+  .last img { width:38px; aspect-ratio:9/16; object-fit:cover; border-radius:7px; flex:none; display:block; }
+  .last .lt { flex:1; min-width:0; }
+  .last .k { font-size:12.5px; color:var(--text-2); }
+  .last .k b { color:var(--text); }
+  .last .n { font-weight:700; font-size:15px; margin-top:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .last .on { display:flex; gap:4px; flex:none; }
+  .last .vw { flex:none; text-align:right; font-weight:750; font-size:17px; font-variant-numeric:tabular-nums; }
+  .last .vw small { display:block; font-weight:400; font-size:11.5px; color:var(--text-2); }
+  @media (max-width:560px) { .last { gap:11px; padding-right:12px; } .last .on { display:none; } .last .n { white-space:normal; font-size:14px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; } }
   .grid2 { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:16px; margin-top:16px; }
   .grid2.wide { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); }
   @media (max-width:900px) { .top, .grid2, .grid2.wide { grid-template-columns:1fr; } }
@@ -270,6 +282,7 @@
   <div class="right"><button class="install" id="install" hidden>Install app</button><div class="live" id="live"></div></div>
 </div></header>
 <main>
+  <button class="card last" id="last" hidden></button>
 
   <section class="top">
     <div class="col">
@@ -477,6 +490,24 @@ function liveLine() {
   const late = age > 40 * 60e3;
   el.innerHTML = `<span class="pulse ${late ? "off" : ""}"></span>Updated ${newest.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})} · ${ago}<br>` +
     (late ? `<span class="warnline">Updates are running late</span>` : `<span class="faint">Updates by itself every 10 minutes</span>`);
+}
+
+// ---------- last uploaded ----------
+// when a Short first went up on any app; at is null when the apps only gave a day
+function upTime(s) {
+  const ts = s.on.map(p => s.per[p].posted_at).filter(Boolean).map(t => +new Date(t)).filter(t => t > 0);
+  return ts.length ? {at: Math.min(...ts), sort: Math.min(...ts)} : {at: null, sort: +parse(s.posted)};
+}
+function lastUp() {
+  const el = document.getElementById("last");
+  const x = S.map(s => ({s, ...upTime(s)})).sort((a, b) => b.sort - a.sort)[0];
+  if (!x) return;
+  const {s, at} = x, min = Math.max(0, Math.floor((Date.now() - at) / 60e3)), n = (v, w) => `${v} ${w}${v === 1 ? "" : "s"} ago`;
+  const ago = min < 1 ? "just now" : min < 60 ? n(min, "minute") : min < 1440 ? n(Math.floor(min / 60), "hour") : n(Math.floor(min / 1440), "day");
+  const when = at ? `<b>${ago}</b> · ${new Date(at).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"})}` : `<b>${nice(s.posted)}</b>`;
+  el.hidden = false; el.onclick = () => openShort(s);
+  el.innerHTML = `${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="">` : ""}<span class="lt"><div class="k">Last uploaded ${when}${s.ch ? ` · ${esc(s.ch)}` : ""}</div><div class="n">${esc(s.title)}</div></span>
+    <span class="on">${s.on.map(badge).join("")}</span><span class="vw">${fmt(s.views)}<small>views</small></span>`;
 }
 
 // ---------- hero ----------
@@ -878,7 +909,7 @@ function chans() {
     <span class="go">Open ${esc(c.name)} →</span></a>`).join("");
 }
 function renderDay() { hero(); moves(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
-header(); liveLine(); setInterval(liveLine, 30e3);
+header(); liveLine(); lastUp(); setInterval(() => { liveLine(); lastUp(); }, 30e3);
 // "Install app": shown only when the browser can install the page and it isn't already running as an app
 let installer = null;
 const installBtn = document.getElementById("install");
