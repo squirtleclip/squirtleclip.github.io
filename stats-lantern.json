@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T00:22:57Z",
+ "checked": "2026-12-22T00:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 24,
-   "updated": "2026-12-22T00:22:57Z",
+   "updated": "2026-12-22T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1120,
+     "views": 1131,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -73,10 +73,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/gVmOu3D9r1Y",
-     "views": 1446,
+     "views": 1447,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Always Count Your Friends Before You Turn Off the Lights...",
@@ -103,7 +103,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T00:22:57Z",
+   "updated": "2026-12-22T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-22T00:22:57Z",
+   "updated": "2026-12-22T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -209,8 +209,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 1651,
-     "likes": 43,
+     "views": 2423,
+     "likes": 59,
      "comments": 0,
      "since_yesterday": null
     },
@@ -219,8 +219,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1831,
-     "likes": 58,
+     "views": 1864,
+     "likes": 60,
      "comments": 0,
      "since_yesterday": null
     },
@@ -229,10 +229,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2293,
+     "views": 2294,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 40
+     "since_yesterday": 41
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -299,7 +299,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-22T00:22:57Z",
+   "updated": "2026-12-22T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -307,8 +307,8 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 114,
-     "likes": 0,
+     "views": 182,
+     "likes": 1,
      "comments": 0,
      "since_yesterday": null
     },
@@ -456,7 +456,7 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 10087,
+    "views": 10099,
     "followers": 24
    },
    "tiktok": {
@@ -464,11 +464,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 16862,
+    "views": 17668,
     "followers": 16
    },
    "facebook": {
-    "views": 3264,
+    "views": 3332,
     "followers": 4
    }
   }
@@ -999,29 +999,6 @@
    ],
    "facebook": [
     912,
-    10,
-    3
-   ]
-  },
-  {
-   "t": "2026-12-20T00:42:58Z",
-   "youtube": [
-    2750,
-    54,
-    11
-   ],
-   "tiktok": [
-    744,
-    46,
-    0
-   ],
-   "instagram": [
-    3262,
-    192,
-    9
-   ],
-   "facebook": [
-    1024,
     10,
     3
    ]
@@ -4289,6 +4266,29 @@
    "facebook": [
     3264,
     35,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-22T00:42:57Z",
+   "youtube": [
+    10099,
+    160,
+    24
+   ],
+   "tiktok": [
+    1668,
+    113,
+    0
+   ],
+   "instagram": [
+    17668,
+    697,
+    16
+   ],
+   "facebook": [
+    3332,
+    36,
     4
    ]
   }
