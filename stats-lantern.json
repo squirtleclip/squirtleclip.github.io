@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T20:22:57Z",
+ "checked": "2026-12-22T20:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 29,
-   "updated": "2026-12-22T20:22:57Z",
+   "updated": "2026-12-22T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1207,
+     "views": 1218,
      "likes": 16,
      "comments": 2,
      "since_yesterday": null
@@ -23,30 +23,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1051,
+     "views": 1053,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 291
+     "since_yesterday": 293
     },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1165,
+     "views": 1171,
      "likes": 17,
      "comments": 1,
-     "since_yesterday": -13
+     "since_yesterday": -7
     },
     {
      "title": "I Found a Well Behind My House",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1132,
+     "views": 1136,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": -4
+     "since_yesterday": 0
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -83,10 +83,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1340,
+     "views": 1342,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -123,7 +123,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T20:22:57Z",
+   "updated": "2026-12-22T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 203,
+     "views": 204,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -241,7 +241,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T20:22:57Z",
+   "updated": "2026-12-22T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -249,8 +249,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1287,
-     "likes": 34,
+     "views": 1499,
+     "likes": 41,
      "comments": 0,
      "since_yesterday": null
     },
@@ -359,7 +359,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 19,
-   "updated": "2026-12-22T20:22:57Z",
+   "updated": "2026-12-22T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -367,7 +367,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 218,
+     "views": 219,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -377,10 +377,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 373,
+     "views": 386,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 138
+     "since_yesterday": 151
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -397,10 +397,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6479,
+     "views": 6481,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 6191
+     "since_yesterday": 6193
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -555,19 +555,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 13244,
+    "views": 13269,
     "followers": 29
    },
    "tiktok": {
-    "views": 1861,
+    "views": 1862,
     "followers": 0
    },
    "instagram": {
-    "views": 21712,
+    "views": 21924,
     "followers": 18
    },
    "facebook": {
-    "views": 10996,
+    "views": 11012,
     "followers": 19
    }
   }
@@ -1559,29 +1559,6 @@
    "facebook": [
     1849,
     17,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-20T20:42:58Z",
-   "youtube": [
-    6936,
-    118,
-    15
-   ],
-   "tiktok": [
-    1370,
-    96,
-    0
-   ],
-   "instagram": [
-    13225,
-    573,
-    15
-   ],
-   "facebook": [
-    1902,
-    18,
     4
    ]
   },
@@ -4801,6 +4778,29 @@
    ],
    "facebook": [
     10996,
+    110,
+    19
+   ]
+  },
+  {
+   "t": "2026-12-22T20:42:57Z",
+   "youtube": [
+    13269,
+    189,
+    29
+   ],
+   "tiktok": [
+    1862,
+    115,
+    0
+   ],
+   "instagram": [
+    21924,
+    808,
+    18
+   ],
+   "facebook": [
+    11012,
     110,
     19
    ]
