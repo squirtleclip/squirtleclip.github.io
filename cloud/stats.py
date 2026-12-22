@@ -462,6 +462,13 @@ def iris_login(name):
     fn(cfg, one)
     if key == "meta" and one["meta"]["page_name"] != "Iris Explains It":
         raise SystemExit("That sign-in didn't include the Iris Explains It page; nothing was saved.")
+    if key == "tiktok":      # a browser already signed in to TikTok can approve the wrong account by itself
+        got = tt_fetch(cfg, one)
+        urls = [v["url"] or "" for v in got["videos"]]
+        ok = all("/@irisexplainsit/" in u for u in urls) if urls else "iris" in got["account"].lower()
+        if not ok:
+            raise SystemExit(f"That was the TikTok account {got['account']!r}, not @irisexplainsit; nothing was saved.")
+        print(f"TikTok account: {got['account']}, {len(urls)} videos")
     tok["iris_" + key] = one[key]
     save(TOKENS, tok)
     print(f"{name}: signed in")
