@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T02:02:57Z",
+ "checked": "2026-12-22T02:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 24,
-   "updated": "2026-12-22T02:02:57Z",
+   "updated": "2026-12-22T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1129,
+     "views": 1163,
      "likes": 17,
      "comments": 1,
      "since_yesterday": null
@@ -23,7 +23,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1131,
+     "views": 1136,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -34,7 +34,7 @@
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
      "views": 1097,
-     "likes": 11,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": -3
     },
@@ -103,7 +103,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T02:02:57Z",
+   "updated": "2026-12-22T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -121,7 +121,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 187,
+     "views": 189,
      "likes": 11,
      "comments": 1,
      "since_yesterday": null
@@ -161,10 +161,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 198,
-     "likes": 18,
+     "views": 199,
+     "likes": 19,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -201,7 +201,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 16,
-   "updated": "2026-12-22T02:02:57Z",
+   "updated": "2026-12-22T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -209,7 +209,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2631,
+     "views": 2649,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -219,7 +219,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 1919,
+     "views": 1921,
      "likes": 61,
      "comments": 0,
      "since_yesterday": null
@@ -299,7 +299,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 4,
-   "updated": "2026-12-22T02:02:57Z",
+   "updated": "2026-12-22T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -307,7 +307,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 234,
+     "views": 236,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -317,7 +317,7 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 239,
+     "views": 243,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -327,10 +327,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1144,
+     "views": 1146,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 870
+     "since_yesterday": 872
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -456,19 +456,19 @@
   {
    "date": "2026-12-21",
    "youtube": {
-    "views": 10390,
+    "views": 10429,
     "followers": 24
    },
    "tiktok": {
-    "views": 1679,
+    "views": 1682,
     "followers": 0
    },
    "instagram": {
-    "views": 17931,
+    "views": 17951,
     "followers": 16
    },
    "facebook": {
-    "views": 3398,
+    "views": 3406,
     "followers": 4
    }
   }
@@ -1045,29 +1045,6 @@
    ],
    "facebook": [
     1031,
-    10,
-    3
-   ]
-  },
-  {
-   "t": "2026-12-20T02:22:57Z",
-   "youtube": [
-    3240,
-    62,
-    12
-   ],
-   "tiktok": [
-    781,
-    54,
-    0
-   ],
-   "instagram": [
-    4819,
-    290,
-    9
-   ],
-   "facebook": [
-    1033,
     10,
     3
    ]
@@ -4334,6 +4311,29 @@
    ],
    "facebook": [
     3398,
+    36,
+    4
+   ]
+  },
+  {
+   "t": "2026-12-22T02:22:58Z",
+   "youtube": [
+    10429,
+    158,
+    24
+   ],
+   "tiktok": [
+    1682,
+    115,
+    0
+   ],
+   "instagram": [
+    17951,
+    703,
+    16
+   ],
+   "facebook": [
+    3406,
     36,
     4
    ]
