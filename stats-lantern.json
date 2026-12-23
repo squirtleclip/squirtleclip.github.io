@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T16:22:57Z",
+ "checked": "2026-12-23T16:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 40,
-   "updated": "2026-12-23T16:22:57Z",
+   "updated": "2026-12-23T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -43,10 +43,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1358,
+     "views": 1359,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 298
+     "since_yesterday": 299
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T16:22:57Z",
+   "updated": "2026-12-23T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T16:22:57Z",
+   "updated": "2026-12-23T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -289,7 +289,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2296,
+     "views": 2299,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 763,
+     "views": 765,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 89
+     "since_yesterday": 91
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T16:22:57Z",
+   "updated": "2026-12-23T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -427,7 +427,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 311,
+     "views": 315,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -437,10 +437,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5857,
+     "views": 5858,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5626
+     "since_yesterday": 5627
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -477,10 +477,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6571,
+     "views": 6572,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 32
+     "since_yesterday": 33
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -654,7 +654,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16584,
+    "views": 16585,
     "followers": 40
    },
    "tiktok": {
@@ -662,11 +662,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25309,
+    "views": 25314,
     "followers": 19
    },
    "facebook": {
-    "views": 27682,
+    "views": 27688,
     "followers": 31
    }
   }
@@ -2118,29 +2118,6 @@
    "facebook": [
     2873,
     30,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T16:42:57Z",
-   "youtube": [
-    8135,
-    122,
-    17
-   ],
-   "tiktok": [
-    1374,
-    96,
-    0
-   ],
-   "instagram": [
-    13354,
-    578,
-    15
-   ],
-   "facebook": [
-    2888,
-    31,
     4
    ]
   },
@@ -5061,6 +5038,29 @@
    ],
    "facebook": [
     27682,
+    231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T16:42:57Z",
+   "youtube": [
+    16585,
+    248,
+    40
+   ],
+   "tiktok": [
+    2047,
+    117,
+    0
+   ],
+   "instagram": [
+    25314,
+    869,
+    19
+   ],
+   "facebook": [
+    27688,
     231,
     31
    ]
