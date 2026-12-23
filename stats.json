@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-23T19:03:13Z",
+ "checked": "2026-12-23T19:13:13Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 157,
-   "updated": "2026-12-23T19:03:13Z",
+   "updated": "2026-12-23T19:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -63,10 +63,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 23411,
-     "likes": 358,
+     "views": 23420,
+     "likes": 359,
      "comments": 2,
-     "since_yesterday": 16641
+     "since_yesterday": 16650
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 34710,
+     "views": 34722,
      "likes": 803,
      "comments": 3,
-     "since_yesterday": 3798
+     "since_yesterday": 3810
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -203,10 +203,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 15493,
+     "views": 15496,
      "likes": 135,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 10
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-23T19:03:13Z",
+   "updated": "2026-12-23T19:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -401,10 +401,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 357,
+     "views": 358,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "bro brought a wither to my obsidian vault... Obsidian, ancient debris, even netherite. One",
@@ -481,10 +481,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 175,
+     "views": 176,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -601,7 +601,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-23T19:03:13Z",
+   "updated": "2026-12-23T19:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -619,10 +619,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5034,
+     "views": 5037,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 1545
+     "since_yesterday": 1548
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12713,
+     "views": 12717,
      "likes": 189,
      "comments": 0,
-     "since_yesterday": 3481
+     "since_yesterday": 3485
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19029,
+     "views": 19032,
      "likes": 470,
      "comments": 0,
-     "since_yesterday": 1515
+     "since_yesterday": 1518
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 72,
-   "updated": "2026-12-23T19:03:13Z",
+   "updated": "2026-12-23T19:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 3907,
+     "views": 3951,
      "likes": 52,
      "comments": 0,
      "since_yesterday": null
@@ -917,10 +917,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5046,
+     "views": 5049,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 3316
+     "since_yesterday": 3319
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -967,20 +967,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7008,
+     "views": 7009,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 254
+     "since_yesterday": 255
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7947,
+     "views": 7948,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 140
+     "since_yesterday": 141
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 214515,
+    "views": 214539,
     "followers": 157
    },
    "tiktok": {
-    "views": 14052,
+    "views": 14054,
     "followers": 4
    },
    "instagram": {
-    "views": 163561,
+    "views": 163571,
     "followers": 19
    },
    "facebook": {
-    "views": 108329,
+    "views": 108378,
     "followers": 72
    }
   }
@@ -9331,6 +9331,29 @@
    ],
    "facebook": [
     108329,
+    1235,
+    72
+   ]
+  },
+  {
+   "t": "2026-12-23T19:13:13Z",
+   "youtube": [
+    214539,
+    2872,
+    157
+   ],
+   "tiktok": [
+    14054,
+    425,
+    4
+   ],
+   "instagram": [
+    163571,
+    2382,
+    19
+   ],
+   "facebook": [
+    108378,
     1235,
     72
    ]
