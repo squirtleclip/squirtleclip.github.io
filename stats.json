@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-23T20:03:13Z",
+ "checked": "2026-12-23T20:13:13Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 157,
-   "updated": "2026-12-23T20:03:13Z",
+   "updated": "2026-12-23T20:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 3277,
-     "likes": 105,
+     "views": 3333,
+     "likes": 106,
      "comments": 0,
      "since_yesterday": null
     },
@@ -53,20 +53,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1335,
+     "views": 1356,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 97
+     "since_yesterday": 118
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 24825,
-     "likes": 353,
+     "views": 25583,
+     "likes": 354,
      "comments": 2,
-     "since_yesterday": 18055
+     "since_yesterday": 18813
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 34766,
+     "views": 34768,
      "likes": 803,
      "comments": 3,
-     "since_yesterday": 3854
+     "since_yesterday": 3856
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-23T20:03:13Z",
+   "updated": "2026-12-23T20:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -311,7 +311,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:18:13Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722457192326040862",
-     "views": 11,
+     "views": 12,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -601,7 +601,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-23T20:03:13Z",
+   "updated": "2026-12-23T20:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -619,10 +619,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5043,
+     "views": 5045,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 1554
+     "since_yesterday": 1556
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12724,
+     "views": 12730,
      "likes": 189,
      "comments": 0,
-     "since_yesterday": 3492
+     "since_yesterday": 3498
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19050,
+     "views": 19053,
      "likes": 470,
      "comments": 0,
-     "since_yesterday": 1536
+     "since_yesterday": 1539
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -759,10 +759,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40906,
+     "views": 40916,
      "likes": 529,
      "comments": 0,
-     "since_yesterday": 285
+     "since_yesterday": 295
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 72,
-   "updated": "2026-12-23T20:03:13Z",
+   "updated": "2026-12-23T20:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4199,
+     "views": 4270,
      "likes": 54,
      "comments": 0,
      "since_yesterday": null
@@ -917,20 +917,20 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5068,
+     "views": 5073,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 3338
+     "since_yesterday": 3343
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5023,
+     "views": 5024,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 1477
+     "since_yesterday": 1478
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -967,20 +967,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7014,
+     "views": 7015,
      "likes": 70,
      "comments": 1,
-     "since_yesterday": 260
+     "since_yesterday": 261
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7950,
+     "views": 7951,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 143
+     "since_yesterday": 144
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1147,10 +1147,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5622,
+     "views": 5623,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4908,
+     "views": 4910,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 9
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 216317,
+    "views": 217154,
     "followers": 157
    },
    "tiktok": {
-    "views": 14061,
+    "views": 14062,
     "followers": 4
    },
    "instagram": {
-    "views": 163636,
+    "views": 163657,
     "followers": 19
    },
    "facebook": {
-    "views": 108671,
+    "views": 108753,
     "followers": 72
    }
   }
@@ -9354,6 +9354,29 @@
    ],
    "facebook": [
     108671,
+    1238,
+    72
+   ]
+  },
+  {
+   "t": "2026-12-23T20:13:13Z",
+   "youtube": [
+    217154,
+    2867,
+    157
+   ],
+   "tiktok": [
+    14062,
+    425,
+    4
+   ],
+   "instagram": [
+    163657,
+    2382,
+    19
+   ],
+   "facebook": [
+    108753,
     1238,
     72
    ]
