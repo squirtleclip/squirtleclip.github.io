@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T09:57:57Z",
+ "checked": "2026-12-23T11:02:43Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 35,
-   "updated": "2026-12-23T09:57:57Z",
+   "updated": "2026-12-23T11:02:43Z",
    "failing": false,
    "videos": [
     {
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T09:57:57Z",
+   "updated": "2026-12-23T11:02:43Z",
    "failing": false,
    "videos": [
     {
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T09:57:57Z",
+   "updated": "2026-12-23T11:02:43Z",
    "failing": false,
    "videos": [
     {
@@ -269,20 +269,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 696,
+     "views": 698,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 22
+     "since_yesterday": 24
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1755,
+     "views": 1756,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T09:57:57Z",
+   "updated": "2026-12-23T11:02:43Z",
    "failing": false,
    "videos": [
     {
@@ -397,50 +397,50 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5826,
+     "views": 5833,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5595
+     "since_yesterday": 5602
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5673,
+     "views": 5675,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 80
+     "since_yesterday": 82
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5240,
+     "views": 5248,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 47
+     "since_yesterday": 55
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 1001,
+     "views": 1002,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6556,
+     "views": 6559,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 20
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -622,11 +622,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 22889,
+    "views": 22892,
     "followers": 18
    },
    "facebook": {
-    "views": 27281,
+    "views": 27302,
     "followers": 31
    }
   }
@@ -4998,6 +4998,29 @@
    ],
    "facebook": [
     27281,
+    227,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T11:02:43Z",
+   "youtube": [
+    15273,
+    219,
+    35
+   ],
+   "tiktok": [
+    1966,
+    115,
+    0
+   ],
+   "instagram": [
+    22892,
+    820,
+    18
+   ],
+   "facebook": [
+    27302,
     227,
     31
    ]
