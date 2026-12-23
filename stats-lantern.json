@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T17:42:57Z",
+ "checked": "2026-12-23T18:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 40,
-   "updated": "2026-12-23T17:42:57Z",
+   "followers": 39,
+   "updated": "2026-12-23T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1229,
-     "likes": 30,
+     "views": 1255,
+     "likes": 29,
      "comments": 0,
      "since_yesterday": null
     },
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T17:42:57Z",
+   "updated": "2026-12-23T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T17:42:57Z",
+   "updated": "2026-12-23T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -289,7 +289,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2300,
+     "views": 2301,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 785,
+     "views": 786,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 111
+     "since_yesterday": 112
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T17:42:57Z",
+   "updated": "2026-12-23T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -437,10 +437,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5859,
+     "views": 5862,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5628
+     "since_yesterday": 5631
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -457,10 +457,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5263,
+     "views": 5264,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 70
+     "since_yesterday": 71
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -654,19 +654,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16585,
-    "followers": 40
+    "views": 16611,
+    "followers": 39
    },
    "tiktok": {
     "views": 2048,
     "followers": 0
    },
    "instagram": {
-    "views": 25335,
+    "views": 25337,
     "followers": 19
    },
    "facebook": {
-    "views": 27704,
+    "views": 27708,
     "followers": 31
    }
   }
@@ -5084,6 +5084,29 @@
    ],
    "facebook": [
     27704,
+    231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T18:02:57Z",
+   "youtube": [
+    16611,
+    247,
+    39
+   ],
+   "tiktok": [
+    2048,
+    117,
+    0
+   ],
+   "instagram": [
+    25337,
+    870,
+    19
+   ],
+   "facebook": [
+    27708,
     231,
     31
    ]
