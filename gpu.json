@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 7 speed test, 9 pictures",
-  "since": 1798064081,
-  "until": 1798064381
- },
+ "holder": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -17,5 +12,5 @@
    "minutes": 105.0
   }
  ],
- "checked": 1798064081
+ "checked": 1798064201
 }
