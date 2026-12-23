@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T03:02:57Z",
+ "checked": "2026-12-23T03:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 34,
-   "updated": "2026-12-23T03:02:57Z",
+   "updated": "2026-12-23T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1060,
+     "views": 1058,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 300
+     "since_yesterday": 298
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -83,10 +83,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1456,
+     "views": 1460,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 11
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T03:02:57Z",
+   "updated": "2026-12-23T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721895992911744270",
-     "views": 90,
+     "views": 92,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
@@ -231,10 +231,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 200,
+     "views": 201,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T03:02:57Z",
+   "updated": "2026-12-23T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,7 +269,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 659,
+     "views": 663,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 25,
-   "updated": "2026-12-23T03:02:57Z",
+   "updated": "2026-12-23T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 223,
+     "views": 225,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -407,7 +407,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5414,
+     "views": 5445,
      "likes": 46,
      "comments": 0,
      "since_yesterday": null
@@ -417,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 3710,
-     "likes": 13,
+     "views": 4364,
+     "likes": 18,
      "comments": 0,
-     "since_yesterday": 3475
+     "since_yesterday": 4129
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -437,10 +437,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6528,
+     "views": 6530,
      "likes": 73,
      "comments": 0,
-     "since_yesterday": 6240
+     "since_yesterday": 6242
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -595,19 +595,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 14683,
+    "views": 14685,
     "followers": 34
    },
    "tiktok": {
-    "views": 1959,
+    "views": 1962,
     "followers": 0
    },
    "instagram": {
-    "views": 22840,
+    "views": 22844,
     "followers": 18
    },
    "facebook": {
-    "views": 19848,
+    "views": 20537,
     "followers": 25
    }
   }
@@ -1759,29 +1759,6 @@
    ],
    "facebook": [
     2001,
-    20,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T03:22:57Z",
-   "youtube": [
-    7545,
-    119,
-    15
-   ],
-   "tiktok": [
-    0,
-    0,
-    0
-   ],
-   "instagram": [
-    13285,
-    574,
-    15
-   ],
-   "facebook": [
-    2010,
     20,
     4
    ]
@@ -5003,6 +4980,29 @@
    "facebook": [
     19848,
     169,
+    25
+   ]
+  },
+  {
+   "t": "2026-12-23T03:22:57Z",
+   "youtube": [
+    14685,
+    211,
+    34
+   ],
+   "tiktok": [
+    1962,
+    115,
+    0
+   ],
+   "instagram": [
+    22844,
+    820,
+    18
+   ],
+   "facebook": [
+    20537,
+    174,
     25
    ]
   }
