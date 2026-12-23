@@ -1,15 +1,15 @@
 {
  "holder": {
-  "who": "Iris Explains It",
-  "what": "short 7 shot f10",
-  "since": 1798063129,
-  "until": 1798064869
+  "who": "Fact Shorts",
+  "what": "render speed test (one shot)",
+  "since": 1798063805,
+  "until": 1798064405
  },
  "queue": [
   {
-   "who": "Fact Shorts",
-   "what": "render speed test (one shot)",
-   "minutes": 10.0
+   "who": "Iris Explains It",
+   "what": "short 7 speed test, 9 pictures",
+   "minutes": 5.0
   },
   {
    "who": "Squirtle Clips",
@@ -22,5 +22,5 @@
    "minutes": 105.0
   }
  ],
- "checked": 1798063644
+ "checked": 1798063841
 }
