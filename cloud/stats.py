@@ -920,6 +920,7 @@ def write_page(site, hist, live, page, name, avatars=None, channels=None, chan_o
             sh["ch"] = next((chan_of[f"{p}:{i}"] for p, i in sh["on"].items() if f"{p}:{i}" in chan_of), None)
     if channels:
         hist["channels"] = channels
+        hist["money"] = load(HERE / "money.json", None)   # costs and payouts, shown on All channels only
     hist["live"] = live
     hist["status"] = {p: {**st, "error": "failed" if st.get("error") else None}   # never show API error details
                       for p, st in hist.get("status", {}).items()}

@@ -1,0 +1,8 @@
+{
+  "_how": "Costs and income for the Money card on All channels. Add a payout to income as {\"date\": \"YYYY-MM-DD\", \"from\": \"YouTube\", \"amount\": 12.34}. A bill is paid on its day of the month from 'start'; 'first' is the first payment if it differs; 'who' is how many people pay it; 'end' stops it.",
+  "bills": [
+    {"name": "Claude Max", "each": 106.75, "day": 5, "start": "2026-12-05", "who": 2, "note": "$100 + tax, each"},
+    {"name": "ElevenLabs Creator", "first": 11, "each": 22, "day": 22, "start": "2026-12-22", "who": 2, "note": "$11 first month, then $22, each"}
+  ],
+  "income": []
+}

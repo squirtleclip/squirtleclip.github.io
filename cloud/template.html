@@ -131,6 +131,14 @@
   .insight.warn { border-color:#5a4a1c; background:#211c10; }
 
   /* channels (all channels page) */
+  .money { margin-top:16px; }
+  .money-g { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
+  @media (max-width:900px) { .money-g { grid-template-columns:1fr; } }
+  .money .net { font-size:46px; font-weight:750; letter-spacing:-.03em; line-height:1; margin:8px 0 6px; font-variant-numeric:tabular-nums; }
+  .money .neg { color:#ef6b6b; } .money .pos { color:var(--up); }
+  .money .mrow { display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px solid var(--line); font-size:13.5px; }
+  .money .mrow:last-child { border-bottom:0; } .money .mrow b { font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .money .k { font-size:11.5px; color:var(--text-2); text-transform:uppercase; letter-spacing:.06em; font-weight:550; margin-bottom:4px; }
   .chans { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; margin-top:16px; }
   .chan { display:flex; flex-direction:column; gap:12px; text-decoration:none; transition:transform .15s, border-color .15s; }
   .chan:hover { transform:translateY(-2px); border-color:var(--line-2); }
@@ -308,6 +316,7 @@
   </section>
 
   <section class="chans" id="chans" hidden></section>
+  <section class="card money" id="money" hidden></section>
   <section class="plats" id="plats"></section>
 
   <section class="grid2 wide">
@@ -908,6 +917,38 @@ function chans() {
     <div class="cells"><div>Likes<b>${fmt(c.likes)}</b></div><div>Comments<b>${fmt(c.comments)}</b></div><div>Followers<b>${fmt(c.followers)}</b></div></div>
     <span class="go">Open ${esc(c.name)} →</span></a>`).join("");
 }
+function money() {
+  const M = D.money, el = document.getElementById("money"); if (!D.channels || !M) return;
+  const usd = n => (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("en-US", {minimumFractionDigits:2, maximumFractionDigits:2});
+  const today = TODAY, paid = [], next = [];
+  const dateOf = (y, m, day) => { const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return `${y}-${String(m + 1).padStart(2, "0")}-${String(Math.min(day, last)).padStart(2, "0")}`; };
+  for (const b of M.bills || []) {
+    let y = +b.start.slice(0, 4), m = +b.start.slice(5, 7) - 1, i = 0;
+    for (;; i++, m++) { if (m > 11) { m = 0; y++; }
+      const d = i === 0 ? b.start : dateOf(y, m, b.day);
+      if (b.end && d > b.end) break;
+      const amt = (i === 0 && b.first != null ? b.first : b.each) * (b.who || 1);
+      if (d > today) { next.push({d, name:b.name, amt}); break; }
+      paid.push({d, name:b.name, amt}); }
+  }
+  const spent = paid.reduce((a, x) => a + x.amt, 0), inc = M.income || [];
+  const earned = inc.filter(x => x.date <= today).reduce((a, x) => a + x.amount, 0), net = earned - spent;
+  const monthly = (M.bills || []).filter(b => !b.end || b.end > today).reduce((a, b) => a + b.each * (b.who || 1), 0);
+  next.sort((a, b) => a.d < b.d ? -1 : 1);
+  const per = {}; paid.forEach(x => per[x.name] = (per[x.name] || 0) + x.amt);
+  const nd = d => nice(d, {month:"short", day:"numeric"});
+  el.hidden = false;
+  el.innerHTML = `<div class="card-h"><div><h2>Money</h2><div class="sub">Both of you together: what the channels earned minus what the tools cost</div></div></div>
+  <div class="money-g">
+    <div><div class="k">Profit so far</div><div class="net ${net < 0 ? "neg" : "pos"}">${usd(net)}</div>
+      <div class="sub">${earned ? usd(earned) + " earned" : "Nothing earned yet"} · ${usd(spent)} spent since ${nd(paid.length ? paid.map(x => x.d).sort()[0] : today)}</div></div>
+    <div><div class="k">Spent so far</div>${Object.entries(per).map(([n, a]) => `<div class="mrow"><span>${esc(n)}</span><b>${usd(a)}</b></div>`).join("")}
+      <div class="mrow"><span>Earned</span><b class="${earned ? "up" : ""}">${usd(earned)}</b></div></div>
+    <div><div class="k">Coming up</div>${next.map(x => `<div class="mrow"><span>${esc(x.name)} · ${nd(x.d)}</span><b>${usd(x.amt)}</b></div>`).join("")}
+      <div class="mrow"><span>Every month from then</span><b>${usd(monthly)}</b></div></div>
+  </div>`;
+}
 function renderDay() { hero(); moves(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
 header(); liveLine(); lastUp(); setInterval(() => { liveLine(); lastUp(); }, 30e3);
 // "Install app": shown only when the browser can install the page and it isn't already running as an app
@@ -916,7 +957,7 @@ const installBtn = document.getElementById("install");
 addEventListener("beforeinstallprompt", e => { e.preventDefault(); installer = e; installBtn.hidden = false; });
 addEventListener("appinstalled", () => { installBtn.hidden = true; });
 installBtn.onclick = async () => { if (!installer) return; installer.prompt(); await installer.userChoice; installer = null; installBtn.hidden = true; };
-rangeButtons(); share(); chans(); renderDay();
+rangeButtons(); share(); chans(); money(); renderDay();
 addEventListener("resize", () => { chart(); spark(); });
 if (saved.scroll) requestAnimationFrame(() => scrollTo(0, saved.scroll));
 // reload every 5 minutes to pick up new numbers (not while a Short is open)
