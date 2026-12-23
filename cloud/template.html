@@ -80,6 +80,10 @@
   .top { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr); gap:16px; align-items:start; }
   .gpu { display:flex; align-items:center; gap:12px; margin-bottom:16px; padding:11px 16px; font-size:13.5px; flex-wrap:wrap; }
   .gpu[hidden] { display:none; }
+  .tabs a .gt { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--warn); margin-left:7px; vertical-align:1px;
+                box-shadow:0 0 0 3px rgba(243,201,91,.18); }
+  .tabs a .gt.sh { background:var(--accent); box-shadow:0 0 0 3px rgba(127,184,255,.18); }
+  .gtop { display:block; color:var(--text-2); } .gtop b { color:var(--warn); font-weight:650; }
   .gpu .gk { font-size:11.5px; color:var(--text-2); text-transform:uppercase; letter-spacing:.06em; font-weight:550; white-space:nowrap; }
   .gpu .gd { width:9px; height:9px; border-radius:50%; flex:none; background:var(--warn); box-shadow:0 0 0 4px rgba(243,201,91,.15); }
   .gpu .gd.free { background:var(--up); box-shadow:0 0 0 4px rgba(92,211,138,.15); } .gpu .gd.old { background:var(--text-3); box-shadow:none; }
@@ -971,6 +975,16 @@ async function gpuBar() {
       ${!stale && h && g.guest ? `<div class="gq">Sharing the card: <b>${esc(g.guest.who)}</b> · ${esc(g.guest.what)} · until ${t(g.guest.until)}</div>` : ""}
       ${!stale && q.length ? `<div class="gq">Waiting: ${q.join(", ")}</div>` : ""}</span>`;
   el.hidden = false;
+  // also in the top bar: a dot on the tab of the channel using the card, and a line under "Updated"
+  const PAGE = {"Squirtle Clips":"index.html", "Lantern Legends":"lantern.html", "Iris Explains It":"iris.html", "Cozy Rue":"rue.html"};
+  document.querySelectorAll(".tabs a .gt").forEach(x => x.remove());
+  for (const [w, cls] of stale ? [] : [[h, ""], [g.guest, "sh"]]) {
+    const a = w && document.querySelector(`.tabs a[href^="${PAGE[w.who]}"]`);
+    if (a) a.insertAdjacentHTML("beforeend", `<span class="gt ${cls}" title="Using the graphics card"></span>`);
+  }
+  let top = document.getElementById("gtop");
+  if (!top) { document.getElementById("live").insertAdjacentHTML("beforeend", `<span class="gtop" id="gtop"></span>`); top = document.getElementById("gtop"); }
+  top.innerHTML = stale ? "Graphics card: no news" : `Graphics card: <b>${h ? esc(h.who) : "free"}</b>${h && g.guest ? ` + ${esc(g.guest.who)}` : ""}`;
 }
 function renderDay() { hero(); moves(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
 header(); liveLine(); lastUp(); gpuBar(); setInterval(() => { liveLine(); lastUp(); gpuBar(); }, 30e3);
