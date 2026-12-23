@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-23T18:03:13Z",
+ "checked": "2026-12-23T18:13:13Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 154,
-   "updated": "2026-12-23T18:03:13Z",
+   "followers": 155,
+   "updated": "2026-12-23T18:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 3067,
+     "views": 3107,
      "likes": 92,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 2886,
+     "views": 2957,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 1563
+     "since_yesterday": 1634
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 21092,
-     "likes": 298,
+     "views": 21720,
+     "likes": 309,
      "comments": 2,
-     "since_yesterday": 14322
+     "since_yesterday": 14950
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 34638,
+     "views": 34647,
      "likes": 802,
      "comments": 3,
-     "since_yesterday": 3726
+     "since_yesterday": 3735
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-23T18:03:13Z",
+   "updated": "2026-12-23T18:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -371,10 +371,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:09:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722099316281675038",
-     "views": 4823,
+     "views": 4824,
      "likes": 119,
      "comments": 3,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "flooded my base for protection and lost my best friend... Water does something different t",
@@ -581,27 +581,27 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 754,
+     "views": 755,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3830,
+     "views": 3832,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 9
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-23T18:03:13Z",
+   "updated": "2026-12-23T18:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -619,10 +619,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5020,
+     "views": 5025,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 1531
+     "since_yesterday": 1536
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12674,
+     "views": 12684,
      "likes": 189,
      "comments": 0,
-     "since_yesterday": 3442
+     "since_yesterday": 3452
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19006,
+     "views": 19011,
      "likes": 469,
      "comments": 0,
-     "since_yesterday": 1492
+     "since_yesterday": 1497
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -759,10 +759,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40855,
+     "views": 40860,
      "likes": 529,
      "comments": 0,
-     "since_yesterday": 234
+     "since_yesterday": 239
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -889,17 +889,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22694,
+     "views": 22695,
      "likes": 261,
      "comments": 2,
-     "since_yesterday": 58
+     "since_yesterday": 59
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 72,
-   "updated": "2026-12-23T18:03:13Z",
+   "updated": "2026-12-23T18:13:13Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 3715,
+     "views": 3765,
      "likes": 49,
      "comments": 0,
      "since_yesterday": null
@@ -917,10 +917,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5020,
+     "views": 5025,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 3290
+     "since_yesterday": 3295
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -957,30 +957,30 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5282,
+     "views": 5283,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 1725
+     "since_yesterday": 1726
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7003,
+     "views": 7005,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 249
+     "since_yesterday": 251
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7944,
+     "views": 7945,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 137
+     "since_yesterday": 138
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1007,10 +1007,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 4998,
+     "views": 4999,
      "likes": 93,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 211502,
-    "followers": 154
+    "views": 212250,
+    "followers": 155
    },
    "tiktok": {
-    "views": 14037,
+    "views": 14041,
     "followers": 4
    },
    "instagram": {
-    "views": 163438,
+    "views": 163464,
     "followers": 19
    },
    "facebook": {
-    "views": 108081,
+    "views": 108141,
     "followers": 72
    }
   }
@@ -9308,6 +9308,29 @@
    ],
    "facebook": [
     108081,
+    1232,
+    72
+   ]
+  },
+  {
+   "t": "2026-12-23T18:13:13Z",
+   "youtube": [
+    212250,
+    2806,
+    155
+   ],
+   "tiktok": [
+    14041,
+    425,
+    4
+   ],
+   "instagram": [
+    163464,
+    2381,
+    19
+   ],
+   "facebook": [
+    108141,
     1232,
     72
    ]
