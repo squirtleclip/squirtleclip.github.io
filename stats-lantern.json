@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T17:22:58Z",
+ "checked": "2026-12-23T17:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 40,
-   "updated": "2026-12-23T17:22:58Z",
+   "updated": "2026-12-23T17:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T17:22:58Z",
+   "updated": "2026-12-23T17:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T17:22:58Z",
+   "updated": "2026-12-23T17:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -289,7 +289,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2299,
+     "views": 2300,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 774,
-     "likes": 10,
+     "views": 785,
+     "likes": 11,
      "comments": 0,
-     "since_yesterday": 100
+     "since_yesterday": 111
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T17:22:58Z",
+   "updated": "2026-12-23T17:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -427,7 +427,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 321,
+     "views": 327,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -457,10 +457,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5261,
+     "views": 5263,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 68
+     "since_yesterday": 70
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -662,11 +662,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25323,
+    "views": 25335,
     "followers": 19
    },
    "facebook": {
-    "views": 27696,
+    "views": 27704,
     "followers": 31
    }
   }
@@ -2140,29 +2140,6 @@
    ],
    "facebook": [
     2893,
-    31,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T17:42:58Z",
-   "youtube": [
-    8126,
-    122,
-    17
-   ],
-   "tiktok": [
-    1374,
-    96,
-    0
-   ],
-   "instagram": [
-    13356,
-    578,
-    15
-   ],
-   "facebook": [
-    2896,
     31,
     4
    ]
@@ -5084,6 +5061,29 @@
    ],
    "facebook": [
     27696,
+    231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T17:42:57Z",
+   "youtube": [
+    16585,
+    248,
+    40
+   ],
+   "tiktok": [
+    2048,
+    117,
+    0
+   ],
+   "instagram": [
+    25335,
+    870,
+    19
+   ],
+   "facebook": [
+    27704,
     231,
     31
    ]
