@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T18:22:58Z",
+ "checked": "2026-12-23T18:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-23T18:22:58Z",
+   "updated": "2026-12-23T18:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1255,
+     "views": 1256,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1118,
+     "views": 1119,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -53,10 +53,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1474,
+     "views": 1473,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 22
+     "since_yesterday": 21
     },
     {
      "title": "I Found a Well Behind My House",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1341,
+     "views": 1342,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T18:22:58Z",
+   "updated": "2026-12-23T18:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T18:22:58Z",
+   "updated": "2026-12-23T18:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -289,7 +289,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2301,
+     "views": 2303,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 790,
+     "views": 797,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 116
+     "since_yesterday": 123
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -369,10 +369,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3041,
+     "views": 3042,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T18:22:58Z",
+   "updated": "2026-12-23T18:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -427,8 +427,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 327,
-     "likes": 4,
+     "views": 703,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -437,20 +437,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5862,
+     "views": 5863,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5631
+     "since_yesterday": 5632
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5686,
+     "views": 5687,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 93
+     "since_yesterday": 94
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -654,7 +654,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16608,
+    "views": 16610,
     "followers": 39
    },
    "tiktok": {
@@ -662,11 +662,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25341,
+    "views": 25351,
     "followers": 19
    },
    "facebook": {
-    "views": 27708,
+    "views": 28086,
     "followers": 31
    }
   }
@@ -2163,29 +2163,6 @@
    ],
    "facebook": [
     2899,
-    31,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T18:42:58Z",
-   "youtube": [
-    8317,
-    122,
-    17
-   ],
-   "tiktok": [
-    1386,
-    97,
-    0
-   ],
-   "instagram": [
-    13357,
-    578,
-    15
-   ],
-   "facebook": [
-    2903,
     31,
     4
    ]
@@ -5108,6 +5085,29 @@
    "facebook": [
     27708,
     231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T18:42:58Z",
+   "youtube": [
+    16610,
+    247,
+    39
+   ],
+   "tiktok": [
+    2048,
+    117,
+    0
+   ],
+   "instagram": [
+    25351,
+    870,
+    19
+   ],
+   "facebook": [
+    28086,
+    234,
     31
    ]
   }
