@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T11:22:57Z",
+ "checked": "2026-12-23T11:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 35,
-   "updated": "2026-12-23T11:22:57Z",
+   "updated": "2026-12-23T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1350,
+     "views": 1348,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 290
+     "since_yesterday": 288
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T11:22:57Z",
+   "updated": "2026-12-23T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,17 +251,17 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720793002599353613",
-     "views": 220,
+     "views": 221,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     }
    ]
   },
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T11:22:57Z",
+   "updated": "2026-12-23T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,10 +269,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 698,
+     "views": 701,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 24
+     "since_yesterday": 27
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T11:22:57Z",
+   "updated": "2026-12-23T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,10 +397,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5834,
+     "views": 5837,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5603
+     "since_yesterday": 5606
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -417,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5250,
+     "views": 5251,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 57
+     "since_yesterday": 58
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -497,10 +497,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4734554430147410/",
-     "views": 238,
+     "views": 239,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -614,19 +614,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 15349,
+    "views": 15347,
     "followers": 35
    },
    "tiktok": {
-    "views": 1966,
+    "views": 1967,
     "followers": 0
    },
    "instagram": {
-    "views": 22892,
+    "views": 22895,
     "followers": 18
    },
    "facebook": {
-    "views": 27308,
+    "views": 27313,
     "followers": 31
    }
   }
@@ -1962,29 +1962,6 @@
    ],
    "facebook": [
     2074,
-    23,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T11:42:57Z",
-   "youtube": [
-    8129,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13326,
-    576,
-    15
-   ],
-   "facebook": [
-    2077,
     23,
     4
    ]
@@ -5021,6 +4998,29 @@
    ],
    "facebook": [
     27308,
+    227,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T11:42:57Z",
+   "youtube": [
+    15347,
+    218,
+    35
+   ],
+   "tiktok": [
+    1967,
+    115,
+    0
+   ],
+   "instagram": [
+    22895,
+    820,
+    18
+   ],
+   "facebook": [
+    27313,
     227,
     31
    ]
