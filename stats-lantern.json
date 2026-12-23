@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T04:22:57Z",
+ "checked": "2026-12-23T04:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 34,
-   "updated": "2026-12-23T04:22:57Z",
+   "updated": "2026-12-23T04:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T04:22:57Z",
+   "updated": "2026-12-23T04:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T04:22:57Z",
+   "updated": "2026-12-23T04:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,7 +269,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 670,
+     "views": 673,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -289,10 +289,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
-     "views": 2323,
+     "views": 2328,
      "likes": 63,
      "comments": 0,
-     "since_yesterday": 1425
+     "since_yesterday": 1430
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 25,
-   "updated": "2026-12-23T04:22:57Z",
+   "updated": "2026-12-23T04:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -407,8 +407,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5542,
-     "likes": 47,
+     "views": 5574,
+     "likes": 48,
      "comments": 0,
      "since_yesterday": null
     },
@@ -417,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5173,
+     "views": 5185,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 4938
+     "since_yesterday": 4950
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -437,10 +437,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6536,
+     "views": 6538,
      "likes": 73,
      "comments": 0,
-     "since_yesterday": 6248
+     "since_yesterday": 6250
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -603,11 +603,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 22854,
+    "views": 22862,
     "followers": 18
    },
    "facebook": {
-    "views": 21456,
+    "views": 21502,
     "followers": 25
    }
   }
@@ -1782,29 +1782,6 @@
    ],
    "facebook": [
     2016,
-    20,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T04:42:57Z",
-   "youtube": [
-    7809,
-    120,
-    16
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13290,
-    574,
-    15
-   ],
-   "facebook": [
-    2021,
     20,
     4
    ]
@@ -5026,6 +5003,29 @@
    "facebook": [
     21456,
     185,
+    25
+   ]
+  },
+  {
+   "t": "2026-12-23T04:42:57Z",
+   "youtube": [
+    14707,
+    211,
+    34
+   ],
+   "tiktok": [
+    1962,
+    115,
+    0
+   ],
+   "instagram": [
+    22862,
+    820,
+    18
+   ],
+   "facebook": [
+    21502,
+    186,
     25
    ]
   }
