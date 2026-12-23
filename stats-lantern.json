@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T11:42:57Z",
+ "checked": "2026-12-23T11:57:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 35,
-   "updated": "2026-12-23T11:42:57Z",
+   "updated": "2026-12-23T11:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1348,
+     "views": 1350,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 288
+     "since_yesterday": 290
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T11:42:57Z",
+   "updated": "2026-12-23T11:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 202,
+     "views": 203,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T11:42:57Z",
+   "updated": "2026-12-23T11:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,10 +269,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 701,
+     "views": 704,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 27
+     "since_yesterday": 30
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T11:42:57Z",
+   "updated": "2026-12-23T11:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,20 +397,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5837,
+     "views": 5839,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5606
+     "since_yesterday": 5608
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5676,
+     "views": 5678,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 83
+     "since_yesterday": 85
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -437,10 +437,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6561,
+     "views": 6562,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 22
+     "since_yesterday": 23
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -614,19 +614,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 15347,
+    "views": 15349,
     "followers": 35
    },
    "tiktok": {
-    "views": 1967,
+    "views": 1968,
     "followers": 0
    },
    "instagram": {
-    "views": 22895,
+    "views": 22898,
     "followers": 18
    },
    "facebook": {
-    "views": 27313,
+    "views": 27318,
     "followers": 31
    }
   }
@@ -1990,29 +1990,6 @@
    ]
   },
   {
-   "t": "2026-12-21T12:42:57Z",
-   "youtube": [
-    8130,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13331,
-    577,
-    15
-   ],
-   "facebook": [
-    2080,
-    24,
-    4
-   ]
-  },
-  {
    "t": "2026-12-21T13:02:57Z",
    "youtube": [
     8131,
@@ -2031,52 +2008,6 @@
    ],
    "facebook": [
     2081,
-    24,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T13:22:57Z",
-   "youtube": [
-    8135,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13331,
-    577,
-    15
-   ],
-   "facebook": [
-    2081,
-    24,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T13:42:57Z",
-   "youtube": [
-    8131,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13333,
-    577,
-    15
-   ],
-   "facebook": [
-    2082,
     24,
     4
    ]
@@ -5021,6 +4952,29 @@
    ],
    "facebook": [
     27313,
+    227,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T11:57:57Z",
+   "youtube": [
+    15349,
+    218,
+    35
+   ],
+   "tiktok": [
+    1968,
+    115,
+    0
+   ],
+   "instagram": [
+    22898,
+    820,
+    18
+   ],
+   "facebook": [
+    27318,
     227,
     31
    ]
