@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T14:04:27Z",
+ "checked": "2026-12-23T14:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-23T14:04:27Z",
+   "updated": "2026-12-23T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1121,
+     "views": 1118,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 14
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -63,10 +63,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1441,
+     "views": 1437,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 303
+     "since_yesterday": 299
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T14:04:27Z",
+   "updated": "2026-12-23T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,7 +271,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T14:04:27Z",
+   "updated": "2026-12-23T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -279,8 +279,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 1921,
-     "likes": 33,
+     "views": 2138,
+     "likes": 41,
      "comments": 0,
      "since_yesterday": null
     },
@@ -289,10 +289,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 737,
+     "views": 747,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 63
+     "since_yesterday": 73
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -409,7 +409,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T14:04:27Z",
+   "updated": "2026-12-23T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -417,7 +417,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 274,
+     "views": 281,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -437,20 +437,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5680,
+     "views": 5681,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 87
+     "since_yesterday": 88
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5256,
+     "views": 5259,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 63
+     "since_yesterday": 66
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -644,7 +644,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16297,
+    "views": 16290,
     "followers": 39
    },
    "tiktok": {
@@ -652,11 +652,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 24894,
+    "views": 25121,
     "followers": 18
    },
    "facebook": {
-    "views": 27623,
+    "views": 27634,
     "followers": 31
    }
   }
@@ -2062,29 +2062,6 @@
    "facebook": [
     2262,
     25,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T14:22:57Z",
-   "youtube": [
-    8140,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13338,
-    577,
-    15
-   ],
-   "facebook": [
-    2495,
-    28,
     4
    ]
   },
@@ -5028,6 +5005,29 @@
    ],
    "facebook": [
     27623,
+    230,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T14:22:57Z",
+   "youtube": [
+    16290,
+    248,
+    39
+   ],
+   "tiktok": [
+    1970,
+    115,
+    0
+   ],
+   "instagram": [
+    25121,
+    864,
+    18
+   ],
+   "facebook": [
+    27634,
     230,
     31
    ]
