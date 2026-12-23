@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T14:42:57Z",
+ "checked": "2026-12-23T15:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 40,
-   "updated": "2026-12-23T14:42:57Z",
+   "updated": "2026-12-23T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 933,
+     "views": 980,
      "likes": 31,
      "comments": 0,
      "since_yesterday": null
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T14:42:57Z",
+   "updated": "2026-12-23T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,7 +271,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T14:42:57Z",
+   "updated": "2026-12-23T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -279,8 +279,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2258,
-     "likes": 43,
+     "views": 2273,
+     "likes": 44,
      "comments": 0,
      "since_yesterday": null
     },
@@ -289,10 +289,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 748,
-     "likes": 8,
+     "views": 750,
+     "likes": 9,
      "comments": 0,
-     "since_yesterday": 74
+     "since_yesterday": 76
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -409,7 +409,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T14:42:57Z",
+   "updated": "2026-12-23T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -417,7 +417,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 285,
+     "views": 293,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -427,20 +427,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5853,
+     "views": 5855,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5622
+     "since_yesterday": 5624
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5683,
+     "views": 5684,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 90
+     "since_yesterday": 91
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -467,10 +467,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6569,
+     "views": 6570,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 30
+     "since_yesterday": 31
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -644,7 +644,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16296,
+    "views": 16343,
     "followers": 40
    },
    "tiktok": {
@@ -652,11 +652,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25242,
+    "views": 25259,
     "followers": 19
    },
    "facebook": {
-    "views": 27646,
+    "views": 27658,
     "followers": 31
    }
   }
@@ -2084,29 +2084,6 @@
    ],
    "facebook": [
     2766,
-    29,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T15:22:59Z",
-   "youtube": [
-    8144,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13343,
-    577,
-    15
-   ],
-   "facebook": [
-    2796,
     29,
     4
    ]
@@ -5028,6 +5005,29 @@
    ],
    "facebook": [
     27646,
+    230,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T15:02:57Z",
+   "youtube": [
+    16343,
+    249,
+    40
+   ],
+   "tiktok": [
+    1970,
+    115,
+    0
+   ],
+   "instagram": [
+    25259,
+    868,
+    19
+   ],
+   "facebook": [
+    27658,
     230,
     31
    ]
