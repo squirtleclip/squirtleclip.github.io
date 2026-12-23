@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T18:42:58Z",
+ "checked": "2026-12-23T19:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-23T18:42:58Z",
+   "updated": "2026-12-23T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1256,
+     "views": 1258,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1119,
+     "views": 1118,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 14
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1342,
+     "views": 1341,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T18:42:58Z",
+   "updated": "2026-12-23T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -241,10 +241,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 208,
+     "views": 209,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T18:42:58Z",
+   "updated": "2026-12-23T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -299,20 +299,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 797,
+     "views": 800,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 123
+     "since_yesterday": 126
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1763,
+     "views": 1765,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 13
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -418,8 +418,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 31,
-   "updated": "2026-12-23T18:42:58Z",
+   "followers": 32,
+   "updated": "2026-12-23T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -427,8 +427,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 703,
-     "likes": 7,
+     "views": 999,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -658,16 +658,16 @@
     "followers": 39
    },
    "tiktok": {
-    "views": 2048,
+    "views": 2049,
     "followers": 0
    },
    "instagram": {
-    "views": 25351,
+    "views": 25356,
     "followers": 19
    },
    "facebook": {
-    "views": 28086,
-    "followers": 31
+    "views": 28382,
+    "followers": 32
    }
   }
  ],
@@ -5109,6 +5109,29 @@
     28086,
     234,
     31
+   ]
+  },
+  {
+   "t": "2026-12-23T19:02:58Z",
+   "youtube": [
+    16610,
+    247,
+    39
+   ],
+   "tiktok": [
+    2049,
+    117,
+    0
+   ],
+   "instagram": [
+    25356,
+    870,
+    19
+   ],
+   "facebook": [
+    28382,
+    238,
+    32
    ]
   }
  ]
