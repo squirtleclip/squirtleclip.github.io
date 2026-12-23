@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T02:02:57Z",
+ "checked": "2026-12-23T02:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 34,
-   "updated": "2026-12-23T02:02:57Z",
+   "updated": "2026-12-23T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 987,
+     "views": 1100,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -33,20 +33,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1053,
+     "views": 1058,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 293
+     "since_yesterday": 298
     },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1187,
+     "views": 1392,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 214
     },
     {
      "title": "I Found a Well Behind My House",
@@ -63,10 +63,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 1387,
+     "views": 1389,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 10
     },
     {
      "title": "He Asked for Two Blankets",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T02:02:57Z",
+   "updated": "2026-12-23T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T02:02:57Z",
+   "updated": "2026-12-23T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,7 +269,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 651,
+     "views": 652,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -388,8 +388,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 24,
-   "updated": "2026-12-23T02:02:57Z",
+   "followers": 25,
+   "updated": "2026-12-23T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 217,
+     "views": 220,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -407,7 +407,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5298,
+     "views": 5367,
      "likes": 45,
      "comments": 0,
      "since_yesterday": null
@@ -417,40 +417,40 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 1787,
-     "likes": 6,
+     "views": 2419,
+     "likes": 7,
      "comments": 0,
-     "since_yesterday": 1552
+     "since_yesterday": 2184
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1487010389591691/",
-     "views": 994,
+     "views": 995,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 752
+     "since_yesterday": 753
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6521,
+     "views": 6525,
      "likes": 73,
      "comments": 0,
-     "since_yesterday": 6233
+     "since_yesterday": 6237
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1160,
+     "views": 1161,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -595,7 +595,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 14292,
+    "views": 14617,
     "followers": 34
    },
    "tiktok": {
@@ -603,12 +603,12 @@
     "followers": 0
    },
    "instagram": {
-    "views": 22831,
+    "views": 22832,
     "followers": 18
    },
    "facebook": {
-    "views": 17781,
-    "followers": 24
+    "views": 18491,
+    "followers": 25
    }
   }
  ],
@@ -1736,29 +1736,6 @@
    ],
    "facebook": [
     1992,
-    20,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T02:22:57Z",
-   "youtube": [
-    7286,
-    118,
-    15
-   ],
-   "tiktok": [
-    1371,
-    96,
-    0
-   ],
-   "instagram": [
-    13273,
-    574,
-    15
-   ],
-   "facebook": [
-    1997,
     20,
     4
    ]
@@ -4981,6 +4958,29 @@
     17781,
     161,
     24
+   ]
+  },
+  {
+   "t": "2026-12-23T02:22:57Z",
+   "youtube": [
+    14617,
+    210,
+    34
+   ],
+   "tiktok": [
+    1958,
+    115,
+    0
+   ],
+   "instagram": [
+    22832,
+    820,
+    18
+   ],
+   "facebook": [
+    18491,
+    162,
+    25
    ]
   }
  ]
