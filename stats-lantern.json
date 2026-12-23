@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T19:02:58Z",
+ "checked": "2026-12-23T19:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-23T19:02:58Z",
+   "updated": "2026-12-23T19:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1118,
+     "views": 1120,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 16
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -103,10 +103,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1341,
+     "views": 1342,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T19:02:58Z",
+   "updated": "2026-12-23T19:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T19:02:58Z",
+   "updated": "2026-12-23T19:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 800,
+     "views": 802,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 126
+     "since_yesterday": 128
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 32,
-   "updated": "2026-12-23T19:02:58Z",
+   "updated": "2026-12-23T19:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -427,8 +427,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 999,
-     "likes": 11,
+     "views": 1320,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -654,7 +654,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16610,
+    "views": 16613,
     "followers": 39
    },
    "tiktok": {
@@ -662,11 +662,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25356,
+    "views": 25358,
     "followers": 19
    },
    "facebook": {
-    "views": 28382,
+    "views": 28703,
     "followers": 32
    }
   }
@@ -2186,29 +2186,6 @@
    ],
    "facebook": [
     2907,
-    31,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T19:22:57Z",
-   "youtube": [
-    8674,
-    126,
-    19
-   ],
-   "tiktok": [
-    1498,
-    100,
-    0
-   ],
-   "instagram": [
-    13702,
-    587,
-    16
-   ],
-   "facebook": [
-    2908,
     31,
     4
    ]
@@ -5131,6 +5108,29 @@
    "facebook": [
     28382,
     238,
+    32
+   ]
+  },
+  {
+   "t": "2026-12-23T19:22:58Z",
+   "youtube": [
+    16613,
+    247,
+    39
+   ],
+   "tiktok": [
+    2049,
+    117,
+    0
+   ],
+   "instagram": [
+    25358,
+    870,
+    19
+   ],
+   "facebook": [
+    28703,
+    245,
     32
    ]
   }
