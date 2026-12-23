@@ -1,22 +1,17 @@
 {
  "holder": {
-  "who": "Iris Explains It",
-  "what": "short 7: last three shots f2, f2c, f4b (about 25 min in all)",
-  "since": 1798066157,
-  "until": 1798067657
+  "who": "Lantern Legends",
+  "what": "filming Short 15, part 1 of 3",
+  "since": 1798067582,
+  "until": 1798070282
  },
  "guest": null,
  "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "filming Short 15",
-   "minutes": 105.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "crop Short: final export only",
    "minutes": 45.0
   }
  ],
- "checked": 1798066241
+ "checked": 1798067682
 }
