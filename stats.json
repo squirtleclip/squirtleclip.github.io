@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-23T23:44:17Z",
+ "checked": "2026-12-23T23:54:17Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 157,
-   "updated": "2026-12-23T23:44:17Z",
+   "updated": "2026-12-23T23:54:17Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 4466,
-     "likes": 137,
+     "views": 4468,
+     "likes": 146,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2145,
+     "views": 2146,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 1317
+     "since_yesterday": 1318
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -53,20 +53,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1371,
-     "likes": 26,
+     "views": 1395,
+     "likes": 27,
      "comments": 0,
-     "since_yesterday": 133
+     "since_yesterday": 157
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 27895,
+     "views": 27909,
      "likes": 356,
      "comments": 3,
-     "since_yesterday": 21125
+     "since_yesterday": 21139
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-23T23:44:17Z",
+   "updated": "2026-12-23T23:54:17Z",
    "failing": false,
    "videos": [
     {
@@ -601,7 +601,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-23T23:44:17Z",
+   "updated": "2026-12-23T23:54:17Z",
    "failing": false,
    "videos": [
     {
@@ -629,10 +629,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:05:24Z",
      "url": "https://www.instagram.com/reel/DhRMRgUhbeH/",
-     "views": 2099,
+     "views": 2100,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 35
+     "since_yesterday": 36
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12775,
+     "views": 12778,
      "likes": 190,
      "comments": 0,
-     "since_yesterday": 3543
+     "since_yesterday": 3546
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19112,
+     "views": 19113,
      "likes": 470,
      "comments": 0,
-     "since_yesterday": 1598
+     "since_yesterday": 1599
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -759,10 +759,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40953,
+     "views": 40954,
      "likes": 530,
      "comments": 0,
-     "since_yesterday": 332
+     "since_yesterday": 333
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -859,10 +859,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2365,
+     "views": 2367,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 11
+     "since_yesterday": 13
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-23T23:44:17Z",
+   "updated": "2026-12-23T23:54:17Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4782,
+     "views": 4786,
      "likes": 63,
      "comments": 0,
      "since_yesterday": null
@@ -947,20 +947,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 5327,
+     "views": 5328,
      "likes": 81,
      "comments": 0,
-     "since_yesterday": 503
+     "since_yesterday": 504
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5301,
+     "views": 5302,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 1744
+     "since_yesterday": 1745
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -987,10 +987,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5192,
+     "views": 5194,
      "likes": 83,
      "comments": 1,
-     "since_yesterday": 162
+     "since_yesterday": 164
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1067,10 +1067,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4946,
+     "views": 4948,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 30
+     "since_yesterday": 32
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -1313,7 +1313,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 221118,
+    "views": 221159,
     "followers": 157
    },
    "tiktok": {
@@ -1321,11 +1321,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 163864,
+    "views": 163872,
     "followers": 19
    },
    "facebook": {
-    "views": 109387,
+    "views": 109397,
     "followers": 74
    }
   }
@@ -2823,29 +2823,6 @@
    "facebook": [
     54069,
     552,
-    38
-   ]
-  },
-  {
-   "t": "2026-12-21T23:48:11Z",
-   "youtube": [
-    102594,
-    977,
-    57
-   ],
-   "tiktok": [
-    7316,
-    217,
-    4
-   ],
-   "instagram": [
-    109624,
-    1409,
-    12
-   ],
-   "facebook": [
-    54625,
-    561,
     38
    ]
   },
@@ -9446,6 +9423,29 @@
    ],
    "facebook": [
     109387,
+    1250,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-23T23:54:17Z",
+   "youtube": [
+    221159,
+    2924,
+    157
+   ],
+   "tiktok": [
+    14097,
+    425,
+    4
+   ],
+   "instagram": [
+    163872,
+    2385,
+    19
+   ],
+   "facebook": [
+    109397,
     1250,
     74
    ]
