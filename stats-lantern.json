@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T17:02:57Z",
+ "checked": "2026-12-23T17:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 40,
-   "updated": "2026-12-23T17:02:57Z",
+   "updated": "2026-12-23T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1235,
+     "views": 1229,
      "likes": 30,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1121,
+     "views": 1118,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 14
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -43,30 +43,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1358,
+     "views": 1359,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 298
+     "since_yesterday": 299
     },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1473,
+     "views": 1474,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "I Found a Well Behind My House",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1441,
+     "views": 1442,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 303
+     "since_yesterday": 304
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T17:02:57Z",
+   "updated": "2026-12-23T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T17:02:57Z",
+   "updated": "2026-12-23T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 772,
+     "views": 774,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 98
+     "since_yesterday": 100
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T17:02:57Z",
+   "updated": "2026-12-23T17:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -427,7 +427,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 320,
+     "views": 321,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -437,10 +437,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5858,
+     "views": 5859,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5627
+     "since_yesterday": 5628
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -477,10 +477,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6572,
+     "views": 6573,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 33
+     "since_yesterday": 34
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -654,7 +654,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16591,
+    "views": 16585,
     "followers": 40
    },
    "tiktok": {
@@ -662,11 +662,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25321,
+    "views": 25323,
     "followers": 19
    },
    "facebook": {
-    "views": 27693,
+    "views": 27696,
     "followers": 31
    }
   }
@@ -2135,29 +2135,6 @@
    ],
    "instagram": [
     13354,
-    578,
-    15
-   ],
-   "facebook": [
-    2893,
-    31,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T17:22:57Z",
-   "youtube": [
-    8135,
-    122,
-    17
-   ],
-   "tiktok": [
-    1374,
-    96,
-    0
-   ],
-   "instagram": [
-    13355,
     578,
     15
    ],
@@ -5084,6 +5061,29 @@
    ],
    "facebook": [
     27693,
+    231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T17:22:58Z",
+   "youtube": [
+    16585,
+    248,
+    40
+   ],
+   "tiktok": [
+    2048,
+    117,
+    0
+   ],
+   "instagram": [
+    25323,
+    869,
+    19
+   ],
+   "facebook": [
+    27696,
     231,
     31
    ]
