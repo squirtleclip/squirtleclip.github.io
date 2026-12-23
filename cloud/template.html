@@ -968,6 +968,7 @@ async function gpuBar() {
     <span class="gm">${stale ? `<span class="mute">No news from the old PC since ${t(g.checked || now)}</span>`
       : h ? `<b>${esc(h.who)}</b> <span class="mute">· ${esc(h.what)} · since ${t(h.since)}, ${left > 0 ? `about ${left} min left` : "running over its time"}</span>`
       : `<b>Free</b> <span class="mute">· nobody is using it</span>`}
+      ${!stale && h && g.guest ? `<div class="gq">Sharing the card: <b>${esc(g.guest.who)}</b> · ${esc(g.guest.what)} · until ${t(g.guest.until)}</div>` : ""}
       ${!stale && q.length ? `<div class="gq">Waiting: ${q.join(", ")}</div>` : ""}</span>`;
   el.hidden = false;
 }
