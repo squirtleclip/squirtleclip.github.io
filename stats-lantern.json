@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T19:22:58Z",
+ "checked": "2026-12-23T19:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-23T19:22:58Z",
+   "updated": "2026-12-23T19:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1120,
+     "views": 1121,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T19:22:58Z",
+   "updated": "2026-12-23T19:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T19:22:58Z",
+   "updated": "2026-12-23T19:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -289,7 +289,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2303,
+     "views": 2304,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 32,
-   "updated": "2026-12-23T19:22:58Z",
+   "updated": "2026-12-23T19:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -427,7 +427,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 1320,
+     "views": 1370,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -447,10 +447,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5687,
+     "views": 5688,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 94
+     "since_yesterday": 95
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -654,7 +654,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16613,
+    "views": 16614,
     "followers": 39
    },
    "tiktok": {
@@ -662,11 +662,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25358,
+    "views": 25359,
     "followers": 19
    },
    "facebook": {
-    "views": 28703,
+    "views": 28754,
     "followers": 32
    }
   }
@@ -2186,29 +2186,6 @@
    ],
    "facebook": [
     2907,
-    31,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T19:42:57Z",
-   "youtube": [
-    8865,
-    133,
-    20
-   ],
-   "tiktok": [
-    1543,
-    107,
-    0
-   ],
-   "instagram": [
-    14058,
-    601,
-    16
-   ],
-   "facebook": [
-    2925,
     31,
     4
    ]
@@ -5130,6 +5107,29 @@
    ],
    "facebook": [
     28703,
+    245,
+    32
+   ]
+  },
+  {
+   "t": "2026-12-23T19:42:58Z",
+   "youtube": [
+    16614,
+    247,
+    39
+   ],
+   "tiktok": [
+    2049,
+    117,
+    0
+   ],
+   "instagram": [
+    25359,
+    870,
+    19
+   ],
+   "facebook": [
+    28754,
     245,
     32
    ]
