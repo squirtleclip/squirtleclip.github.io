@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T16:42:57Z",
+ "checked": "2026-12-23T17:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 40,
-   "updated": "2026-12-23T16:42:57Z",
+   "updated": "2026-12-23T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1229,
+     "views": 1235,
      "likes": 30,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1118,
+     "views": 1121,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 17
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -43,30 +43,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1359,
+     "views": 1358,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 299
+     "since_yesterday": 298
     },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1474,
+     "views": 1473,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 22
+     "since_yesterday": 21
     },
     {
      "title": "I Found a Well Behind My House",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1442,
+     "views": 1441,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 304
+     "since_yesterday": 303
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T16:42:57Z",
+   "updated": "2026-12-23T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -151,7 +151,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722515417314446605",
-     "views": 77,
+     "views": 78,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T16:42:57Z",
+   "updated": "2026-12-23T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 765,
+     "views": 772,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 91
+     "since_yesterday": 98
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T16:42:57Z",
+   "updated": "2026-12-23T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -427,7 +427,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 315,
+     "views": 320,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -654,19 +654,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16585,
+    "views": 16591,
     "followers": 40
    },
    "tiktok": {
-    "views": 2047,
+    "views": 2048,
     "followers": 0
    },
    "instagram": {
-    "views": 25314,
+    "views": 25321,
     "followers": 19
    },
    "facebook": {
-    "views": 27688,
+    "views": 27693,
     "followers": 31
    }
   }
@@ -5061,6 +5061,29 @@
    ],
    "facebook": [
     27688,
+    231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T17:02:57Z",
+   "youtube": [
+    16591,
+    248,
+    40
+   ],
+   "tiktok": [
+    2048,
+    117,
+    0
+   ],
+   "instagram": [
+    25321,
+    869,
+    19
+   ],
+   "facebook": [
+    27693,
     231,
     31
    ]
