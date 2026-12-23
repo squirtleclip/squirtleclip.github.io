@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-22T23:42:57Z",
+ "checked": "2026-12-23T00:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 32,
-   "updated": "2026-12-22T23:42:57Z",
+   "updated": "2026-12-23T00:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 474,
-     "likes": 9,
+     "views": 706,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -83,10 +83,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1455,
+     "views": 1456,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-22T23:42:57Z",
+   "updated": "2026-12-23T00:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -141,7 +141,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722263921972776206",
-     "views": 86,
+     "views": 89,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-22T23:42:57Z",
+   "updated": "2026-12-23T00:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,8 +269,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 336,
-     "likes": 3,
+     "views": 573,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 20,
-   "updated": "2026-12-22T23:42:57Z",
+   "updated": "2026-12-23T00:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 9,
+     "views": 36,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -407,8 +407,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 281,
-     "likes": 3,
+     "views": 444,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -417,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 709,
+     "views": 725,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 474
+     "since_yesterday": 490
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -595,19 +595,19 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 13750,
+    "views": 13983,
     "followers": 32
    },
    "tiktok": {
-    "views": 1948,
+    "views": 1951,
     "followers": 0
    },
    "instagram": {
-    "views": 22515,
+    "views": 22752,
     "followers": 18
    },
    "facebook": {
-    "views": 11438,
+    "views": 11644,
     "followers": 20
    }
   }
@@ -4911,6 +4911,29 @@
    "facebook": [
     11438,
     116,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-23T00:02:57Z",
+   "youtube": [
+    13983,
+    203,
+    32
+   ],
+   "tiktok": [
+    1951,
+    115,
+    0
+   ],
+   "instagram": [
+    22752,
+    818,
+    18
+   ],
+   "facebook": [
+    11644,
+    117,
     20
    ]
   }
