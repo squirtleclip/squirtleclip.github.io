@@ -5,6 +5,7 @@
   "since": 1798064206,
   "until": 1798066912
  },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -17,5 +18,5 @@
    "minutes": 105.0
   }
  ],
- "checked": 1798064321
+ "checked": 1798065881
 }
