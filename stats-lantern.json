@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T01:42:57Z",
+ "checked": "2026-12-23T02:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 34,
-   "updated": "2026-12-23T01:42:57Z",
+   "updated": "2026-12-23T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 861,
+     "views": 987,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -23,7 +23,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1232,
+     "views": 1234,
      "likes": 17,
      "comments": 2,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1171,
+     "views": 1187,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": -7
+     "since_yesterday": 9
     },
     {
      "title": "I Found a Well Behind My House",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T01:42:57Z",
+   "updated": "2026-12-23T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T01:42:57Z",
+   "updated": "2026-12-23T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,7 +269,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 644,
+     "views": 651,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -299,10 +299,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2717,
+     "views": 2718,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 41
+     "since_yesterday": 42
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
@@ -388,8 +388,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 23,
-   "updated": "2026-12-23T01:42:57Z",
+   "followers": 24,
+   "updated": "2026-12-23T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 216,
+     "views": 217,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -407,8 +407,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 4838,
-     "likes": 41,
+     "views": 5298,
+     "likes": 45,
      "comments": 0,
      "since_yesterday": null
     },
@@ -417,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 1572,
-     "likes": 5,
+     "views": 1787,
+     "likes": 6,
      "comments": 0,
-     "since_yesterday": 1337
+     "since_yesterday": 1552
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -437,10 +437,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6518,
+     "views": 6521,
      "likes": 73,
      "comments": 0,
-     "since_yesterday": 6230
+     "since_yesterday": 6233
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -595,7 +595,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 14148,
+    "views": 14292,
     "followers": 34
    },
    "tiktok": {
@@ -603,12 +603,12 @@
     "followers": 0
    },
    "instagram": {
-    "views": 22823,
+    "views": 22831,
     "followers": 18
    },
    "facebook": {
-    "views": 17102,
-    "followers": 23
+    "views": 17781,
+    "followers": 24
    }
   }
  ],
@@ -4958,6 +4958,29 @@
     17102,
     156,
     23
+   ]
+  },
+  {
+   "t": "2026-12-23T02:02:57Z",
+   "youtube": [
+    14292,
+    210,
+    34
+   ],
+   "tiktok": [
+    1958,
+    115,
+    0
+   ],
+   "instagram": [
+    22831,
+    820,
+    18
+   ],
+   "facebook": [
+    17781,
+    161,
+    24
    ]
   }
  ]
