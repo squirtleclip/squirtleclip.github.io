@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T15:42:57Z",
+ "checked": "2026-12-23T16:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 40,
-   "updated": "2026-12-23T15:42:57Z",
+   "updated": "2026-12-23T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1223,
-     "likes": 31,
+     "views": 1235,
+     "likes": 30,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,30 +23,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1119,
+     "views": 1121,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 17
     },
     {
      "title": "The Doll I Won Was Warm",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1246,
+     "views": 1238,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": -4
     },
     {
      "title": "Don't Open Door 24",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1361,
+     "views": 1358,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 301
+     "since_yesterday": 298
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -63,10 +63,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1442,
+     "views": 1441,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 304
+     "since_yesterday": 303
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -143,7 +143,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T15:42:57Z",
+   "updated": "2026-12-23T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -151,8 +151,8 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722515417314446605",
-     "views": 25,
-     "likes": 0,
+     "views": 74,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -281,7 +281,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-23T15:42:57Z",
+   "updated": "2026-12-23T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -289,7 +289,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2294,
+     "views": 2295,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -299,10 +299,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 758,
+     "views": 762,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 84
+     "since_yesterday": 88
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -369,10 +369,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3040,
+     "views": 3041,
      "likes": 100,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -419,7 +419,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T15:42:57Z",
+   "updated": "2026-12-23T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -427,7 +427,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 302,
+     "views": 305,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -654,19 +654,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 16589,
+    "views": 16591,
     "followers": 40
    },
    "tiktok": {
-    "views": 1995,
+    "views": 2044,
     "followers": 0
    },
    "instagram": {
-    "views": 25301,
+    "views": 25307,
     "followers": 19
    },
    "facebook": {
-    "views": 27671,
+    "views": 27674,
     "followers": 31
    }
   }
@@ -5038,6 +5038,29 @@
    ],
    "facebook": [
     27671,
+    231,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T16:02:57Z",
+   "youtube": [
+    16591,
+    248,
+    40
+   ],
+   "tiktok": [
+    2044,
+    117,
+    0
+   ],
+   "instagram": [
+    25307,
+    868,
+    19
+   ],
+   "facebook": [
+    27674,
     231,
     31
    ]
