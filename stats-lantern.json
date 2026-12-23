@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T00:02:57Z",
+ "checked": "2026-12-23T00:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 32,
-   "updated": "2026-12-23T00:02:57Z",
+   "updated": "2026-12-23T00:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 706,
-     "likes": 13,
+     "views": 823,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,7 +23,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1219,
+     "views": 1234,
      "likes": 17,
      "comments": 2,
      "since_yesterday": null
@@ -93,10 +93,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1342,
+     "views": 1339,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 1
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T00:02:57Z",
+   "updated": "2026-12-23T00:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T00:02:57Z",
+   "updated": "2026-12-23T00:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,8 +269,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 573,
-     "likes": 4,
+     "views": 616,
+     "likes": 5,
      "comments": 0,
      "since_yesterday": null
     },
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 20,
-   "updated": "2026-12-23T00:02:57Z",
+   "updated": "2026-12-23T00:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,7 +397,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 36,
+     "views": 85,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -407,8 +407,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 444,
-     "likes": 4,
+     "views": 1301,
+     "likes": 9,
      "comments": 0,
      "since_yesterday": null
     },
@@ -417,10 +417,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 725,
+     "views": 745,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 490
+     "since_yesterday": 510
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -437,40 +437,40 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6499,
-     "likes": 72,
+     "views": 6509,
+     "likes": 73,
      "comments": 0,
-     "since_yesterday": 6211
+     "since_yesterday": 6221
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1157,
+     "views": 1158,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29653696730961370/",
-     "views": 254,
+     "views": 255,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1015102837881245/",
-     "views": 394,
+     "views": 395,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -595,7 +595,7 @@
   {
    "date": "2026-12-22",
    "youtube": {
-    "views": 13983,
+    "views": 14112,
     "followers": 32
    },
    "tiktok": {
@@ -603,11 +603,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 22752,
+    "views": 22795,
     "followers": 18
    },
    "facebook": {
-    "views": 11644,
+    "views": 12583,
     "followers": 20
    }
   }
@@ -1690,29 +1690,6 @@
    ],
    "facebook": [
     1973,
-    20,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T00:22:57Z",
-   "youtube": [
-    7283,
-    115,
-    15
-   ],
-   "tiktok": [
-    1370,
-    96,
-    0
-   ],
-   "instagram": [
-    13263,
-    574,
-    15
-   ],
-   "facebook": [
-    1975,
     20,
     4
    ]
@@ -4934,6 +4911,29 @@
    "facebook": [
     11644,
     117,
+    20
+   ]
+  },
+  {
+   "t": "2026-12-23T00:22:57Z",
+   "youtube": [
+    14112,
+    207,
+    32
+   ],
+   "tiktok": [
+    1951,
+    115,
+    0
+   ],
+   "instagram": [
+    22795,
+    819,
+    18
+   ],
+   "facebook": [
+    12583,
+    123,
     20
    ]
   }
