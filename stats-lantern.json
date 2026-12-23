@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-23T09:42:57Z",
+ "checked": "2026-12-23T09:57:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 35,
-   "updated": "2026-12-23T09:42:57Z",
+   "updated": "2026-12-23T09:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -133,7 +133,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-23T09:42:57Z",
+   "updated": "2026-12-23T09:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -261,7 +261,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 18,
-   "updated": "2026-12-23T09:42:57Z",
+   "updated": "2026-12-23T09:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -269,10 +269,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 694,
+     "views": 696,
      "likes": 6,
      "comments": 0,
-     "since_yesterday": 20
+     "since_yesterday": 22
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -389,7 +389,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 31,
-   "updated": "2026-12-23T09:42:57Z",
+   "updated": "2026-12-23T09:57:57Z",
    "failing": false,
    "videos": [
     {
@@ -397,20 +397,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5825,
+     "views": 5826,
      "likes": 36,
      "comments": 0,
-     "since_yesterday": 5594
+     "since_yesterday": 5595
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5671,
+     "views": 5673,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 78
+     "since_yesterday": 80
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -437,10 +437,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6555,
+     "views": 6556,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -622,11 +622,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 22887,
+    "views": 22889,
     "followers": 18
    },
    "facebook": {
-    "views": 27277,
+    "views": 27281,
     "followers": 31
    }
   }
@@ -1939,52 +1939,6 @@
    ],
    "facebook": [
     2068,
-    23,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T10:22:57Z",
-   "youtube": [
-    8120,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13313,
-    575,
-    15
-   ],
-   "facebook": [
-    2068,
-    23,
-    4
-   ]
-  },
-  {
-   "t": "2026-12-21T10:42:57Z",
-   "youtube": [
-    8128,
-    122,
-    17
-   ],
-   "tiktok": [
-    1373,
-    96,
-    0
-   ],
-   "instagram": [
-    13319,
-    576,
-    15
-   ],
-   "facebook": [
-    2071,
     23,
     4
    ]
@@ -5021,6 +4975,29 @@
    ],
    "facebook": [
     27277,
+    227,
+    31
+   ]
+  },
+  {
+   "t": "2026-12-23T09:57:57Z",
+   "youtube": [
+    15273,
+    219,
+    35
+   ],
+   "tiktok": [
+    1966,
+    115,
+    0
+   ],
+   "instagram": [
+    22889,
+    820,
+    18
+   ],
+   "facebook": [
+    27281,
     227,
     31
    ]
