@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "filming Short 15 draft 2, part 3 of 3",
-  "since": 1798129105,
-  "until": 1798131805
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 9 shot f1",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 88,
-  "peak": 92,
+  "busy": 86,
+  "peak": 97,
   "mem": 3.8,
   "total": 6.0,
-  "since": 1798130092
+  "since": 1798130321
  },
- "checked": 1798130321
+ "checked": 1798130655
 }
