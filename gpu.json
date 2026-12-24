@@ -5,7 +5,11 @@
   "since": 1798135917,
   "until": 1798136517
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Blender test shot frames 101 150",
+  "until": 1798137449
+ },
  "queue": [
   {
    "who": "Iris Explains It",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 16,
-  "peak": 16,
-  "mem": 1.1,
+  "busy": 32,
+  "peak": 32,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798135917
+  "since": 1798135949
  },
- "checked": 1798135949
+ "checked": 1798135961
 }
