@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "full-size test pictures",
+  "since": 1798148587,
+  "until": 1798149067
+ },
  "guest": null,
  "queue": [],
  "use": {
@@ -7,7 +12,7 @@
   "peak": 20,
   "mem": 1.5,
   "total": 6.0,
-  "since": 1798148442
+  "since": 1798148561
  },
- "checked": 1798148561
+ "checked": 1798148587
 }
