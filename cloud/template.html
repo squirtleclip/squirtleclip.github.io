@@ -973,18 +973,19 @@ async function gpuBar() {
       : h ? `<b>${esc(h.who)}</b> <span class="mute">· ${esc(h.what)} · since ${t(h.since)}, ${left > 0 ? `about ${left} min left` : "running over its time"}</span>`
       : `<b>Free</b> <span class="mute">· nobody is using it</span>`}
       ${!stale && h && g.guest ? `<div class="gq">Sharing the card: <b>${esc(g.guest.who)}</b> · ${esc(g.guest.what)} · until ${t(g.guest.until)}</div>` : ""}
-      ${!stale && q.length ? `<div class="gq">Waiting: ${q.join(", ")}</div>` : ""}</span>`;
+      ${!stale && q.length ? `<div class="gq">Waiting: ${q.join(", ")}</div>` : ""}
+      ${!stale && g.use ? `<div class="gq">Card use: <b>${g.use.busy}% busy</b> (peak ${g.use.peak}%) · ${g.use.mem} of ${g.use.total} GB memory · average since ${t(g.use.since)}</div>` : ""}</span>`;
   el.hidden = false;
   // also in the top bar: a dot on the tab of the channel using the card, and a line under "Updated"
   const PAGE = {"Squirtle Clips":"index.html", "Lantern Legends":"lantern.html", "Iris Explains It":"iris.html", "Cozy Rue":"rue.html", "Now You Have":"nyh.html"};
   document.querySelectorAll(".tabs a .gt").forEach(x => x.remove());
   for (const [w, cls] of stale ? [] : [[h, ""], [g.guest, "sh"]]) {
     const a = w && document.querySelector(`.tabs a[href^="${PAGE[w.who]}"]`);
-    if (a) a.insertAdjacentHTML("beforeend", `<span class="gt ${cls}" title="Using the graphics card"></span>`);
+    if (a) a.insertAdjacentHTML("beforeend", `<span class="gt ${cls}" title="${cls ? "Sharing the graphics card (guest)" : "Has the graphics card"}"></span>`);
   }
   let top = document.getElementById("gtop");
   if (!top) { document.getElementById("live").insertAdjacentHTML("beforeend", `<span class="gtop" id="gtop"></span>`); top = document.getElementById("gtop"); }
-  top.innerHTML = stale ? "Graphics card: no news" : `Graphics card: <b>${h ? esc(h.who) : "free"}</b>${h && g.guest ? ` + ${esc(g.guest.who)}` : ""}`;
+  top.innerHTML = stale ? "Graphics card: no news" : `Graphics card: <b>${h ? esc(h.who) : "free"}</b>${h && g.guest ? ` + ${esc(g.guest.who)}` : ""}${g.use ? ` · ${g.use.busy}% busy` : ""}`;
 }
 function renderDay() { hero(); moves(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
 header(); liveLine(); lastUp(); gpuBar(); setInterval(() => { liveLine(); lastUp(); gpuBar(); }, 30e3);
