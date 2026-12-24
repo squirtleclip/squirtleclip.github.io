@@ -5,18 +5,14 @@
   "since": 1798124775,
   "until": 1798125375
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "short 01 bucket shot render",
-  "until": 1798125925
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 66,
-  "peak": 66,
-  "mem": 5.3,
+  "busy": 52,
+  "peak": 75,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798124756
+  "since": 1798124775
  },
- "checked": 1798124775
+ "checked": 1798124847
 }
