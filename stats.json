@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T02:44:16Z",
+ "checked": "2026-12-24T02:54:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 158,
-   "updated": "2026-12-24T02:44:16Z",
+   "updated": "2026-12-24T02:54:16Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 6109,
+     "views": 6181,
      "likes": 190,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2325,
+     "views": 2341,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 1497
+     "since_yesterday": 1513
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -143,10 +143,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 1252,
+     "views": 1257,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 20
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T02:44:16Z",
+   "updated": "2026-12-24T02:54:16Z",
    "failing": false,
    "videos": [
     {
@@ -601,7 +601,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T02:44:16Z",
+   "updated": "2026-12-24T02:54:16Z",
    "failing": false,
    "videos": [
     {
@@ -619,10 +619,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5078,
+     "views": 5079,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 1589
+     "since_yesterday": 1590
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12800,
+     "views": 12802,
      "likes": 190,
      "comments": 0,
-     "since_yesterday": 3568
+     "since_yesterday": 3570
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19154,
+     "views": 19155,
      "likes": 472,
      "comments": 0,
-     "since_yesterday": 1640
+     "since_yesterday": 1641
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -759,10 +759,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40970,
+     "views": 40972,
      "likes": 530,
      "comments": 0,
-     "since_yesterday": 349
+     "since_yesterday": 351
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-24T02:44:16Z",
+   "updated": "2026-12-24T02:54:16Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4844,
+     "views": 4846,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -957,30 +957,30 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5310,
-     "likes": 67,
+     "views": 5311,
+     "likes": 68,
      "comments": 0,
-     "since_yesterday": 1753
+     "since_yesterday": 1754
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7044,
+     "views": 7045,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 290
+     "since_yesterday": 291
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7971,
+     "views": 7972,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 164
+     "since_yesterday": 165
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1007,10 +1007,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 5005,
+     "views": 5007,
      "likes": 93,
      "comments": 0,
-     "since_yesterday": 22
+     "since_yesterday": 24
     },
     {
      "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
@@ -1313,7 +1313,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 223310,
+    "views": 223403,
     "followers": 158
    },
    "tiktok": {
@@ -1321,11 +1321,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 163975,
+    "views": 163981,
     "followers": 19
    },
    "facebook": {
-    "views": 109551,
+    "views": 109558,
     "followers": 74
    }
   }
@@ -2893,29 +2893,6 @@
     56050,
     596,
     39
-   ]
-  },
-  {
-   "t": "2026-12-22T02:48:11Z",
-   "youtube": [
-    104979,
-    1004,
-    60
-   ],
-   "tiktok": [
-    7528,
-    231,
-    4
-   ],
-   "instagram": [
-    111692,
-    1438,
-    13
-   ],
-   "facebook": [
-    56245,
-    599,
-    40
    ]
   },
   {
@@ -9516,6 +9493,29 @@
    "facebook": [
     109551,
     1252,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-24T02:54:16Z",
+   "youtube": [
+    223403,
+    2972,
+    158
+   ],
+   "tiktok": [
+    14115,
+    425,
+    4
+   ],
+   "instagram": [
+    163981,
+    2387,
+    19
+   ],
+   "facebook": [
+    109558,
+    1253,
     74
    ]
   }
