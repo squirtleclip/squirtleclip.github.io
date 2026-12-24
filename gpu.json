@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager Short: live recording",
-  "since": 1798128748,
-  "until": 1798129648
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -20,10 +15,10 @@
  ],
  "use": {
   "busy": 38,
-  "peak": 39,
+  "peak": 38,
   "mem": 1.6,
   "total": 6.0,
-  "since": 1798128748
+  "since": 1798128881
  },
- "checked": 1798128881
+ "checked": 1798129094
 }
