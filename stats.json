@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T10:36:18Z",
+ "checked": "2026-12-24T10:46:18Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 159,
-   "updated": "2026-12-24T10:36:18Z",
+   "updated": "2026-12-24T10:46:18Z",
    "failing": false,
    "videos": [
     {
@@ -13,30 +13,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 1960,
-     "likes": 47,
+     "views": 1972,
+     "likes": 48,
      "comments": 0,
-     "since_yesterday": 1859
+     "since_yesterday": 1871
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 12576,
+     "views": 12656,
      "likes": 274,
      "comments": 0,
-     "since_yesterday": 5894
+     "since_yesterday": 5974
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 3385,
-     "likes": 41,
+     "views": 3396,
+     "likes": 40,
      "comments": 0,
-     "since_yesterday": 947
+     "since_yesterday": 958
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -313,7 +313,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T10:36:18Z",
+   "updated": "2026-12-24T10:46:18Z",
    "failing": false,
    "videos": [
     {
@@ -621,7 +621,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T10:36:18Z",
+   "updated": "2026-12-24T10:46:18Z",
    "failing": false,
    "videos": [
     {
@@ -629,10 +629,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1741,
+     "views": 1742,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 1739
+     "since_yesterday": 1740
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -689,10 +689,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12924,
+     "views": 12927,
      "likes": 192,
      "comments": 0,
-     "since_yesterday": 101
+     "since_yesterday": 104
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -709,10 +709,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19237,
+     "views": 19239,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 64
+     "since_yesterday": 66
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -929,7 +929,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 76,
-   "updated": "2026-12-24T10:36:18Z",
+   "updated": "2026-12-24T10:46:18Z",
    "failing": false,
    "videos": [
     {
@@ -937,10 +937,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 3150,
-     "likes": 46,
+     "views": 3191,
+     "likes": 47,
      "comments": 1,
-     "since_yesterday": 3144
+     "since_yesterday": 3185
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -997,10 +997,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5328,
+     "views": 5329,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -1097,10 +1097,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5095,
+     "views": 5096,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5635,
+     "views": 5636,
      "likes": 60,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -1372,7 +1372,7 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 233775,
+    "views": 233878,
     "followers": 159
    },
    "tiktok": {
@@ -1380,11 +1380,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 166066,
+    "views": 166072,
     "followers": 19
    },
    "facebook": {
-    "views": 112902,
+    "views": 112946,
     "followers": 76
    }
   }
@@ -3135,29 +3135,6 @@
    "facebook": [
     63889,
     698,
-    45
-   ]
-  },
-  {
-   "t": "2026-12-22T10:37:19Z",
-   "youtube": [
-    117281,
-    1405,
-    70
-   ],
-   "tiktok": [
-    8109,
-    270,
-    4
-   ],
-   "instagram": [
-    122520,
-    1714,
-    14
-   ],
-   "facebook": [
-    64645,
-    708,
     45
    ]
   },
@@ -9759,6 +9736,29 @@
    "facebook": [
     112902,
     1301,
+    76
+   ]
+  },
+  {
+   "t": "2026-12-24T10:46:18Z",
+   "youtube": [
+    233878,
+    3117,
+    159
+   ],
+   "tiktok": [
+    14430,
+    445,
+    4
+   ],
+   "instagram": [
+    166072,
+    2437,
+    19
+   ],
+   "facebook": [
+    112946,
+    1302,
     76
    ]
   }
