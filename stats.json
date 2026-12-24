@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T15:37:24Z",
+ "checked": "2026-12-24T15:47:24Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 164,
-   "updated": "2026-12-24T15:37:24Z",
+   "updated": "2026-12-24T15:47:24Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 208,
-     "likes": 7,
+     "views": 301,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,30 +23,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2367,
+     "views": 2377,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 2266
+     "since_yesterday": 2276
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 16466,
-     "likes": 293,
+     "views": 16528,
+     "likes": 295,
      "comments": 0,
-     "since_yesterday": 9784
+     "since_yesterday": 9846
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 4584,
+     "views": 4601,
      "likes": 62,
      "comments": 0,
-     "since_yesterday": 2146
+     "since_yesterday": 2163
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -323,7 +323,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T15:37:24Z",
+   "updated": "2026-12-24T15:47:24Z",
    "failing": false,
    "videos": [
     {
@@ -331,8 +331,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 7,
-     "likes": 1,
+     "views": 10,
+     "likes": 2,
      "comments": 1,
      "since_yesterday": null
     },
@@ -641,7 +641,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T15:37:24Z",
+   "updated": "2026-12-24T15:47:24Z",
    "failing": false,
    "videos": [
     {
@@ -649,8 +649,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 636,
-     "likes": 17,
+     "views": 1296,
+     "likes": 40,
      "comments": 1,
      "since_yesterday": null
     },
@@ -749,20 +749,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:40Z",
      "url": "https://www.instagram.com/reel/DhPKwP2B69-/",
-     "views": 2521,
+     "views": 2522,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "bro's wheat was done and mine was still grass 💀",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:00:49Z",
      "url": "https://www.instagram.com/reel/DhO0rwxBMm2/",
-     "views": 2379,
+     "views": 2381,
      "likes": 34,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "bro brought a wither to my obsidian vault 💀",
@@ -819,10 +819,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41089,
+     "views": 41090,
      "likes": 531,
      "comments": 0,
-     "since_yesterday": 94
+     "since_yesterday": 95
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -949,17 +949,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22756,
+     "views": 22758,
      "likes": 261,
      "comments": 2,
-     "since_yesterday": 30
+     "since_yesterday": 32
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 77,
-   "updated": "2026-12-24T15:37:24Z",
+   "updated": "2026-12-24T15:47:24Z",
    "failing": false,
    "videos": [
     {
@@ -967,7 +967,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 69,
+     "views": 96,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -977,20 +977,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 4773,
+     "views": 4792,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 4767
+     "since_yesterday": 4786
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4894,
+     "views": 4897,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 38
+     "since_yesterday": 41
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1037,20 +1037,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5342,
+     "views": 5343,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 27
+     "since_yesterday": 28
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7103,
+     "views": 7105,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 53
+     "since_yesterday": 55
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1412,19 +1412,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 239937,
+    "views": 240119,
     "followers": 164
    },
    "tiktok": {
-    "views": 14471,
+    "views": 14474,
     "followers": 4
    },
    "instagram": {
-    "views": 166901,
+    "views": 167567,
     "followers": 19
    },
    "facebook": {
-    "views": 114723,
+    "views": 114775,
     "followers": 77
    }
   }
@@ -3290,29 +3290,6 @@
    "facebook": [
     72363,
     820,
-    51
-   ]
-  },
-  {
-   "t": "2026-12-22T15:38:28Z",
-   "youtube": [
-    136006,
-    2029,
-    105
-   ],
-   "tiktok": [
-    8717,
-    293,
-    4
-   ],
-   "instagram": [
-    128714,
-    1851,
-    14
-   ],
-   "facebook": [
-    73388,
-    833,
     51
    ]
   },
@@ -9913,6 +9890,29 @@
    ],
    "facebook": [
     114723,
+    1320,
+    77
+   ]
+  },
+  {
+   "t": "2026-12-24T15:47:24Z",
+   "youtube": [
+    240119,
+    3191,
+    164
+   ],
+   "tiktok": [
+    14474,
+    449,
+    4
+   ],
+   "instagram": [
+    167567,
+    2478,
+    19
+   ],
+   "facebook": [
+    114775,
     1320,
     77
    ]
