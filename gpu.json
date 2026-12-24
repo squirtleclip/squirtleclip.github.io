@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 9 shot t6c",
-  "since": 1798131863,
-  "until": 1798132883
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Blender test shot frames 1 50",
@@ -13,10 +8,10 @@
  "queue": [],
  "use": {
   "busy": 98,
-  "peak": 98,
-  "mem": 3.0,
+  "peak": 99,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798131847
+  "since": 1798131863
  },
- "checked": 1798131863
+ "checked": 1798132062
 }
