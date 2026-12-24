@@ -10,13 +10,19 @@
   "what": "Blender test shot frames 101 150",
   "until": 1798137449
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "fact test and camera previews",
+   "minutes": 35.0
+  }
+ ],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.6,
+  "busy": 100,
+  "peak": 100,
+  "mem": 4.6,
   "total": 6.0,
-  "since": 1798135961
+  "since": 1798136064
  },
- "checked": 1798136064
+ "checked": 1798136201
 }
