@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager Short: camera exports 2",
-  "since": 1798130668,
-  "until": 1798131508
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 9 shot f1",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 70,
-  "peak": 72,
-  "mem": 2.8,
+  "busy": 65,
+  "peak": 82,
+  "mem": 4.0,
   "total": 6.0,
-  "since": 1798130668
+  "since": 1798130922
  },
- "checked": 1798130922
+ "checked": 1798131095
 }
