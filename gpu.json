@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 9 shot t4c",
+  "since": 1798131332,
+  "until": 1798131752
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 30,
-  "peak": 30,
-  "mem": 2.1,
+  "busy": 31,
+  "peak": 31,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798131144
+  "since": 1798131282
  },
- "checked": 1798131282
+ "checked": 1798131332
 }
