@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T22:28:16Z",
+ "checked": "2026-12-24T22:38:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-24T22:28:16Z",
+   "updated": "2026-12-24T22:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
      "views": 2127,
-     "likes": 81,
+     "likes": 83,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2296,
+     "views": 2308,
      "likes": 80,
      "comments": 0,
      "since_yesterday": null
@@ -43,20 +43,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2601,
+     "views": 2606,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 2500
+     "since_yesterday": 2505
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22098,
+     "views": 22132,
      "likes": 307,
      "comments": 1,
-     "since_yesterday": 15416
+     "since_yesterday": 15450
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -73,10 +73,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3424,
+     "views": 3427,
      "likes": 38,
      "comments": 1,
-     "since_yesterday": 84
+     "since_yesterday": 87
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -93,10 +93,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1543,
+     "views": 1544,
      "likes": 39,
      "comments": 0,
-     "since_yesterday": 128
+     "since_yesterday": 129
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T22:28:16Z",
+   "updated": "2026-12-24T22:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 248,
-     "likes": 17,
+     "views": 255,
+     "likes": 19,
      "comments": 1,
      "since_yesterday": null
     },
@@ -441,20 +441,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:57:05Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722142452588530975",
-     "views": 266,
+     "views": 267,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:09:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722099316281675038",
-     "views": 4848,
+     "views": 4849,
      "likes": 119,
      "comments": 3,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "flooded my base for protection and lost my best friend... Water does something different t",
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-24T22:28:16Z",
+   "updated": "2026-12-24T22:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -689,8 +689,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 2817,
-     "likes": 68,
+     "views": 2901,
+     "likes": 72,
      "comments": 4,
      "since_yesterday": null
     },
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 11961,
-     "likes": 439,
+     "views": 12146,
+     "likes": 444,
      "comments": 4,
      "since_yesterday": null
     },
@@ -799,10 +799,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19352,
+     "views": 19356,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 179
+     "since_yesterday": 183
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -879,10 +879,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41144,
+     "views": 41146,
      "likes": 532,
      "comments": 0,
-     "since_yesterday": 149
+     "since_yesterday": 151
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -909,10 +909,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 2316,
+     "views": 2318,
      "likes": 44,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Which gun would you pick?",
@@ -1019,7 +1019,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 87,
-   "updated": "2026-12-24T22:28:16Z",
+   "updated": "2026-12-24T22:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 1747,
-     "likes": 39,
+     "views": 1942,
+     "likes": 41,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 2124,
-     "likes": 48,
+     "views": 2221,
+     "likes": 50,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 3877,
-     "likes": 93,
+     "views": 3990,
+     "likes": 94,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5177,
+     "views": 5184,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5171
+     "since_yesterday": 5178
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1147,10 +1147,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5225,
+     "views": 5226,
      "likes": 83,
      "comments": 1,
-     "since_yesterday": 18
+     "since_yesterday": 19
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 252256,
+    "views": 252311,
     "followers": 171
    },
    "tiktok": {
-    "views": 15283,
+    "views": 15292,
     "followers": 6
    },
    "instagram": {
-    "views": 183188,
+    "views": 183465,
     "followers": 25
    },
    "facebook": {
-    "views": 122939,
+    "views": 123352,
     "followers": 87
    }
   }
@@ -3532,29 +3532,6 @@
     82732,
     940,
     57
-   ]
-  },
-  {
-   "t": "2026-12-22T22:29:27Z",
-   "youtube": [
-    159582,
-    2225,
-    114
-   ],
-   "tiktok": [
-    10629,
-    335,
-    4
-   ],
-   "instagram": [
-    144115,
-    2110,
-    17
-   ],
-   "facebook": [
-    83030,
-    946,
-    58
    ]
   },
   {
@@ -10155,6 +10132,29 @@
    "facebook": [
     122939,
     1504,
+    87
+   ]
+  },
+  {
+   "t": "2026-12-24T22:38:16Z",
+   "youtube": [
+    252311,
+    3407,
+    171
+   ],
+   "tiktok": [
+    15292,
+    497,
+    6
+   ],
+   "instagram": [
+    183465,
+    2999,
+    25
+   ],
+   "facebook": [
+    123352,
+    1509,
     87
    ]
   }
