@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T00:42:57Z",
+ "checked": "2026-12-24T01:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-24T00:42:57Z",
+   "updated": "2026-12-24T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1263,
+     "views": 1265,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1121,
+     "views": 1123,
      "likes": 19,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 19
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -53,30 +53,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1359,
+     "views": 1361,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 299
+     "since_yesterday": 301
     },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1473,
+     "views": 1475,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 23
     },
     {
      "title": "I Found a Well Behind My House",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1439,
+     "views": 1440,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 301
+     "since_yesterday": 302
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -93,10 +93,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1377,
+     "views": 1380,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 8
+     "since_yesterday": 11
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -113,10 +113,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1342,
+     "views": 1344,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 3
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-24T00:42:57Z",
+   "updated": "2026-12-24T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-24T00:42:57Z",
+   "updated": "2026-12-24T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -309,7 +309,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhTczyoSvMI/",
-     "views": 289,
+     "views": 292,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -319,7 +319,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2310,
+     "views": 2311,
      "likes": 44,
      "comments": 0,
      "since_yesterday": null
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 33,
-   "updated": "2026-12-24T00:42:57Z",
+   "updated": "2026-12-24T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -467,7 +467,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 1601,
+     "views": 1615,
      "likes": 23,
      "comments": 0,
      "since_yesterday": null
@@ -487,10 +487,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5691,
+     "views": 5694,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 98
+     "since_yesterday": 101
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -694,7 +694,7 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 17666,
+    "views": 17680,
     "followers": 42
    },
    "tiktok": {
@@ -702,11 +702,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25707,
+    "views": 25711,
     "followers": 19
    },
    "facebook": {
-    "views": 29237,
+    "views": 29254,
     "followers": 33
    }
   }
@@ -5285,6 +5285,29 @@
    ],
    "facebook": [
     29237,
+    253,
+    33
+   ]
+  },
+  {
+   "t": "2026-12-24T01:02:57Z",
+   "youtube": [
+    17680,
+    257,
+    42
+   ],
+   "tiktok": [
+    2076,
+    117,
+    0
+   ],
+   "instagram": [
+    25711,
+    875,
+    19
+   ],
+   "facebook": [
+    29254,
     253,
     33
    ]
