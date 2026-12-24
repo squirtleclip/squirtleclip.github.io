@@ -5,24 +5,20 @@
   "since": 1798125114,
   "until": 1798127814
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "09-color test pictures",
-  "until": 1798127131
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
-   "what": "villager Short: test and record",
-   "minutes": 35.0
+   "what": "villager Short: fact test and camera previews",
+   "minutes": 28.0
   }
  ],
  "use": {
-  "busy": 31,
+  "busy": 30,
   "peak": 31,
-  "mem": 1.4,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798126771
+  "since": 1798126808
  },
- "checked": 1798126808
+ "checked": 1798126883
 }
