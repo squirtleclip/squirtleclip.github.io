@@ -5,20 +5,18 @@
   "since": 1798142310,
   "until": 1798143510
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 9 shot f2",
-   "minutes": 11.0
-  }
- ],
- "use": {
-  "busy": 36,
-  "peak": 36,
-  "mem": 2.5,
-  "total": 6.0,
-  "since": 1798142355
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "short 9 shot f2",
+  "until": 1798143080
  },
- "checked": 1798142401
+ "queue": [],
+ "use": {
+  "busy": 51,
+  "peak": 51,
+  "mem": 2.7,
+  "total": 6.0,
+  "since": 1798142401
+ },
+ "checked": 1798142420
 }
