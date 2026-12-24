@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "exports lighting test",
-  "since": 1798142219,
-  "until": 1798142519
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "09-color test pictures",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 10,
-  "peak": 10,
-  "mem": 2.1,
+  "busy": 31,
+  "peak": 31,
+  "mem": 2.0,
   "total": 6.0,
   "since": 1798142282
  },
- "checked": 1798142290
+ "checked": 1798142294
 }
