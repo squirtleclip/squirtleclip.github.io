@@ -5,11 +5,7 @@
   "since": 1798151769,
   "until": 1798154289
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "10-integral test pictures",
-  "until": 1798152545
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 98,
-  "peak": 98,
-  "mem": 3.0,
+  "busy": 89,
+  "peak": 99,
+  "mem": 3.2,
   "total": 6.0,
-  "since": 1798151921
+  "since": 1798152005
  },
- "checked": 1798152005
+ "checked": 1798152156
 }
