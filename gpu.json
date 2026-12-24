@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "exports mob sight, golden light",
-  "since": 1798142310,
-  "until": 1798143510
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 9 shot f2",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 51,
-  "peak": 51,
-  "mem": 2.7,
+  "busy": 72,
+  "peak": 95,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798142401
+  "since": 1798142420
  },
- "checked": 1798142420
+ "checked": 1798142668
 }
