@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T07:15:24Z",
+ "checked": "2026-12-24T07:25:24Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 160,
-   "updated": "2026-12-24T07:15:24Z",
+   "updated": "2026-12-24T07:25:24Z",
    "failing": false,
    "videos": [
     {
@@ -13,30 +13,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 1084,
-     "likes": 41,
+     "views": 1132,
+     "likes": 43,
      "comments": 0,
-     "since_yesterday": 983
+     "since_yesterday": 1031
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 9527,
-     "likes": 256,
+     "views": 9719,
+     "likes": 260,
      "comments": 0,
-     "since_yesterday": 2845
+     "since_yesterday": 3037
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2805,
-     "likes": 36,
+     "views": 2874,
+     "likes": 37,
      "comments": 0,
-     "since_yesterday": 367
+     "since_yesterday": 436
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -313,7 +313,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T07:15:24Z",
+   "updated": "2026-12-24T07:25:24Z",
    "failing": false,
    "videos": [
     {
@@ -321,10 +321,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-24T04:45:03Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722726953387642143",
-     "views": 246,
+     "views": 250,
      "likes": 19,
      "comments": 2,
-     "since_yesterday": 226
+     "since_yesterday": 230
     },
     {
      "title": "Count the nuggets. How many would be on your floor?",
@@ -621,7 +621,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T07:15:24Z",
+   "updated": "2026-12-24T07:25:24Z",
    "failing": false,
    "videos": [
     {
@@ -629,10 +629,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1698,
+     "views": 1705,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 1696
+     "since_yesterday": 1703
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -709,10 +709,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19203,
+     "views": 19207,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 30
+     "since_yesterday": 34
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -919,17 +919,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22729,
+     "views": 22731,
      "likes": 261,
      "comments": 2,
-     "since_yesterday": 3
+     "since_yesterday": 5
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 75,
-   "updated": "2026-12-24T07:15:24Z",
+   "updated": "2026-12-24T07:25:24Z",
    "failing": false,
    "videos": [
     {
@@ -937,10 +937,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 1684,
-     "likes": 24,
+     "views": 1823,
+     "likes": 26,
      "comments": 1,
-     "since_yesterday": 1678
+     "since_yesterday": 1817
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1007,10 +1007,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7058,
+     "views": 7059,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1372,19 +1372,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 228693,
+    "views": 229002,
     "followers": 160
    },
    "tiktok": {
-    "views": 14400,
+    "views": 14404,
     "followers": 4
    },
    "instagram": {
-    "views": 165877,
+    "views": 165890,
     "followers": 19
    },
    "facebook": {
-    "views": 111351,
+    "views": 111491,
     "followers": 75
    }
   }
@@ -3066,29 +3066,6 @@
    "facebook": [
     58952,
     637,
-    41
-   ]
-  },
-  {
-   "t": "2026-12-22T07:16:29Z",
-   "youtube": [
-    111161,
-    1194,
-    68
-   ],
-   "tiktok": [
-    8005,
-    267,
-    4
-   ],
-   "instagram": [
-    117281,
-    1557,
-    13
-   ],
-   "facebook": [
-    59142,
-    640,
     41
    ]
   },
@@ -9690,6 +9667,29 @@
    "facebook": [
     111351,
     1278,
+    75
+   ]
+  },
+  {
+   "t": "2026-12-24T07:25:24Z",
+   "youtube": [
+    229002,
+    3093,
+    160
+   ],
+   "tiktok": [
+    14404,
+    444,
+    4
+   ],
+   "instagram": [
+    165890,
+    2436,
+    19
+   ],
+   "facebook": [
+    111491,
+    1280,
     75
    ]
   }
