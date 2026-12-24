@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T20:22:57Z",
+ "checked": "2026-12-24T20:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-24T20:22:57Z",
+   "updated": "2026-12-24T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1122,
+     "views": 1133,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/DsRP6LnXTJE",
-     "views": 1028,
+     "views": 1029,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": -16
+     "since_yesterday": -15
     },
     {
      "title": "My Neighbors Are Made of Cardboard",
@@ -43,20 +43,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1321,
+     "views": 1326,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 198
+     "since_yesterday": 203
     },
     {
      "title": "The Doll I Won Was Warm",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1248,
+     "views": 1242,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 8
+     "since_yesterday": 2
     },
     {
      "title": "Don't Open Door 24",
@@ -93,20 +93,20 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/1XYGsf6rkas",
-     "views": 1398,
+     "views": 1397,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 2
     },
     {
      "title": "He Asked for Two Blankets",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1382,
+     "views": 1387,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 7
     },
     {
      "title": "Don't Let Them In After Dark",
@@ -143,10 +143,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XV47F9sD5hU",
-     "views": 1491,
+     "views": 1490,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-24T20:22:57Z",
+   "updated": "2026-12-24T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 21,
-   "updated": "2026-12-24T20:22:57Z",
+   "updated": "2026-12-24T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -329,8 +329,8 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 2722,
-     "likes": 88,
+     "views": 2822,
+     "likes": 90,
      "comments": 0,
      "since_yesterday": null
     },
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 34,
-   "updated": "2026-12-24T20:22:57Z",
+   "updated": "2026-12-24T20:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -487,7 +487,7 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 191,
+     "views": 196,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -753,7 +753,7 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 19015,
+    "views": 19029,
     "followers": 47
    },
    "tiktok": {
@@ -761,11 +761,11 @@
     "followers": 1
    },
    "instagram": {
-    "views": 28650,
+    "views": 28750,
     "followers": 21
    },
    "facebook": {
-    "views": 29756,
+    "views": 29761,
     "followers": 34
    }
   }
@@ -2860,29 +2860,6 @@
    ],
    "facebook": [
     10990,
-    110,
-    19
-   ]
-  },
-  {
-   "t": "2026-12-22T20:42:57Z",
-   "youtube": [
-    13269,
-    189,
-    29
-   ],
-   "tiktok": [
-    1862,
-    115,
-    0
-   ],
-   "instagram": [
-    21924,
-    808,
-    18
-   ],
-   "facebook": [
-    11012,
     110,
     19
    ]
@@ -5528,6 +5505,29 @@
    ],
    "facebook": [
     29756,
+    265,
+    34
+   ]
+  },
+  {
+   "t": "2026-12-24T20:42:57Z",
+   "youtube": [
+    19029,
+    275,
+    47
+   ],
+   "tiktok": [
+    2175,
+    123,
+    1
+   ],
+   "instagram": [
+    28750,
+    969,
+    21
+   ],
+   "facebook": [
+    29761,
     265,
     34
    ]
