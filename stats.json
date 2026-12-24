@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T21:28:15Z",
+ "checked": "2026-12-24T21:38:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 170,
-   "updated": "2026-12-24T21:28:15Z",
+   "followers": 171,
+   "updated": "2026-12-24T21:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 1586,
-     "likes": 35,
+     "views": 1797,
+     "likes": 47,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,8 +33,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2174,
-     "likes": 78,
+     "views": 2188,
+     "likes": 79,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,40 +43,40 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2577,
+     "views": 2581,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 2476
+     "since_yesterday": 2480
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 21856,
+     "views": 21922,
      "likes": 307,
      "comments": 1,
-     "since_yesterday": 15174
+     "since_yesterday": 15240
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5092,
+     "views": 5095,
      "likes": 70,
      "comments": 0,
-     "since_yesterday": 2654
+     "since_yesterday": 2657
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3415,
+     "views": 3417,
      "likes": 35,
      "comments": 1,
-     "since_yesterday": 75
+     "since_yesterday": 77
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -133,10 +133,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:25Z",
      "url": "https://youtube.com/shorts/r-iP8syOf9o",
-     "views": 1496,
+     "views": 1502,
      "likes": 32,
      "comments": 0,
-     "since_yesterday": 66
+     "since_yesterday": 72
     },
     {
      "title": "Your Wheat Farm Is Growing at Half Speed in Minecraft",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T21:28:15Z",
+   "updated": "2026-12-24T21:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 165,
-     "likes": 9,
+     "views": 188,
+     "likes": 12,
      "comments": 1,
      "since_yesterday": null
     },
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 245,
+     "views": 246,
      "likes": 16,
      "comments": 1,
      "since_yesterday": null
@@ -661,10 +661,10 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 764,
+     "views": 765,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-24T21:28:15Z",
+   "updated": "2026-12-24T21:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -689,9 +689,9 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 1944,
-     "likes": 41,
-     "comments": 3,
+     "views": 2205,
+     "likes": 46,
+     "comments": 4,
      "since_yesterday": null
     },
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 10893,
-     "likes": 392,
+     "views": 11093,
+     "likes": 403,
      "comments": 4,
      "since_yesterday": null
     },
@@ -719,10 +719,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1773,
+     "views": 1774,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 1771
+     "since_yesterday": 1772
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -779,10 +779,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 13032,
+     "views": 13034,
      "likes": 194,
      "comments": 0,
-     "since_yesterday": 209
+     "since_yesterday": 211
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -989,10 +989,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7491,
+     "views": 7492,
      "likes": 55,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊",
@@ -1019,7 +1019,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 84,
-   "updated": "2026-12-24T21:28:15Z",
+   "updated": "2026-12-24T21:38:16Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 665,
-     "likes": 16,
+     "views": 800,
+     "likes": 20,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1774,
-     "likes": 37,
+     "views": 1857,
+     "likes": 38,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 3160,
-     "likes": 76,
+     "views": 3294,
+     "likes": 79,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5126,
+     "views": 5135,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 5120
+     "since_yesterday": 5129
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7124,
+     "views": 7125,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 74
+     "since_yesterday": 75
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1147,10 +1147,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5221,
+     "views": 5223,
      "likes": 83,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 16
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1337,10 +1337,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4938,
+     "views": 4939,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 251256,
-    "followers": 170
+    "views": 251562,
+    "followers": 171
    },
    "tiktok": {
-    "views": 15187,
+    "views": 15212,
     "followers": 6
    },
    "instagram": {
-    "views": 181199,
+    "views": 181664,
     "followers": 25
    },
    "facebook": {
-    "views": 120721,
+    "views": 121086,
     "followers": 84
    }
   }
@@ -3508,29 +3508,6 @@
    "facebook": [
     81356,
     925,
-    57
-   ]
-  },
-  {
-   "t": "2026-12-22T21:29:28Z",
-   "youtube": [
-    155705,
-    2232,
-    114
-   ],
-   "tiktok": [
-    10131,
-    320,
-    4
-   ],
-   "instagram": [
-    143149,
-    2094,
-    15
-   ],
-   "facebook": [
-    81806,
-    933,
     57
    ]
   },
@@ -10132,6 +10109,29 @@
    "facebook": [
     120721,
     1452,
+    84
+   ]
+  },
+  {
+   "t": "2026-12-24T21:38:16Z",
+   "youtube": [
+    251562,
+    3367,
+    171
+   ],
+   "tiktok": [
+    15212,
+    489,
+    6
+   ],
+   "instagram": [
+    181664,
+    2931,
+    25
+   ],
+   "facebook": [
+    121086,
+    1460,
     84
    ]
   }
