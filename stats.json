@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T21:48:15Z",
+ "checked": "2026-12-24T21:58:15Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-24T21:48:15Z",
+   "updated": "2026-12-24T21:58:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 2072,
-     "likes": 68,
+     "views": 2126,
+     "likes": 72,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,7 +23,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:49Z",
      "url": "https://youtube.com/shorts/AOJ4RPo7CEI",
-     "views": 1203,
+     "views": 1199,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2205,
+     "views": 2229,
      "likes": 79,
      "comments": 0,
      "since_yesterday": null
@@ -43,30 +43,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2584,
+     "views": 2589,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 2483
+     "since_yesterday": 2488
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 21955,
-     "likes": 308,
+     "views": 22014,
+     "likes": 306,
      "comments": 1,
-     "since_yesterday": 15273
+     "since_yesterday": 15332
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5095,
+     "views": 5096,
      "likes": 69,
      "comments": 0,
-     "since_yesterday": 2657
+     "since_yesterday": 2658
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -94,7 +94,7 @@
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
      "views": 1543,
-     "likes": 38,
+     "likes": 39,
      "comments": 0,
      "since_yesterday": 128
     },
@@ -103,20 +103,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 28108,
+     "views": 28125,
      "likes": 363,
      "comments": 3,
-     "since_yesterday": 96
+     "since_yesterday": 113
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31288,
+     "views": 31285,
      "likes": 315,
      "comments": 1,
-     "since_yesterday": 46
+     "since_yesterday": 43
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -143,40 +143,40 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6811,
+     "views": 6808,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 312
+     "since_yesterday": 309
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 1547,
+     "views": 1553,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 389
+     "since_yesterday": 395
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:07:35Z",
      "url": "https://youtube.com/shorts/BIrz57H68FI",
-     "views": 1205,
+     "views": 1203,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 7
     },
     {
      "title": "Which Block Saves You From a 100 Block Fall? (Minecraft Tier List)",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 8817,
+     "views": 8823,
      "likes": 85,
      "comments": 2,
-     "since_yesterday": 161
+     "since_yesterday": 167
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -243,10 +243,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:47:01Z",
      "url": "https://youtube.com/shorts/b3ryN1g50lM",
-     "views": 15502,
+     "views": 15503,
      "likes": 135,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T21:48:15Z",
+   "updated": "2026-12-24T21:58:15Z",
    "failing": false,
    "videos": [
     {
@@ -351,7 +351,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 202,
+     "views": 218,
      "likes": 14,
      "comments": 1,
      "since_yesterday": null
@@ -361,7 +361,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 269,
+     "views": 270,
      "likes": 12,
      "comments": 1,
      "since_yesterday": null
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-24T21:48:15Z",
+   "updated": "2026-12-24T21:58:15Z",
    "failing": false,
    "videos": [
     {
@@ -689,8 +689,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 2319,
-     "likes": 50,
+     "views": 2385,
+     "likes": 51,
      "comments": 4,
      "since_yesterday": null
     },
@@ -699,7 +699,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1869,
+     "views": 1874,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 11245,
-     "likes": 409,
+     "views": 11416,
+     "likes": 416,
      "comments": 4,
      "since_yesterday": null
     },
@@ -719,10 +719,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1774,
+     "views": 1776,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 1772
+     "since_yesterday": 1774
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -759,10 +759,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:02:31Z",
      "url": "https://www.instagram.com/reel/DhQ3UCVBiQg/",
-     "views": 1988,
+     "views": 1989,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "i went invisible to rob my friend 💀",
@@ -799,10 +799,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19346,
+     "views": 19348,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 173
+     "since_yesterday": 175
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1019,7 +1019,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 85,
-   "updated": "2026-12-24T21:48:15Z",
+   "updated": "2026-12-24T21:58:15Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 933,
-     "likes": 21,
+     "views": 1058,
+     "likes": 24,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1948,
-     "likes": 41,
+     "views": 2001,
+     "likes": 44,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 3408,
-     "likes": 82,
+     "views": 3519,
+     "likes": 85,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5145,
+     "views": 5147,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 5139
+     "since_yesterday": 5141
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1127,20 +1127,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7126,
+     "views": 7127,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 76
+     "since_yesterday": 77
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8034,
+     "views": 8035,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 55
+     "since_yesterday": 56
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1277,10 +1277,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4244,
+     "views": 4245,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 5023,
+     "views": 5024,
      "likes": 46,
      "comments": 2,
-     "since_yesterday": 22
+     "since_yesterday": 23
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 251890,
+    "views": 252051,
     "followers": 171
    },
    "tiktok": {
-    "views": 15227,
+    "views": 15244,
     "followers": 6
    },
    "instagram": {
-    "views": 181938,
+    "views": 182185,
     "followers": 25
    },
    "facebook": {
-    "views": 121437,
+    "views": 121732,
     "followers": 85
    }
   }
@@ -3508,29 +3508,6 @@
    "facebook": [
     81356,
     925,
-    57
-   ]
-  },
-  {
-   "t": "2026-12-22T21:49:28Z",
-   "youtube": [
-    157033,
-    2235,
-    114
-   ],
-   "tiktok": [
-    10242,
-    323,
-    4
-   ],
-   "instagram": [
-    143522,
-    2101,
-    15
-   ],
-   "facebook": [
-    82278,
-    936,
     57
    ]
   },
@@ -10132,6 +10109,29 @@
    "facebook": [
     121437,
     1467,
+    85
+   ]
+  },
+  {
+   "t": "2026-12-24T21:58:15Z",
+   "youtube": [
+    252051,
+    3392,
+    171
+   ],
+   "tiktok": [
+    15244,
+    491,
+    6
+   ],
+   "instagram": [
+    182185,
+    2949,
+    25
+   ],
+   "facebook": [
+    121732,
+    1476,
     85
    ]
   }
