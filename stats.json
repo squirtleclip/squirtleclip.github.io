@@ -1,62 +1,72 @@
 {
  "label": "",
- "checked": "2026-12-24T14:57:23Z",
+ "checked": "2026-12-24T15:07:23Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 162,
-   "updated": "2026-12-24T14:57:23Z",
+   "followers": 163,
+   "updated": "2026-12-24T15:07:23Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Every Minecraft Pet Has a Secret Power",
+     "posted": "2026-12-24",
+     "posted_at": "2026-12-24T14:57:36Z",
+     "url": "https://youtube.com/shorts/dYkB8jEvQ18",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2328,
+     "views": 2342,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 2227
+     "since_yesterday": 2241
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 16048,
-     "likes": 288,
+     "views": 16157,
+     "likes": 289,
      "comments": 0,
-     "since_yesterday": 9366
+     "since_yesterday": 9475
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 4439,
+     "views": 4489,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 2001
+     "since_yesterday": 2051
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3372,
+     "views": 3380,
      "likes": 30,
      "comments": 1,
-     "since_yesterday": 32
+     "since_yesterday": 40
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1043,
-     "likes": 10,
+     "views": 1044,
+     "likes": 11,
      "comments": 2,
-     "since_yesterday": 27
+     "since_yesterday": 28
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -64,7 +74,7 @@
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
      "views": 1527,
-     "likes": 34,
+     "likes": 36,
      "comments": 0,
      "since_yesterday": 112
     },
@@ -73,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 28121,
-     "likes": 361,
+     "views": 28130,
+     "likes": 363,
      "comments": 3,
-     "since_yesterday": 109
+     "since_yesterday": 118
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -103,30 +113,30 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:25Z",
      "url": "https://youtube.com/shorts/r-iP8syOf9o",
-     "views": 1489,
+     "views": 1488,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 59
+     "since_yesterday": 58
     },
     {
      "title": "Your Wheat Farm Is Growing at Half Speed in Minecraft",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6665,
+     "views": 6725,
      "likes": 172,
      "comments": 0,
-     "since_yesterday": 166
+     "since_yesterday": 226
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 1474,
+     "views": 1442,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 316
+     "since_yesterday": 284
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
@@ -143,10 +153,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 8755,
+     "views": 8760,
      "likes": 85,
      "comments": 2,
-     "since_yesterday": 99
+     "since_yesterday": 104
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -173,10 +183,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 28097,
+     "views": 28098,
      "likes": 540,
      "comments": 3,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -313,9 +323,19 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T14:57:23Z",
+   "updated": "2026-12-24T15:07:23Z",
    "failing": false,
    "videos": [
+    {
+     "title": "gave my fox a sword and now i have no chickens every pet in minecraft has its own power an",
+     "posted": "2026-12-24",
+     "posted_at": "2026-12-24T15:04:19Z",
+     "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "since_yesterday": null
+    },
     {
      "title": "been making bread this whole time for nothing 80 of every crop, and we counted every bite ",
      "posted": "2026-12-23",
@@ -501,10 +521,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 189,
+     "views": 190,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -621,9 +641,19 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T14:57:23Z",
+   "updated": "2026-12-24T15:07:23Z",
    "failing": false,
    "videos": [
+    {
+     "title": "gave my fox a sword and now i have no chickens 🐔",
+     "posted": "2026-12-24",
+     "posted_at": "2026-12-24T15:00:39Z",
+     "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
+     "views": 0,
+     "likes": 0,
+     "comments": 1,
+     "since_yesterday": null
+    },
     {
      "title": "been making bread this whole time for nothing 🍞",
      "posted": "2026-12-24",
@@ -709,10 +739,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19278,
+     "views": 19282,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 105
+     "since_yesterday": 109
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -919,28 +949,38 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22752,
+     "views": 22753,
      "likes": 261,
      "comments": 2,
-     "since_yesterday": 26
+     "since_yesterday": 27
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 77,
-   "updated": "2026-12-24T14:57:23Z",
+   "updated": "2026-12-24T15:07:23Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
+     "posted": "2026-12-24",
+     "posted_at": "2026-12-24T15:01:17Z",
+     "url": "https://www.facebook.com/reel/1187983823686476/",
+     "views": 2,
+     "likes": 0,
+     "comments": 1,
+     "since_yesterday": null
+    },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 4717,
+     "views": 4736,
      "likes": 63,
      "comments": 1,
-     "since_yesterday": 4711
+     "since_yesterday": 4730
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1372,19 +1412,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 239075,
-    "followers": 162
+    "views": 239299,
+    "followers": 163
    },
    "tiktok": {
-    "views": 14454,
+    "views": 14455,
     "followers": 4
    },
    "instagram": {
-    "views": 166245,
+    "views": 166250,
     "followers": 19
    },
    "facebook": {
-    "views": 114587,
+    "views": 114608,
     "followers": 77
    }
   }
@@ -3228,29 +3268,6 @@
     70493,
     796,
     49
-   ]
-  },
-  {
-   "t": "2026-12-22T14:58:29Z",
-   "youtube": [
-    131176,
-    1971,
-    103
-   ],
-   "tiktok": [
-    8521,
-    286,
-    4
-   ],
-   "instagram": [
-    127410,
-    1822,
-    14
-   ],
-   "facebook": [
-    72049,
-    819,
-    51
    ]
   },
   {
@@ -9850,6 +9867,29 @@
    ],
    "facebook": [
     114587,
+    1318,
+    77
+   ]
+  },
+  {
+   "t": "2026-12-24T15:07:23Z",
+   "youtube": [
+    239299,
+    3167,
+    163
+   ],
+   "tiktok": [
+    14455,
+    446,
+    4
+   ],
+   "instagram": [
+    166250,
+    2438,
+    19
+   ],
+   "facebook": [
+    114608,
     1318,
     77
    ]
