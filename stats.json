@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T00:04:16Z",
+ "checked": "2026-12-24T00:14:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 156,
-   "updated": "2026-12-24T00:04:16Z",
+   "followers": 157,
+   "updated": "2026-12-24T00:14:16Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
      "views": 4468,
-     "likes": 151,
+     "likes": 161,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,30 +43,30 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 999,
+     "views": 1011,
      "likes": 10,
      "comments": 2,
-     "since_yesterday": 33
+     "since_yesterday": 45
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1395,
+     "views": 1396,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 157
+     "since_yesterday": 158
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 27917,
-     "likes": 356,
+     "views": 27921,
+     "likes": 357,
      "comments": 3,
-     "since_yesterday": 21147
+     "since_yesterday": 21151
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T00:04:16Z",
+   "updated": "2026-12-24T00:14:16Z",
    "failing": false,
    "videos": [
     {
@@ -601,7 +601,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T00:04:16Z",
+   "updated": "2026-12-24T00:14:16Z",
    "failing": false,
    "videos": [
     {
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19121,
+     "views": 19126,
      "likes": 470,
      "comments": 0,
-     "since_yesterday": 1607
+     "since_yesterday": 1612
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-24T00:04:16Z",
+   "updated": "2026-12-24T00:14:16Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4790,
+     "views": 4796,
      "likes": 63,
      "comments": 0,
      "since_yesterday": null
@@ -917,10 +917,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5098,
+     "views": 5099,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 3368
+     "since_yesterday": 3369
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -957,10 +957,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5302,
+     "views": 5304,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 1745
+     "since_yesterday": 1747
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -977,10 +977,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7962,
+     "views": 7963,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 155
+     "since_yesterday": 156
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1007,10 +1007,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 5000,
+     "views": 5001,
      "likes": 93,
      "comments": 0,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
@@ -1037,10 +1037,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5013,
+     "views": 5014,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1087,10 +1087,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:50:10Z",
      "url": "https://www.facebook.com/reel/1769461731273108/",
-     "views": 314,
+     "views": 315,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "I tested over 40 guns from the Guns++ mod on a Warden. One needs 1,000 shots, the AWP need",
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 221167,
-    "followers": 156
+    "views": 221184,
+    "followers": 157
    },
    "tiktok": {
     "views": 14099,
     "followers": 4
    },
    "instagram": {
-    "views": 163881,
+    "views": 163886,
     "followers": 19
    },
    "facebook": {
-    "views": 109410,
+    "views": 109423,
     "followers": 74
    }
   }
@@ -9446,6 +9446,29 @@
    ],
    "facebook": [
     109410,
+    1250,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-24T00:14:16Z",
+   "youtube": [
+    221184,
+    2940,
+    157
+   ],
+   "tiktok": [
+    14099,
+    425,
+    4
+   ],
+   "instagram": [
+    163886,
+    2385,
+    19
+   ],
+   "facebook": [
+    109423,
     1250,
     74
    ]
