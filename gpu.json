@@ -1,16 +1,20 @@
 {
  "holder": {
-  "who": "Squirtle Clips",
-  "what": "previews: pet Short, three scenes",
-  "since": 1798085744,
-  "until": 1798086344
+  "who": "Iris Explains It",
+  "what": "short 8 shot f3b",
+  "since": 1798085975,
+  "until": 1798087475
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 01 fix test: bucket, cloth, bottle",
+  "until": 1798086428
+ },
  "queue": [
   {
-   "who": "Iris Explains It",
-   "what": "short 8 shot f3b",
-   "minutes": 25.0
+   "who": "Squirtle Clips",
+   "what": "live recording: pet Short, sea scene",
+   "minutes": 5.0
   },
   {
    "who": "Lantern Legends",
@@ -19,11 +23,11 @@
   }
  ],
  "use": {
-  "busy": 40,
-  "peak": 42,
-  "mem": 1.8,
+  "busy": 64,
+  "peak": 90,
+  "mem": 3.5,
   "total": 6.0,
-  "since": 1798085561
+  "since": 1798085801
  },
- "checked": 1798085801
+ "checked": 1798086041
 }
