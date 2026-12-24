@@ -5,11 +5,7 @@
   "since": 1798126995,
   "until": 1798129695
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "villager Short: camera previews round 2",
-  "until": 1798129464
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 30,
+  "busy": 38,
   "peak": 38,
-  "mem": 2.0,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798127921
+  "since": 1798128281
  },
- "checked": 1798128281
+ "checked": 1798128373
 }
