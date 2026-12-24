@@ -8,7 +8,7 @@
  "guest": {
   "who": "Iris Explains It",
   "what": "09-color test pictures",
-  "until": 1798128701
+  "until": 1798128835
  },
  "queue": [
   {
@@ -18,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 38,
-  "peak": 38,
+  "busy": 34,
+  "peak": 40,
   "mem": 1.6,
   "total": 6.0,
   "since": 1798128453
  },
- "checked": 1798128521
+ "checked": 1798128655
 }
