@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "mob sight fact test",
+  "since": 1798135917,
+  "until": 1798136517
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "Blender test shot frames 51 100",
   "until": 1798134794
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "mob sight fact test",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.5,
+  "busy": 99,
+  "peak": 99,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798135601
+  "since": 1798135905
  },
- "checked": 1798135905
+ "checked": 1798135917
 }
