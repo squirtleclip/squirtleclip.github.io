@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T16:27:24Z",
+ "checked": "2026-12-24T16:37:23Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 165,
-   "updated": "2026-12-24T16:27:24Z",
+   "updated": "2026-12-24T16:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 941,
-     "likes": 37,
+     "views": 994,
+     "likes": 46,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,30 +23,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2397,
+     "views": 2410,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 2296
+     "since_yesterday": 2309
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 16952,
+     "views": 17290,
      "likes": 297,
      "comments": 0,
-     "since_yesterday": 10270
+     "since_yesterday": 10608
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 4684,
+     "views": 4722,
      "likes": 60,
      "comments": 0,
-     "since_yesterday": 2246
+     "since_yesterday": 2284
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -323,7 +323,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T16:27:24Z",
+   "updated": "2026-12-24T16:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -331,8 +331,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 53,
-     "likes": 3,
+     "views": 76,
+     "likes": 6,
      "comments": 1,
      "since_yesterday": null
     },
@@ -341,10 +341,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-24T04:45:03Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722726953387642143",
-     "views": 277,
+     "views": 278,
      "likes": 22,
      "comments": 2,
-     "since_yesterday": 257
+     "since_yesterday": 258
     },
     {
      "title": "Count the nuggets. How many would be on your floor?",
@@ -581,10 +581,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:58:27Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
-     "views": 240,
+     "views": 241,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
@@ -631,17 +631,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3844,
+     "views": 3845,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
-   "followers": 20,
-   "updated": "2026-12-24T16:27:24Z",
+   "followers": 21,
+   "updated": "2026-12-24T16:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -649,8 +649,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 2235,
-     "likes": 60,
+     "views": 2447,
+     "likes": 65,
      "comments": 1,
      "since_yesterday": null
     },
@@ -739,10 +739,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19288,
+     "views": 19290,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 115
+     "since_yesterday": 117
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -819,10 +819,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41104,
+     "views": 41105,
      "likes": 531,
      "comments": 0,
-     "since_yesterday": 109
+     "since_yesterday": 110
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -958,8 +958,8 @@
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 77,
-   "updated": "2026-12-24T16:27:24Z",
+   "followers": 79,
+   "updated": "2026-12-24T16:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -967,8 +967,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 244,
-     "likes": 1,
+     "views": 334,
+     "likes": 3,
      "comments": 1,
      "since_yesterday": null
     },
@@ -977,20 +977,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 4862,
+     "views": 4876,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 4856
+     "since_yesterday": 4870
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4899,
+     "views": 4901,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 43
+     "since_yesterday": 45
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1197,10 +1197,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4238,
+     "views": 4239,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1412,20 +1412,20 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 241330,
+    "views": 241772,
     "followers": 165
    },
    "tiktok": {
-    "views": 14521,
+    "views": 14547,
     "followers": 4
    },
    "instagram": {
-    "views": 168540,
-    "followers": 20
+    "views": 168755,
+    "followers": 21
    },
    "facebook": {
-    "views": 115007,
-    "followers": 77
+    "views": 115114,
+    "followers": 79
    }
   }
  ],
@@ -3313,29 +3313,6 @@
    "facebook": [
     74242,
     847,
-    53
-   ]
-  },
-  {
-   "t": "2026-12-22T16:28:28Z",
-   "youtube": [
-    143102,
-    2111,
-    107
-   ],
-   "tiktok": [
-    8820,
-    296,
-    4
-   ],
-   "instagram": [
-    130990,
-    1887,
-    14
-   ],
-   "facebook": [
-    74875,
-    852,
     53
    ]
   },
@@ -9938,6 +9915,29 @@
     115007,
     1320,
     77
+   ]
+  },
+  {
+   "t": "2026-12-24T16:37:23Z",
+   "youtube": [
+    241772,
+    3226,
+    165
+   ],
+   "tiktok": [
+    14547,
+    454,
+    4
+   ],
+   "instagram": [
+    168755,
+    2503,
+    21
+   ],
+   "facebook": [
+    115114,
+    1322,
+    79
    ]
   }
  ]
