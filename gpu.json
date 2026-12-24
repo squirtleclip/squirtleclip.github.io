@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 9 shot p5",
+  "since": 1798132984,
+  "until": 1798133584
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "Blender test shot frames 1 50",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 96,
+  "busy": 99,
   "peak": 99,
-  "mem": 2.9,
+  "mem": 2.4,
   "total": 6.0,
-  "since": 1798132482
+  "since": 1798132841
  },
- "checked": 1798132841
+ "checked": 1798132984
 }
