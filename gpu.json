@@ -5,20 +5,18 @@
   "since": 1798124612,
   "until": 1798125092
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "short 01 bucket pour test",
-   "minutes": 10.0
-  }
- ],
- "use": {
-  "busy": 7,
-  "peak": 7,
-  "mem": 2.7,
-  "total": 6.0,
-  "since": 1798124594
+ "guest": {
+  "who": "Now You Have",
+  "what": "short 01 bucket pour test",
+  "until": 1798125229
  },
- "checked": 1798124612
+ "queue": [],
+ "use": {
+  "busy": 32,
+  "peak": 32,
+  "mem": 2.3,
+  "total": 6.0,
+  "since": 1798124612
+ },
+ "checked": 1798124629
 }
