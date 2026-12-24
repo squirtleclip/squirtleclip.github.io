@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T06:15:25Z",
+ "checked": "2026-12-24T06:25:25Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 160,
-   "updated": "2026-12-24T06:15:25Z",
+   "updated": "2026-12-24T06:25:25Z",
    "failing": false,
    "videos": [
     {
@@ -13,30 +13,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 852,
-     "likes": 33,
+     "views": 879,
+     "likes": 36,
      "comments": 0,
-     "since_yesterday": 751
+     "since_yesterday": 778
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 8076,
-     "likes": 249,
+     "views": 8307,
+     "likes": 252,
      "comments": 0,
-     "since_yesterday": 1394
+     "since_yesterday": 1625
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2569,
-     "likes": 31,
+     "views": 2586,
+     "likes": 32,
      "comments": 0,
-     "since_yesterday": 131
+     "since_yesterday": 148
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -313,7 +313,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T06:15:25Z",
+   "updated": "2026-12-24T06:25:25Z",
    "failing": false,
    "videos": [
     {
@@ -321,10 +321,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-24T04:45:03Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722726953387642143",
-     "views": 158,
-     "likes": 8,
+     "views": 176,
+     "likes": 11,
      "comments": 2,
-     "since_yesterday": 138
+     "since_yesterday": 156
     },
     {
      "title": "Count the nuggets. How many would be on your floor?",
@@ -601,10 +601,10 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 757,
+     "views": 758,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -621,7 +621,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T06:15:25Z",
+   "updated": "2026-12-24T06:25:25Z",
    "failing": false,
    "videos": [
     {
@@ -629,10 +629,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1661,
+     "views": 1666,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 1659
+     "since_yesterday": 1664
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -689,10 +689,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12847,
+     "views": 12848,
      "likes": 192,
      "comments": 0,
-     "since_yesterday": 24
+     "since_yesterday": 25
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -709,10 +709,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19191,
+     "views": 19195,
      "likes": 472,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 22
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -919,17 +919,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22727,
+     "views": 22728,
      "likes": 261,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 2
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 75,
-   "updated": "2026-12-24T06:15:25Z",
+   "updated": "2026-12-24T06:25:25Z",
    "failing": false,
    "videos": [
     {
@@ -937,30 +937,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 914,
-     "likes": 13,
+     "views": 1048,
+     "likes": 15,
      "comments": 1,
-     "since_yesterday": 908
+     "since_yesterday": 1042
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4863,
+     "views": 4865,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 9
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5121,
+     "views": 5122,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -977,10 +977,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:35Z",
      "url": "https://www.facebook.com/reel/1509888221083806/",
-     "views": 1366,
+     "views": 1367,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "An invisibility potion leaves something behind on these Minecraft mobs.",
@@ -1017,10 +1017,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7983,
+     "views": 7985,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 6
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5626,
+     "views": 5628,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -1372,19 +1372,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 226764,
+    "views": 227039,
     "followers": 160
    },
    "tiktok": {
-    "views": 14305,
+    "views": 14324,
     "followers": 4
    },
    "instagram": {
-    "views": 165785,
+    "views": 165796,
     "followers": 19
    },
    "facebook": {
-    "views": 110563,
+    "views": 110705,
     "followers": 75
    }
   }
@@ -3043,29 +3043,6 @@
    "facebook": [
     58094,
     624,
-    41
-   ]
-  },
-  {
-   "t": "2026-12-22T06:16:29Z",
-   "youtube": [
-    109254,
-    1129,
-    62
-   ],
-   "tiktok": [
-    7896,
-    256,
-    4
-   ],
-   "instagram": [
-    116324,
-    1528,
-    13
-   ],
-   "facebook": [
-    58190,
-    626,
     41
    ]
   },
@@ -9667,6 +9644,29 @@
    "facebook": [
     110563,
     1267,
+    75
+   ]
+  },
+  {
+   "t": "2026-12-24T06:25:25Z",
+   "youtube": [
+    227039,
+    3073,
+    160
+   ],
+   "tiktok": [
+    14324,
+    436,
+    4
+   ],
+   "instagram": [
+    165796,
+    2435,
+    19
+   ],
+   "facebook": [
+    110705,
+    1269,
     75
    ]
   }
