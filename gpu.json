@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "exports mob sight, golden light",
+  "since": 1798142310,
+  "until": 1798143510
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "09-color test pictures",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 31,
-  "peak": 31,
-  "mem": 2.0,
+  "busy": 68,
+  "peak": 68,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798142282
+  "since": 1798142294
  },
- "checked": 1798142294
+ "checked": 1798142311
 }
