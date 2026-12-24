@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "warden final pictures",
+  "since": 1798154079,
+  "until": 1798156479
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 10 shot g6",
   "until": 1798154517
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "warden final pictures",
-   "minutes": 40.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 94,
-  "peak": 94,
-  "mem": 3.5,
+  "busy": 96,
+  "peak": 96,
+  "mem": 3.2,
   "total": 6.0,
-  "since": 1798154037
+  "since": 1798154060
  },
- "checked": 1798154060
+ "checked": 1798154080
 }
