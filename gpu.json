@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "exports mob sight",
-  "since": 1798141340,
-  "until": 1798143740
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 21,
-  "peak": 25,
-  "mem": 1.9,
+  "busy": 24,
+  "peak": 30,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798141361
+  "since": 1798141721
  },
- "checked": 1798141721
+ "checked": 1798141897
 }
