@@ -5,20 +5,18 @@
   "since": 1798126995,
   "until": 1798129695
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "villager Short: camera previews round 2",
-   "minutes": 28.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "villager Short: camera previews round 2",
+  "until": 1798129464
+ },
+ "queue": [],
  "use": {
-  "busy": 32,
-  "peak": 32,
+  "busy": 22,
+  "peak": 22,
   "mem": 1.9,
   "total": 6.0,
-  "since": 1798127681
+  "since": 1798127772
  },
- "checked": 1798127772
+ "checked": 1798127784
 }
