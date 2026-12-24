@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T04:25:24Z",
+ "checked": "2026-12-24T04:35:25Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 159,
-   "updated": "2026-12-24T04:25:24Z",
+   "updated": "2026-12-24T04:35:25Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 6357,
-     "likes": 213,
+     "views": 6492,
+     "likes": 215,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2387,
+     "views": 2407,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 1559
+     "since_yesterday": 1579
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -53,20 +53,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1413,
+     "views": 1415,
      "likes": 30,
      "comments": 0,
-     "since_yesterday": 175
+     "since_yesterday": 177
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 28010,
+     "views": 28012,
      "likes": 359,
      "comments": 3,
-     "since_yesterday": 21240
+     "since_yesterday": 21242
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 34971,
+     "views": 35011,
      "likes": 804,
      "comments": 3,
-     "since_yesterday": 4059
+     "since_yesterday": 4099
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -113,10 +113,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 1123,
+     "views": 1158,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 70
+     "since_yesterday": 105
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
@@ -263,10 +263,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31598,
+     "views": 31600,
      "likes": 49,
      "comments": 6,
-     "since_yesterday": 9
+     "since_yesterday": 11
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T04:25:24Z",
+   "updated": "2026-12-24T04:35:25Z",
    "failing": false,
    "videos": [
     {
@@ -531,10 +531,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:23:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720788677911235871",
-     "views": 21,
+     "views": 24,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 8
     },
     {
      "title": "I crashed a plane into the Ender Dragon. The scarier the mob, the less it cares. (Immersiv",
@@ -561,10 +561,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T20:56:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720750807796256031",
-     "views": 265,
+     "views": 266,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never throw snowballs at the Warden. The first one distracts it, but every throw puts YOU ",
@@ -591,17 +591,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3840,
+     "views": 3841,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 17
+     "since_yesterday": 18
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T04:25:24Z",
+   "updated": "2026-12-24T04:35:25Z",
    "failing": false,
    "videos": [
     {
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12822,
+     "views": 12823,
      "likes": 191,
      "comments": 0,
-     "since_yesterday": 3590
+     "since_yesterday": 3591
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19167,
+     "views": 19168,
      "likes": 472,
      "comments": 0,
-     "since_yesterday": 1653
+     "since_yesterday": 1654
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -759,10 +759,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40986,
+     "views": 40987,
      "likes": 531,
      "comments": 0,
-     "since_yesterday": 365
+     "since_yesterday": 366
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-24T04:25:24Z",
+   "updated": "2026-12-24T04:35:25Z",
    "failing": false,
    "videos": [
     {
@@ -937,10 +937,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:35Z",
      "url": "https://www.facebook.com/reel/1509888221083806/",
-     "views": 1363,
+     "views": 1364,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 33
+     "since_yesterday": 34
     },
     {
      "title": "An invisibility potion leaves something behind on these Minecraft mobs.",
@@ -977,10 +977,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7977,
+     "views": 7978,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 170
+     "since_yesterday": 171
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1037,10 +1037,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5021,
+     "views": 5022,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 19
+     "since_yesterday": 20
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 223795,
+    "views": 224031,
     "followers": 159
    },
    "tiktok": {
-    "views": 14131,
+    "views": 14136,
     "followers": 4
    },
    "instagram": {
-    "views": 164047,
+    "views": 164050,
     "followers": 19
    },
    "facebook": {
-    "views": 109594,
+    "views": 109597,
     "followers": 74
    }
   }
@@ -2938,29 +2938,6 @@
    "facebook": [
     56733,
     603,
-    40
-   ]
-  },
-  {
-   "t": "2026-12-22T04:26:28Z",
-   "youtube": [
-    106130,
-    1043,
-    60
-   ],
-   "tiktok": [
-    7598,
-    236,
-    4
-   ],
-   "instagram": [
-    111925,
-    1439,
-    13
-   ],
-   "facebook": [
-    56825,
-    605,
     40
    ]
   },
@@ -9561,6 +9538,29 @@
    ],
    "facebook": [
     109594,
+    1253,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-24T04:35:25Z",
+   "youtube": [
+    224031,
+    2998,
+    159
+   ],
+   "tiktok": [
+    14136,
+    425,
+    4
+   ],
+   "instagram": [
+    164050,
+    2389,
+    19
+   ],
+   "facebook": [
+    109597,
     1253,
     74
    ]
