@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T09:02:57Z",
+ "checked": "2026-12-24T09:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-24T09:02:57Z",
+   "updated": "2026-12-24T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1123,
+     "views": 1124,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-24T09:02:57Z",
+   "updated": "2026-12-24T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-24T09:02:57Z",
+   "updated": "2026-12-24T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -309,10 +309,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhTczyoSvMI/",
-     "views": 397,
+     "views": 406,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 74
+     "since_yesterday": 83
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 33,
-   "updated": "2026-12-24T09:02:57Z",
+   "updated": "2026-12-24T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -457,10 +457,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29922204334071329/",
-     "views": 291,
+     "views": 297,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 43
+     "since_yesterday": 49
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -477,20 +477,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5880,
+     "views": 5881,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5700,
+     "views": 5701,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -713,7 +713,7 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 17691,
+    "views": 17692,
     "followers": 42
    },
    "tiktok": {
@@ -721,11 +721,11 @@
     "followers": 0
    },
    "instagram": {
-    "views": 25839,
+    "views": 25848,
     "followers": 19
    },
    "facebook": {
-    "views": 29502,
+    "views": 29510,
     "followers": 33
    }
   }
@@ -2568,29 +2568,6 @@
    "facebook": [
     6261,
     54,
-    7
-   ]
-  },
-  {
-   "t": "2026-12-22T09:22:57Z",
-   "youtube": [
-    12025,
-    173,
-    26
-   ],
-   "tiktok": [
-    1767,
-    115,
-    0
-   ],
-   "instagram": [
-    20367,
-    766,
-    17
-   ],
-   "facebook": [
-    6962,
-    59,
     7
    ]
   },
@@ -5258,6 +5235,29 @@
    ],
    "facebook": [
     29502,
+    260,
+    33
+   ]
+  },
+  {
+   "t": "2026-12-24T09:22:57Z",
+   "youtube": [
+    17692,
+    258,
+    42
+   ],
+   "tiktok": [
+    2083,
+    117,
+    0
+   ],
+   "instagram": [
+    25848,
+    876,
+    19
+   ],
+   "facebook": [
+    29510,
     260,
     33
    ]
