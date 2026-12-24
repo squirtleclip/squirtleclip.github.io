@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "08-time test pictures",
-  "since": 1798095075,
-  "until": 1798095375
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 22,
-  "peak": 22,
+  "busy": 8,
+  "peak": 8,
   "mem": 0.9,
   "total": 6.0,
-  "since": 1798095010
+  "since": 1798095075
  },
- "checked": 1798095075
+ "checked": 1798095099
 }
