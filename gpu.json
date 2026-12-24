@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Blender test shot, 3 stills",
+  "since": 1798131476,
+  "until": 1798131956
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 14,
-  "peak": 17,
+  "busy": 25,
+  "peak": 32,
   "mem": 2.2,
   "total": 6.0,
   "since": 1798131332
  },
- "checked": 1798131471
+ "checked": 1798131476
 }
