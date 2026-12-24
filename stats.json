@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T16:17:23Z",
+ "checked": "2026-12-24T16:27:24Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 164,
-   "updated": "2026-12-24T16:17:23Z",
+   "followers": 165,
+   "updated": "2026-12-24T16:27:24Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 700,
-     "likes": 32,
+     "views": 941,
+     "likes": 37,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,30 +23,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2394,
+     "views": 2397,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 2293
+     "since_yesterday": 2296
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 16880,
+     "views": 16952,
      "likes": 297,
      "comments": 0,
-     "since_yesterday": 10198
+     "since_yesterday": 10270
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 4676,
+     "views": 4684,
      "likes": 60,
      "comments": 0,
-     "since_yesterday": 2238
+     "since_yesterday": 2246
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -323,7 +323,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T16:17:23Z",
+   "updated": "2026-12-24T16:27:24Z",
    "failing": false,
    "videos": [
     {
@@ -331,8 +331,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 45,
-     "likes": 2,
+     "views": 53,
+     "likes": 3,
      "comments": 1,
      "since_yesterday": null
     },
@@ -342,7 +342,7 @@
      "posted_at": "2026-12-24T04:45:03Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722726953387642143",
      "views": 277,
-     "likes": 21,
+     "likes": 22,
      "comments": 2,
      "since_yesterday": 257
     },
@@ -640,8 +640,8 @@
   },
   "instagram": {
    "account": "@squirtleclip",
-   "followers": 19,
-   "updated": "2026-12-24T16:17:23Z",
+   "followers": 20,
+   "updated": "2026-12-24T16:27:24Z",
    "failing": false,
    "videos": [
     {
@@ -649,8 +649,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 2082,
-     "likes": 55,
+     "views": 2235,
+     "likes": 60,
      "comments": 1,
      "since_yesterday": null
     },
@@ -679,10 +679,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5087,
+     "views": 5089,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 8
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -739,10 +739,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19287,
+     "views": 19288,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 114
+     "since_yesterday": 115
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -819,10 +819,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41103,
+     "views": 41104,
      "likes": 531,
      "comments": 0,
-     "since_yesterday": 108
+     "since_yesterday": 109
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -959,7 +959,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 77,
-   "updated": "2026-12-24T16:17:23Z",
+   "updated": "2026-12-24T16:27:24Z",
    "failing": false,
    "videos": [
     {
@@ -967,7 +967,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 228,
+     "views": 244,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -977,10 +977,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 4846,
+     "views": 4862,
      "likes": 64,
      "comments": 1,
-     "since_yesterday": 4840
+     "since_yesterday": 4856
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1037,20 +1037,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5344,
+     "views": 5345,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 29
+     "since_yesterday": 30
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7106,
+     "views": 7109,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 56
+     "since_yesterday": 59
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1147,10 +1147,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4961,
+     "views": 4962,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -1412,19 +1412,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 241006,
-    "followers": 164
+    "views": 241330,
+    "followers": 165
    },
    "tiktok": {
-    "views": 14513,
+    "views": 14521,
     "followers": 4
    },
    "instagram": {
-    "views": 168383,
-    "followers": 19
+    "views": 168540,
+    "followers": 20
    },
    "facebook": {
-    "views": 114970,
+    "views": 115007,
     "followers": 77
    }
   }
@@ -3313,29 +3313,6 @@
    "facebook": [
     74242,
     847,
-    53
-   ]
-  },
-  {
-   "t": "2026-12-22T16:18:28Z",
-   "youtube": [
-    142033,
-    2104,
-    107
-   ],
-   "tiktok": [
-    8807,
-    296,
-    4
-   ],
-   "instagram": [
-    130757,
-    1883,
-    14
-   ],
-   "facebook": [
-    74538,
-    849,
     53
    ]
   },
@@ -9936,6 +9913,29 @@
    ],
    "facebook": [
     114970,
+    1320,
+    77
+   ]
+  },
+  {
+   "t": "2026-12-24T16:27:24Z",
+   "youtube": [
+    241330,
+    3217,
+    165
+   ],
+   "tiktok": [
+    14521,
+    451,
+    4
+   ],
+   "instagram": [
+    168540,
+    2498,
+    20
+   ],
+   "facebook": [
+    115007,
     1320,
     77
    ]
