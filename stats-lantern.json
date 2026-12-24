@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T14:22:57Z",
+ "checked": "2026-12-24T14:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-24T14:22:57Z",
+   "updated": "2026-12-24T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-24T14:22:57Z",
+   "updated": "2026-12-24T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 20,
-   "updated": "2026-12-24T14:22:57Z",
+   "updated": "2026-12-24T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -349,10 +349,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
-     "views": 2341,
+     "views": 2342,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 33,
-   "updated": "2026-12-24T14:22:57Z",
+   "updated": "2026-12-24T14:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -721,7 +721,7 @@
     "followers": 1
    },
    "instagram": {
-    "views": 25880,
+    "views": 25881,
     "followers": 20
    },
    "facebook": {
@@ -2683,29 +2683,6 @@
    "facebook": [
     10118,
     98,
-    13
-   ]
-  },
-  {
-   "t": "2026-12-22T14:42:57Z",
-   "youtube": [
-    12050,
-    173,
-    26
-   ],
-   "tiktok": [
-    1769,
-    114,
-    0
-   ],
-   "instagram": [
-    20403,
-    767,
-    18
-   ],
-   "facebook": [
-    10251,
-    99,
     13
    ]
   },
@@ -5368,6 +5345,29 @@
    ],
    "instagram": [
     25880,
+    878,
+    20
+   ],
+   "facebook": [
+    29552,
+    260,
+    33
+   ]
+  },
+  {
+   "t": "2026-12-24T14:42:57Z",
+   "youtube": [
+    17904,
+    257,
+    42
+   ],
+   "tiktok": [
+    2087,
+    118,
+    1
+   ],
+   "instagram": [
+    25881,
     878,
     20
    ],
