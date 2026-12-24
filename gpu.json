@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "filming Short 15 draft 2, part 2 of 3",
-  "since": 1798126995,
-  "until": 1798129695
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 32,
-  "peak": 32,
+  "busy": 38,
+  "peak": 38,
   "mem": 1.6,
   "total": 6.0,
-  "since": 1798128655
+  "since": 1798128717
  },
- "checked": 1798128717
+ "checked": 1798128745
 }
