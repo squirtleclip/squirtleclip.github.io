@@ -5,20 +5,18 @@
   "since": 1798089641,
   "until": 1798090721
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 01 shot 6 full",
-   "minutes": 8.0
-  }
- ],
- "use": {
-  "busy": 87,
-  "peak": 89,
-  "mem": 3.4,
-  "total": 6.0,
-  "since": 1798090121
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 01 shot 6 full",
+  "until": 1798090809
  },
- "checked": 1798090324
+ "queue": [],
+ "use": {
+  "busy": 71,
+  "peak": 71,
+  "mem": 2.7,
+  "total": 6.0,
+  "since": 1798090324
+ },
+ "checked": 1798090330
 }
