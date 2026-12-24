@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T11:46:21Z",
+ "checked": "2026-12-24T11:56:21Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 159,
-   "updated": "2026-12-24T11:46:21Z",
+   "updated": "2026-12-24T11:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -13,40 +13,40 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2100,
+     "views": 2122,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 1999
+     "since_yesterday": 2021
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 13685,
-     "likes": 277,
+     "views": 13849,
+     "likes": 276,
      "comments": 0,
-     "since_yesterday": 7003
+     "since_yesterday": 7167
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 3512,
+     "views": 3535,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 1074
+     "since_yesterday": 1097
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3360,
-     "likes": 31,
+     "views": 3372,
+     "likes": 30,
      "comments": 1,
-     "since_yesterday": 20
+     "since_yesterday": 32
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -73,10 +73,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 28098,
+     "views": 28103,
      "likes": 360,
      "comments": 3,
-     "since_yesterday": 86
+     "since_yesterday": 91
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -143,10 +143,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 8738,
+     "views": 8750,
      "likes": 85,
      "comments": 2,
-     "since_yesterday": 82
+     "since_yesterday": 94
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -313,7 +313,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T11:46:21Z",
+   "updated": "2026-12-24T11:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -621,7 +621,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T11:46:21Z",
+   "updated": "2026-12-24T11:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -649,10 +649,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5084,
+     "views": 5086,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 5
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -689,10 +689,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12940,
+     "views": 12941,
      "likes": 193,
      "comments": 0,
-     "since_yesterday": 117
+     "since_yesterday": 118
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -709,10 +709,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19253,
+     "views": 19254,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 80
+     "since_yesterday": 81
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -929,7 +929,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 76,
-   "updated": "2026-12-24T11:46:21Z",
+   "updated": "2026-12-24T11:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -937,10 +937,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 3509,
-     "likes": 52,
+     "views": 3571,
+     "likes": 53,
      "comments": 1,
-     "since_yesterday": 3503
+     "since_yesterday": 3565
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -967,10 +967,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5055,
+     "views": 5056,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1007,20 +1007,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7079,
+     "views": 7081,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 29
+     "since_yesterday": 31
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8003,
+     "views": 8005,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 24
+     "since_yesterday": 26
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1372,7 +1372,7 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 235232,
+    "views": 235470,
     "followers": 159
    },
    "tiktok": {
@@ -1380,11 +1380,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 166111,
+    "views": 166115,
     "followers": 19
    },
    "facebook": {
-    "views": 113289,
+    "views": 113356,
     "followers": 76
    }
   }
@@ -3158,29 +3158,6 @@
    "facebook": [
     65513,
     724,
-    45
-   ]
-  },
-  {
-   "t": "2026-12-22T11:47:19Z",
-   "youtube": [
-    119720,
-    1508,
-    77
-   ],
-   "tiktok": [
-    8128,
-    271,
-    4
-   ],
-   "instagram": [
-    123155,
-    1737,
-    14
-   ],
-   "facebook": [
-    66743,
-    740,
     45
    ]
   },
@@ -9782,6 +9759,29 @@
    "facebook": [
     113289,
     1307,
+    76
+   ]
+  },
+  {
+   "t": "2026-12-24T11:56:21Z",
+   "youtube": [
+    235470,
+    3123,
+    159
+   ],
+   "tiktok": [
+    14434,
+    445,
+    4
+   ],
+   "instagram": [
+    166115,
+    2437,
+    19
+   ],
+   "facebook": [
+    113356,
+    1308,
     76
    ]
   }
