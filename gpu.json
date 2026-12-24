@@ -5,7 +5,11 @@
   "since": 1798154079,
   "until": 1798156479
  },
- "guest": null,
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "short 10 shot f1",
+  "until": 1798155473
+ },
  "queue": [
   {
    "who": "Lantern Legends",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 12,
-  "peak": 12,
-  "mem": 1.7,
+  "busy": 16,
+  "peak": 16,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798154561
+  "since": 1798154619
  },
- "checked": 1798154619
+ "checked": 1798154633
 }
