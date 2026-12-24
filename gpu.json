@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "camera previews round 2",
-  "since": 1798138055,
-  "until": 1798138955
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 9 shot f10",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 90,
-  "peak": 99,
-  "mem": 3.5,
+  "busy": 87,
+  "peak": 94,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798138055
+  "since": 1798138361
  },
- "checked": 1798138361
+ "checked": 1798138541
 }
