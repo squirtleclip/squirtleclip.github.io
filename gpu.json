@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "exports lighting test",
+  "since": 1798142211,
+  "until": 1798142511
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 14,
-  "peak": 14,
-  "mem": 1.9,
+  "busy": 25,
+  "peak": 28,
+  "mem": 1.7,
   "total": 6.0,
   "since": 1798142090
  },
- "checked": 1798142203
+ "checked": 1798142212
 }
