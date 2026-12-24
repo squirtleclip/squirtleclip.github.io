@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "camera previews round 3",
-  "since": 1798138660,
-  "until": 1798139560
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 54,
-  "peak": 94,
-  "mem": 2.7,
+  "busy": 34,
+  "peak": 34,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798138961
+  "since": 1798139102
  },
- "checked": 1798139102
+ "checked": 1798139169
 }
