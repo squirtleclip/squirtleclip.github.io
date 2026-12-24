@@ -5,11 +5,7 @@
   "since": 1798126995,
   "until": 1798129695
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "09-color test pictures",
-  "until": 1798128040
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 38,
-  "peak": 38,
-  "mem": 2.2,
+  "busy": 32,
+  "peak": 32,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798127561
+  "since": 1798127681
  },
- "checked": 1798127681
+ "checked": 1798127772
 }
