@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T20:38:15Z",
+ "checked": "2026-12-24T20:48:15Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 168,
-   "updated": "2026-12-24T20:38:15Z",
+   "followers": 169,
+   "updated": "2026-12-24T20:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 59,
-     "likes": 2,
+     "views": 195,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2063,
+     "views": 2079,
      "likes": 77,
      "comments": 0,
      "since_yesterday": null
@@ -53,20 +53,20 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 21304,
+     "views": 21343,
      "likes": 307,
      "comments": 1,
-     "since_yesterday": 14622
+     "since_yesterday": 14661
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5010,
-     "likes": 67,
+     "views": 5020,
+     "likes": 68,
      "comments": 0,
-     "since_yesterday": 2572
+     "since_yesterday": 2582
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -74,7 +74,7 @@
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
      "views": 3409,
-     "likes": 32,
+     "likes": 33,
      "comments": 1,
      "since_yesterday": 69
     },
@@ -123,10 +123,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 35206,
+     "views": 35208,
      "likes": 803,
      "comments": 3,
-     "since_yesterday": 195
+     "since_yesterday": 197
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -203,10 +203,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 28137,
+     "views": 28138,
      "likes": 540,
      "comments": 3,
-     "since_yesterday": 42
+     "since_yesterday": 43
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T20:38:15Z",
+   "updated": "2026-12-24T20:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 6,
-     "likes": 0,
+     "views": 50,
+     "likes": 1,
      "comments": 1,
      "since_yesterday": null
     },
@@ -361,7 +361,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 267,
+     "views": 268,
      "likes": 12,
      "comments": 1,
      "since_yesterday": null
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 24,
-   "updated": "2026-12-24T20:38:15Z",
+   "updated": "2026-12-24T20:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -689,7 +689,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 3,
+     "views": 5,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -699,7 +699,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1861,
+     "views": 1863,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 10130,
-     "likes": 358,
+     "views": 10298,
+     "likes": 362,
      "comments": 4,
      "since_yesterday": null
     },
@@ -1019,7 +1019,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 84,
-   "updated": "2026-12-24T20:38:15Z",
+   "updated": "2026-12-24T20:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 10,
-     "likes": 0,
+     "views": 136,
+     "likes": 1,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1427,
-     "likes": 25,
+     "views": 1475,
+     "likes": 26,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 2625,
-     "likes": 62,
+     "views": 2724,
+     "likes": 63,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5096,
+     "views": 5102,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 5090
+     "since_yesterday": 5096
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1137,10 +1137,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8030,
+     "views": 8032,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 51
+     "since_yesterday": 53
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1227,10 +1227,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4966,
+     "views": 4968,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 15
+     "since_yesterday": 17
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 248939,
-    "followers": 168
+    "views": 249143,
+    "followers": 169
    },
    "tiktok": {
-    "views": 15022,
+    "views": 15067,
     "followers": 6
    },
    "instagram": {
-    "views": 178475,
+    "views": 178647,
     "followers": 24
    },
    "facebook": {
-    "views": 119139,
+    "views": 119422,
     "followers": 84
    }
   }
@@ -3485,29 +3485,6 @@
    "facebook": [
     80336,
     915,
-    57
-   ]
-  },
-  {
-   "t": "2026-12-22T20:39:27Z",
-   "youtube": [
-    154341,
-    2225,
-    113
-   ],
-   "tiktok": [
-    9868,
-    316,
-    4
-   ],
-   "instagram": [
-    140652,
-    2050,
-    15
-   ],
-   "facebook": [
-    80847,
-    921,
     57
    ]
   },
@@ -10109,6 +10086,29 @@
    "facebook": [
     119139,
     1410,
+    84
+   ]
+  },
+  {
+   "t": "2026-12-24T20:48:15Z",
+   "youtube": [
+    249143,
+    3317,
+    169
+   ],
+   "tiktok": [
+    15067,
+    478,
+    6
+   ],
+   "instagram": [
+    178647,
+    2845,
+    24
+   ],
+   "facebook": [
+    119422,
+    1413,
     84
    ]
   }
