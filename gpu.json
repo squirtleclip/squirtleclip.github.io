@@ -5,11 +5,7 @@
   "since": 1798089641,
   "until": 1798090721
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "export: pet Short, 23 clips",
-  "until": 1798090993
- },
+ "guest": null,
  "queue": [
   {
    "who": "Now You Have",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 77,
-  "peak": 83,
-  "mem": 3.0,
+  "busy": 87,
+  "peak": 89,
+  "mem": 3.4,
   "total": 6.0,
-  "since": 1798089762
+  "since": 1798090121
  },
- "checked": 1798090121
+ "checked": 1798090324
 }
