@@ -5,11 +5,7 @@
   "since": 1798145819,
   "until": 1798148519
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "short 9 shot f12",
-  "until": 1798147098
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 91,
-  "peak": 96,
-  "mem": 3.7,
+  "busy": 34,
+  "peak": 34,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798146281
+  "since": 1798146641
  },
- "checked": 1798146641
+ "checked": 1798146671
 }
