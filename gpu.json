@@ -1,17 +1,13 @@
 {
  "holder": null,
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "warden camera previews",
-  "until": 1798149626
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 22,
-  "peak": 24,
-  "mem": 1.8,
+  "busy": 20,
+  "peak": 20,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798148082
+  "since": 1798148442
  },
- "checked": 1798148442
+ "checked": 1798148561
 }
