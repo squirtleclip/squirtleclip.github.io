@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T02:24:16Z",
+ "checked": "2026-12-24T02:34:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 159,
-   "updated": "2026-12-24T02:24:16Z",
+   "updated": "2026-12-24T02:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 5797,
+     "views": 5997,
      "likes": 189,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2274,
+     "views": 2300,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 1446
+     "since_yesterday": 1472
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -53,10 +53,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1396,
+     "views": 1398,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 158
+     "since_yesterday": 160
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
@@ -133,20 +133,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 8649,
+     "views": 8650,
      "likes": 85,
      "comments": 2,
-     "since_yesterday": 161
+     "since_yesterday": 162
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:38:30Z",
      "url": "https://youtube.com/shorts/Uww3U2eHyzM",
-     "views": 1257,
+     "views": 1252,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 20
+     "since_yesterday": 15
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T02:24:16Z",
+   "updated": "2026-12-24T02:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -591,17 +591,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3835,
+     "views": 3836,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 13
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T02:24:16Z",
+   "updated": "2026-12-24T02:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -619,10 +619,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5075,
+     "views": 5078,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 1586
+     "since_yesterday": 1589
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19148,
+     "views": 19151,
      "likes": 471,
      "comments": 0,
-     "since_yesterday": 1634
+     "since_yesterday": 1637
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-24T02:24:16Z",
+   "updated": "2026-12-24T02:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4839,
+     "views": 4841,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -917,10 +917,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5111,
+     "views": 5112,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 3381
+     "since_yesterday": 3382
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -977,10 +977,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7970,
+     "views": 7971,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 163
+     "since_yesterday": 164
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1037,10 +1037,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5017,
+     "views": 5018,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 222949,
+    "views": 223173,
     "followers": 159
    },
    "tiktok": {
-    "views": 14112,
+    "views": 14113,
     "followers": 4
    },
    "instagram": {
-    "views": 163964,
+    "views": 163970,
     "followers": 19
    },
    "facebook": {
-    "views": 109539,
+    "views": 109544,
     "followers": 74
    }
   }
@@ -2893,29 +2893,6 @@
     56050,
     596,
     39
-   ]
-  },
-  {
-   "t": "2026-12-22T02:28:11Z",
-   "youtube": [
-    104872,
-    1005,
-    60
-   ],
-   "tiktok": [
-    7501,
-    228,
-    4
-   ],
-   "instagram": [
-    111641,
-    1437,
-    13
-   ],
-   "facebook": [
-    56150,
-    598,
-    40
    ]
   },
   {
@@ -9515,6 +9492,29 @@
    ],
    "facebook": [
     109539,
+    1252,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-24T02:34:16Z",
+   "youtube": [
+    223173,
+    2971,
+    159
+   ],
+   "tiktok": [
+    14113,
+    425,
+    4
+   ],
+   "instagram": [
+    163970,
+    2386,
+    19
+   ],
+   "facebook": [
+    109544,
     1252,
     74
    ]
