@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squirtle Clips stats</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#0a0c10">
+
+<style>
+  :root {
+    color-scheme: dark;
+    --bg:#0a0c10; --surface:#12161c; --surface-2:#1a1f27; --surface-3:#222833; --line:#232a34; --line-2:#323a46;
+    --text:#f1f4f8; --text-2:#a7b0bc; --text-3:#7a8491;
+    /* platform colors: validated as a set on --surface (dark, adjacent pairs, in this order) */
+    --youtube:#ef5350; --instagram:#c46ae0; --tiktok:#10a3a0; --facebook:#4c8ef0;
+    --heat:92,211,138;            /* calendar: one hue, more views = stronger */
+    --up:#5cd38a; --warn:#f3c95b; --accent:#7fb8ff;
+    --r:18px;
+  }
+  * { box-sizing:border-box; }
+  html { background:var(--bg); }
+  body { margin:0; color:var(--text); font:14.5px/1.5 "Segoe UI Variable Text","Segoe UI",Inter,system-ui,sans-serif; min-height:100vh;
+         background:radial-gradient(1100px 520px at 12% -8%, rgba(127,184,255,.10), transparent 60%),
+                    radial-gradient(900px 480px at 95% -10%, rgba(196,106,224,.09), transparent 60%), var(--bg); background-attachment:fixed; }
+  button { font:inherit; color:inherit; }
+  main { max-width:1260px; margin:0 auto; padding:22px 22px 40px; }
+  a { color:inherit; }
+  .mute { color:var(--text-2); } .faint { color:var(--text-3); }
+  .num { font-variant-numeric:tabular-nums; }
+  .card { background:linear-gradient(180deg, rgba(255,255,255,.028), rgba(255,255,255,0) 140px), var(--surface);
+          border:1px solid var(--line); border-radius:var(--r); padding:20px; min-width:0; box-shadow:0 1px 0 rgba(255,255,255,.03) inset, 0 12px 32px rgba(0,0,0,.25); }
+  h2 { font-size:15.5px; font-weight:650; margin:0; letter-spacing:-.005em; }
+  .card-h { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .sub { font-size:12.5px; color:var(--text-2); margin-top:2px; }
+
+  /* top bar */
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(10,12,16,.78); backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+            border-bottom:1px solid var(--line); }
+  .topbar-in { max-width:1260px; margin:0 auto; padding:12px 22px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px; }
+  .brand { display:flex; align-items:center; gap:12px; min-width:0; }
+  .me { width:44px; height:44px; border-radius:50%; object-fit:cover; background:var(--surface-2); border:2px solid var(--line-2); flex:none;
+        display:grid; place-items:center; font-weight:700; font-size:15px; color:#fff; }
+  .me.ini { background:linear-gradient(135deg, #f0a35a, #c46ae0); border-color:transparent; }
+  .me.all { background:linear-gradient(135deg, var(--youtube), var(--instagram) 40%, var(--tiktok) 70%, var(--facebook)); border-color:transparent; }
+  header h1 { font-size:19px; margin:0; letter-spacing:-.01em; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .accts { display:flex; gap:5px; margin-top:4px; flex-wrap:wrap; }
+  .acct { display:flex; align-items:center; gap:5px; font-size:11.5px; color:var(--text-2); background:var(--surface);
+          border:1px solid var(--line); border-radius:999px; padding:2px 8px 2px 2px; }
+  .acct.ic { gap:3px; padding:2px 4px 2px 2px; }
+  .acct img, .acct .ph { width:18px; height:18px; border-radius:50%; object-fit:cover; display:grid; place-items:center; }
+  .tabs { display:inline-flex; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:4px; gap:2px; }
+  .tabs a { text-decoration:none; color:var(--text-2); font-size:13.5px; font-weight:600; padding:7px 16px; border-radius:10px; white-space:nowrap; transition:background .15s,color .15s; }
+  .tabs a:hover { color:var(--text); background:var(--surface-2); }
+  .tabs a.on { color:var(--text); background:var(--surface-3); box-shadow:0 1px 0 rgba(255,255,255,.06) inset; }
+  .right { justify-self:end; display:flex; align-items:center; gap:14px; }
+  .install { background:var(--accent); color:#0a0c10; border:0; border-radius:10px; padding:8px 14px; font-size:13px; font-weight:650; cursor:pointer; white-space:nowrap; }
+  .install:hover { filter:brightness(1.1); } .install[hidden] { display:none; }
+  @media (max-width:560px) { .install { display:none; } }   /* phones: use the browser's "Add to Home screen" */
+  .live { text-align:right; font-size:12.5px; color:var(--text-2); line-height:1.45; }
+  .pulse { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--up); margin-right:6px;
+           box-shadow:0 0 0 0 rgba(92,211,138,.6); animation:pulse 2s infinite; vertical-align:1px; }
+  .pulse.off { background:var(--warn); animation:none; }
+  @keyframes pulse { 70% { box-shadow:0 0 0 8px rgba(92,211,138,0); } 100% { box-shadow:0 0 0 0 rgba(92,211,138,0); } }
+  .warnline { color:var(--warn); }
+  @media (max-width:900px) { .topbar-in { grid-template-columns:1fr auto; } .tabs { grid-column:1 / -1; grid-row:2; justify-self:stretch; display:flex; overflow-x:auto; scrollbar-width:none; } .tabs::-webkit-scrollbar { display:none; }
+    .tabs a { flex:1; text-align:center; } }
+  @media (max-width:700px) { .accts { display:none; } .live .faint, .live br { display:none; } .live { font-size:11.5px; white-space:nowrap; }
+    .me { width:36px; height:36px; font-size:13px; } header h1 { font-size:17px; } .topbar-in { padding:10px 14px; gap:10px 12px; }
+    .tabs a { padding:7px 6px; font-size:12.5px; } main { padding:16px 14px 30px; } .card { padding:16px; } }
+
+  /* platform icons */
+  .ico { width:16px; height:16px; flex:none; display:inline-block; vertical-align:-3px; }
+  .badge { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; border-radius:7px; flex:none; }
+  .badge .ico { width:13px; height:13px; color:#fff; }
+
+  /* layout */
+  .top { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr); gap:16px; align-items:start; }
+  .gpu { display:flex; align-items:center; gap:12px; margin-bottom:16px; padding:11px 16px; font-size:13.5px; flex-wrap:wrap; }
+  .gpu[hidden] { display:none; }
+  .tabs a .gt { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--warn); margin-left:7px; vertical-align:1px;
+                box-shadow:0 0 0 3px rgba(243,201,91,.18); }
+  .tabs a .gt.sh { background:var(--accent); box-shadow:0 0 0 3px rgba(127,184,255,.18); }
+  .gtop { display:block; color:var(--text-2); } .gtop b { color:var(--warn); font-weight:650; }
+  .gpu .gk { font-size:11.5px; color:var(--text-2); text-transform:uppercase; letter-spacing:.06em; font-weight:550; white-space:nowrap; }
+  .gpu .gd { width:9px; height:9px; border-radius:50%; flex:none; background:var(--warn); box-shadow:0 0 0 4px rgba(243,201,91,.15); }
+  .gpu .gd.free { background:var(--up); box-shadow:0 0 0 4px rgba(92,211,138,.15); } .gpu .gd.old { background:var(--text-3); box-shadow:none; }
+  .gpu .gm { flex:1; min-width:200px; } .gpu .gq { color:var(--text-2); font-size:12.5px; }
+  .last { display:flex; align-items:center; gap:14px; width:100%; margin-bottom:16px; padding:10px 16px 10px 10px; text-align:left; color:var(--text); font:inherit; cursor:pointer; transition:border-color .15s; }
+  .last:hover { border-color:var(--line-2); }
+  .last[hidden] { display:none; }
+  .last img { width:38px; aspect-ratio:9/16; object-fit:cover; border-radius:7px; flex:none; display:block; }
+  .last .lt { flex:1; min-width:0; }
+  .last .k { font-size:12.5px; color:var(--text-2); }
+  .last .k b { color:var(--text); }
+  .last .n { font-weight:700; font-size:15px; margin-top:2px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .last .on { display:flex; gap:4px; flex:none; }
+  .last .vw { flex:none; text-align:right; font-weight:750; font-size:17px; font-variant-numeric:tabular-nums; }
+  .last .vw small { display:block; font-weight:400; font-size:11.5px; color:var(--text-2); }
+  @media (max-width:560px) { .last { gap:11px; padding-right:12px; } .last .on { display:none; } .last .n { white-space:normal; font-size:14px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; } }
+  .grid2 { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(0,1fr); gap:16px; margin-top:16px; }
+  .grid2.wide { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); }
+  @media (max-width:900px) { .top, .grid2, .grid2.wide { grid-template-columns:1fr; } }
+
+  /* hero */
+  .hero-top { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; }
+  .hero-k { font-size:13px; color:var(--text-2); display:flex; align-items:center; gap:8px; font-weight:550; text-transform:uppercase; letter-spacing:.06em; font-size:11.5px; }
+  .hero-v { font-size:64px; font-weight:750; letter-spacing:-.03em; line-height:1; margin:10px 0 8px;
+            background:linear-gradient(180deg, #fff, #c9d6e6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero-s { font-size:13px; color:var(--text-2); }
+  .pill { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:999px; font-size:12.5px; font-weight:600; }
+  .pill.up { background:rgba(92,211,138,.13); color:var(--up); } .pill.down { background:rgba(255,255,255,.06); color:var(--text-2); }
+  .up { color:var(--up); } .down { color:var(--text-2); }
+  .minis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:18px; }
+  .mini { background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:11px 13px; }
+  .mini .k { font-size:12px; color:var(--text-2); display:flex; align-items:center; gap:6px; } .mini .v { font-size:21px; font-weight:700; margin-top:3px; letter-spacing:-.01em; }
+  .mini .k svg { width:14px; height:14px; opacity:.8; }
+  .spark { width:min(320px, 100%); height:70px; display:block; }
+  .col { display:flex; flex-direction:column; gap:16px; min-width:0; }
+  .pulse-dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#3ddc84; margin-right:8px; vertical-align:2px; box-shadow:0 0 0 0 #3ddc8466; animation:pd 2s infinite; }
+  @keyframes pd { 70% { box-shadow:0 0 0 7px #3ddc8400; } 100% { box-shadow:0 0 0 0 #3ddc8400; } }
+  .mvgrid { display:grid; grid-template-columns:repeat(8,minmax(0,1fr)); gap:6px; align-items:start; }
+  .mvt { padding:0; border:0; background:none; cursor:pointer; text-align:center; min-width:0; color:var(--text); font:inherit; }
+  .mvt .th { position:relative; display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; aspect-ratio:9/16; background:var(--surface-2); transition:transform .15s, border-color .15s; }
+  .mvt:hover .th { transform:translateY(-2px); border-color:var(--line-2); }
+  .mvt img, .mvt .noimg { width:100%; height:100%; object-fit:cover; display:block; }
+  .mvt .gv { position:absolute; top:3px; right:3px; background:#1f7d46; color:#fff; font-size:10.5px; font-weight:750; padding:1px 4px; border-radius:5px; font-variant-numeric:tabular-nums; box-shadow:0 2px 6px rgba(0,0,0,.45); }
+  .mvt .ap { display:flex; flex-wrap:wrap; justify-content:center; gap:3px 7px; margin-top:5px; }
+  .mvt .ap span.a, .folls span.a { display:inline-flex; align-items:center; gap:3px; font-size:10.5px; font-weight:650; color:var(--text-2); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .mvt .ap .badge { width:14px; height:14px; border-radius:4px; } .mvt .ap .badge .ico { width:9px; height:9px; }
+  .folls { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; margin:0 0 10px; font-size:12px; color:var(--text-2); }
+  .folls span.a { font-size:12px; } .folls .badge { width:16px; height:16px; border-radius:5px; } .folls .badge .ico { width:10px; height:10px; }
+  .mvgrid.big { grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px 8px; }
+  .mvgrid.big .gv { font-size:12px; padding:2px 6px; top:5px; right:5px; border-radius:6px; }
+  @media (max-width:560px) { .mvgrid { grid-template-columns:repeat(5,minmax(0,1fr)); } .mvgrid.big { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+  .insights { display:flex; flex-direction:column; gap:7px; margin-top:16px; }
+  .insight { display:flex; gap:10px; align-items:center; font-size:13.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:9px 12px; }
+  .insight b { font-weight:600; }
+  .insight.warn { border-color:#5a4a1c; background:#211c10; }
+
+  /* channels (all channels page) */
+  .money { margin-top:16px; }
+  .money-g { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:start; }
+  @media (max-width:900px) { .money-g { grid-template-columns:1fr; } }
+  .money .net { font-size:46px; font-weight:750; letter-spacing:-.03em; line-height:1; margin:8px 0 6px; font-variant-numeric:tabular-nums; }
+  .money .neg { color:#ef6b6b; } .money .pos { color:var(--up); }
+  .money .mrow { display:flex; justify-content:space-between; gap:12px; padding:7px 0; border-bottom:1px solid var(--line); font-size:13.5px; }
+  .money .mrow:last-child { border-bottom:0; } .money .mrow b { font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .money .k { font-size:11.5px; color:var(--text-2); text-transform:uppercase; letter-spacing:.06em; font-weight:550; margin-bottom:4px; }
+  .chans { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:16px; margin-top:16px; }
+  .chan { display:flex; flex-direction:column; gap:12px; text-decoration:none; transition:transform .15s, border-color .15s; }
+  .chan:hover { transform:translateY(-2px); border-color:var(--line-2); }
+  .chan-h { display:flex; align-items:center; gap:12px; } .chan-h .me { width:40px; height:40px; }
+  .chan-h b { font-size:16px; } .chan-h .sub { margin:0; }
+  .chan .big { font-size:30px; font-weight:750; letter-spacing:-.02em; }
+  .chan .cells { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .chan .cells div { background:var(--surface-2); border-radius:10px; padding:8px 10px; font-size:12px; color:var(--text-2); }
+  .chan .cells b { display:block; font-size:16px; color:var(--text); font-variant-numeric:tabular-nums; }
+  .chan .go { font-size:12.5px; color:var(--accent); }
+
+  /* calendar */
+  .cal-nav { display:flex; align-items:center; gap:4px; }
+  .icon-btn { background:var(--surface-2); border:1px solid var(--line); border-radius:9px; width:30px; height:30px; cursor:pointer; color:var(--text-2); }
+  .icon-btn:hover { background:var(--surface-3); color:var(--text); }
+  .icon-btn:disabled { opacity:.35; cursor:default; }
+  .cal { display:grid; grid-template-columns:repeat(7,1fr); gap:5px; }
+  .cal .dow { font-size:11px; color:var(--text-3); text-align:center; padding-bottom:2px; font-weight:600; }
+  .day { aspect-ratio:1/1; border-radius:10px; border:1px solid transparent; background:var(--surface-2); cursor:pointer; position:relative;
+         display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:0; min-height:34px; transition:border-color .12s; }
+  .day .n { font-size:13px; font-variant-numeric:tabular-nums; }
+  .day .dots { display:flex; gap:3px; height:5px; }
+  .day .dots i { width:5px; height:5px; border-radius:50%; background:var(--text); }
+  .day.today .n { font-weight:750; text-decoration:underline; text-underline-offset:3px; }
+  .day.sel { border-color:var(--text); box-shadow:0 0 0 1px var(--text) inset; }
+  .day.out { visibility:hidden; }
+  .day.future { opacity:.3; cursor:default; }
+  .day:hover:not(.future) { border-color:var(--line-2); }
+  .cal-legend { display:flex; align-items:center; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--text-2); margin-top:12px; }
+  .ramp { display:inline-flex; gap:2px; vertical-align:-2px; margin:0 4px; } .ramp i { width:12px; height:12px; border-radius:3px; }
+  .posted-list { margin-top:14px; display:flex; flex-direction:column; gap:6px; }
+
+  /* short rows (top 5, posted that day) */
+  .srow { display:grid; grid-template-columns:auto 44px minmax(0,1fr) auto; gap:12px; align-items:center; padding:8px; border-radius:12px;
+          cursor:pointer; border:1px solid transparent; background:none; text-align:left; width:100%; transition:background .12s; }
+  .srow:hover { background:var(--surface-2); border-color:var(--line); }
+  .srow .rank { font-size:13px; font-weight:700; color:var(--text-3); width:18px; text-align:center; font-variant-numeric:tabular-nums; }
+  .srow .rank.r1 { color:#f3c95b; } .srow .rank.r2 { color:#cfd6df; } .srow .rank.r3 { color:#e0a074; }
+  .thumb { width:44px; height:66px; border-radius:8px; object-fit:cover; background:var(--surface-3); display:block; }
+  .srow .t { font-size:13.5px; font-weight:600; overflow:hidden; text-overflow:ellipsis; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .srow .meta { display:flex; align-items:center; gap:4px; margin-top:5px; font-size:12px; color:var(--text-3); white-space:nowrap; }
+  .srow .meta .badge { width:18px; height:18px; border-radius:6px; } .srow .meta .badge .ico { width:11px; height:11px; }
+  .srow .val { text-align:right; font-weight:700; font-variant-numeric:tabular-nums; font-size:15px; white-space:nowrap; min-width:58px; }
+  .srow .val small { display:block; font-weight:400; font-size:11.5px; color:var(--text-3); }
+  .stack { display:flex; gap:2px; height:5px; margin-top:7px; border-radius:3px; overflow:hidden; }
+  .stack i { display:block; height:100%; min-width:2px; }
+  .seg { display:inline-flex; flex-wrap:wrap; background:var(--surface-2); border:1px solid var(--line); border-radius:11px; padding:3px; gap:2px; }
+  .seg button { background:transparent; border:0; border-radius:8px; padding:5px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer; font-weight:550; }
+  .seg button.on { background:var(--surface-3); color:var(--text); }
+
+  /* chart */
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:var(--text-2); margin-bottom:8px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .dot { width:9px; height:9px; border-radius:50%; display:inline-block; flex:none; }
+  svg.chart { width:100%; display:block; overflow:visible; }
+  svg text { fill:var(--text-3); font-size:11px; font-family:inherit; }
+  .share { display:flex; gap:2px; height:12px; border-radius:6px; overflow:hidden; margin:4px 0 16px; }
+  .share i { display:block; height:100%; }
+  .share-rows { display:flex; flex-direction:column; gap:11px; }
+  .share-row { display:grid; grid-template-columns:22px minmax(0,1fr) auto; gap:10px; align-items:center; font-size:13px; }
+  .share-row .bar { height:6px; background:var(--surface-2); border-radius:3px; margin-top:5px; overflow:hidden; }
+  .share-row .bar i { display:block; height:100%; border-radius:3px; }
+
+  /* platform cards */
+  .plats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:16px; }
+  @media (max-width:1000px) { .plats { grid-template-columns:repeat(2,minmax(0,1fr)); } .minis { grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:520px) { .plats { grid-template-columns:1fr; } .hero-v { font-size:50px; } }
+  .plat { position:relative; overflow:hidden; }
+  .plat::before { content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--c); }
+  .plat::after { content:""; position:absolute; inset:0; background:radial-gradient(240px 120px at 0% 0%, var(--c), transparent 70%); opacity:.08; pointer-events:none; }
+  .plat-h { display:flex; align-items:center; gap:10px; }
+  .plat-h .av { width:36px; height:36px; border-radius:50%; object-fit:cover; background:var(--surface-2); flex:none; display:grid; place-items:center; }
+  .plat-h .nm { font-size:13.5px; font-weight:650; display:flex; align-items:center; gap:6px; }
+  .plat-h .ac { font-size:12px; color:var(--text-2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .plat .big { font-size:30px; font-weight:750; margin-top:14px; letter-spacing:-.02em; }
+  .plat .big small { font-size:13px; font-weight:500; color:var(--text-3); margin-left:4px; letter-spacing:0; }
+  .plat .row { display:flex; justify-content:space-between; font-size:12.5px; color:var(--text-2); margin-top:5px; }
+  .plat .row b { color:var(--text); font-weight:600; font-variant-numeric:tabular-nums; }
+  .plat .note { font-size:12px; color:var(--warn); margin-top:8px; }
+
+  /* all shorts */
+  .toolbar { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .chips { display:flex; gap:6px; flex-wrap:wrap; }
+  .chip { background:transparent; border:1px solid var(--line); border-radius:999px; padding:4px 11px; font-size:12.5px; color:var(--text-2); cursor:pointer;
+          display:inline-flex; align-items:center; gap:6px; }
+  .chip.on { color:var(--text); border-color:var(--line-2); background:var(--surface-2); }
+  select { background:var(--surface-2); color:var(--text); border:1px solid var(--line); border-radius:9px; padding:6px 9px; font:inherit; font-size:12.5px; }
+  .shorts { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:14px; }
+  .sc { background:var(--surface-2); border:1px solid var(--line); border-radius:14px; overflow:hidden; cursor:pointer; text-align:left; padding:0;
+        display:flex; flex-direction:column; transition:transform .15s, border-color .15s, box-shadow .15s; }
+  .sc:hover { transform:translateY(-3px); border-color:var(--line-2); box-shadow:0 12px 28px rgba(0,0,0,.35); }
+  .sc .pic { position:relative; aspect-ratio:9/13; background:#0b0d10; }
+  .sc .pic img { width:100%; height:100%; object-fit:cover; display:block; }
+  .sc .pic .ov { position:absolute; inset:auto 0 0 0; padding:30px 10px 9px; background:linear-gradient(transparent, rgba(0,0,0,.88));
+                 display:flex; align-items:flex-end; justify-content:space-between; }
+  .sc .pic .ov b { font-size:21px; font-weight:750; }
+  .sc .pic .ov .badge { width:19px; height:19px; border-radius:6px; } .sc .pic .ov .badge .ico { width:11px; height:11px; }
+  .sc .pic .new { position:absolute; top:8px; left:8px; font-size:10.5px; font-weight:800; letter-spacing:.04em; background:var(--up); color:#06210f; border-radius:6px; padding:2px 7px; }
+  .sc .pic .ch { position:absolute; top:8px; right:8px; font-size:10.5px; font-weight:700; background:rgba(0,0,0,.6); border-radius:6px; padding:2px 7px; }
+  .sc .body { padding:10px 11px 12px; display:flex; flex-direction:column; gap:7px; flex:1; }
+  .sc .t { font-size:13px; font-weight:600; line-height:1.3; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .sc .pp { display:flex; flex-wrap:wrap; gap:4px 9px; font-size:12px; color:var(--text-2); }
+  .sc .pp span { display:inline-flex; align-items:center; gap:4px; font-variant-numeric:tabular-nums; }
+  .sc .foot { display:flex; justify-content:space-between; font-size:12px; color:var(--text-3); margin-top:auto; }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:13px; }
+  th, td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); }
+  th { font-size:12px; color:var(--text-2); font-weight:600; white-space:nowrap; }
+  td.n, th.n { text-align:right; }
+  tbody tr { cursor:pointer; } tbody tr:hover { background:var(--surface-2); }
+  .empty { color:var(--text-2); padding:22px 0; text-align:center; font-size:13px; }
+  footer { text-align:center; color:var(--text-3); font-size:12px; padding:10px 0 30px; }
+
+  /* detail */
+  dialog { background:var(--surface); color:var(--text); border:1px solid var(--line-2); border-radius:20px; padding:0; width:min(960px, 96vw);
+           max-height:92vh; box-shadow:0 30px 80px rgba(0,0,0,.6); }
+  dialog::backdrop { background:rgba(4,6,9,.72); backdrop-filter:blur(4px); }
+  .dl { display:grid; grid-template-columns:210px minmax(0,1fr); gap:22px; padding:22px; }
+  @media (max-width:700px) { .dl { grid-template-columns:1fr; } .dl .bigpic { max-width:180px; } }
+  .bigpic { width:100%; aspect-ratio:9/16; object-fit:cover; border-radius:14px; background:#0b0d10; display:block; }
+  .dl h3 { font-size:20px; margin:0 30px 4px 0; line-height:1.3; }
+  .dl .minis { grid-template-columns:repeat(3,1fr); }
+  .close { position:absolute; top:14px; right:14px; }
+  .prow { display:grid; grid-template-columns:22px minmax(0,1fr) repeat(3, minmax(56px,auto)) auto; gap:10px; align-items:center;
+          padding:8px 0; border-bottom:1px solid var(--line); font-size:13px; }
+  .prow .n { text-align:right; font-variant-numeric:tabular-nums; }
+  .prow > span:nth-child(2) { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  @media (max-width:560px) { .prow { grid-template-columns:20px minmax(0,1fr) repeat(3, auto) auto; gap:8px; font-size:12px; }
+    .shorts { grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; } .sc .pic .ov b { font-size:17px; }
+    .dl { padding:16px; gap:14px; } .dl .mini .v { font-size:17px; } }
+  .prow a { font-size:12px; color:var(--accent); text-decoration:none; white-space:nowrap; } .prow a:hover { text-decoration:underline; }
+  .prow.head { color:var(--text-3); font-size:11.5px; padding-top:0; }
+  .dsec { margin-top:18px; }
+  .dsec h4 { font-size:13px; margin:0 0 10px; font-weight:650; }
+  .twocol { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(240px,1fr); gap:18px; }
+  @media (max-width:760px) { .twocol { grid-template-columns:1fr; } }
+  .daynote { font-size:12.5px; color:var(--text-2); margin-top:10px; min-height:18px; }
+
+  #tip { position:fixed; pointer-events:none; z-index:50; background:rgba(9,11,14,.96); border:1px solid var(--line-2); border-radius:10px;
+         padding:9px 11px; font-size:12.5px; display:none; max-width:280px; box-shadow:0 10px 28px rgba(0,0,0,.45); }
+  #tip .r { display:flex; align-items:center; gap:7px; justify-content:space-between; } #tip .r span:first-child { display:flex; align-items:center; gap:6px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  @media (prefers-reduced-motion:reduce) { .pulse { animation:none; } .sc, .chan, .day, .srow { transition:none; } }
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <div class="brand"><span id="me-box"></span><div style="min-width:0"><h1 id="chan">Squirtle Clips</h1><div class="accts" id="accts"></div></div></div>
+  <nav class="tabs" id="tabs"></nav>
+  <div class="right"><button class="install" id="install" hidden>Install app</button><div class="live" id="live"></div></div>
+</div></header>
+<main>
+  <button class="card last" id="last" hidden></button>
+  <div class="card gpu" id="gpu" hidden></div>
+
+  <section class="top">
+    <div class="col">
+      <div class="card" id="hero"></div>
+      <div class="card">
+        <div class="card-h"><div><h2><span class="pulse-dot"></span>Last 10 minutes</h2><div class="sub" id="moves-sub"></div></div></div>
+        <div id="moves"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-h">
+        <h2 id="cal-title"></h2>
+        <div class="cal-nav">
+          <button class="icon-btn" id="cal-prev" aria-label="Previous month">‹</button>
+          <button class="icon-btn" id="cal-today" style="width:auto;padding:0 10px;font-size:12.5px">Today</button>
+          <button class="icon-btn" id="cal-next" aria-label="Next month">›</button>
+        </div>
+      </div>
+      <div class="cal" id="cal"></div>
+      <div class="cal-legend"><span>Fewer<span class="ramp" id="ramp"></span>more views that day</span><span><span class="dot" style="background:var(--text);width:6px;height:6px"></span> a Short went up</span></div>
+      <div class="posted-list" id="posted"></div>
+    </div>
+  </section>
+
+  <section class="chans" id="chans" hidden></section>
+  <section class="card money" id="money" hidden></section>
+  <section class="plats" id="plats"></section>
+
+  <section class="grid2 wide">
+    <div class="card">
+      <div class="card-h">
+        <div><h2>Views over time</h2><div class="sub" id="chart-sub"></div></div>
+        <div class="seg" id="range"></div>
+      </div>
+      <div class="legend" id="legend"></div>
+      <svg class="chart" id="chart" height="300"></svg>
+    </div>
+    <div class="card">
+      <div class="card-h">
+        <div><h2>Top 5 Shorts</h2><div class="sub" id="top-sub"></div></div>
+        <div class="seg" id="top-range"></div>
+      </div>
+      <div id="top"></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card">
+      <div class="card-h"><div><h2>Where your views come from</h2><div class="sub">All time, every Short</div></div></div>
+      <div class="share" id="share"></div>
+      <div class="share-rows" id="share-rows"></div>
+    </div>
+    <div class="card">
+      <div class="card-h"><div><h2>Engagement</h2><div class="sub">Likes and comments per 100 views, all time</div></div></div>
+      <div class="share-rows" id="eng"></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:14px">
+    <div class="card-h">
+      <div><h2>Every Short</h2><div class="sub">The same Short on every platform counts as one. Click one for its own calendar and numbers.</div></div>
+      <div class="toolbar">
+        <div class="chips" id="pf"></div>
+        <select id="sort" aria-label="Sort Shorts">
+          <option value="posted">Newest first</option>
+          <option value="views">Most views</option>
+          <option value="day">Most views on the selected day</option>
+          <option value="eng">Best engagement</option>
+        </select>
+        <div class="seg" id="view"><button data-v="grid" class="on">Cards</button><button data-v="table">Table</button></div>
+      </div>
+    </div>
+    <div id="shorts"></div>
+  </section>
+  <footer>Numbers come straight from YouTube, TikTok, Instagram and Facebook and update by themselves every 10 minutes.</footer>
+</main>
+
+<dialog id="dlg"></dialog>
+<div id="tip"></div>
+
+<script>
+const D = {"days": {"2026-12-23": {"youtube": {"account": "Now You Have", "followers": 0, "videos": []}}}, "status": {"youtube": {"ok": "2026-12-23T22:44:46", "error": null}}, "updated": "2026-12-23T22:44:46", "checked": "2026-12-23T22:44:46", "shorts": [], "live": [{"t": "2026-12-23T22:44:46", "youtube": [0, 0]}], "fgain": {}, "moves": null, "channel": "Now You Have", "page": "nyh.html", "tabs": [["index.html", "Squirtle Clips"], ["lantern.html", "Lantern Legends"], ["iris.html", "Iris Explains It"], ["rue.html", "Cozy Rue"], ["nyh.html", "Now You Have"], ["all.html", "All channels"]], "built": 1798083889, "pics": {"avatar_youtube": "img/navatar_youtube.jpg?v=1798083886", "avatar_tiktok": "img/navatar_youtube.jpg?v=1798083886", "avatar_instagram": "img/navatar_youtube.jpg?v=1798083886", "avatar_facebook": "img/navatar_youtube.jpg?v=1798083886"}} || {days:{}};
+const P = ["youtube", "instagram", "tiktok", "facebook"];          // fixed order: colors were validated in this order
+const NAME = {youtube:"YouTube", instagram:"Instagram", tiktok:"TikTok", facebook:"Facebook"};
+const ICON = {
+  youtube: '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-4.8 31 31 0 0 0-.4-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg>',
+  instagram: '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>',
+  tiktok: '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8 8 0 0 0 4.8 1.6V6.8a4.8 4.8 0 0 1-4.8-4.8z"/></svg>',
+  facebook: '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.1h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.7V4.2c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.4v3.2h2.8V22h3.3z"/></svg>',
+};
+const badge = p => `<span class="badge" style="background:var(--${p})" title="${NAME[p]}">${ICON[p]}</span>`;
+const col = p => `var(--${p})`;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => n == null ? "–" : Math.abs(n) >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,"") + "M" : Math.abs(n) >= 1e4 ? (n/1e3).toFixed(1).replace(/\.0$/,"") + "K" : Math.round(n).toLocaleString();
+const full = n => n == null ? "–" : Math.round(n).toLocaleString();
+const plus = n => n == null ? "–" : (n > 0 ? "+" : "") + fmt(n);
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const parse = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const addDays = (s, n) => { const d = parse(s); d.setDate(d.getDate() + n); return iso(d); };
+const nice = (s, opt = {month:"short", day:"numeric"}) => parse(s).toLocaleDateString([], opt);
+const TODAY = iso(new Date());
+const pic = k => k && D.pics?.[k] ? D.pics[k] : "";
+const PH = p => `<span class="ph" style="background:${col(p)}">${ICON[p]}</span>`;
+
+// ---------- numbers ----------
+const dates = Object.keys(D.days).sort();                 // days that have a snapshot (the last fetch of that day)
+const FIRST = dates[0], LAST = dates.at(-1);
+const vmap = {};                                            // date -> platform -> id -> views
+for (const d of dates) { vmap[d] = {}; for (const p of P) { const x = D.days[d][p]; if (x) vmap[d][p] = Object.fromEntries(x.videos.map(v => [v.id, v])); } }
+const datesFor = {}; for (const p of P) datesFor[p] = dates.filter(d => vmap[d][p]);
+const latest = {}; for (const p of P) { const ds = datesFor[p]; if (ds.length) latest[p] = D.days[ds.at(-1)][p]; }
+function snapOn(p, date) { const ds = datesFor[p]; for (let i = ds.length - 1; i >= 0; i--) if (ds[i] <= date) return ds[i]; return null; }
+function vid(p, id) { return latest[p]?.videos.find(v => v.id === id); }
+// views one video gained on one day (null = unknown)
+function gain(p, id, date) {
+  const ds = datesFor[p]; if (!ds.length || date > ds.at(-1) || date < ds[0]) return null;
+  const v = vid(p, id), cur = vmap[snapOn(p, date)][p][id]?.views;   // counted from the day it shows up, whatever its posting date says
+  if (cur == null) return 0;
+  const prevD = snapOn(p, addDays(date, -1));
+  if (!prevD) return v && v.posted >= date ? cur : null;   // first day we have: only known for Shorts posted that day
+  return cur - (vmap[prevD][p][id]?.views ?? 0);
+}
+const S = (D.shorts || []).map((s, i) => {
+  const on = P.filter(p => s.on[p] && vid(p, s.on[p]));
+  const per = Object.fromEntries(on.map(p => [p, vid(p, s.on[p])]));
+  const views = on.reduce((a, p) => a + (per[p].views || 0), 0);
+  const likes = on.reduce((a, p) => a + (per[p].likes || 0), 0), comments = on.reduce((a, p) => a + (per[p].comments || 0), 0);
+  return {...s, i, on, per, views, likes, comments, eng: views ? (likes + comments) / views * 100 : 0};
+}).filter(s => s.on.length);
+// views a Short (or everything) gained between two days, per platform
+function shortGain(s, from, to) {
+  const out = {}; let any = false;
+  for (const p of s.on) { let t = 0; for (let d = from; d <= to; d = addDays(d, 1)) { const g = gain(p, s.on && s.per[p].id, d); if (g != null) { t += g; any = true; } } out[p] = t; }
+  out.total = P.reduce((a, p) => a + (out[p] || 0), 0); out.known = any; return out;
+}
+const dayCache = {};
+function dayTotals(date) {
+  if (dayCache[date]) return dayCache[date];
+  const out = {total: 0, known: false}; for (const p of P) out[p] = 0;
+  for (const p of P) for (const v of latest[p]?.videos || []) { const g = gain(p, v.id, date); if (g != null) { out[p] += g; out.total += g; out.known = true; } }
+  return dayCache[date] = out;
+}
+const postedOn = date => S.filter(s => s.posted === date);
+const totalViews = P.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + v.views, 0) || 0), 0);
+const totalLikes = P.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + (v.likes || 0), 0) || 0), 0);
+const KI = {
+  week: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z"/></svg>',
+  user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+};
+const followers = P.reduce((a, p) => a + (latest[p]?.followers || 0), 0);
+const ST = D.status || {};
+const staleNote = p => {
+  const d = latest[p], st = ST[p] || {};
+  if (!d) return "";
+  if (d.stale_from || (st.error && st.ok)) {
+    const when = d.stale_from ? nice(d.stale_from) : new Date(st.ok).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"});
+    return `Showing numbers from ${when} (couldn't update since).`;
+  }
+  return "";
+};
+
+// ---------- state (kept across the automatic reloads) ----------
+const SK = "sq-state-" + (D.page || "index.html");
+const saved = JSON.parse(sessionStorage.getItem(SK) || "{}");
+let sel = saved.wasToday || !saved.sel || saved.sel > TODAY ? TODAY : saved.sel;
+let calMonth = saved.calMonth && !saved.wasToday ? saved.calMonth : sel.slice(0, 7);
+let range = saved.range || "7", topRange = saved.topRange || "day", pf = saved.pf || null, sortBy = saved.sortBy || "posted", view = saved.view || "grid";
+function keep() { sessionStorage.setItem(SK, JSON.stringify({sel, wasToday: sel === TODAY, calMonth, range, topRange, pf, sortBy, view, scroll: scrollY})); }
+addEventListener("beforeunload", keep);
+
+// ---------- tooltip ----------
+const tip = document.getElementById("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight; let x = e.clientX + 14, y = e.clientY + 12;
+  if (x + w > innerWidth - 8) x = e.clientX - w - 14; if (y + h > innerHeight - 8) y = e.clientY - h - 12;
+  tip.style.left = x + "px"; tip.style.top = y + "px"; }
+const hideTip = () => tip.style.display = "none";
+const tipRows = (obj, ps = P) => ps.filter(p => obj[p] != null).map(p => `<div class="r"><span><i class="dot" style="background:${col(p)}"></i>${NAME[p]}</span><b class="num">${full(obj[p])}</b></div>`).join("");
+
+// ---------- header ----------
+const initials = n => n.split(/\s+/).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+function avatarFor(page, name, pics) {
+  if (page === "all.html") return `<span class="me all">∑</span>`;
+  return pics ? `<img class="me" src="${pics}" alt="">` : `<span class="me ini">${esc(initials(name))}</span>`;
+}
+function header() {
+  const name = D.channel || "Squirtle Clips";
+  document.getElementById("chan").textContent = name; document.title = name + " stats";
+  document.getElementById("tabs").innerHTML = (D.tabs || []).map(([f, n]) => `<a href="${f}?b=${D.built || ""}" class="${f === D.page ? "on" : ""}">${esc(n)}</a>`).join("");
+  { const t = document.getElementById("tabs"), on = t.querySelector(".on"); if (on) t.scrollLeft = on.offsetLeft - t.offsetLeft - (t.clientWidth - on.offsetWidth) / 2; }
+  const mine = pic("avatar_youtube") || pic("avatar_instagram") || pic("avatar_facebook") || pic("avatar_tiktok");
+  document.getElementById("me-box").innerHTML = mine && !D.channels ? `<img class="me" src="${mine}" alt="">` : avatarFor(D.page, name);
+  if (D.channels) { document.getElementById("accts").innerHTML = `<span class="acct" style="padding:2px 9px">${D.channels.length} channels together</span>`; return; }
+  document.getElementById("accts").innerHTML = P.filter(p => latest[p]).map(p =>
+    `<span class="acct ic" title="${NAME[p]}: ${esc(latest[p].account)}">${pic("avatar_" + p) ? `<img src="${pic("avatar_" + p)}" alt="">` : PH(p)}${badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"')}</span>`).join("");
+}
+const okTimes = P.map(p => ST[p]?.ok).filter(Boolean).map(t => new Date(t)).sort((a, b) => b - a);
+const newest = okTimes[0] || (D.updated ? new Date(D.updated) : null);
+function liveLine() {
+  const el = document.getElementById("live");
+  if (!newest) { el.textContent = "No numbers yet"; return; }
+  const age = Date.now() - newest, min = Math.round(age / 60e3);
+  const ago = min < 2 ? "just now" : min < 90 ? min + " min ago" : min < 2160 ? Math.round(min / 60) + " h ago" : Math.round(min / 1440) + " days ago";
+  const late = age > 40 * 60e3;
+  el.innerHTML = `<span class="pulse ${late ? "off" : ""}"></span>Updated ${newest.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})} · ${ago}<br>` +
+    (late ? `<span class="warnline">Updates are running late</span>` : `<span class="faint">Updates by itself every 10 minutes</span>`);
+}
+
+// ---------- last uploaded ----------
+// when a Short first went up on any app; at is null when the apps only gave a day
+function upTime(s) {
+  const ts = s.on.map(p => s.per[p].posted_at).filter(Boolean).map(t => +new Date(t)).filter(t => t > 0);
+  return ts.length ? {at: Math.min(...ts), sort: Math.min(...ts)} : {at: null, sort: +parse(s.posted)};
+}
+function lastUp() {
+  const el = document.getElementById("last");
+  const x = S.map(s => ({s, ...upTime(s)})).sort((a, b) => b.sort - a.sort)[0];
+  if (!x) return;
+  const {s, at} = x, min = Math.max(0, Math.floor((Date.now() - at) / 60e3)), n = (v, w) => `${v} ${w}${v === 1 ? "" : "s"} ago`;
+  const ago = min < 1 ? "just now" : min < 60 ? n(min, "minute") : min < 1440 ? n(Math.floor(min / 60), "hour") : n(Math.floor(min / 1440), "day");
+  const when = at ? `<b>${ago}</b> · ${new Date(at).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"})}` : `<b>${nice(s.posted)}</b>`;
+  el.hidden = false; el.onclick = () => openShort(s);
+  el.innerHTML = `${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="">` : ""}<span class="lt"><div class="k">Last uploaded ${when}${s.ch ? ` · ${esc(s.ch)}` : ""}</div><div class="n">${esc(s.title)}</div></span>
+    <span class="on">${s.on.map(badge).join("")}</span><span class="vw">${fmt(s.views)}<small>views</small></span>`;
+}
+
+// ---------- hero ----------
+function countUp(el, to) {
+  const key = "sq-hero-" + (D.page || "") + sel, from = Number(sessionStorage.getItem(key) ?? to); sessionStorage.setItem(key, to);
+  if (from === to || matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = full(to); return; }
+  const t0 = performance.now(), dur = 1100;
+  const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = full(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+// yesterday's views up to the time of today's newest numbers, so a day that has just begun isn't held against a full one
+function yesterdaySoFar() {
+  const now = (D.live || []).filter(pt => pt.t.slice(0, 10) === TODAY).at(-1); if (!now) return null;
+  const y = addDays(TODAY, -1), want = new Date(y + now.t.slice(10)), off = pt => Math.abs(new Date(pt.t) - want);
+  const pt = (D.live || []).filter(pt => pt.t.slice(0, 10) === y).sort((a, b) => off(a) - off(b))[0];
+  if (!pt || off(pt) > 45 * 60e3) return null;
+  let tot = 0;
+  for (const p of P) {
+    if (!latest[p]) continue;
+    const d = snapOn(p, addDays(y, -1)); if (!d || !pt[p]) return null;   // no numbers to start from
+    tot += pt[p][0] - D.days[d][p].videos.reduce((a, v) => a + v.views, 0);
+  }
+  return Math.max(0, tot);
+}
+function hero() {
+  const t = dayTotals(sel), y = dayTotals(addDays(sel, -1)), isToday = sel === TODAY;
+  const label = isToday ? "Views today" : "Views on " + nice(sel, {weekday:"long", month:"short", day:"numeric"});
+  const soFar = isToday ? yesterdaySoFar() : null, than = isToday ? soFar : y.known ? y.total : null;
+  const diff = t.known && than != null ? t.total - than : null;
+  const posted = postedOn(sel);
+  const wk = (() => { let a = 0; for (let i = 0; i < 7; i++) a += dayTotals(addDays(sel, -i)).total; return a; })();
+  const best = S.map(s => ({s, g: shortGain(s, sel, sel)})).filter(x => x.g.known && x.g.total > 0).sort((a, b) => b.g.total - a.g.total)[0];
+  const share = P.filter(p => latest[p]).map(p => ({p, v: latest[p].videos.reduce((a, v) => a + v.views, 0)})).sort((a, b) => b.v - a.v);
+  const ins = [];
+  for (const p of P) { const n = staleNote(p); if (n) ins.push(`<div class="insight warn">${badge(p)}<div><b>${NAME[p]}:</b> ${esc(n)}</div></div>`); }
+  if (best) ins.push(`<div class="insight">${badge(best.s.on[0])}<div>Best Short ${isToday ? "today" : "that day"}: <b>${esc(best.s.title)}</b>, <span class="up">+${full(best.g.total)}</span> views</div></div>`);
+  if (share.length && totalViews) ins.push(`<div class="insight">${badge(share[0].p)}<div><b>${NAME[share[0].p]}</b> brings ${Math.round(share[0].v / totalViews * 100)}% of all your views${share[1] ? `, then ${NAME[share[1].p]} with ${Math.round(share[1].v / totalViews * 100)}%` : ""}.</div></div>`);
+  const week = S.filter(s => s.posted > addDays(sel, -7) && s.posted <= sel).length;
+  ins.push(`<div class="insight"><span class="dot" style="background:var(--text)"></span><div>${week} Short${week === 1 ? "" : "s"} went up in the 7 days to ${isToday ? "today" : nice(sel)}${posted.length ? `, ${posted.length} of them ${isToday ? "today" : "that day"}` : ""}.</div></div>`);
+  document.getElementById("hero").innerHTML = `
+    <div class="hero-top"><div>
+      <div class="hero-k">${label}${isToday ? ' <span class="pulse" title="live"></span>' : ""}</div>
+      <div class="hero-v num" id="hero-v">${t.known ? full(t.total) : "–"}</div>
+      <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? (isToday && y.known ? `Yesterday: ${full(y.total)} views all day` : "YouTube, TikTok, Instagram and Facebook together") :
+        `<span class="pill ${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> ${isToday ? `<span title="${full(than)} views by this time yesterday, ${full(y.total)} all day">vs this time yesterday</span>` : "vs the day before"}`}</div>
+      </div><svg class="spark" id="spark" aria-hidden="true"></svg></div>
+    <div class="minis">
+      <div class="mini"><div class="k">${KI.week}Last 7 days</div><div class="v num">${fmt(wk)}</div></div>
+      <div class="mini"><div class="k">${KI.eye}Total views</div><div class="v num">${fmt(totalViews)}</div></div>
+      <div class="mini"><div class="k">${KI.heart}Likes</div><div class="v num">${fmt(totalLikes)}</div></div>
+      <div class="mini"><div class="k">${KI.user}Followers</div><div class="v num">${fmt(followers)}</div></div>
+    </div>
+    <div class="insights">${ins.join("")}</div>`;
+  if (t.known) countUp(document.getElementById("hero-v"), t.total);
+  spark();
+}
+// today: views gained since midnight from the 5-minute points; another day: daily views around it
+function todayPoints() {
+  const base = {}; const y = addDays(TODAY, -1);
+  for (const p of P) { const d = snapOn(p, y); base[p] = d ? D.days[d][p].videos.reduce((a, v) => a + v.views, 0) : null; }
+  return (D.live || []).filter(pt => pt.t.slice(0, 10) === TODAY).map(pt => {
+    const o = {t: new Date(pt.t)}; let tot = 0;
+    for (const p of P) if (pt[p] && base[p] != null) { o[p] = pt[p][0] - base[p]; tot += o[p]; }
+    o.total = tot; return o;
+  });
+}
+function spark() {
+  const svg = document.getElementById("spark"), W = svg.clientWidth || 320, H = 70;
+  let pts, label;
+  if (sel === TODAY) {
+    const tp = todayPoints(), t0 = tp[0]?.t, span = Math.max(1, (tp.at(-1)?.t - t0) || 1);
+    pts = tp.map(o => ({x: (o.t - t0) / span, v: o.total, l: o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}));
+    label = "since midnight";
+  } else {
+    pts = []; for (let i = -13; i <= 0; i++) { const d = addDays(sel, i), t = dayTotals(d); if (t.known) pts.push({x: (i + 13) / 13, v: t.total, l: nice(d), d}); }
+    label = "daily, 2 weeks";
+  }
+  svg.style.display = pts.length < 2 ? "none" : "";
+  if (pts.length < 2) { svg.innerHTML = ""; return; }
+  const max = Math.max(1, ...pts.map(p => p.v)), X = x => 2 + x * (W - 4), Y = v => H - 4 - (H - 24) * v / max;   // top 14px stay free for the label
+  const line = pts.map(p => `${X(p.x)},${Y(p.v)}`).join(" ");
+  svg.innerHTML = `<polygon points="${X(pts[0].x)},${H - 4} ${line} ${X(pts.at(-1).x)},${H - 4}" fill="rgba(127,184,255,.12)"/>
+    <polyline points="${line}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${X(pts.at(-1).x)}" cy="${Y(pts.at(-1).v)}" r="4" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+    <text x="${W}" y="10" text-anchor="end">${label}</text>`;
+  svg.onmousemove = e => { const r = svg.getBoundingClientRect(), x = (e.clientX - r.left - 2) / (W - 4);
+    const p = pts.reduce((a, b) => Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a); showTip(e, `<b>${p.l}</b><br>${full(p.v)} views`); };
+  svg.onmouseleave = hideTip;
+}
+
+// ---------- calendar ----------
+function calendar() {
+  const [y, m] = calMonth.split("-").map(Number), first = new Date(y, m - 1, 1);
+  document.getElementById("cal-title").textContent = first.toLocaleDateString([], {month:"long", year:"numeric"});
+  const lead = (first.getDay() + 6) % 7, days = new Date(y, m, 0).getDate();
+  const vals = []; for (let i = 1; i <= days; i++) { const d = iso(new Date(y, m - 1, i)); const t = dayTotals(d); if (t.known) vals.push(t.total); }
+  const max = Math.max(1, ...vals);
+  let h = ["Mo","Tu","We","Th","Fr","Sa","Su"].map(d => `<div class="dow">${d}</div>`).join("");
+  for (let i = 0; i < lead; i++) h += `<div class="day out"></div>`;
+  for (let i = 1; i <= days; i++) {
+    const d = iso(new Date(y, m - 1, i)), t = dayTotals(d), n = postedOn(d).length, fut = d > TODAY;
+    const a = t.known && t.total > 0 ? 0.12 + 0.6 * Math.sqrt(t.total / max) : 0;
+    h += `<button class="day ${d === TODAY ? "today" : ""} ${d === sel ? "sel" : ""} ${fut ? "future" : ""}" data-d="${d}" ${fut ? "disabled" : ""}
+      style="${a ? `background:rgba(var(--heat),${a.toFixed(2)})` : ""}" aria-label="${nice(d, {weekday:"long", month:"long", day:"numeric"})}: ${t.known ? full(t.total) + " views" : "no numbers"}${n ? `, ${n} Short${n > 1 ? "s" : ""} posted` : ""}">
+      <span class="n">${i}</span><span class="dots">${"<i></i>".repeat(Math.min(n, 3))}</span></button>`;
+  }
+  const cal = document.getElementById("cal"); cal.innerHTML = h;
+  cal.querySelectorAll(".day[data-d]:not(.future)").forEach(b => {
+    b.onclick = () => select(b.dataset.d);
+    b.onmousemove = e => { const d = b.dataset.d, t = dayTotals(d), ps = postedOn(d);
+      showTip(e, `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b><br>${t.known ? `${full(t.total)} views<div style="margin-top:4px">${tipRows(t)}</div>` : "No numbers saved"}${ps.length ? `<div style="margin-top:6px">Posted: ${ps.map(s => esc(s.title)).join("<br>")}</div>` : ""}`); };
+    b.onmouseleave = hideTip;
+  });
+  document.getElementById("ramp").innerHTML = [0.15, 0.3, 0.45, 0.6, 0.72].map(a => `<i style="background:rgba(var(--heat),${a})"></i>`).join("");
+  const ps = postedOn(sel);
+  document.getElementById("posted").innerHTML = `<div class="sub">${ps.length ? `Posted ${sel === TODAY ? "today" : "on " + nice(sel)}` : `Nothing posted ${sel === TODAY ? "today" : "on " + nice(sel)}`}</div>` +
+    folls(D.fgain?.[sel]) + (ps.length ? `<div class="mvgrid big">${ps.map(s => ({s, g: shortGain(s, sel, sel)})).sort((a, b) => b.g.total - a.g.total).map(({s, g}) =>
+      tile(s, g.total, s.on.map(p => ({p, likes: vmap[snapOn(p, sel)]?.[p]?.[s.per[p].id]?.likes || 0})), sel === TODAY ? "today" : "that day")).join("")}</div>` : "");
+  wireRows(document.getElementById("posted"));
+}
+function select(d) { sel = d; calMonth = d.slice(0, 7); keep(); renderDay(); }
+document.getElementById("cal-prev").onclick = () => { const d = parse(calMonth + "-01"); d.setMonth(d.getMonth() - 1); calMonth = iso(d).slice(0, 7); calendar(); };
+document.getElementById("cal-next").onclick = () => { const d = parse(calMonth + "-01"); d.setMonth(d.getMonth() + 1); calMonth = iso(d).slice(0, 7); calendar(); };
+document.getElementById("cal-today").onclick = () => select(TODAY);
+
+// ---------- platform cards ----------
+function plats() {
+  const t = dayTotals(sel);
+  document.getElementById("plats").innerHTML = P.map(p => {
+    const d = latest[p];
+    if (!d) return `<div class="card plat" style="--c:${col(p)}"><div class="plat-h">${PH(p).replace('class="ph"', 'class="av"')}<div><div class="nm">${NAME[p]}</div><div class="ac">not connected</div></div></div></div>`;
+    const v = d.videos.reduce((a, x) => a + x.views, 0), note = staleNote(p);
+    return `<div class="card plat" style="--c:${col(p)}">
+      <div class="plat-h">${pic("avatar_" + p) && !D.channels ? `<img class="av" src="${pic("avatar_" + p)}" alt="">` : PH(p).replace('class="ph"', 'class="av"')}
+        <div style="min-width:0"><div class="nm">${badge(p)} ${NAME[p]}</div><div class="ac">${esc(d.account)}</div></div></div>
+      <div class="big num">${full(v)}<small>views</small></div>
+      <div class="row"><span>${sel === TODAY ? "Today" : nice(sel)}</span><b class="${t[p] > 0 ? "up" : ""}">${t.known ? plus(t[p]) : "–"}</b></div>
+      <div class="row"><span>Followers</span><b>${full(d.followers || 0)}</b></div>
+      <div class="row"><span>Shorts</span><b>${d.videos.length}</b></div>
+      ${note ? `<div class="note">${esc(note)}</div>` : ""}</div>`;
+  }).join("");
+}
+
+// ---------- views over time ----------
+const RANGES = [["today", "Today"], ["7", "7 days"], ["30", "30 days"], ["all", "All"]];
+function rangeButtons() {
+  const el = document.getElementById("range");
+  el.innerHTML = RANGES.map(([k, n]) => `<button data-k="${k}" class="${range === k ? "on" : ""}">${n}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { range = b.dataset.k; keep(); rangeButtons(); chart(); });
+}
+function chart() {
+  const svg = document.getElementById("chart"), W = svg.clientWidth || 600, H = 300, L = 46, R = 10, T = 10, B = 26;
+  const live = P.filter(p => latest[p]);
+  document.getElementById("legend").innerHTML = live.map(p => `<span>${badge(p)}${NAME[p]}</span>`).join("");
+  const grid = (max, fmtY) => { let s = ""; for (let k = 0; k <= 4; k++) { const v = max * k / 4, y = T + (H - T - B) * (1 - k / 4);
+    s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="${k ? "#232931" : "#3a414c"}"/><text x="${L - 8}" y="${y + 4}" text-anchor="end">${fmtY(v)}</text>`; } return s; };
+  if (range === "today") {
+    const pts = todayPoints();
+    document.getElementById("chart-sub").textContent = "Views gained since midnight";
+    if (pts.length < 2) { svg.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">Today's lines fill in through the day.</text>`; svg.onmousemove = null; return; }
+    const max = Math.max(1, ...pts.flatMap(o => live.map(p => o[p] || 0)));
+    const t0 = new Date(TODAY + "T00:00"), x = t => L + (W - L - R) * (t - t0) / 864e5, y = v => T + (H - T - B) * (1 - v / max);
+    let s = grid(max, v => fmt(Math.round(v)));
+    for (let hr = 0; hr <= 24; hr += 6) s += `<text x="${x(new Date(t0.getTime() + hr * 36e5))}" y="${H - 6}" text-anchor="${hr === 0 ? "start" : hr === 24 ? "end" : "middle"}">${hr === 24 ? "midnight" : new Date(t0.getTime() + hr * 36e5).toLocaleTimeString([], {hour:"numeric"})}</text>`;
+    for (const p of live) s += `<polyline points="${pts.filter(o => o[p] != null).map(o => `${x(o.t)},${y(o[p])}`).join(" ")}" fill="none" stroke="${col(p)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    s += `<line id="hv" y1="${T}" y2="${H - B}" stroke="#4a5360" visibility="hidden"/><g id="hd"></g>`;
+    svg.innerHTML = s;
+    svg.onmousemove = e => { const r = svg.getBoundingClientRect(), mx = e.clientX - r.left;
+      const o = pts.reduce((a, b) => Math.abs(x(b.t) - mx) < Math.abs(x(a.t) - mx) ? b : a);
+      const hv = svg.querySelector("#hv"); hv.setAttribute("x1", x(o.t)); hv.setAttribute("x2", x(o.t)); hv.setAttribute("visibility", "visible");
+      svg.querySelector("#hd").innerHTML = live.filter(p => o[p] != null).map(p => `<circle cx="${x(o.t)}" cy="${y(o[p])}" r="4.5" fill="${col(p)}" stroke="var(--surface)" stroke-width="2"/>`).join("");
+      showTip(e, `<b>${o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}</b> · ${full(o.total)} today${tipRows(o, live)}`); };
+    svg.onmouseleave = () => { hideTip(); const hv = svg.querySelector("#hv"); if (hv) hv.setAttribute("visibility", "hidden"); svg.querySelector("#hd").innerHTML = ""; };
+    return;
+  }
+  const n = range === "all" ? Math.max(7, Math.round((parse(sel) - parse(FIRST || sel)) / 864e5) + 1) : Number(range);
+  const ds = []; for (let i = n - 1; i >= 0; i--) ds.push(addDays(sel, -i));
+  while (ds.length > 1 && !dayTotals(ds[0]).known) ds.shift();
+  document.getElementById("chart-sub").textContent = `Views gained each day, up to ${sel === TODAY ? "today" : nice(sel)}. Click a bar to pick that day.`;
+  const tots = ds.map(d => dayTotals(d));
+  const max = Math.max(1, ...tots.map(t => t.total));
+  const bw = Math.min(70, (W - L - R) / ds.length), gap = Math.min(10, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  const off = (W - L - R - bw * ds.length) / 2;
+  let s = grid(max, v => fmt(Math.round(v)));
+  const every = Math.ceil(ds.length / 8);
+  ds.forEach((d, i) => {
+    const x0 = L + off + i * bw + gap / 2, t = tots[i];
+    if (t.known) {
+      let acc = 0; const segs = live.filter(p => t[p] > 0);
+      segs.forEach((p, k) => {
+        const y1 = y(acc + t[p]), y0 = y(acc), top = k === segs.length - 1, hgt = Math.max(0, y0 - y1 - (top ? 0 : 2));
+        const r = top ? Math.min(4, w / 2, hgt) : 0;
+        s += r ? `<path d="M${x0},${y0}V${y1 + r}Q${x0},${y1} ${x0 + r},${y1}H${x0 + w - r}Q${x0 + w},${y1} ${x0 + w},${y1 + r}V${y0}Z" fill="${col(p)}"/>`
+               : `<rect x="${x0}" y="${y1 + (top ? 0 : 2)}" width="${w}" height="${hgt}" fill="${col(p)}"/>`;
+        acc += t[p];
+      });
+    }
+    if (d === sel) s += `<rect x="${x0 - 2}" y="${T - 2}" width="${w + 4}" height="${H - T - B + 4}" rx="6" fill="none" stroke="#5b6470" stroke-dasharray="3 3"/>`;
+    if (i % every === 0 || i === ds.length - 1) s += `<text x="${x0 + w / 2}" y="${H - 6}" text-anchor="middle">${nice(d)}</text>`;
+    s += `<rect class="hit" data-i="${i}" x="${L + off + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" style="cursor:pointer"/>`;
+  });
+  svg.innerHTML = s;
+  svg.querySelectorAll(".hit").forEach(r => {
+    const i = +r.dataset.i, t = tots[i], d = ds[i];
+    r.onmousemove = e => showTip(e, `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b> · ${t.known ? full(t.total) + " views" : "no numbers"}${t.known ? tipRows(t, live) : ""}${postedOn(d).length ? `<div style="margin-top:5px" class="mute">${postedOn(d).length} Short${postedOn(d).length > 1 ? "s" : ""} posted</div>` : ""}`);
+    r.onmouseleave = hideTip;
+    r.onclick = () => { if (d <= TODAY) { hideTip(); select(d); } };
+  });
+  svg.onmousemove = null;
+}
+
+// ---------- top 5 ----------
+const TOPS = [["day", "Today"], ["week", "Week"], ["month", "Month"], ["all", "All time"]];
+function topButtons() {
+  const el = document.getElementById("top-range");
+  el.innerHTML = TOPS.map(([k, n]) => `<button data-k="${k}" class="${topRange === k ? "on" : ""}">${k === "day" && sel !== TODAY ? nice(sel) : n}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { topRange = b.dataset.k; keep(); topButtons(); top5(); });
+}
+function windowOf(k) { return k === "day" ? [sel, sel] : k === "week" ? [addDays(sel, -6), sel] : k === "month" ? [addDays(sel, -29), sel] : null; }
+function srow(s, g, rank, unit) {
+  const val = g ? g.total : s.views, parts = g ? g : s.per;
+  const tot = Math.max(1, s.on.reduce((a, p) => a + Math.max(0, g ? (g[p] || 0) : s.per[p].views), 0));
+  return `<button class="srow" data-s="${s.i}">${rank != null ? `<span class="rank r${rank}">${rank}</span>` : `<span></span>`}
+    ${pic(s.pic) ? `<img class="thumb" src="${pic(s.pic)}" alt="">` : `<span class="thumb"></span>`}
+    <div style="min-width:0"><div class="t">${esc(s.title)}</div>
+      <div class="meta">${s.on.map(badge).join("")}<span style="margin-left:4px">${nice(s.posted)}</span></div>
+      <div class="stack">${s.on.map(p => { const v = Math.max(0, g ? (g[p] || 0) : s.per[p].views); return v ? `<i style="width:${v / tot * 100}%;background:${col(p)}"></i>` : ""; }).join("")}</div></div>
+    <div class="val">${g && !g.known ? "–" : (g ? plus(val) : fmt(val))}<small>${unit}</small></div></button>`;
+}
+function wireRows(root) {
+  root.querySelectorAll("[data-s]").forEach(b => {
+    b.onclick = () => openShort(S.find(s => s.i === +b.dataset.s));
+  });
+}
+// a Short as a small picture: green views in the corner, each app's icon with its likes underneath
+function tile(s, views, apps, when) {
+  const say = apps.filter(a => a.likes > 0).map(a => `${NAME[a.p]} ${full(a.likes)}`).join(", ");
+  return `<button class="mvt" data-s="${s.i}" title="${esc(s.title)}: +${full(views)} views ${when}${say ? `. Likes: ${say}` : ""}"><span class="th">
+      ${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="">` : `<span class="noimg"></span>`}${views > 0 ? `<b class="gv">+${fmt(views)}</b>` : ""}</span>
+      <span class="ap">${apps.map(a => `<span class="a">${badge(a.p)}${a.likes > 0 ? `♥${fmt(a.likes)}` : ""}</span>`).join("")}</span></button>`;
+}
+// new followers next to each app's icon; apps don't say which Short they came from
+function folls(f) {
+  const on = P.filter(p => f?.[p] > 0);
+  return on.length ? `<div class="folls">${on.map(p => `<span class="a">${badge(p)}<b class="up">+${full(f[p])}</b> follower${f[p] === 1 ? "" : "s"}</span>`).join("")}</div>` : "";
+}
+function moves() {
+  const M = D.moves, box = document.getElementById("moves"), sub = document.getElementById("moves-sub");
+  const clock = t => new Date(t * 1000).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"});
+  if (!M || !M.from) { sub.textContent = "Since the last update"; box.innerHTML = `<div class="empty">Gains show here after the next update.</div>`; return; }
+  sub.textContent = `Gained from ${clock(M.from)} to ${clock(M.to)}`;
+  const list = S.map(s => {
+    const apps = s.on.map(p => { const d = M.v[`${p}:${s.per[p].id}`] || [0, 0]; return {p, views: Math.max(0, d[0]), likes: Math.max(0, d[1])}; }).filter(a => a.views || a.likes);
+    return {s, apps, total: apps.reduce((a, x) => a + x.views, 0), likes: apps.reduce((a, x) => a + x.likes, 0)};
+  }).filter(x => x.apps.length).sort((a, b) => b.total - a.total || b.likes - a.likes);
+  if (!list.length) { box.innerHTML = folls(M.f) || `<div class="empty">Nothing new in the last update. Check back in 10 minutes.</div>`; return; }
+  const tv = list.reduce((a, x) => a + x.total, 0), tl = list.reduce((a, x) => a + x.likes, 0);
+  box.innerHTML = `<div class="sub" style="margin:-4px 0 10px"><b class="up">+${full(tv)}</b> views and <b class="up">+${full(tl)}</b> likes across ${list.length} Short${list.length === 1 ? "" : "s"}</div>
+    ${folls(M.f)}<div class="mvgrid">${list.map(x => tile(x.s, x.total, x.apps, "in the last 10 minutes")).join("")}</div>`;
+  wireRows(box);
+}
+function top5() {
+  const w = windowOf(topRange);
+  const list = S.map(s => ({s, g: w ? shortGain(s, w[0], w[1]) : null}))
+    .sort((a, b) => (b.g ? b.g.total : b.s.views) - (a.g ? a.g.total : a.s.views)).slice(0, 5);
+  document.getElementById("top-sub").textContent = w ? (w[0] === w[1] ? `Views gained ${sel === TODAY ? "today" : "on " + nice(sel)}` : `Views gained ${nice(w[0])} – ${nice(w[1])}`) : "Total views on every platform";
+  const unit = w ? (w[0] === w[1] ? (sel === TODAY ? "today" : "that day") : "views") : "total";
+  document.getElementById("top").innerHTML = list.length ? list.map((x, k) => srow(x.s, x.g, k + 1, unit)).join("") : `<div class="empty">No Shorts yet.</div>`;
+  wireRows(document.getElementById("top"));
+}
+
+// ---------- where views come from / engagement ----------
+function share() {
+  const live = P.filter(p => latest[p]);
+  const v = Object.fromEntries(live.map(p => [p, latest[p].videos.reduce((a, x) => a + x.views, 0)]));
+  const tot = Math.max(1, Object.values(v).reduce((a, b) => a + b, 0));
+  document.getElementById("share").innerHTML = live.map(p => `<i style="width:${v[p] / tot * 100}%;background:${col(p)}" title="${NAME[p]} ${Math.round(v[p] / tot * 100)}%"></i>`).join("");
+  document.getElementById("share-rows").innerHTML = live.slice().sort((a, b) => v[b] - v[a]).map(p => `<div class="share-row">${badge(p)}
+    <div><div style="display:flex;justify-content:space-between"><span>${NAME[p]}</span><span class="mute num">${full(v[p])}</span></div>
+    <div class="bar"><i style="width:${v[p] / tot * 100}%;background:${col(p)}"></i></div></div><b class="num">${Math.round(v[p] / tot * 100)}%</b></div>`).join("");
+  const e = Object.fromEntries(live.map(p => { const vs = latest[p].videos, vw = vs.reduce((a, x) => a + x.views, 0);
+    return [p, vw ? vs.reduce((a, x) => a + (x.likes || 0) + (x.comments || 0), 0) / vw * 100 : 0]; }));
+  const emax = Math.max(0.1, ...Object.values(e));
+  document.getElementById("eng").innerHTML = live.slice().sort((a, b) => e[b] - e[a]).map(p => `<div class="share-row">${badge(p)}
+    <div><div>${NAME[p]}</div><div class="bar"><i style="width:${e[p] / emax * 100}%;background:${col(p)}"></i></div></div><b class="num">${e[p].toFixed(1)}</b></div>`).join("") +
+    `<div class="sub" style="margin-top:4px">A higher number means people who watch also like or comment more.</div>`;
+}
+
+// ---------- every Short ----------
+function allShorts() {
+  const pfEl = document.getElementById("pf");
+  pfEl.innerHTML = [null, ...P.filter(p => latest[p])].map(p => `<button class="chip ${pf === p ? "on" : ""}" data-p="${p}">${p ? badge(p).replace('class="badge"', 'class="badge" style="width:16px;height:16px;border-radius:5px;background:' + col(p) + '"') + NAME[p] : "All"}</button>`).join("");
+  pfEl.querySelectorAll("button").forEach(b => b.onclick = () => { pf = b.dataset.p === "null" ? null : b.dataset.p; keep(); allShorts(); });
+  const sortEl = document.getElementById("sort"); sortEl.value = sortBy; sortEl.onchange = () => { sortBy = sortEl.value; keep(); allShorts(); };
+  document.querySelectorAll("#view button").forEach(b => { b.classList.toggle("on", b.dataset.v === view); b.onclick = () => { view = b.dataset.v; keep(); allShorts(); }; });
+  const rows = S.filter(s => !pf || s.on.includes(pf)).map(s => ({s, g: shortGain(s, sel, sel)}));
+  const key = {posted: x => x.s.posted + String(x.s.views).padStart(12, "0"), views: x => x.s.views, day: x => x.g.total, eng: x => x.s.eng}[sortBy];
+  rows.sort((a, b) => { const A = key(a), B = key(b); return A > B ? -1 : A < B ? 1 : 0; });
+  const dayLabel = sel === TODAY ? "today" : nice(sel);
+  const el = document.getElementById("shorts");
+  if (!rows.length) { el.innerHTML = `<div class="empty">No Shorts on ${NAME[pf] || "any platform"} yet.</div>`; return; }
+  if (view === "table") {
+    el.innerHTML = `<div style="overflow-x:auto"><table><thead><tr><th>Short</th><th>Posted</th>${P.map(p => `<th class="n">${NAME[p]}</th>`).join("")}<th class="n">Total</th><th class="n">${esc(dayLabel)}</th><th class="n">Likes</th><th class="n">Comments</th></tr></thead><tbody>` +
+      rows.map(({s, g}) => `<tr data-s="${s.i}"><td>${esc(s.title)}</td><td>${nice(s.posted)}</td>${P.map(p => `<td class="n">${s.per[p] ? full(s.per[p].views) : '<span class="faint">–</span>'}</td>`).join("")}
+        <td class="n"><b>${full(s.views)}</b></td><td class="n ${g.total > 0 ? "up" : ""}">${g.known ? plus(g.total) : "–"}</td><td class="n">${full(s.likes)}</td><td class="n">${full(s.comments)}</td></tr>`).join("") + `</tbody></table></div>`;
+  } else {
+    el.innerHTML = `<div class="shorts">` + rows.map(({s, g}) => `<button class="sc" data-s="${s.i}">
+      <div class="pic">${pic(s.pic) ? `<img src="${pic(s.pic)}" alt="" loading="lazy">` : ""}${s.posted >= addDays(TODAY, -1) ? `<span class="new">NEW</span>` : ""}${s.ch ? `<span class="ch">${esc(s.ch)}</span>` : ""}
+        <div class="ov"><b class="num">${fmt(s.views)}</b><span style="display:flex;gap:3px">${s.on.map(badge).join("")}</span></div></div>
+      <div class="body"><div class="t">${esc(s.title)}</div>
+        <div class="pp">${s.on.map(p => `<span><i class="dot" style="background:${col(p)}"></i>${fmt(s.per[p].views)}</span>`).join("")}</div>
+        <div class="foot"><span>${nice(s.posted)}</span><span class="${g.total > 0 ? "up" : ""}">${g.known ? plus(g.total) + " " + esc(dayLabel) : ""}</span></div></div></button>`).join("") + `</div>`;
+  }
+  wireRows(el);
+}
+
+// ---------- one Short: numbers, chart and its own calendar ----------
+const dlg = document.getElementById("dlg");
+function openShort(s) {
+  if (!s) return;
+  const engTxt = s.views ? s.eng.toFixed(1) : "–";
+  const end = TODAY, start = s.posted;
+  const ds = []; for (let d = start; d <= end && ds.length < 400; d = addDays(d, 1)) ds.push(d);
+  const g = Object.fromEntries(ds.map(d => [d, shortGain(s, d, d)]));
+  const months = [...new Set(ds.map(d => d.slice(0, 7)))];
+  let mi = months.length - 1;
+  const selDay = ds.includes(sel) ? sel : ds.at(-1);
+  dlg.innerHTML = `<button class="icon-btn close" aria-label="Close">✕</button>
+    <div class="dl">
+      <div>${pic(s.pic) ? `<img class="bigpic" src="${pic(s.pic)}" alt="">` : `<div class="bigpic"></div>`}</div>
+      <div style="min-width:0">
+        <h3>${esc(s.title)}</h3>
+        <div class="sub">Posted ${nice(s.posted, {weekday:"long", month:"long", day:"numeric", year:"numeric"})} · on ${s.on.map(p => NAME[p]).join(", ")}</div>
+        <div class="minis">
+          <div class="mini"><div class="k">Total views</div><div class="v num">${full(s.views)}</div></div>
+          <div class="mini"><div class="k">Likes · comments</div><div class="v num">${fmt(s.likes)} · ${fmt(s.comments)}</div></div>
+          <div class="mini"><div class="k">Engagement</div><div class="v num">${engTxt}<span class="sub"> per 100 views</span></div></div>
+        </div>
+        <div class="dsec">
+          <div class="prow head"><span></span><span>Platform</span><span class="n">Views</span><span class="n">Likes</span><span class="n">Comments</span><span></span></div>
+          ${P.map(p => s.per[p] ? `<div class="prow">${badge(p)}<span>${NAME[p]}${(latest[p]?.stale_from) ? ' <span class="warnline" style="font-size:11.5px">(old numbers)</span>' : ""}</span><span class="n">${full(s.per[p].views)}</span><span class="n">${full(s.per[p].likes)}</span><span class="n">${full(s.per[p].comments)}</span><a href="${esc(s.per[p].url)}" target="_blank" rel="noopener">Open ↗</a></div>`
+            : `<div class="prow" style="opacity:.5">${badge(p)}<span>${NAME[p]}</span><span class="n faint" style="grid-column:span 4;text-align:left">not found on ${NAME[p]}</span></div>`).join("")}
+        </div>
+        <div class="dsec twocol">
+          <div><h4>Views each day</h4><svg class="chart" id="dchart" height="170"></svg></div>
+          <div><h4 style="display:flex;justify-content:space-between;align-items:center"><span id="dmonth"></span>
+              <span class="cal-nav"><button class="icon-btn" id="dprev" aria-label="Previous month">‹</button><button class="icon-btn" id="dnext" aria-label="Next month">›</button></span></h4>
+            <div class="cal" id="dcal"></div><div class="daynote" id="dnote"></div></div>
+        </div>
+      </div>
+    </div>`;
+  dlg.querySelector(".close").onclick = () => dlg.close();
+  dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
+  const note = d => { const x = g[d]; document.getElementById("dnote").innerHTML = `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b>${d === s.posted ? " · posted" : ""}: ` +
+    (x && x.known ? `<span class="up">${plus(x.total)}</span> views ` + s.on.filter(p => x[p]).map(p => `<span style="white-space:nowrap"><i class="dot" style="background:${col(p)}"></i> ${NAME[p]} ${plus(x[p])}</span>`).join(" ") : "no numbers saved for this day"); };
+  const mmax = Math.max(1, ...ds.map(d => g[d].total));
+  const drawCal = (pick) => {
+    const [y, m] = months[mi].split("-").map(Number), first = new Date(y, m - 1, 1), lead = (first.getDay() + 6) % 7, n = new Date(y, m, 0).getDate();
+    document.getElementById("dmonth").textContent = first.toLocaleDateString([], {month:"long", year:"numeric"});
+    let h = ["Mo","Tu","We","Th","Fr","Sa","Su"].map(x => `<div class="dow">${x}</div>`).join("") + `<div class="day out"></div>`.repeat(lead);
+    for (let i = 1; i <= n; i++) {
+      const d = iso(new Date(y, m - 1, i)), inR = d >= start && d <= end, x = g[d];
+      const a = inR && x?.known && x.total > 0 ? 0.12 + 0.6 * Math.sqrt(x.total / mmax) : 0;
+      h += `<button class="day ${d === TODAY ? "today" : ""} ${d === pick ? "sel" : ""} ${inR ? "" : "future"}" data-d="${d}" ${inR ? "" : "disabled"} style="${a ? `background:rgba(var(--heat),${a.toFixed(2)})` : ""}">
+        <span class="n">${i}</span><span class="dots">${d === s.posted ? "<i></i>" : ""}</span></button>`;
+    }
+    const c = document.getElementById("dcal"); c.innerHTML = h;
+    c.querySelectorAll(".day[data-d]:not(.future)").forEach(b => b.onclick = () => { drawCal(b.dataset.d); note(b.dataset.d); });
+    document.getElementById("dprev").disabled = mi === 0; document.getElementById("dnext").disabled = mi === months.length - 1;
+  };
+  document.getElementById("dprev").onclick = () => { if (mi > 0) { mi--; drawCal(); } };
+  document.getElementById("dnext").onclick = () => { if (mi < months.length - 1) { mi++; drawCal(); } };
+  mi = months.indexOf(selDay.slice(0, 7)); drawCal(selDay); note(selDay);
+  dlg.showModal();
+  // bars: views each day since posting
+  const svg = document.getElementById("dchart"), W = svg.clientWidth || 360, H = 170, L = 40, R = 6, T = 8, B = 22;
+  const max = Math.max(1, ...ds.map(d => g[d].total)), bw = Math.min(60, (W - L - R) / ds.length), gap = Math.min(6, bw * 0.25), w = bw - gap, y = v => T + (H - T - B) * (1 - v / max);
+  let h = ""; for (let k = 0; k <= 3; k++) { const yy = T + (H - T - B) * (1 - k / 3); h += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}" stroke="${k ? "#232931" : "#3a414c"}"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end">${fmt(Math.round(max * k / 3))}</text>`; }
+  const every = Math.ceil(ds.length / 6);
+  ds.forEach((d, i) => { const x0 = L + i * bw + gap / 2; let acc = 0; const segs = s.on.filter(p => g[d][p] > 0);
+    segs.forEach((p, k) => { const y1 = y(acc + g[d][p]), y0 = y(acc), top = k === segs.length - 1, hh = Math.max(0, y0 - y1 - (top ? 0 : 2)), r = top ? Math.min(4, w / 2, hh) : 0;
+      h += r ? `<path d="M${x0},${y0}V${y1 + r}Q${x0},${y1} ${x0 + r},${y1}H${x0 + w - r}Q${x0 + w},${y1} ${x0 + w},${y1 + r}V${y0}Z" fill="${col(p)}"/>` : `<rect x="${x0}" y="${y1 + (top ? 0 : 2)}" width="${w}" height="${hh}" fill="${col(p)}"/>`; acc += g[d][p]; });
+    if (i % every === 0 || i === ds.length - 1) h += `<text x="${x0 + w / 2}" y="${H - 5}" text-anchor="middle">${nice(d)}</text>`;
+    h += `<rect class="hit" data-d="${d}" x="${L + i * bw}" y="${T}" width="${bw}" height="${H - T - B}" fill="transparent" style="cursor:pointer"/>`; });
+  svg.innerHTML = h;
+  svg.querySelectorAll(".hit").forEach(r => { const d = r.dataset.d;
+    r.onmousemove = e => showTip(e, `<b>${nice(d, {weekday:"short", month:"short", day:"numeric"})}</b> · ${g[d].known ? full(g[d].total) + " views" : "no numbers"}${g[d].known ? tipRows(g[d], s.on) : ""}`);
+    r.onmouseleave = hideTip; r.onclick = () => { mi = months.indexOf(d.slice(0, 7)); drawCal(d); note(d); }; });
+}
+
+// ---------- render ----------
+function chans() {
+  const el = document.getElementById("chans"); if (!D.channels) return;
+  el.hidden = false;
+  el.innerHTML = D.channels.map(c => `<a class="card chan" href="${c.page}?b=${D.built || ""}">
+    <div class="chan-h">${avatarFor(c.page, c.name, c.avatar ? pic(c.avatar) : "")}<div><b>${esc(c.name)}</b><div class="sub">${c.shorts} Shorts · ${c.platforms} platforms</div></div></div>
+    <div><div class="big num">${full(c.views)}</div><div class="sub">total views${c.today != null ? ` · <span class="up">${plus(c.today)}</span> today` : ""}</div></div>
+    <div class="cells"><div>Likes<b>${fmt(c.likes)}</b></div><div>Comments<b>${fmt(c.comments)}</b></div><div>Followers<b>${fmt(c.followers)}</b></div></div>
+    <span class="go">Open ${esc(c.name)} →</span></a>`).join("");
+}
+function money() {
+  const M = D.money, el = document.getElementById("money"); if (!D.channels || !M) return;
+  const usd = n => (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("en-US", {minimumFractionDigits:2, maximumFractionDigits:2});
+  const today = TODAY, paid = [], next = [];
+  const dateOf = (y, m, day) => { const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
+    return `${y}-${String(m + 1).padStart(2, "0")}-${String(Math.min(day, last)).padStart(2, "0")}`; };
+  for (const b of M.bills || []) {
+    let y = +b.start.slice(0, 4), m = +b.start.slice(5, 7) - 1, i = 0;
+    for (;; i++, m++) { if (m > 11) { m = 0; y++; }
+      const d = i === 0 ? b.start : dateOf(y, m, b.day);
+      if (b.end && d > b.end) break;
+      const amt = (i === 0 && b.first != null ? b.first : b.each) * (b.who || 1);
+      if (d > today) { next.push({d, name:b.name, amt}); break; }
+      paid.push({d, name:b.name, amt}); }
+  }
+  const spent = paid.reduce((a, x) => a + x.amt, 0), inc = M.income || [];
+  const earned = inc.filter(x => x.date <= today).reduce((a, x) => a + x.amount, 0), net = earned - spent;
+  const monthly = (M.bills || []).filter(b => !b.end || b.end > today).reduce((a, b) => a + b.each * (b.who || 1), 0);
+  next.sort((a, b) => a.d < b.d ? -1 : 1);
+  const per = {}; paid.forEach(x => per[x.name] = (per[x.name] || 0) + x.amt);
+  const nd = d => nice(d, {month:"short", day:"numeric"});
+  el.hidden = false;
+  el.innerHTML = `<div class="card-h"><div><h2>Money</h2><div class="sub">Both of you together: what the channels earned minus what the tools cost</div></div></div>
+  <div class="money-g">
+    <div><div class="k">Profit so far</div><div class="net ${net < 0 ? "neg" : "pos"}">${usd(net)}</div>
+      <div class="sub">${earned ? usd(earned) + " earned" : "Nothing earned yet"} · ${usd(spent)} spent since ${nd(paid.length ? paid.map(x => x.d).sort()[0] : today)}</div></div>
+    <div><div class="k">Spent so far</div>${Object.entries(per).map(([n, a]) => `<div class="mrow"><span>${esc(n)}</span><b>${usd(a)}</b></div>`).join("")}
+      <div class="mrow"><span>Earned</span><b class="${earned ? "up" : ""}">${usd(earned)}</b></div></div>
+    <div><div class="k">Coming up</div>${next.map(x => `<div class="mrow"><span>${esc(x.name)} · ${nd(x.d)}</span><b>${usd(x.amt)}</b></div>`).join("")}
+      <div class="mrow"><span>Every month from then</span><b>${usd(monthly)}</b></div></div>
+  </div>`;
+}
+// graphics card on the old PC: gpu.json is pushed by SharedTools/gpu/publish.py whenever the booking changes
+async function gpuBar() {
+  const el = document.getElementById("gpu"); let g;
+  try { g = await (await fetch("gpu.json?t=" + Date.now(), {cache:"no-store"})).json(); } catch { return; }
+  const now = Date.now() / 1000, t = s => new Date(s * 1000).toLocaleTimeString([], {hour:"numeric", minute:"2-digit"});
+  const stale = now - (g.checked || 0) > 45 * 60, h = g.holder;
+  const left = h ? Math.round((h.until - now) / 60) : 0;
+  const q = (g.queue || []).map(w => `${esc(w.who)} (${Math.round(w.minutes)} min)`);
+  el.innerHTML = `<span class="gd ${stale ? "old" : h ? "" : "free"}"></span><span class="gk">Graphics card</span>
+    <span class="gm">${stale ? `<span class="mute">No news from the old PC since ${t(g.checked || now)}</span>`
+      : h ? `<b>${esc(h.who)}</b> <span class="mute">· ${esc(h.what)} · since ${t(h.since)}, ${left > 0 ? `about ${left} min left` : "running over its time"}</span>`
+      : `<b>Free</b> <span class="mute">· nobody is using it</span>`}
+      ${!stale && h && g.guest ? `<div class="gq">Sharing the card: <b>${esc(g.guest.who)}</b> · ${esc(g.guest.what)} · until ${t(g.guest.until)}</div>` : ""}
+      ${!stale && q.length ? `<div class="gq">Waiting: ${q.join(", ")}</div>` : ""}</span>`;
+  el.hidden = false;
+  // also in the top bar: a dot on the tab of the channel using the card, and a line under "Updated"
+  const PAGE = {"Squirtle Clips":"index.html", "Lantern Legends":"lantern.html", "Iris Explains It":"iris.html", "Cozy Rue":"rue.html", "Now You Have":"nyh.html"};
+  document.querySelectorAll(".tabs a .gt").forEach(x => x.remove());
+  for (const [w, cls] of stale ? [] : [[h, ""], [g.guest, "sh"]]) {
+    const a = w && document.querySelector(`.tabs a[href^="${PAGE[w.who]}"]`);
+    if (a) a.insertAdjacentHTML("beforeend", `<span class="gt ${cls}" title="Using the graphics card"></span>`);
+  }
+  let top = document.getElementById("gtop");
+  if (!top) { document.getElementById("live").insertAdjacentHTML("beforeend", `<span class="gtop" id="gtop"></span>`); top = document.getElementById("gtop"); }
+  top.innerHTML = stale ? "Graphics card: no news" : `Graphics card: <b>${h ? esc(h.who) : "free"}</b>${h && g.guest ? ` + ${esc(g.guest.who)}` : ""}`;
+}
+function renderDay() { hero(); moves(); calendar(); plats(); topButtons(); top5(); chart(); allShorts(); }
+header(); liveLine(); lastUp(); gpuBar(); setInterval(() => { liveLine(); lastUp(); gpuBar(); }, 30e3);
+// "Install app": shown only when the browser can install the page and it isn't already running as an app
+let installer = null;
+const installBtn = document.getElementById("install");
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); installer = e; installBtn.hidden = false; });
+addEventListener("appinstalled", () => { installBtn.hidden = true; });
+installBtn.onclick = async () => { if (!installer) return; installer.prompt(); await installer.userChoice; installer = null; installBtn.hidden = true; };
+rangeButtons(); share(); chans(); money(); renderDay();
+addEventListener("resize", () => { chart(); spark(); });
+if (saved.scroll) requestAnimationFrame(() => scrollTo(0, saved.scroll));
+// reload every 5 minutes to pick up new numbers (not while a Short is open)
+setInterval(() => { if (!dlg.open) location.reload(); }, 5 * 60 * 1000);
+</script>
+</body>
+</html>
