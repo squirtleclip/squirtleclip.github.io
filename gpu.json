@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "full-size test pictures",
+  "since": 1798148713,
+  "until": 1798149013
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "warden camera previews 2",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 45,
-  "peak": 85,
-  "mem": 2.5,
+  "busy": 30,
+  "peak": 30,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798148651
+  "since": 1798148701
  },
- "checked": 1798148701
+ "checked": 1798148713
 }
