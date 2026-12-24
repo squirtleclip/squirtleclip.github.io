@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T10:46:18Z",
+ "checked": "2026-12-24T10:56:18Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 159,
-   "updated": "2026-12-24T10:46:18Z",
+   "updated": "2026-12-24T10:56:18Z",
    "failing": false,
    "videos": [
     {
@@ -13,30 +13,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 1972,
+     "views": 2004,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 1871
+     "since_yesterday": 1903
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 12656,
-     "likes": 274,
+     "views": 12860,
+     "likes": 275,
      "comments": 0,
-     "since_yesterday": 5974
+     "since_yesterday": 6178
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 3396,
+     "views": 3402,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 958
+     "since_yesterday": 964
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -313,7 +313,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T10:46:18Z",
+   "updated": "2026-12-24T10:56:18Z",
    "failing": false,
    "videos": [
     {
@@ -401,10 +401,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 828,
+     "views": 829,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -621,7 +621,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T10:46:18Z",
+   "updated": "2026-12-24T10:56:18Z",
    "failing": false,
    "videos": [
     {
@@ -689,10 +689,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12927,
+     "views": 12929,
      "likes": 192,
      "comments": 0,
-     "since_yesterday": 104
+     "since_yesterday": 106
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -709,10 +709,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19239,
+     "views": 19240,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 66
+     "since_yesterday": 67
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -929,7 +929,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 76,
-   "updated": "2026-12-24T10:46:18Z",
+   "updated": "2026-12-24T10:56:18Z",
    "failing": false,
    "videos": [
     {
@@ -937,10 +937,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 3191,
+     "views": 3230,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 3185
+     "since_yesterday": 3224
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1007,10 +1007,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7069,
+     "views": 7073,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 19
+     "since_yesterday": 23
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:07:09Z",
      "url": "https://www.facebook.com/reel/1718379273341293/",
-     "views": 5636,
+     "views": 5637,
      "likes": 60,
      "comments": 1,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator,",
@@ -1372,19 +1372,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 233878,
+    "views": 234120,
     "followers": 159
    },
    "tiktok": {
-    "views": 14430,
+    "views": 14431,
     "followers": 4
    },
    "instagram": {
-    "views": 166072,
+    "views": 166075,
     "followers": 19
    },
    "facebook": {
-    "views": 112946,
+    "views": 112990,
     "followers": 76
    }
   }
@@ -3135,29 +3135,6 @@
    "facebook": [
     63889,
     698,
-    45
-   ]
-  },
-  {
-   "t": "2026-12-22T10:47:19Z",
-   "youtube": [
-    117683,
-    1417,
-    71
-   ],
-   "tiktok": [
-    8109,
-    270,
-    4
-   ],
-   "instagram": [
-    122597,
-    1718,
-    14
-   ],
-   "facebook": [
-    64896,
-    713,
     45
    ]
   },
@@ -9758,6 +9735,29 @@
    ],
    "facebook": [
     112946,
+    1302,
+    76
+   ]
+  },
+  {
+   "t": "2026-12-24T10:56:18Z",
+   "youtube": [
+    234120,
+    3118,
+    159
+   ],
+   "tiktok": [
+    14431,
+    445,
+    4
+   ],
+   "instagram": [
+    166075,
+    2437,
+    19
+   ],
+   "facebook": [
+    112990,
     1302,
     76
    ]
