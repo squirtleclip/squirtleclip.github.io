@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T03:24:16Z",
+ "checked": "2026-12-24T03:34:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 158,
-   "updated": "2026-12-24T03:24:16Z",
+   "followers": 159,
+   "updated": "2026-12-24T03:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
      "views": 6275,
-     "likes": 198,
+     "likes": 203,
      "comments": 0,
      "since_yesterday": null
     },
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T03:24:16Z",
+   "updated": "2026-12-24T03:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -481,10 +481,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 183,
+     "views": 185,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -601,7 +601,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T03:24:16Z",
+   "updated": "2026-12-24T03:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -679,20 +679,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19160,
+     "views": 19161,
      "likes": 472,
      "comments": 0,
-     "since_yesterday": 1646
+     "since_yesterday": 1647
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:40Z",
      "url": "https://www.instagram.com/reel/DhPKwP2B69-/",
-     "views": 2512,
+     "views": 2513,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 24
+     "since_yesterday": 25
     },
     {
      "title": "bro's wheat was done and mine was still grass 💀",
@@ -759,10 +759,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 40974,
+     "views": 40977,
      "likes": 530,
      "comments": 0,
-     "since_yesterday": 353
+     "since_yesterday": 356
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-24T03:24:16Z",
+   "updated": "2026-12-24T03:34:16Z",
    "failing": false,
    "videos": [
     {
@@ -977,10 +977,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 7973,
+     "views": 7975,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 166
+     "since_yesterday": 168
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1314,18 +1314,18 @@
    "date": "2026-12-23",
    "youtube": {
     "views": 223554,
-    "followers": 158
+    "followers": 159
    },
    "tiktok": {
-    "views": 14119,
+    "views": 14121,
     "followers": 4
    },
    "instagram": {
-    "views": 163999,
+    "views": 164004,
     "followers": 19
    },
    "facebook": {
-    "views": 109573,
+    "views": 109575,
     "followers": 74
    }
   }
@@ -2915,29 +2915,6 @@
    "facebook": [
     56461,
     600,
-    40
-   ]
-  },
-  {
-   "t": "2026-12-22T03:32:49Z",
-   "youtube": [
-    105444,
-    1027,
-    60
-   ],
-   "tiktok": [
-    7576,
-    236,
-    4
-   ],
-   "instagram": [
-    111818,
-    1439,
-    13
-   ],
-   "facebook": [
-    56588,
-    602,
     40
    ]
   },
@@ -9515,6 +9492,29 @@
    ],
    "facebook": [
     109573,
+    1253,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-24T03:34:16Z",
+   "youtube": [
+    223554,
+    2986,
+    159
+   ],
+   "tiktok": [
+    14121,
+    425,
+    4
+   ],
+   "instagram": [
+    164004,
+    2387,
+    19
+   ],
+   "facebook": [
+    109575,
     1253,
     74
    ]
