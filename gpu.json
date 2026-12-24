@@ -10,13 +10,19 @@
   "what": "short 10 shot g6",
   "until": 1798154517
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "One More Turn final pictures, part 3",
+   "minutes": 42.0
+  }
+ ],
  "use": {
-  "busy": 96,
-  "peak": 96,
-  "mem": 3.2,
+  "busy": 82,
+  "peak": 82,
+  "mem": 2.5,
   "total": 6.0,
   "since": 1798154060
  },
- "checked": 1798154080
+ "checked": 1798154081
 }
