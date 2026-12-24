@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T08:42:57Z",
+ "checked": "2026-12-24T09:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-24T08:42:57Z",
+   "updated": "2026-12-24T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 0,
-   "updated": "2026-12-24T08:42:57Z",
+   "updated": "2026-12-24T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -161,10 +161,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722593445453270285",
-     "views": 28,
+     "views": 29,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-24T08:42:57Z",
+   "updated": "2026-12-24T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -309,10 +309,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhTczyoSvMI/",
-     "views": 395,
+     "views": 397,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 72
+     "since_yesterday": 74
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 33,
-   "updated": "2026-12-24T08:42:57Z",
+   "updated": "2026-12-24T09:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -457,20 +457,20 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29922204334071329/",
-     "views": 290,
+     "views": 291,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 42
+     "since_yesterday": 43
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 1772,
+     "views": 1774,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 57
+     "since_yesterday": 59
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -517,10 +517,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6580,
+     "views": 6581,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -717,15 +717,15 @@
     "followers": 42
    },
    "tiktok": {
-    "views": 2082,
+    "views": 2083,
     "followers": 0
    },
    "instagram": {
-    "views": 25837,
+    "views": 25839,
     "followers": 19
    },
    "facebook": {
-    "views": 29498,
+    "views": 29502,
     "followers": 33
    }
   }
@@ -5235,6 +5235,29 @@
    ],
    "facebook": [
     29498,
+    260,
+    33
+   ]
+  },
+  {
+   "t": "2026-12-24T09:02:57Z",
+   "youtube": [
+    17691,
+    258,
+    42
+   ],
+   "tiktok": [
+    2083,
+    117,
+    0
+   ],
+   "instagram": [
+    25839,
+    876,
+    19
+   ],
+   "facebook": [
+    29502,
     260,
     33
    ]
