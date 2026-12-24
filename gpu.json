@@ -5,18 +5,14 @@
   "since": 1798139223,
   "until": 1798140903
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "camera previews round 4",
-  "until": 1798139946
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 92,
-  "peak": 95,
-  "mem": 3.5,
+  "busy": 82,
+  "peak": 82,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798139226
+  "since": 1798139561
  },
- "checked": 1798139561
+ "checked": 1798139600
 }
