@@ -10,13 +10,19 @@
   "what": "Blender test shot frames 1 50",
   "until": 1798133213
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "short 9 shot t6c",
+   "minutes": 17.0
+  }
+ ],
  "use": {
-  "busy": 19,
-  "peak": 19,
-  "mem": 0.9,
+  "busy": 90,
+  "peak": 90,
+  "mem": 2.4,
   "total": 6.0,
-  "since": 1798131700
+  "since": 1798131714
  },
- "checked": 1798131714
+ "checked": 1798131761
 }
