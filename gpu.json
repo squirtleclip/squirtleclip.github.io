@@ -10,13 +10,19 @@
   "what": "short 9 shot f10",
   "until": 1798147974
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "warden camera previews",
+   "minutes": 28.0
+  }
+ ],
  "use": {
-  "busy": 26,
-  "peak": 26,
-  "mem": 2.2,
+  "busy": 89,
+  "peak": 89,
+  "mem": 4.0,
   "total": 6.0,
-  "since": 1798146881
+  "since": 1798146894
  },
- "checked": 1798146894
+ "checked": 1798147001
 }
