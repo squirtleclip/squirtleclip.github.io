@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 9 shot t6c",
+  "since": 1798131863,
+  "until": 1798132883
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "Blender test shot frames 1 50",
   "until": 1798133213
  },
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 9 shot t6c",
-   "minutes": 17.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
+  "busy": 98,
+  "peak": 98,
   "mem": 3.0,
   "total": 6.0,
-  "since": 1798131761
+  "since": 1798131847
  },
- "checked": 1798131847
+ "checked": 1798131863
 }
