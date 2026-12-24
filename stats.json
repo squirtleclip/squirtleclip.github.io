@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T23:08:15Z",
+ "checked": "2026-12-24T23:18:15Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-24T23:08:15Z",
+   "updated": "2026-12-24T23:18:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 2465,
+     "views": 2679,
      "likes": 81,
      "comments": 1,
      "since_yesterday": null
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2358,
+     "views": 2387,
      "likes": 82,
      "comments": 0,
      "since_yesterday": null
@@ -53,20 +53,20 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22193,
-     "likes": 307,
+     "views": 22224,
+     "likes": 308,
      "comments": 1,
-     "since_yesterday": 15511
+     "since_yesterday": 15542
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5138,
+     "views": 5145,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 2700
+     "since_yesterday": 2707
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -83,50 +83,50 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1064,
+     "views": 1063,
      "likes": 11,
      "comments": 2,
-     "since_yesterday": 48
+     "since_yesterday": 47
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1545,
+     "views": 1549,
      "likes": 38,
      "comments": 0,
-     "since_yesterday": 130
+     "since_yesterday": 134
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 28125,
+     "views": 28126,
      "likes": 363,
      "comments": 3,
-     "since_yesterday": 113
+     "since_yesterday": 114
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31285,
+     "views": 31288,
      "likes": 315,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 46
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 35208,
-     "likes": 803,
+     "views": 35249,
+     "likes": 804,
      "comments": 3,
-     "since_yesterday": 197
+     "since_yesterday": 238
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -153,10 +153,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 1553,
+     "views": 1557,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 395
+     "since_yesterday": 399
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
@@ -173,10 +173,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T00:59:41Z",
      "url": "https://youtube.com/shorts/MuP6CSD44cM",
-     "views": 8823,
+     "views": 8817,
      "likes": 85,
      "comments": 2,
-     "since_yesterday": 167
+     "since_yesterday": 161
     },
     {
      "title": "A Creeper Head Hides You From the Locator Bar",
@@ -203,10 +203,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 28139,
+     "views": 28138,
      "likes": 540,
      "comments": 3,
-     "since_yesterday": 44
+     "since_yesterday": 43
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T23:08:15Z",
+   "updated": "2026-12-24T23:18:15Z",
    "failing": false,
    "videos": [
     {
@@ -351,7 +351,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 268,
+     "views": 269,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 252,
+     "views": 253,
      "likes": 17,
      "comments": 1,
      "since_yesterday": null
@@ -551,10 +551,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 303,
+     "views": 304,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -621,10 +621,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:58:27Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
-     "views": 243,
+     "views": 244,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-24T23:08:15Z",
+   "updated": "2026-12-24T23:18:15Z",
    "failing": false,
    "videos": [
     {
@@ -689,8 +689,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 3258,
-     "likes": 87,
+     "views": 3437,
+     "likes": 92,
      "comments": 4,
      "since_yesterday": null
     },
@@ -699,7 +699,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1884,
+     "views": 1888,
      "likes": 43,
      "comments": 1,
      "since_yesterday": null
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 12611,
-     "likes": 466,
+     "views": 12771,
+     "likes": 473,
      "comments": 4,
      "since_yesterday": null
     },
@@ -719,10 +719,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1787,
+     "views": 1789,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 1785
+     "since_yesterday": 1787
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -799,20 +799,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19360,
+     "views": 19365,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 187
+     "since_yesterday": 192
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:40Z",
      "url": "https://www.instagram.com/reel/DhPKwP2B69-/",
-     "views": 2525,
+     "views": 2526,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "bro's wheat was done and mine was still grass 💀",
@@ -1019,7 +1019,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 87,
-   "updated": "2026-12-24T23:08:15Z",
+   "updated": "2026-12-24T23:18:15Z",
    "failing": false,
    "videos": [
     {
@@ -1027,7 +1027,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 2346,
+     "views": 2496,
      "likes": 46,
      "comments": 1,
      "since_yesterday": null
@@ -1037,9 +1037,9 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 2540,
-     "likes": 68,
-     "comments": 1,
+     "views": 2660,
+     "likes": 75,
+     "comments": 2,
      "since_yesterday": null
     },
     {
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 4334,
-     "likes": 98,
+     "views": 4458,
+     "likes": 100,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,20 +1057,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5206,
+     "views": 5214,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5200
+     "since_yesterday": 5208
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4913,
+     "views": 4915,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 57
+     "since_yesterday": 59
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1107,10 +1107,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 5348,
+     "views": 5349,
      "likes": 81,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 252860,
+    "views": 253186,
     "followers": 171
    },
    "tiktok": {
-    "views": 15312,
+    "views": 15316,
     "followers": 6
    },
    "instagram": {
-    "views": 184296,
+    "views": 184647,
     "followers": 25
    },
    "facebook": {
-    "views": 124447,
+    "views": 124852,
     "followers": 87
    }
   }
@@ -10155,6 +10155,29 @@
    "facebook": [
     124447,
     1536,
+    87
+   ]
+  },
+  {
+   "t": "2026-12-24T23:18:15Z",
+   "youtube": [
+    253186,
+    3405,
+    171
+   ],
+   "tiktok": [
+    15316,
+    497,
+    6
+   ],
+   "instagram": [
+    184647,
+    3048,
+    25
+   ],
+   "facebook": [
+    124852,
+    1545,
     87
    ]
   }
