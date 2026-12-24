@@ -10,13 +10,19 @@
   "what": "villager Short: fact test and camera previews",
   "until": 1798128572
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "09-color test pictures",
+   "minutes": 8.0
+  }
+ ],
  "use": {
-  "busy": 38,
-  "peak": 38,
-  "mem": 1.5,
+  "busy": 30,
+  "peak": 30,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798126990
+  "since": 1798126996
  },
- "checked": 1798126996
+ "checked": 1798127081
 }
