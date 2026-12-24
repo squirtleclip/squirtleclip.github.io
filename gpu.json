@@ -1,17 +1,12 @@
 {
  "holder": {
-  "who": "Lantern Legends",
-  "what": "test pictures",
-  "since": 1798078290,
-  "until": 1798078830
+  "who": "Iris Explains It",
+  "what": "08-time test pictures",
+  "since": 1798078447,
+  "until": 1798079047
  },
  "guest": null,
  "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "08-time test pictures",
-   "minutes": 10.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "crop Short: refilm, movement tests and recording",
@@ -21,7 +16,12 @@
    "who": "Fact Shorts",
    "what": "Short 01 Jake full render, part 2 of 2",
    "minutes": 18.0
+  },
+  {
+   "who": "Lantern Legends",
+   "what": "refilming Short 15, part 1 of 2",
+   "minutes": 35.0
   }
  ],
- "checked": 1798078361
+ "checked": 1798078481
 }
