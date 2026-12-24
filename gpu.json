@@ -5,18 +5,14 @@
   "since": 1798142219,
   "until": 1798142519
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "09-color test pictures",
-  "until": 1798142574
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 13,
-  "peak": 13,
-  "mem": 1.2,
+  "busy": 30,
+  "peak": 30,
+  "mem": 2.2,
   "total": 6.0,
-  "since": 1798142214
+  "since": 1798142219
  },
- "checked": 1798142219
+ "checked": 1798142282
 }
