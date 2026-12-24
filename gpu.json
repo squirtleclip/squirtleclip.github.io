@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "One More Turn final pictures, part 3",
+  "since": 1798154701,
+  "until": 1798157221
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 10 shot f1",
   "until": 1798155473
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "One More Turn final pictures, part 3",
-   "minutes": 42.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 73,
-  "peak": 73,
-  "mem": 4.7,
+  "busy": 88,
+  "peak": 88,
+  "mem": 3.4,
   "total": 6.0,
-  "since": 1798154633
+  "since": 1798154688
  },
- "checked": 1798154688
+ "checked": 1798154701
 }
