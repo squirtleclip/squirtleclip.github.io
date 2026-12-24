@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T10:02:57Z",
+ "checked": "2026-12-24T10:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-24T10:02:57Z",
+   "updated": "2026-12-24T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,20 +23,20 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1269,
+     "views": 1268,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Everyone Stopped at Midnight Except Me",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1297,
+     "views": 1310,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 174
+     "since_yesterday": 187
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-24T10:02:57Z",
+   "updated": "2026-12-24T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 19,
-   "updated": "2026-12-24T10:02:57Z",
+   "updated": "2026-12-24T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -309,20 +309,20 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhTczyoSvMI/",
-     "views": 414,
+     "views": 415,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 91
+     "since_yesterday": 92
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2317,
+     "views": 2318,
      "likes": 44,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 33,
-   "updated": "2026-12-24T10:02:57Z",
+   "updated": "2026-12-24T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -457,10 +457,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29922204334071329/",
-     "views": 307,
+     "views": 310,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 59
+     "since_yesterday": 62
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -713,7 +713,7 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 17868,
+    "views": 17880,
     "followers": 42
    },
    "tiktok": {
@@ -721,11 +721,11 @@
     "followers": 1
    },
    "instagram": {
-    "views": 25857,
+    "views": 25859,
     "followers": 19
    },
    "facebook": {
-    "views": 29523,
+    "views": 29526,
     "followers": 33
    }
   }
@@ -2591,29 +2591,6 @@
    "facebook": [
     9017,
     78,
-    10
-   ]
-  },
-  {
-   "t": "2026-12-22T10:22:57Z",
-   "youtube": [
-    12025,
-    173,
-    26
-   ],
-   "tiktok": [
-    1767,
-    115,
-    0
-   ],
-   "instagram": [
-    20377,
-    767,
-    17
-   ],
-   "facebook": [
-    9109,
-    79,
     10
    ]
   },
@@ -5281,6 +5258,29 @@
    ],
    "facebook": [
     29523,
+    260,
+    33
+   ]
+  },
+  {
+   "t": "2026-12-24T10:22:57Z",
+   "youtube": [
+    17880,
+    258,
+    42
+   ],
+   "tiktok": [
+    2086,
+    118,
+    1
+   ],
+   "instagram": [
+    25859,
+    876,
+    19
+   ],
+   "facebook": [
+    29526,
     260,
     33
    ]
