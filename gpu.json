@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "short 01 bucket pour test",
-  "since": 1798124424,
-  "until": 1798125024
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 22,
-  "peak": 25,
-  "mem": 1.3,
+  "busy": 24,
+  "peak": 40,
+  "mem": 2.7,
   "total": 6.0,
-  "since": 1798124081
+  "since": 1798124424
  },
- "checked": 1798124424
+ "checked": 1798124464
 }
