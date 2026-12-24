@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T21:38:16Z",
+ "checked": "2026-12-24T21:48:15Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-24T21:38:16Z",
+   "updated": "2026-12-24T21:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 1797,
-     "likes": 47,
+     "views": 2072,
+     "likes": 68,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2188,
+     "views": 2205,
      "likes": 79,
      "comments": 0,
      "since_yesterday": null
@@ -43,20 +43,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2581,
+     "views": 2584,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 2480
+     "since_yesterday": 2483
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 21922,
-     "likes": 307,
+     "views": 21955,
+     "likes": 308,
      "comments": 1,
-     "since_yesterday": 15240
+     "since_yesterday": 15273
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -64,7 +64,7 @@
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
      "views": 5095,
-     "likes": 70,
+     "likes": 69,
      "comments": 0,
      "since_yesterday": 2657
     },
@@ -74,7 +74,7 @@
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
      "views": 3417,
-     "likes": 35,
+     "likes": 36,
      "comments": 1,
      "since_yesterday": 77
     },
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T21:38:16Z",
+   "updated": "2026-12-24T21:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 188,
-     "likes": 12,
+     "views": 202,
+     "likes": 14,
      "comments": 1,
      "since_yesterday": null
     },
@@ -631,10 +631,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:06:32Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720753392221424927",
-     "views": 236,
+     "views": 237,
      "likes": 12,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "The chest trap your friend can't escape. They can beat the copper bulb and the comparator.",
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-24T21:38:16Z",
+   "updated": "2026-12-24T21:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -689,8 +689,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 2205,
-     "likes": 46,
+     "views": 2319,
+     "likes": 50,
      "comments": 4,
      "since_yesterday": null
     },
@@ -699,7 +699,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1866,
+     "views": 1869,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 11093,
-     "likes": 403,
+     "views": 11245,
+     "likes": 409,
      "comments": 4,
      "since_yesterday": null
     },
@@ -739,10 +739,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5093,
+     "views": 5094,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -779,10 +779,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 13034,
+     "views": 13035,
      "likes": 194,
      "comments": 0,
-     "since_yesterday": 211
+     "since_yesterday": 212
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -799,10 +799,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19344,
+     "views": 19346,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 171
+     "since_yesterday": 173
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1009,17 +1009,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22779,
+     "views": 22780,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 53
+     "since_yesterday": 54
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 84,
-   "updated": "2026-12-24T21:38:16Z",
+   "followers": 85,
+   "updated": "2026-12-24T21:48:15Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 800,
-     "likes": 20,
+     "views": 933,
+     "likes": 21,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1857,
-     "likes": 38,
+     "views": 1948,
+     "likes": 41,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 3294,
-     "likes": 79,
+     "views": 3408,
+     "likes": 82,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5135,
+     "views": 5145,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 5129
+     "since_yesterday": 5139
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7125,
+     "views": 7126,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 75
+     "since_yesterday": 76
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 5016,
+     "views": 5017,
      "likes": 93,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
@@ -1277,10 +1277,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4243,
+     "views": 4244,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1492,20 +1492,20 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 251562,
+    "views": 251890,
     "followers": 171
    },
    "tiktok": {
-    "views": 15212,
+    "views": 15227,
     "followers": 6
    },
    "instagram": {
-    "views": 181664,
+    "views": 181938,
     "followers": 25
    },
    "facebook": {
-    "views": 121086,
-    "followers": 84
+    "views": 121437,
+    "followers": 85
    }
   }
  ],
@@ -3508,29 +3508,6 @@
    "facebook": [
     81356,
     925,
-    57
-   ]
-  },
-  {
-   "t": "2026-12-22T21:39:27Z",
-   "youtube": [
-    156289,
-    2233,
-    114
-   ],
-   "tiktok": [
-    10196,
-    323,
-    4
-   ],
-   "instagram": [
-    143322,
-    2101,
-    15
-   ],
-   "facebook": [
-    82031,
-    935,
     57
    ]
   },
@@ -10133,6 +10110,29 @@
     121086,
     1460,
     84
+   ]
+  },
+  {
+   "t": "2026-12-24T21:48:15Z",
+   "youtube": [
+    251890,
+    3389,
+    171
+   ],
+   "tiktok": [
+    15227,
+    491,
+    6
+   ],
+   "instagram": [
+    181938,
+    2941,
+    25
+   ],
+   "facebook": [
+    121437,
+    1467,
+    85
    ]
   }
  ]
