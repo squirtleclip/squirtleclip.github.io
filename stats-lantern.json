@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-24T16:22:58Z",
+ "checked": "2026-12-24T16:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-24T16:22:58Z",
+   "updated": "2026-12-24T16:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,20 +13,20 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/DsRP6LnXTJE",
-     "views": 1028,
+     "views": 1045,
      "likes": 10,
      "comments": 0,
-     "since_yesterday": -16
+     "since_yesterday": 1
     },
     {
      "title": "My Neighbors Are Made of Cardboard",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1271,
+     "views": 1261,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": -7
     },
     {
      "title": "Everyone Stopped at Midnight Except Me",
@@ -153,7 +153,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-24T16:22:58Z",
+   "updated": "2026-12-24T16:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 206,
+     "views": 207,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -301,7 +301,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 20,
-   "updated": "2026-12-24T16:22:58Z",
+   "updated": "2026-12-24T16:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -449,7 +449,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 33,
-   "updated": "2026-12-24T16:22:58Z",
+   "updated": "2026-12-24T16:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -517,10 +517,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6584,
+     "views": 6585,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -713,11 +713,11 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 17887,
+    "views": 17894,
     "followers": 42
    },
    "tiktok": {
-    "views": 2089,
+    "views": 2090,
     "followers": 1
    },
    "instagram": {
@@ -725,7 +725,7 @@
     "followers": 20
    },
    "facebook": {
-    "views": 29553,
+    "views": 29554,
     "followers": 33
    }
   }
@@ -2729,29 +2729,6 @@
    "facebook": [
     10487,
     102,
-    15
-   ]
-  },
-  {
-   "t": "2026-12-22T16:42:57Z",
-   "youtube": [
-    12040,
-    173,
-    26
-   ],
-   "tiktok": [
-    1771,
-    114,
-    0
-   ],
-   "instagram": [
-    20413,
-    767,
-    18
-   ],
-   "facebook": [
-    10567,
-    104,
     15
    ]
   },
@@ -5396,6 +5373,29 @@
    ],
    "facebook": [
     29553,
+    261,
+    33
+   ]
+  },
+  {
+   "t": "2026-12-24T16:42:58Z",
+   "youtube": [
+    17894,
+    257,
+    42
+   ],
+   "tiktok": [
+    2090,
+    118,
+    1
+   ],
+   "instagram": [
+    25889,
+    879,
+    20
+   ],
+   "facebook": [
+    29554,
     261,
     33
    ]
