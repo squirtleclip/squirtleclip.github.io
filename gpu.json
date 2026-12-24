@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "filming mob sight",
-   "minutes": 12.0
-  }
- ],
- "use": {
-  "busy": 47,
-  "peak": 86,
-  "mem": 2.5,
-  "total": 6.0,
-  "since": 1798140881
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "filming mob sight",
+  "since": 1798141047,
+  "until": 1798141767
  },
- "checked": 1798141029
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 29,
+  "peak": 29,
+  "mem": 1.5,
+  "total": 6.0,
+  "since": 1798141029
+ },
+ "checked": 1798141047
 }
