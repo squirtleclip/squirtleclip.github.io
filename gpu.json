@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "rough version, rest of it",
+  "since": 1798145819,
+  "until": 1798148519
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "rough version, rest of it",
-   "minutes": 45.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 12,
-  "peak": 12,
+  "busy": 18,
+  "peak": 18,
   "mem": 0.9,
   "total": 6.0,
-  "since": 1798145793
+  "since": 1798145801
  },
- "checked": 1798145801
+ "checked": 1798145819
 }
