@@ -976,7 +976,7 @@ async function gpuBar() {
       ${!stale && q.length ? `<div class="gq">Waiting: ${q.join(", ")}</div>` : ""}</span>`;
   el.hidden = false;
   // also in the top bar: a dot on the tab of the channel using the card, and a line under "Updated"
-  const PAGE = {"Squirtle Clips":"index.html", "Lantern Legends":"lantern.html", "Iris Explains It":"iris.html", "Cozy Rue":"rue.html"};
+  const PAGE = {"Squirtle Clips":"index.html", "Lantern Legends":"lantern.html", "Iris Explains It":"iris.html", "Cozy Rue":"rue.html", "Now You Have":"nyh.html"};
   document.querySelectorAll(".tabs a .gt").forEach(x => x.remove());
   for (const [w, cls] of stale ? [] : [[h, ""], [g.guest, "sh"]]) {
     const a = w && document.querySelector(`.tabs a[href^="${PAGE[w.who]}"]`);

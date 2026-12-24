@@ -444,6 +444,8 @@ EXTRAS = {
              "youtube": "UCgtXcZ37GGWDH1LqNpggWfw", "page_id": "1518060128058154"},
     "rue": {"name": "Cozy Rue", "page": "rue.html", "handle": "itscozyrue", "tiktok_name": "Rue", "avatar": "ravatar",
             "youtube": "UCPPsrKM6GCwz_p2H-sPL-jQ", "page_id": "1438504232690191"},
+    "nyh": {"name": "Now You Have", "page": "nyh.html", "handle": "nowyouhave.shorts", "tiktok_name": "NowYouHave", "avatar": "navatar",
+            "youtube": "UC3KA224w6UwKArs34Ce1kDQ", "page_id": "61598024519173"},   # Fact Shorts' channel, made 2026-12-23
 }
 EXTRA_LOGIN = {f"{k}-{p}": (k, p) for k in EXTRAS for p in ("tiktok", "meta")}
 SETUP_FIELDS = {"youtube": ["client_id", "client_secret"], "meta": ["app_id", "app_secret"],
