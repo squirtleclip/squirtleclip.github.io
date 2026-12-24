@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "test pictures Short 15 trunks",
-  "since": 1798124775,
-  "until": 1798125375
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 52,
-  "peak": 75,
-  "mem": 3.1,
+  "busy": 34,
+  "peak": 38,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798124775
+  "since": 1798124847
  },
- "checked": 1798124847
+ "checked": 1798125024
 }
