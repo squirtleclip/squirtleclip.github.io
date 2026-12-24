@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T19:27:23Z",
+ "checked": "2026-12-24T19:37:23Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 168,
-   "updated": "2026-12-24T19:27:23Z",
+   "updated": "2026-12-24T19:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:49Z",
      "url": "https://youtube.com/shorts/AOJ4RPo7CEI",
-     "views": 871,
+     "views": 914,
      "likes": 28,
      "comments": 1,
      "since_yesterday": null
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 1778,
-     "likes": 71,
+     "views": 1859,
+     "likes": 72,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,30 +33,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2546,
-     "likes": 57,
+     "views": 2547,
+     "likes": 58,
      "comments": 0,
-     "since_yesterday": 2445
+     "since_yesterday": 2446
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 20480,
+     "views": 20530,
      "likes": 307,
      "comments": 1,
-     "since_yesterday": 13798
+     "since_yesterday": 13848
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 4895,
+     "views": 4897,
      "likes": 62,
      "comments": 0,
-     "since_yesterday": 2457
+     "since_yesterday": 2459
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -143,10 +143,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 1513,
+     "views": 1550,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 355
+     "since_yesterday": 392
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
@@ -333,7 +333,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T19:27:23Z",
+   "updated": "2026-12-24T19:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -341,7 +341,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 171,
+     "views": 183,
      "likes": 8,
      "comments": 1,
      "since_yesterday": null
@@ -361,10 +361,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-24T04:45:03Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722726953387642143",
-     "views": 285,
+     "views": 286,
      "likes": 23,
      "comments": 2,
-     "since_yesterday": 265
+     "since_yesterday": 266
     },
     {
      "title": "Count the nuggets. How many would be on your floor?",
@@ -661,7 +661,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 24,
-   "updated": "2026-12-24T19:27:23Z",
+   "updated": "2026-12-24T19:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -669,7 +669,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1834,
+     "views": 1838,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -679,8 +679,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 9188,
-     "likes": 316,
+     "views": 9284,
+     "likes": 318,
      "comments": 4,
      "since_yesterday": null
     },
@@ -749,10 +749,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 13023,
+     "views": 13025,
      "likes": 194,
      "comments": 0,
-     "since_yesterday": 200
+     "since_yesterday": 202
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -849,10 +849,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41122,
+     "views": 41123,
      "likes": 531,
      "comments": 0,
-     "since_yesterday": 127
+     "since_yesterday": 128
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -989,7 +989,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 84,
-   "updated": "2026-12-24T19:27:23Z",
+   "updated": "2026-12-24T19:37:23Z",
    "failing": false,
    "videos": [
     {
@@ -997,8 +997,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1094,
-     "likes": 14,
+     "views": 1135,
+     "likes": 16,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1007,8 +1007,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 2004,
-     "likes": 45,
+     "views": 2125,
+     "likes": 46,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1017,10 +1017,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5041,
+     "views": 5050,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 5035
+     "since_yesterday": 5044
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1087,10 +1087,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7120,
+     "views": 7121,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 70
+     "since_yesterday": 71
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4965,
+     "views": 4966,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -1452,19 +1452,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 247208,
+    "views": 247422,
     "followers": 168
    },
    "tiktok": {
-    "views": 14913,
+    "views": 14926,
     "followers": 6
    },
    "instagram": {
-    "views": 177453,
+    "views": 177556,
     "followers": 24
    },
    "facebook": {
-    "views": 118106,
+    "views": 118279,
     "followers": 84
    }
   }
@@ -3423,29 +3423,6 @@
     79493,
     908,
     56
-   ]
-  },
-  {
-   "t": "2026-12-22T19:28:28Z",
-   "youtube": [
-    152299,
-    2154,
-    111
-   ],
-   "tiktok": [
-    9616,
-    311,
-    4
-   ],
-   "instagram": [
-    139125,
-    2017,
-    15
-   ],
-   "facebook": [
-    79813,
-    910,
-    57
    ]
   },
   {
@@ -10046,6 +10023,29 @@
    "facebook": [
     118106,
     1381,
+    84
+   ]
+  },
+  {
+   "t": "2026-12-24T19:37:23Z",
+   "youtube": [
+    247422,
+    3294,
+    168
+   ],
+   "tiktok": [
+    14926,
+    473,
+    6
+   ],
+   "instagram": [
+    177556,
+    2799,
+    24
+   ],
+   "facebook": [
+    118279,
+    1384,
     84
    ]
   }
