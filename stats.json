@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T13:46:20Z",
+ "checked": "2026-12-24T13:56:21Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 162,
-   "updated": "2026-12-24T13:46:20Z",
+   "updated": "2026-12-24T13:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -13,30 +13,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2277,
-     "likes": 55,
+     "views": 2279,
+     "likes": 53,
      "comments": 0,
-     "since_yesterday": 2176
+     "since_yesterday": 2178
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 15216,
+     "views": 15312,
      "likes": 282,
      "comments": 0,
-     "since_yesterday": 8534
+     "since_yesterday": 8630
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 3989,
-     "likes": 59,
+     "views": 4035,
+     "likes": 56,
      "comments": 0,
-     "since_yesterday": 1551
+     "since_yesterday": 1597
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -313,7 +313,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T13:46:20Z",
+   "updated": "2026-12-24T13:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -621,7 +621,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T13:46:20Z",
+   "updated": "2026-12-24T13:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -689,10 +689,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12967,
+     "views": 12970,
      "likes": 193,
      "comments": 0,
-     "since_yesterday": 144
+     "since_yesterday": 147
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -709,10 +709,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19265,
+     "views": 19266,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 92
+     "since_yesterday": 93
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -789,10 +789,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41067,
+     "views": 41069,
      "likes": 531,
      "comments": 0,
-     "since_yesterday": 72
+     "since_yesterday": 74
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -889,10 +889,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2368,
+     "views": 2369,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -929,7 +929,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 77,
-   "updated": "2026-12-24T13:46:20Z",
+   "updated": "2026-12-24T13:56:21Z",
    "failing": false,
    "videos": [
     {
@@ -937,10 +937,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 4461,
-     "likes": 60,
+     "views": 4505,
+     "likes": 61,
      "comments": 1,
-     "since_yesterday": 4455
+     "since_yesterday": 4499
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1007,20 +1007,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7089,
+     "views": 7091,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 39
+     "since_yesterday": 41
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8012,
+     "views": 8014,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 33
+     "since_yesterday": 35
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1077,10 +1077,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5022,
+     "views": 5023,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1207,10 +1207,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4915,
+     "views": 4916,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -1372,7 +1372,7 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 237584,
+    "views": 237728,
     "followers": 162
    },
    "tiktok": {
@@ -1380,11 +1380,11 @@
     "followers": 4
    },
    "instagram": {
-    "views": 166181,
+    "views": 166188,
     "followers": 19
    },
    "facebook": {
-    "views": 114291,
+    "views": 114341,
     "followers": 77
    }
   }
@@ -3205,29 +3205,6 @@
     68741,
     770,
     46
-   ]
-  },
-  {
-   "t": "2026-12-22T13:47:20Z",
-   "youtube": [
-    126424,
-    1793,
-    95
-   ],
-   "tiktok": [
-    8412,
-    283,
-    4
-   ],
-   "instagram": [
-    126580,
-    1792,
-    14
-   ],
-   "facebook": [
-    69886,
-    786,
-    48
    ]
   },
   {
@@ -9828,6 +9805,29 @@
    "facebook": [
     114291,
     1315,
+    77
+   ]
+  },
+  {
+   "t": "2026-12-24T13:56:21Z",
+   "youtube": [
+    237728,
+    3149,
+    162
+   ],
+   "tiktok": [
+    14449,
+    446,
+    4
+   ],
+   "instagram": [
+    166188,
+    2437,
+    19
+   ],
+   "facebook": [
+    114341,
+    1316,
     77
    ]
   }
