@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T21:18:16Z",
+ "checked": "2026-12-24T21:28:15Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 170,
-   "updated": "2026-12-24T21:18:16Z",
+   "updated": "2026-12-24T21:28:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 1221,
-     "likes": 32,
+     "views": 1586,
+     "likes": 35,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2148,
+     "views": 2174,
      "likes": 78,
      "comments": 0,
      "since_yesterday": null
@@ -43,50 +43,50 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2573,
-     "likes": 65,
+     "views": 2577,
+     "likes": 66,
      "comments": 0,
-     "since_yesterday": 2472
+     "since_yesterday": 2476
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 21796,
+     "views": 21856,
      "likes": 307,
      "comments": 1,
-     "since_yesterday": 15114
+     "since_yesterday": 15174
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5082,
+     "views": 5092,
      "likes": 70,
      "comments": 0,
-     "since_yesterday": 2644
+     "since_yesterday": 2654
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3413,
-     "likes": 34,
+     "views": 3415,
+     "likes": 35,
      "comments": 1,
-     "since_yesterday": 73
+     "since_yesterday": 75
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1057,
-     "likes": 10,
+     "views": 1063,
+     "likes": 11,
      "comments": 2,
-     "since_yesterday": 41
+     "since_yesterday": 47
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -94,7 +94,7 @@
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
      "views": 1543,
-     "likes": 37,
+     "likes": 38,
      "comments": 0,
      "since_yesterday": 128
     },
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T21:18:16Z",
+   "updated": "2026-12-24T21:28:15Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 149,
-     "likes": 8,
+     "views": 165,
+     "likes": 9,
      "comments": 1,
      "since_yesterday": null
     },
@@ -361,7 +361,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 268,
+     "views": 269,
      "likes": 12,
      "comments": 1,
      "since_yesterday": null
@@ -441,10 +441,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:57:05Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722142452588530975",
-     "views": 264,
+     "views": 265,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-24T21:18:16Z",
+   "updated": "2026-12-24T21:28:15Z",
    "failing": false,
    "videos": [
     {
@@ -689,8 +689,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 1051,
-     "likes": 18,
+     "views": 1944,
+     "likes": 41,
      "comments": 3,
      "since_yesterday": null
     },
@@ -699,7 +699,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1865,
+     "views": 1866,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 10731,
-     "likes": 386,
+     "views": 10893,
+     "likes": 392,
      "comments": 4,
      "since_yesterday": null
     },
@@ -779,10 +779,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 13031,
+     "views": 13032,
      "likes": 194,
      "comments": 0,
-     "since_yesterday": 208
+     "since_yesterday": 209
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -799,10 +799,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19339,
+     "views": 19344,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 166
+     "since_yesterday": 171
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -889,10 +889,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3763,
+     "views": 3764,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -1009,17 +1009,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22777,
+     "views": 22779,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 51
+     "since_yesterday": 53
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 84,
-   "updated": "2026-12-24T21:18:16Z",
+   "updated": "2026-12-24T21:28:15Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 522,
-     "likes": 13,
+     "views": 665,
+     "likes": 16,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1671,
-     "likes": 35,
+     "views": 1774,
+     "likes": 37,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 3032,
-     "likes": 72,
+     "views": 3160,
+     "likes": 76,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5121,
+     "views": 5126,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 5115
+     "since_yesterday": 5120
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1137,10 +1137,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8033,
+     "views": 8034,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 54
+     "since_yesterday": 55
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 250783,
+    "views": 251256,
     "followers": 170
    },
    "tiktok": {
-    "views": 15169,
+    "views": 15187,
     "followers": 6
    },
    "instagram": {
-    "views": 180134,
+    "views": 181199,
     "followers": 25
    },
    "facebook": {
-    "views": 120341,
+    "views": 120721,
     "followers": 84
    }
   }
@@ -3507,29 +3507,6 @@
    ],
    "facebook": [
     81356,
-    925,
-    57
-   ]
-  },
-  {
-   "t": "2026-12-22T21:19:27Z",
-   "youtube": [
-    155526,
-    2232,
-    114
-   ],
-   "tiktok": [
-    10071,
-    320,
-    4
-   ],
-   "instagram": [
-    142925,
-    2091,
-    15
-   ],
-   "facebook": [
-    81557,
     925,
     57
    ]
@@ -10132,6 +10109,29 @@
    "facebook": [
     120341,
     1443,
+    84
+   ]
+  },
+  {
+   "t": "2026-12-24T21:28:15Z",
+   "youtube": [
+    251256,
+    3354,
+    170
+   ],
+   "tiktok": [
+    15187,
+    486,
+    6
+   ],
+   "instagram": [
+    181199,
+    2915,
+    25
+   ],
+   "facebook": [
+    120721,
+    1452,
     84
    ]
   }
