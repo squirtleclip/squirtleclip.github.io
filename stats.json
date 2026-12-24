@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T20:48:15Z",
+ "checked": "2026-12-24T20:58:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 169,
-   "updated": "2026-12-24T20:48:15Z",
+   "followers": 170,
+   "updated": "2026-12-24T20:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 195,
-     "likes": 8,
+     "views": 370,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,8 +33,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2079,
-     "likes": 77,
+     "views": 2093,
+     "likes": 78,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,30 +43,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2561,
-     "likes": 62,
+     "views": 2569,
+     "likes": 64,
      "comments": 0,
-     "since_yesterday": 2460
+     "since_yesterday": 2468
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 21343,
+     "views": 21534,
      "likes": 307,
      "comments": 1,
-     "since_yesterday": 14661
+     "since_yesterday": 14852
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5020,
-     "likes": 68,
+     "views": 5050,
+     "likes": 69,
      "comments": 0,
-     "since_yesterday": 2582
+     "since_yesterday": 2612
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -93,10 +93,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1542,
+     "views": 1543,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 127
+     "since_yesterday": 128
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
@@ -113,10 +113,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31282,
-     "likes": 316,
+     "views": 31285,
+     "likes": 315,
      "comments": 1,
-     "since_yesterday": 40
+     "since_yesterday": 43
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -303,10 +303,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31600,
+     "views": 31602,
      "likes": 49,
      "comments": 6,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-24T20:48:15Z",
+   "updated": "2026-12-24T20:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 50,
-     "likes": 1,
+     "views": 101,
+     "likes": 3,
      "comments": 1,
      "since_yesterday": null
     },
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 24,
-   "updated": "2026-12-24T20:48:15Z",
+   "updated": "2026-12-24T20:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -689,9 +689,9 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 5,
-     "likes": 1,
-     "comments": 1,
+     "views": 100,
+     "likes": 4,
+     "comments": 3,
      "since_yesterday": null
     },
     {
@@ -699,7 +699,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1863,
+     "views": 1864,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 10298,
-     "likes": 362,
+     "views": 10439,
+     "likes": 369,
      "comments": 4,
      "since_yesterday": null
     },
@@ -799,10 +799,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19335,
+     "views": 19336,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 162
+     "since_yesterday": 163
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1019,7 +1019,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 84,
-   "updated": "2026-12-24T20:48:15Z",
+   "updated": "2026-12-24T20:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 136,
-     "likes": 1,
+     "views": 250,
+     "likes": 3,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,8 +1037,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 1475,
-     "likes": 26,
+     "views": 1537,
+     "likes": 30,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 2724,
-     "likes": 63,
+     "views": 2815,
+     "likes": 66,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,20 +1057,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5102,
+     "views": 5105,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 5096
+     "since_yesterday": 5099
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4912,
+     "views": 4913,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 56
+     "since_yesterday": 57
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1227,10 +1227,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4968,
+     "views": 4969,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -1277,10 +1277,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4242,
+     "views": 4243,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 5021,
+     "views": 5022,
      "likes": 46,
      "comments": 2,
-     "since_yesterday": 20
+     "since_yesterday": 21
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 249143,
-    "followers": 169
+    "views": 249567,
+    "followers": 170
    },
    "tiktok": {
-    "views": 15067,
+    "views": 15118,
     "followers": 6
    },
    "instagram": {
-    "views": 178647,
+    "views": 178885,
     "followers": 24
    },
    "facebook": {
-    "views": 119422,
+    "views": 119696,
     "followers": 84
    }
   }
@@ -3485,29 +3485,6 @@
    "facebook": [
     80336,
     915,
-    57
-   ]
-  },
-  {
-   "t": "2026-12-22T20:49:28Z",
-   "youtube": [
-    154569,
-    2230,
-    114
-   ],
-   "tiktok": [
-    9905,
-    316,
-    4
-   ],
-   "instagram": [
-    141496,
-    2063,
-    15
-   ],
-   "facebook": [
-    81024,
-    922,
     57
    ]
   },
@@ -10109,6 +10086,29 @@
    "facebook": [
     119422,
     1413,
+    84
+   ]
+  },
+  {
+   "t": "2026-12-24T20:58:16Z",
+   "youtube": [
+    249567,
+    3329,
+    170
+   ],
+   "tiktok": [
+    15118,
+    480,
+    6
+   ],
+   "instagram": [
+    178885,
+    2855,
+    24
+   ],
+   "facebook": [
+    119696,
+    1422,
     84
    ]
   }
