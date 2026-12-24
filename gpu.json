@@ -7,8 +7,8 @@
  },
  "guest": {
   "who": "Iris Explains It",
-  "what": "short 8 shot f12",
-  "until": 1798084760
+  "what": "short 8 shot t4",
+  "until": 1798085830
  },
  "queue": [
   {
@@ -23,11 +23,11 @@
   }
  ],
  "use": {
-  "busy": 94,
-  "peak": 94,
-  "mem": 2.5,
+  "busy": 85,
+  "peak": 88,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798083761
+  "since": 1798084103
  },
- "checked": 1798084103
+ "checked": 1798084481
 }
