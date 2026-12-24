@@ -5,14 +5,12 @@
   "since": 1798129105,
   "until": 1798131805
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "villager Short: river redo and shader exports",
-   "minutes": 28.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "villager Short: river redo and shader exports",
+  "until": 1798131119
+ },
+ "queue": [],
  "use": {
   "busy": 67,
   "peak": 89,
@@ -20,5 +18,5 @@
   "total": 6.0,
   "since": 1798129121
  },
- "checked": 1798129437
+ "checked": 1798129439
 }
