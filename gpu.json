@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "warden live filming",
-  "since": 1798151134,
-  "until": 1798152634
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 24,
-  "peak": 26,
-  "mem": 2.0,
+  "busy": 21,
+  "peak": 21,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798151201
+  "since": 1798151561
  },
- "checked": 1798151561
+ "checked": 1798151751
 }
