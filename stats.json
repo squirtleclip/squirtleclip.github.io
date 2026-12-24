@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-24T04:05:24Z",
+ "checked": "2026-12-24T04:15:24Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 159,
-   "updated": "2026-12-24T04:05:24Z",
+   "updated": "2026-12-24T04:15:24Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 6288,
-     "likes": 212,
+     "views": 6306,
+     "likes": 213,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 2349,
+     "views": 2358,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 1521
+     "since_yesterday": 1530
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -43,10 +43,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1011,
+     "views": 1019,
      "likes": 10,
      "comments": 2,
-     "since_yesterday": 45
+     "since_yesterday": 53
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -93,10 +93,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:25Z",
      "url": "https://youtube.com/shorts/r-iP8syOf9o",
-     "views": 1416,
+     "views": 1430,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 33
     },
     {
      "title": "Your Wheat Farm Is Growing at Half Speed in Minecraft",
@@ -303,7 +303,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 4,
-   "updated": "2026-12-24T04:05:24Z",
+   "updated": "2026-12-24T04:15:24Z",
    "failing": false,
    "videos": [
     {
@@ -591,17 +591,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T01:05:39Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720443905052871966",
-     "views": 3839,
+     "views": 3840,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 16
+     "since_yesterday": 17
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 19,
-   "updated": "2026-12-24T04:05:24Z",
+   "updated": "2026-12-24T04:15:24Z",
    "failing": false,
    "videos": [
     {
@@ -659,10 +659,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 12817,
+     "views": 12820,
      "likes": 191,
      "comments": 0,
-     "since_yesterday": 3585
+     "since_yesterday": 3588
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -679,10 +679,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19165,
+     "views": 19166,
      "likes": 472,
      "comments": 0,
-     "since_yesterday": 1651
+     "since_yesterday": 1652
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -899,7 +899,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 74,
-   "updated": "2026-12-24T04:05:24Z",
+   "updated": "2026-12-24T04:15:24Z",
    "failing": false,
    "videos": [
     {
@@ -907,7 +907,7 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4851,
+     "views": 4852,
      "likes": 64,
      "comments": 0,
      "since_yesterday": null
@@ -1313,19 +1313,19 @@
   {
    "date": "2026-12-23",
    "youtube": {
-    "views": 223639,
+    "views": 223688,
     "followers": 159
    },
    "tiktok": {
-    "views": 14130,
+    "views": 14131,
     "followers": 4
    },
    "instagram": {
-    "views": 164036,
+    "views": 164040,
     "followers": 19
    },
    "facebook": {
-    "views": 109588,
+    "views": 109589,
     "followers": 74
    }
   }
@@ -9538,6 +9538,29 @@
    ],
    "facebook": [
     109588,
+    1253,
+    74
+   ]
+  },
+  {
+   "t": "2026-12-24T04:15:24Z",
+   "youtube": [
+    223688,
+    2997,
+    159
+   ],
+   "tiktok": [
+    14131,
+    425,
+    4
+   ],
+   "instagram": [
+    164040,
+    2388,
+    19
+   ],
+   "facebook": [
+    109589,
     1253,
     74
    ]
