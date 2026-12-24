@@ -10,13 +10,19 @@
   "what": "Blender test shot frames 51 100",
   "until": 1798134794
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "mob sight fact test",
+   "minutes": 10.0
+  }
+ ],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.3,
+  "busy": 96,
+  "peak": 100,
+  "mem": 3.2,
   "total": 6.0,
   "since": 1798135115
  },
- "checked": 1798135123
+ "checked": 1798135241
 }
