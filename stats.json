@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T01:39:07Z",
+ "checked": "2026-12-25T01:49:06Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 169,
-   "updated": "2026-12-25T01:39:07Z",
+   "followers": 170,
+   "updated": "2026-12-25T01:49:06Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 51,
+     "views": 122,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 3858,
-     "likes": 111,
+     "views": 4015,
+     "likes": 136,
      "comments": 1,
      "since_yesterday": null
     },
@@ -63,10 +63,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22497,
+     "views": 22506,
      "likes": 308,
      "comments": 1,
-     "since_yesterday": 15815
+     "since_yesterday": 15824
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3434,
-     "likes": 35,
+     "views": 3449,
+     "likes": 36,
      "comments": 1,
-     "since_yesterday": 94
+     "since_yesterday": 109
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -153,10 +153,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6836,
+     "views": 6850,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 337
+     "since_yesterday": 351
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
@@ -213,10 +213,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:32:27Z",
      "url": "https://youtube.com/shorts/F9j-GUY_eOI",
-     "views": 28139,
+     "views": 28142,
      "likes": 540,
      "comments": 3,
-     "since_yesterday": 44
+     "since_yesterday": 47
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-25T01:39:07Z",
+   "updated": "2026-12-25T01:49:06Z",
    "failing": false,
    "videos": [
     {
@@ -361,9 +361,9 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 35,
+     "views": 79,
      "likes": 4,
-     "comments": 1,
+     "comments": 2,
      "since_yesterday": null
     },
     {
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 288,
+     "views": 289,
      "likes": 21,
      "comments": 1,
      "since_yesterday": null
@@ -391,7 +391,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 263,
+     "views": 264,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -631,10 +631,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:23:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720788677911235871",
-     "views": 30,
+     "views": 31,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "I crashed a plane into the Ender Dragon. The scarier the mob, the less it cares. (Immersiv",
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-25T01:39:07Z",
+   "updated": "2026-12-25T01:49:06Z",
    "failing": false,
    "videos": [
     {
@@ -709,7 +709,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 2,
+     "views": 100,
      "likes": 0,
      "comments": 1,
      "since_yesterday": null
@@ -719,8 +719,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 5100,
-     "likes": 140,
+     "views": 5145,
+     "likes": 144,
      "comments": 4,
      "since_yesterday": null
     },
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 15373,
-     "likes": 603,
+     "views": 15505,
+     "likes": 608,
      "comments": 4,
      "since_yesterday": null
     },
@@ -829,10 +829,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19380,
+     "views": 19382,
      "likes": 473,
      "comments": 0,
-     "since_yesterday": 207
+     "since_yesterday": 209
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -909,10 +909,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41159,
+     "views": 41162,
      "likes": 532,
      "comments": 0,
-     "since_yesterday": 164
+     "since_yesterday": 167
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1039,17 +1039,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22789,
+     "views": 22791,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 63
+     "since_yesterday": 65
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 87,
-   "updated": "2026-12-25T01:39:07Z",
+   "updated": "2026-12-25T01:49:06Z",
    "failing": false,
    "videos": [
     {
@@ -1057,8 +1057,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 47,
-     "likes": 1,
+     "views": 115,
+     "likes": 2,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1067,8 +1067,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 4501,
-     "likes": 69,
+     "views": 4657,
+     "likes": 71,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1077,8 +1077,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 3816,
-     "likes": 107,
+     "views": 3870,
+     "likes": 109,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1087,7 +1087,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 4988,
+     "views": 5029,
      "likes": 116,
      "comments": 1,
      "since_yesterday": null
@@ -1097,20 +1097,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5292,
+     "views": 5296,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5286
+     "since_yesterday": 5290
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4919,
+     "views": 4921,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 63
+     "since_yesterday": 65
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1177,10 +1177,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8054,
+     "views": 8055,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 75
+     "since_yesterday": 76
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1367,10 +1367,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4919,
+     "views": 4920,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
@@ -1532,19 +1532,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 255233,
-    "followers": 169
+    "views": 255502,
+    "followers": 170
    },
    "tiktok": {
-    "views": 15396,
+    "views": 15443,
     "followers": 6
    },
    "instagram": {
-    "views": 189007,
+    "views": 189289,
     "followers": 25
    },
    "facebook": {
-    "views": 128738,
+    "views": 129065,
     "followers": 87
    }
   }
@@ -3641,29 +3641,6 @@
     88546,
     1014,
     62
-   ]
-  },
-  {
-   "t": "2026-12-23T01:40:19Z",
-   "youtube": [
-    162440,
-    2247,
-    117
-   ],
-   "tiktok": [
-    13766,
-    415,
-    4
-   ],
-   "instagram": [
-    148713,
-    2162,
-    17
-   ],
-   "facebook": [
-    89608,
-    1038,
-    63
    ]
   },
   {
@@ -10264,6 +10241,29 @@
    "facebook": [
     128738,
     1618,
+    87
+   ]
+  },
+  {
+   "t": "2026-12-25T01:49:06Z",
+   "youtube": [
+    255502,
+    3465,
+    170
+   ],
+   "tiktok": [
+    15443,
+    504,
+    6
+   ],
+   "instagram": [
+    189289,
+    3237,
+    25
+   ],
+   "facebook": [
+    129065,
+    1623,
     87
    ]
   }
