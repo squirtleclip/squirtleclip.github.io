@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 04 full size, 6 shots",
+  "since": 1798206379,
+  "until": 1798208779
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "One More Turn arm tests",
   "until": 1798206837
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 04 full size, 6 shots",
-   "minutes": 40.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 12,
-  "peak": 12,
-  "mem": 1.4,
+  "busy": 47,
+  "peak": 47,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798206342
+  "since": 1798206360
  },
- "checked": 1798206360
+ "checked": 1798206379
 }
