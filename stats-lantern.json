@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T10:02:57Z",
+ "checked": "2026-12-25T10:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T10:02:57Z",
+   "updated": "2026-12-25T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/DsRP6LnXTJE",
-     "views": 1289,
+     "views": 1291,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 258
+     "since_yesterday": 260
     },
     {
      "title": "My Neighbors Are Made of Cardboard",
@@ -83,10 +83,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/R_qPahExHc4",
-     "views": 1443,
+     "views": 1445,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "My Friend Saw a Man in My Yard",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-25T10:02:57Z",
+   "updated": "2026-12-25T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 304,
-     "likes": 5,
+     "views": 336,
+     "likes": 6,
      "comments": 0,
-     "since_yesterday": 166
+     "since_yesterday": 198
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T10:02:57Z",
+   "updated": "2026-12-25T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -478,8 +478,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 36,
-   "updated": "2026-12-25T10:02:57Z",
+   "followers": 37,
+   "updated": "2026-12-25T10:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -487,10 +487,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2348,
+     "views": 2446,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 1489
+     "since_yesterday": 1587
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -772,11 +772,11 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 19343,
+    "views": 19347,
     "followers": 47
    },
    "tiktok": {
-    "views": 2421,
+    "views": 2453,
     "followers": 1
    },
    "instagram": {
@@ -784,8 +784,8 @@
     "followers": 23
    },
    "facebook": {
-    "views": 31932,
-    "followers": 36
+    "views": 32030,
+    "followers": 37
    }
   }
  ],
@@ -5963,6 +5963,29 @@
     31932,
     302,
     36
+   ]
+  },
+  {
+   "t": "2026-12-25T10:22:57Z",
+   "youtube": [
+    19347,
+    278,
+    47
+   ],
+   "tiktok": [
+    2453,
+    126,
+    1
+   ],
+   "instagram": [
+    29161,
+    982,
+    23
+   ],
+   "facebook": [
+    32030,
+    302,
+    37
    ]
   }
  ]
