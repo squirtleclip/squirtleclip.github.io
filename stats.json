@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T02:59:07Z",
+ "checked": "2026-12-25T03:09:06Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 173,
-   "updated": "2026-12-25T02:59:07Z",
+   "followers": 177,
+   "updated": "2026-12-25T03:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -13,9 +13,9 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 1209,
-     "likes": 42,
-     "comments": 0,
+     "views": 1517,
+     "likes": 53,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 5217,
-     "likes": 257,
+     "views": 5451,
+     "likes": 298,
      "comments": 2,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:49Z",
      "url": "https://youtube.com/shorts/AOJ4RPo7CEI",
-     "views": 1404,
+     "views": 1405,
      "likes": 29,
      "comments": 1,
      "since_yesterday": null
@@ -43,7 +43,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2606,
+     "views": 2608,
      "likes": 86,
      "comments": 0,
      "since_yesterday": null
@@ -63,10 +63,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22654,
+     "views": 22661,
      "likes": 309,
      "comments": 1,
-     "since_yesterday": 15972
+     "since_yesterday": 15979
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3451,
-     "likes": 39,
+     "views": 3456,
+     "likes": 40,
      "comments": 1,
-     "since_yesterday": 111
+     "since_yesterday": 116
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -163,10 +163,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:16:45Z",
      "url": "https://youtube.com/shorts/wCJcXApMHqM",
-     "views": 1565,
+     "views": 1569,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 407
+     "since_yesterday": 411
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
@@ -313,10 +313,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T15:34:47Z",
      "url": "https://youtube.com/shorts/Vke5yCMb_V8",
-     "views": 31603,
+     "views": 31606,
      "likes": 49,
      "comments": 6,
-     "since_yesterday": 3
+     "since_yesterday": 6
     },
     {
      "title": "Never Throw Snowballs at the Warden",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-25T02:59:07Z",
+   "updated": "2026-12-25T03:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -361,8 +361,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 287,
-     "likes": 25,
+     "views": 312,
+     "likes": 27,
      "comments": 2,
      "since_yesterday": null
     },
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 309,
+     "views": 316,
      "likes": 22,
      "comments": 1,
      "since_yesterday": null
@@ -381,7 +381,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 281,
+     "views": 283,
      "likes": 12,
      "comments": 1,
      "since_yesterday": null
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-25T02:59:07Z",
+   "updated": "2026-12-25T03:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 2793,
-     "likes": 57,
+     "views": 3233,
+     "likes": 65,
      "comments": 3,
      "since_yesterday": null
     },
@@ -719,8 +719,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 5465,
-     "likes": 157,
+     "views": 5535,
+     "likes": 159,
      "comments": 4,
      "since_yesterday": null
     },
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 16438,
-     "likes": 645,
+     "views": 16560,
+     "likes": 648,
      "comments": 4,
      "since_yesterday": null
     },
@@ -909,10 +909,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41171,
+     "views": 41173,
      "likes": 532,
      "comments": 0,
-     "since_yesterday": 176
+     "since_yesterday": 178
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1048,8 +1048,8 @@
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 89,
-   "updated": "2026-12-25T02:59:07Z",
+   "followers": 90,
+   "updated": "2026-12-25T03:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -1057,7 +1057,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 259,
+     "views": 290,
      "likes": 7,
      "comments": 1,
      "since_yesterday": null
@@ -1067,7 +1067,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 4937,
+     "views": 4985,
      "likes": 72,
      "comments": 1,
      "since_yesterday": null
@@ -1077,7 +1077,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 4610,
+     "views": 4672,
      "likes": 118,
      "comments": 4,
      "since_yesterday": null
@@ -1087,8 +1087,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 5360,
-     "likes": 121,
+     "views": 5404,
+     "likes": 123,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1097,10 +1097,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5312,
+     "views": 5315,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5306
+     "since_yesterday": 5309
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1117,10 +1117,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5134,
+     "views": 5135,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -1177,10 +1177,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8056,
+     "views": 8057,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 77
+     "since_yesterday": 78
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1532,20 +1532,20 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 258086,
-    "followers": 173
+    "views": 258650,
+    "followers": 177
    },
    "tiktok": {
-    "views": 15681,
+    "views": 15715,
     "followers": 6
    },
    "instagram": {
-    "views": 193260,
+    "views": 193894,
     "followers": 25
    },
    "facebook": {
-    "views": 130624,
-    "followers": 89
+    "views": 130814,
+    "followers": 90
    }
   }
  ],
@@ -10288,6 +10288,29 @@
     130624,
     1643,
     89
+   ]
+  },
+  {
+   "t": "2026-12-25T03:09:06Z",
+   "youtube": [
+    258650,
+    3691,
+    177
+   ],
+   "tiktok": [
+    15715,
+    528,
+    6
+   ],
+   "instagram": [
+    193894,
+    3358,
+    25
+   ],
+   "facebook": [
+    130814,
+    1645,
+    90
    ]
   }
  ]
