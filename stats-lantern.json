@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T13:02:57Z",
+ "checked": "2026-12-25T13:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T13:02:57Z",
+   "updated": "2026-12-25T13:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -63,10 +63,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1369,
+     "views": 1371,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -123,10 +123,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://youtube.com/shorts/RFR6j1-RY0A",
-     "views": 1344,
+     "views": 1346,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-25T13:02:57Z",
+   "updated": "2026-12-25T13:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 565,
+     "views": 595,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 427
+     "since_yesterday": 457
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T13:02:57Z",
+   "updated": "2026-12-25T13:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -329,10 +329,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 3206,
+     "views": 3208,
      "likes": 103,
      "comments": 0,
-     "since_yesterday": 47
+     "since_yesterday": 49
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T13:02:57Z",
+   "updated": "2026-12-25T13:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -487,10 +487,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2808,
+     "views": 2810,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 1949
+     "since_yesterday": 1951
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -772,19 +772,19 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 19373,
+    "views": 19377,
     "followers": 47
    },
    "tiktok": {
-    "views": 2684,
+    "views": 2714,
     "followers": 1
    },
    "instagram": {
-    "views": 29171,
+    "views": 29173,
     "followers": 23
    },
    "facebook": {
-    "views": 32395,
+    "views": 32397,
     "followers": 37
    }
   }
@@ -6099,6 +6099,29 @@
    ],
    "facebook": [
     32395,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T13:22:58Z",
+   "youtube": [
+    19377,
+    278,
+    47
+   ],
+   "tiktok": [
+    2714,
+    128,
+    1
+   ],
+   "instagram": [
+    29173,
+    982,
+    23
+   ],
+   "facebook": [
+    32397,
     309,
     37
    ]
