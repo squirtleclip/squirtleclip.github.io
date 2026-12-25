@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "One More Turn draft 2, part 2",
+  "since": 1798213349,
+  "until": 1798216049
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 04 full size, 8 shots",
@@ -9,9 +14,9 @@
  "use": {
   "busy": 98,
   "peak": 100,
-  "mem": 4.5,
+  "mem": 4.4,
   "total": 6.0,
   "since": 1798212990
  },
- "checked": 1798213346
+ "checked": 1798213349
 }
