@@ -1,12 +1,12 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T23:02:57Z",
+ "checked": "2026-12-25T23:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T23:02:57Z",
-   "failing": false,
+   "updated": "2026-12-25T23:17:57Z",
+   "failing": true,
    "videos": [
     {
      "title": "Marco Polo",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-25T23:02:57Z",
+   "updated": "2026-12-25T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1228,
+     "views": 1235,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 1090
+     "since_yesterday": 1097
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 244,
+     "views": 246,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 25
+     "since_yesterday": 27
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T23:02:57Z",
+   "updated": "2026-12-25T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -329,10 +329,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 3237,
-     "likes": 103,
+     "views": 3241,
+     "likes": 104,
      "comments": 0,
-     "since_yesterday": 78
+     "since_yesterday": 82
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T23:02:57Z",
+   "updated": "2026-12-25T23:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -776,11 +776,11 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3379,
+    "views": 3388,
     "followers": 3
    },
    "instagram": {
-    "views": 29204,
+    "views": 29208,
     "followers": 23
    },
    "facebook": {
@@ -3408,29 +3408,6 @@
    ],
    "facebook": [
     29171,
-    252,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-23T23:22:57Z",
-   "youtube": [
-    17659,
-    258,
-    42
-   ],
-   "tiktok": [
-    2073,
-    117,
-    0
-   ],
-   "instagram": [
-    25690,
-    875,
-    19
-   ],
-   "facebook": [
-    29186,
     252,
     33
    ]
@@ -6394,6 +6371,29 @@
    "instagram": [
     29204,
     982,
+    23
+   ],
+   "facebook": [
+    32450,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T23:22:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3388,
+    147,
+    3
+   ],
+   "instagram": [
+    29208,
+    983,
     23
    ],
    "facebook": [
