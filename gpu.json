@@ -5,14 +5,18 @@
   "since": 1798213349,
   "until": 1798216049
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 04 full size, 7 shots",
+  "until": 1798215061
+ },
  "queue": [],
  "use": {
-  "busy": 82,
+  "busy": 100,
   "peak": 100,
-  "mem": 2.9,
+  "mem": 5.1,
   "total": 6.0,
-  "since": 1798213721
+  "since": 1798213861
  },
- "checked": 1798213861
+ "checked": 1798213961
 }
