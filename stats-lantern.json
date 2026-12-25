@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T07:22:57Z",
+ "checked": "2026-12-25T07:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T07:22:57Z",
+   "updated": "2026-12-25T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1161,
+     "views": 1159,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "You Are Here",
@@ -24,7 +24,7 @@
      "posted_at": null,
      "url": "https://youtube.com/shorts/DsRP6LnXTJE",
      "views": 1033,
-     "likes": 10,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": 2
     },
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 1,
-   "updated": "2026-12-25T07:22:57Z",
+   "updated": "2026-12-25T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 194,
+     "views": 198,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 56
+     "since_yesterday": 60
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 22,
-   "updated": "2026-12-25T07:22:57Z",
+   "updated": "2026-12-25T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -329,20 +329,20 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 3178,
+     "views": 3180,
      "likes": 103,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 21
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhTczyoSvMI/",
-     "views": 497,
+     "views": 499,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 12
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 35,
-   "updated": "2026-12-25T07:22:57Z",
+   "updated": "2026-12-25T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -487,10 +487,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 1471,
-     "likes": 28,
+     "views": 1565,
+     "likes": 31,
      "comments": 0,
-     "since_yesterday": 612
+     "since_yesterday": 706
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -772,19 +772,19 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 19083,
+    "views": 19081,
     "followers": 47
    },
    "tiktok": {
-    "views": 2310,
+    "views": 2314,
     "followers": 1
    },
    "instagram": {
-    "views": 29141,
+    "views": 29145,
     "followers": 22
    },
    "facebook": {
-    "views": 31051,
+    "views": 31145,
     "followers": 35
    }
   }
@@ -5847,6 +5847,29 @@
    "facebook": [
     31051,
     289,
+    35
+   ]
+  },
+  {
+   "t": "2026-12-25T07:42:57Z",
+   "youtube": [
+    19081,
+    276,
+    47
+   ],
+   "tiktok": [
+    2314,
+    124,
+    1
+   ],
+   "instagram": [
+    29145,
+    982,
+    22
+   ],
+   "facebook": [
+    31145,
+    292,
     35
    ]
   }
