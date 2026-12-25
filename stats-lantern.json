@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T22:02:58Z",
+ "checked": "2026-12-25T22:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T22:02:58Z",
+   "updated": "2026-12-25T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -53,10 +53,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1250,
+     "views": 1249,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Don't Open Door 24",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-25T22:02:58Z",
+   "updated": "2026-12-25T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1164,
-     "likes": 22,
+     "views": 1183,
+     "likes": 24,
      "comments": 0,
-     "since_yesterday": 1026
+     "since_yesterday": 1045
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T22:02:58Z",
+   "updated": "2026-12-25T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T22:02:58Z",
+   "updated": "2026-12-25T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -557,10 +557,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6590,
+     "views": 6591,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -772,11 +772,11 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 19396,
+    "views": 19395,
     "followers": 47
    },
    "tiktok": {
-    "views": 3314,
+    "views": 3333,
     "followers": 3
    },
    "instagram": {
@@ -784,7 +784,7 @@
     "followers": 23
    },
    "facebook": {
-    "views": 32448,
+    "views": 32449,
     "followers": 37
    }
   }
@@ -3386,29 +3386,6 @@
    "facebook": [
     29066,
     249,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-23T22:22:57Z",
-   "youtube": [
-    17433,
-    258,
-    42
-   ],
-   "tiktok": [
-    2072,
-    117,
-    0
-   ],
-   "instagram": [
-    25658,
-    875,
-    19
-   ],
-   "facebook": [
-    29158,
-    251,
     33
    ]
   },
@@ -6375,6 +6352,29 @@
    ],
    "facebook": [
     32448,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T22:22:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3333,
+    145,
+    3
+   ],
+   "instagram": [
+    29202,
+    982,
+    23
+   ],
+   "facebook": [
+    32449,
     309,
     37
    ]
