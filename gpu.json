@@ -5,14 +5,18 @@
   "since": 1798206892,
   "until": 1798208992
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "front door previews 2",
+  "until": 1798210858
+ },
  "queue": [],
  "use": {
-  "busy": 48,
-  "peak": 51,
-  "mem": 2.4,
+  "busy": 40,
+  "peak": 40,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798209641
+  "since": 1798210013
  },
- "checked": 1798210013
+ "checked": 1798210018
 }
