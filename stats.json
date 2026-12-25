@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T04:39:08Z",
+ "checked": "2026-12-25T04:49:08Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 208,
-   "updated": "2026-12-25T04:39:08Z",
+   "updated": "2026-12-25T04:49:08Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 2776,
-     "likes": 119,
+     "views": 2968,
+     "likes": 115,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 8263,
-     "likes": 681,
+     "views": 9377,
+     "likes": 683,
      "comments": 2,
      "since_yesterday": null
     },
@@ -43,7 +43,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2672,
+     "views": 2688,
      "likes": 95,
      "comments": 0,
      "since_yesterday": null
@@ -63,30 +63,30 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22730,
+     "views": 22739,
      "likes": 310,
      "comments": 1,
-     "since_yesterday": 16048
+     "since_yesterday": 16057
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5347,
+     "views": 5370,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 2909
+     "since_yesterday": 2932
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3532,
+     "views": 3539,
      "likes": 43,
      "comments": 1,
-     "since_yesterday": 192
+     "since_yesterday": 199
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-25T04:39:08Z",
+   "updated": "2026-12-25T04:49:08Z",
    "failing": false,
    "videos": [
     {
@@ -361,8 +361,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 1333,
-     "likes": 53,
+     "views": 1546,
+     "likes": 57,
      "comments": 2,
      "since_yesterday": null
     },
@@ -371,8 +371,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 375,
-     "likes": 25,
+     "views": 382,
+     "likes": 26,
      "comments": 1,
      "since_yesterday": null
     },
@@ -401,10 +401,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-24T04:45:03Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722726953387642143",
-     "views": 291,
+     "views": 292,
      "likes": 23,
      "comments": 2,
-     "since_yesterday": 271
+     "since_yesterday": 272
     },
     {
      "title": "Count the nuggets. How many would be on your floor?",
@@ -591,20 +591,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 55,
+     "views": 56,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 53,
+     "views": 54,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 27,
-   "updated": "2026-12-25T04:39:08Z",
+   "updated": "2026-12-25T04:49:08Z",
    "failing": false,
    "videos": [
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 7030,
-     "likes": 149,
+     "views": 7162,
+     "likes": 153,
      "comments": 3,
      "since_yesterday": null
     },
@@ -719,8 +719,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 6186,
-     "likes": 172,
+     "views": 6255,
+     "likes": 174,
      "comments": 4,
      "since_yesterday": null
     },
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 17500,
-     "likes": 668,
+     "views": 17630,
+     "likes": 676,
      "comments": 5,
      "since_yesterday": null
     },
@@ -829,10 +829,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19404,
+     "views": 19412,
      "likes": 474,
      "comments": 0,
-     "since_yesterday": 231
+     "since_yesterday": 239
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -909,10 +909,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41185,
+     "views": 41187,
      "likes": 532,
      "comments": 0,
-     "since_yesterday": 190
+     "since_yesterday": 192
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1049,7 +1049,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 91,
-   "updated": "2026-12-25T04:39:08Z",
+   "updated": "2026-12-25T04:49:08Z",
    "failing": false,
    "videos": [
     {
@@ -1057,7 +1057,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 410,
+     "views": 416,
      "likes": 7,
      "comments": 1,
      "since_yesterday": null
@@ -1067,7 +1067,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 5254,
+     "views": 5272,
      "likes": 76,
      "comments": 1,
      "since_yesterday": null
@@ -1077,7 +1077,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 4750,
+     "views": 4754,
      "likes": 119,
      "comments": 4,
      "since_yesterday": null
@@ -1087,8 +1087,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 5935,
-     "likes": 140,
+     "views": 6029,
+     "likes": 144,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5076,
+     "views": 5077,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7137,
+     "views": 7138,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 87
+     "since_yesterday": 88
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5272,
-     "likes": 84,
+     "views": 5274,
+     "likes": 85,
      "comments": 1,
-     "since_yesterday": 65
+     "since_yesterday": 67
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4254,
+     "views": 4256,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 23
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1377,10 +1377,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4943,
+     "views": 4944,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -1532,19 +1532,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 262981,
+    "views": 264342,
     "followers": 208
    },
    "tiktok": {
-    "views": 16805,
+    "views": 17028,
     "followers": 7
    },
    "instagram": {
-    "views": 199334,
+    "views": 199675,
     "followers": 27
    },
    "facebook": {
-    "views": 131880,
+    "views": 132009,
     "followers": 91
    }
   }
@@ -3710,29 +3710,6 @@
     94775,
     1090,
     63
-   ]
-  },
-  {
-   "t": "2026-12-23T04:40:20Z",
-   "youtube": [
-    166461,
-    2284,
-    121
-   ],
-   "tiktok": [
-    13912,
-    421,
-    4
-   ],
-   "instagram": [
-    153772,
-    2242,
-    17
-   ],
-   "facebook": [
-    96352,
-    1107,
-    65
    ]
   },
   {
@@ -10333,6 +10310,29 @@
    "facebook": [
     131880,
     1667,
+    91
+   ]
+  },
+  {
+   "t": "2026-12-25T04:49:08Z",
+   "youtube": [
+    264342,
+    4159,
+    208
+   ],
+   "tiktok": [
+    17028,
+    562,
+    7
+   ],
+   "instagram": [
+    199675,
+    3489,
+    27
+   ],
+   "facebook": [
+    132009,
+    1672,
     91
    ]
   }
