@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn draft 2, part 5",
-  "since": 1798220798,
-  "until": 1798223498
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 64,
-  "peak": 64,
-  "mem": 2.2,
+  "busy": 66,
+  "peak": 99,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798223081
+  "since": 1798223131
  },
- "checked": 1798223131
+ "checked": 1798223267
 }
