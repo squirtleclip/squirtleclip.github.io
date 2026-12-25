@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T18:02:57Z",
+ "checked": "2026-12-25T18:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T18:02:57Z",
+   "updated": "2026-12-25T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -162,8 +162,8 @@
   },
   "tiktok": {
    "account": "Lantern Legends",
-   "followers": 2,
-   "updated": "2026-12-25T18:02:57Z",
+   "followers": 3,
+   "updated": "2026-12-25T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 894,
-     "likes": 14,
+     "views": 916,
+     "likes": 16,
      "comments": 0,
-     "since_yesterday": 756
+     "since_yesterday": 778
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 230,
+     "views": 234,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 15
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T18:02:57Z",
+   "updated": "2026-12-25T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T18:02:57Z",
+   "updated": "2026-12-25T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -776,8 +776,8 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3023,
-    "followers": 2
+    "views": 3049,
+    "followers": 3
    },
    "instagram": {
     "views": 29198,
@@ -3288,29 +3288,6 @@
    ],
    "instagram": [
     25337,
-    870,
-    19
-   ],
-   "facebook": [
-    27708,
-    231,
-    31
-   ]
-  },
-  {
-   "t": "2026-12-23T18:22:58Z",
-   "youtube": [
-    16608,
-    247,
-    39
-   ],
-   "tiktok": [
-    2048,
-    117,
-    0
-   ],
-   "instagram": [
-    25341,
     870,
     19
    ],
@@ -6275,6 +6252,29 @@
     3023,
     135,
     2
+   ],
+   "instagram": [
+    29198,
+    982,
+    23
+   ],
+   "facebook": [
+    32441,
+    310,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T18:22:57Z",
+   "youtube": [
+    19393,
+    278,
+    47
+   ],
+   "tiktok": [
+    3049,
+    137,
+    3
    ],
    "instagram": [
     29198,
