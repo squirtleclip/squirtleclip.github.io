@@ -1,12 +1,16 @@
 {
- "holder": null,
- "guest": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 10 shot g5",
+  "since": 1798159454,
+  "until": 1798161134
+ },
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "warden netherite export",
+  "until": 1798160205
+ },
  "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 10 shot g5",
-   "minutes": 28.0
-  },
   {
    "who": "Lantern Legends",
    "what": "One More Turn final pictures, part 5",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 31,
-  "peak": 31,
-  "mem": 1.5,
+  "busy": 98,
+  "peak": 98,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798159361
+  "since": 1798159453
  },
- "checked": 1798159453
+ "checked": 1798159485
 }
