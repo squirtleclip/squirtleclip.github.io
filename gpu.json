@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "One More Turn draft 2, part 11",
+  "since": 1798236239,
+  "until": 1798238939
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 05 preview s03b s04a",
   "until": 1798237058
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "One More Turn draft 2, part 11",
-   "minutes": 45.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 3.8,
+  "busy": 100,
+  "peak": 100,
+  "mem": 3.9,
   "total": 6.0,
   "since": 1798236161
  },
- "checked": 1798236236
+ "checked": 1798236239
 }
