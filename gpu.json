@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 04 full size, 2 shots",
-  "since": 1798210183,
-  "until": 1798211383
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.5,
+  "busy": 6,
+  "peak": 6,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798210374
+  "since": 1798210620
  },
- "checked": 1798210620
+ "checked": 1798210626
 }
