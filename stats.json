@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T00:48:15Z",
+ "checked": "2026-12-25T00:58:16Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 169,
-   "updated": "2026-12-25T00:48:15Z",
+   "updated": "2026-12-25T00:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 3439,
-     "likes": 85,
+     "views": 3541,
+     "likes": 90,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2493,
+     "views": 2504,
      "likes": 79,
      "comments": 0,
      "since_yesterday": null
@@ -53,20 +53,20 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22398,
+     "views": 22417,
      "likes": 308,
      "comments": 1,
-     "since_yesterday": 15716
+     "since_yesterday": 15735
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5243,
+     "views": 5249,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 2805
+     "since_yesterday": 2811
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -113,10 +113,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31285,
+     "views": 31295,
      "likes": 315,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 53
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -343,7 +343,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-25T00:48:15Z",
+   "updated": "2026-12-25T00:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -351,8 +351,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 279,
-     "likes": 19,
+     "views": 283,
+     "likes": 20,
      "comments": 1,
      "since_yesterday": null
     },
@@ -361,7 +361,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 277,
+     "views": 278,
      "likes": 12,
      "comments": 1,
      "since_yesterday": null
@@ -681,7 +681,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-25T00:48:15Z",
+   "updated": "2026-12-25T00:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -689,8 +689,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 4850,
-     "likes": 132,
+     "views": 4891,
+     "likes": 134,
      "comments": 4,
      "since_yesterday": null
     },
@@ -709,8 +709,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 14589,
-     "likes": 569,
+     "views": 14765,
+     "likes": 579,
      "comments": 4,
      "since_yesterday": null
     },
@@ -719,10 +719,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1806,
+     "views": 1807,
      "likes": 49,
      "comments": 1,
-     "since_yesterday": 1804
+     "since_yesterday": 1805
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -879,10 +879,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41155,
+     "views": 41156,
      "likes": 532,
      "comments": 0,
-     "since_yesterday": 160
+     "since_yesterday": 161
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1009,17 +1009,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T01:06:02Z",
      "url": "https://www.instagram.com/reel/DhEiGjLBL2b/",
-     "views": 22786,
+     "views": 22788,
      "likes": 260,
      "comments": 2,
-     "since_yesterday": 60
+     "since_yesterday": 62
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 87,
-   "updated": "2026-12-25T00:48:15Z",
+   "updated": "2026-12-25T00:58:16Z",
    "failing": false,
    "videos": [
     {
@@ -1027,8 +1027,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 3758,
-     "likes": 60,
+     "views": 3884,
+     "likes": 62,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1037,7 +1037,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 3429,
+     "views": 3465,
      "likes": 94,
      "comments": 3,
      "since_yesterday": null
@@ -1047,8 +1047,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 4848,
-     "likes": 111,
+     "views": 4863,
+     "likes": 112,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1057,10 +1057,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5267,
+     "views": 5270,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5261
+     "since_yesterday": 5264
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:20:05Z",
      "url": "https://www.facebook.com/reel/1172995208985929/",
-     "views": 5020,
+     "views": 5021,
      "likes": 93,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "For three days a year, Minecraft turns every chest into a present, and your friend can't t",
@@ -1197,10 +1197,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5025,
+     "views": 5026,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1277,10 +1277,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4245,
+     "views": 4246,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1327,20 +1327,20 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:12:32Z",
      "url": "https://www.facebook.com/reel/40880871664891621/",
-     "views": 4918,
+     "views": 4919,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Brittle ice from Minecraft's Deep Freeze update drops your friend into a pit in 3.6 second",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4941,
+     "views": 4942,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -1492,19 +1492,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 254357,
+    "views": 254505,
     "followers": 169
    },
    "tiktok": {
-    "views": 15347,
+    "views": 15352,
     "followers": 6
    },
    "instagram": {
-    "views": 187935,
+    "views": 188156,
     "followers": 25
    },
    "facebook": {
-    "views": 127366,
+    "views": 127551,
     "followers": 87
    }
   }
@@ -3578,29 +3578,6 @@
     86400,
     983,
     60
-   ]
-  },
-  {
-   "t": "2026-12-23T00:49:27Z",
-   "youtube": [
-    161567,
-    2246,
-    116
-   ],
-   "tiktok": [
-    13672,
-    412,
-    4
-   ],
-   "instagram": [
-    148114,
-    2150,
-    17
-   ],
-   "facebook": [
-    87870,
-    1001,
-    62
    ]
   },
   {
@@ -10201,6 +10178,29 @@
    "facebook": [
     127366,
     1589,
+    87
+   ]
+  },
+  {
+   "t": "2026-12-25T00:58:16Z",
+   "youtube": [
+    254505,
+    3413,
+    169
+   ],
+   "tiktok": [
+    15352,
+    499,
+    6
+   ],
+   "instagram": [
+    188156,
+    3198,
+    25
+   ],
+   "facebook": [
+    127551,
+    1592,
     87
    ]
   }
