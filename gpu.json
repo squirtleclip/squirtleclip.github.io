@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn arm tests",
-  "since": 1798206827,
-  "until": 1798207187
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 10,
-  "peak": 16,
+  "busy": 6,
+  "peak": 6,
   "mem": 0.7,
   "total": 6.0,
-  "since": 1798206780
+  "since": 1798206827
  },
- "checked": 1798206827
+ "checked": 1798206871
 }
