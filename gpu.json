@@ -5,13 +5,12 @@
   "since": 1798203223,
   "until": 1798203463
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 04 preview, 16 shots",
+  "until": 1798204436
+ },
  "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 04 preview, 16 shots",
-   "minutes": 20.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "coliseum export, new look",
@@ -19,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 32,
-  "peak": 32,
-  "mem": 1.3,
+  "busy": 30,
+  "peak": 30,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798203208
+  "since": 1798203223
  },
- "checked": 1798203223
+ "checked": 1798203236
 }
