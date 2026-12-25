@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 04 full size, 2 shots",
+  "since": 1798210183,
+  "until": 1798211383
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "front door previews 2",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 23,
-  "peak": 33,
-  "mem": 2.1,
+  "busy": 30,
+  "peak": 30,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798210018
+  "since": 1798210162
  },
- "checked": 1798210162
+ "checked": 1798210183
 }
