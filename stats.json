@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T03:19:07Z",
+ "checked": "2026-12-25T03:29:07Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 182,
-   "updated": "2026-12-25T03:19:07Z",
+   "followers": 185,
+   "updated": "2026-12-25T03:29:07Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 1782,
-     "likes": 64,
+     "views": 1987,
+     "likes": 75,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 5778,
-     "likes": 354,
+     "views": 6094,
+     "likes": 407,
      "comments": 2,
      "since_yesterday": null
     },
@@ -43,8 +43,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2613,
-     "likes": 87,
+     "views": 2616,
+     "likes": 88,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,10 +63,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22672,
+     "views": 22673,
      "likes": 309,
      "comments": 1,
-     "since_yesterday": 15990
+     "since_yesterday": 15991
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3460,
-     "likes": 41,
+     "views": 3468,
+     "likes": 42,
      "comments": 1,
-     "since_yesterday": 120
+     "since_yesterday": 128
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-25T03:19:07Z",
+   "updated": "2026-12-25T03:29:07Z",
    "failing": false,
    "videos": [
     {
@@ -361,8 +361,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 324,
-     "likes": 28,
+     "views": 351,
+     "likes": 30,
      "comments": 2,
      "since_yesterday": null
     },
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 325,
+     "views": 329,
      "likes": 23,
      "comments": 1,
      "since_yesterday": null
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 26,
-   "updated": "2026-12-25T03:19:07Z",
+   "updated": "2026-12-25T03:29:07Z",
    "failing": false,
    "videos": [
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 3762,
-     "likes": 76,
+     "views": 4297,
+     "likes": 83,
      "comments": 3,
      "since_yesterday": null
     },
@@ -719,7 +719,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 5613,
+     "views": 5671,
      "likes": 160,
      "comments": 4,
      "since_yesterday": null
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 16672,
-     "likes": 648,
+     "views": 16782,
+     "likes": 651,
      "comments": 4,
      "since_yesterday": null
     },
@@ -869,10 +869,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:18Z",
      "url": "https://www.instagram.com/reel/DhMldkLBIsj/",
-     "views": 4538,
+     "views": 4540,
      "likes": 60,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 12
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -1049,7 +1049,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 90,
-   "updated": "2026-12-25T03:19:07Z",
+   "updated": "2026-12-25T03:29:07Z",
    "failing": false,
    "videos": [
     {
@@ -1057,7 +1057,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 305,
+     "views": 330,
      "likes": 7,
      "comments": 1,
      "since_yesterday": null
@@ -1067,8 +1067,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 5023,
-     "likes": 72,
+     "views": 5055,
+     "likes": 73,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1077,7 +1077,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 4684,
+     "views": 4696,
      "likes": 118,
      "comments": 4,
      "since_yesterday": null
@@ -1087,8 +1087,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 5443,
-     "likes": 126,
+     "views": 5501,
+     "likes": 128,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1097,20 +1097,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5316,
+     "views": 5323,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5310
+     "since_yesterday": 5317
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4923,
+     "views": 4924,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 67
+     "since_yesterday": 68
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1137,10 +1137,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:35Z",
      "url": "https://www.facebook.com/reel/1509888221083806/",
-     "views": 1378,
+     "views": 1380,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 15
     },
     {
      "title": "An invisibility potion leaves something behind on these Minecraft mobs.",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4249,
+     "views": 4250,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1532,19 +1532,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 259263,
-    "followers": 182
+    "views": 259796,
+    "followers": 185
    },
    "tiktok": {
-    "views": 15737,
+    "views": 15768,
     "followers": 6
    },
    "instagram": {
-    "views": 194620,
+    "views": 195325,
     "followers": 26
    },
    "facebook": {
-    "views": 130922,
+    "views": 131060,
     "followers": 90
    }
   }
@@ -3686,29 +3686,6 @@
    "facebook": [
     92735,
     1071,
-    63
-   ]
-  },
-  {
-   "t": "2026-12-23T03:20:20Z",
-   "youtube": [
-    164774,
-    2268,
-    122
-   ],
-   "tiktok": [
-    13861,
-    419,
-    4
-   ],
-   "instagram": [
-    150751,
-    2201,
-    17
-   ],
-   "facebook": [
-    93502,
-    1076,
     63
    ]
   },
@@ -10310,6 +10287,29 @@
    "facebook": [
     130922,
     1648,
+    90
+   ]
+  },
+  {
+   "t": "2026-12-25T03:29:07Z",
+   "youtube": [
+    259796,
+    3827,
+    185
+   ],
+   "tiktok": [
+    15768,
+    532,
+    6
+   ],
+   "instagram": [
+    195325,
+    3380,
+    26
+   ],
+   "facebook": [
+    131060,
+    1651,
     90
    ]
   }
