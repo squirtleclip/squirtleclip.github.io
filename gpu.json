@@ -5,11 +5,7 @@
   "since": 1798205546,
   "until": 1798206566
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "front door fact tests 2",
-  "until": 1798206784
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -23,11 +19,11 @@
   }
  ],
  "use": {
-  "busy": 89,
-  "peak": 93,
-  "mem": 3.8,
+  "busy": 82,
+  "peak": 84,
+  "mem": 2.7,
   "total": 6.0,
-  "since": 1798205944
+  "since": 1798206161
  },
- "checked": 1798206161
+ "checked": 1798206342
 }
