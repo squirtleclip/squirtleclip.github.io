@@ -5,14 +5,18 @@
   "since": 1798218302,
   "until": 1798221002
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "spruce cottage, thicker forest",
+  "until": 1798220248
+ },
  "queue": [],
  "use": {
-  "busy": 71,
-  "peak": 92,
-  "mem": 3.0,
+  "busy": 98,
+  "peak": 98,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798219241
+  "since": 1798219398
  },
- "checked": 1798219398
+ "checked": 1798219408
 }
