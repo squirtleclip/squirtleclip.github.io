@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "One More Turn draft 2, part 1",
+  "since": 1798210835,
+  "until": 1798213535
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "front door previews 1",
   "until": 1798211478
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "One More Turn draft 2, part 1",
-   "minutes": 45.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 17,
-  "peak": 17,
+  "busy": 34,
+  "peak": 34,
   "mem": 1.2,
   "total": 6.0,
-  "since": 1798210722
+  "since": 1798210824
  },
- "checked": 1798210824
+ "checked": 1798210835
 }
