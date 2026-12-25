@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "coliseum live filming",
-  "since": 1798202554,
-  "until": 1798203034
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
   "busy": 34,
-  "peak": 34,
+  "peak": 36,
   "mem": 1.5,
   "total": 6.0,
-  "since": 1798202539
+  "since": 1798202554
  },
- "checked": 1798202554
+ "checked": 1798202599
 }
