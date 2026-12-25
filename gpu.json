@@ -5,14 +5,18 @@
   "since": 1798230740,
   "until": 1798233440
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 05 test frames, 36 small stills",
+  "until": 1798232887
+ },
  "queue": [],
  "use": {
   "busy": 99,
   "peak": 99,
   "mem": 2.2,
   "total": 6.0,
-  "since": 1798231721
+  "since": 1798231795
  },
- "checked": 1798231795
+ "checked": 1798231807
 }
