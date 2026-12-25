@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T21:42:57Z",
+ "checked": "2026-12-25T22:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T21:42:57Z",
+   "updated": "2026-12-25T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -53,10 +53,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1249,
+     "views": 1250,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Don't Open Door 24",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-25T21:42:57Z",
+   "updated": "2026-12-25T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -171,80 +171,80 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1139,
+     "views": 1164,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 1001
+     "since_yesterday": 1026
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722593445453270285",
-     "views": 45,
+     "views": 46,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722515417314446605",
-     "views": 80,
+     "views": 81,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722263921972776206",
-     "views": 92,
+     "views": 93,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722173936615640333",
-     "views": 87,
+     "views": 88,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721963100961803533",
-     "views": 78,
+     "views": 79,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721895992911744270",
-     "views": 93,
+     "views": 94,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721826561334299918",
-     "views": 199,
+     "views": 200,
      "likes": 10,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 242,
+     "views": 243,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T21:42:57Z",
+   "updated": "2026-12-25T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T21:42:57Z",
+   "updated": "2026-12-25T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -772,11 +772,11 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 19395,
+    "views": 19396,
     "followers": 47
    },
    "tiktok": {
-    "views": 3281,
+    "views": 3314,
     "followers": 3
    },
    "instagram": {
@@ -6342,6 +6342,29 @@
    ],
    "tiktok": [
     3281,
+    143,
+    3
+   ],
+   "instagram": [
+    29202,
+    982,
+    23
+   ],
+   "facebook": [
+    32448,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T22:02:58Z",
+   "youtube": [
+    19396,
+    278,
+    47
+   ],
+   "tiktok": [
+    3314,
     143,
     3
    ],
