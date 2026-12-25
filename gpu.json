@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 11 shot f2",
-  "since": 1798205546,
-  "until": 1798206566
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "One More Turn arm tests",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 50,
-  "peak": 50,
-  "mem": 1.0,
+  "busy": 12,
+  "peak": 12,
+  "mem": 1.4,
   "total": 6.0,
   "since": 1798206342
  },
- "checked": 1798206357
+ "checked": 1798206360
 }
