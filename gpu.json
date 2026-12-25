@@ -5,20 +5,18 @@
   "since": 1798157010,
   "until": 1798159530
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "warden netherite previews",
-   "minutes": 12.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "warden netherite previews",
+  "until": 1798158671
+ },
+ "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
+  "busy": 98,
+  "peak": 98,
   "mem": 2.3,
   "total": 6.0,
   "since": 1798157921
  },
- "checked": 1798157949
+ "checked": 1798157951
 }
