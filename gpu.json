@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn final pictures, part 15",
-  "since": 1798181142,
-  "until": 1798183842
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 95,
-  "peak": 99,
-  "mem": 2.3,
+  "busy": 58,
+  "peak": 85,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798183001
+  "since": 1798183361
  },
- "checked": 1798183361
+ "checked": 1798183611
 }
