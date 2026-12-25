@@ -5,11 +5,7 @@
   "since": 1798159454,
   "until": 1798161134
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "warden netherite export",
-  "until": 1798160205
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 98,
-  "peak": 98,
-  "mem": 2.1,
+  "busy": 80,
+  "peak": 80,
+  "mem": 2.9,
   "total": 6.0,
   "since": 1798159453
  },
- "checked": 1798159485
+ "checked": 1798159481
 }
