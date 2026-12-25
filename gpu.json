@@ -5,14 +5,18 @@
   "since": 1798233222,
   "until": 1798235922
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 05 preview s01a s01b",
+  "until": 1798235451
+ },
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 2.9,
+  "busy": 98,
+  "peak": 98,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798234361
+  "since": 1798234525
  },
- "checked": 1798234525
+ "checked": 1798234552
 }
