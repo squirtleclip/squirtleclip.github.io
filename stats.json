@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T01:59:06Z",
+ "checked": "2026-12-25T02:09:06Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-25T01:59:06Z",
+   "updated": "2026-12-25T02:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 212,
-     "likes": 5,
+     "views": 324,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,9 +23,9 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 4186,
-     "likes": 146,
-     "comments": 1,
+     "views": 4318,
+     "likes": 159,
+     "comments": 2,
      "since_yesterday": null
     },
     {
@@ -43,8 +43,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2555,
-     "likes": 81,
+     "views": 2571,
+     "likes": 83,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,20 +63,20 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22529,
+     "views": 22553,
      "likes": 308,
      "comments": 1,
-     "since_yesterday": 15847
+     "since_yesterday": 15871
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5318,
+     "views": 5325,
      "likes": 70,
      "comments": 0,
-     "since_yesterday": 2880
+     "since_yesterday": 2887
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
@@ -173,10 +173,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:07:35Z",
      "url": "https://youtube.com/shorts/BIrz57H68FI",
-     "views": 1205,
+     "views": 1207,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 11
     },
     {
      "title": "Which Block Saves You From a 100 Block Fall? (Minecraft Tier List)",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-25T01:59:06Z",
+   "updated": "2026-12-25T02:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -361,8 +361,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 98,
-     "likes": 7,
+     "views": 111,
+     "likes": 8,
      "comments": 2,
      "since_yesterday": null
     },
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 295,
+     "views": 296,
      "likes": 22,
      "comments": 1,
      "since_yesterday": null
@@ -581,10 +581,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 193,
+     "views": 194,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-25T01:59:06Z",
+   "updated": "2026-12-25T02:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 191,
-     "likes": 4,
+     "views": 940,
+     "likes": 15,
      "comments": 1,
      "since_yesterday": null
     },
@@ -719,8 +719,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 5187,
-     "likes": 145,
+     "views": 5230,
+     "likes": 147,
      "comments": 4,
      "since_yesterday": null
     },
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 15622,
-     "likes": 615,
+     "views": 15753,
+     "likes": 620,
      "comments": 4,
      "since_yesterday": null
     },
@@ -829,10 +829,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19382,
-     "likes": 473,
+     "views": 19384,
+     "likes": 474,
      "comments": 0,
-     "since_yesterday": 209
+     "since_yesterday": 211
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1049,7 +1049,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 87,
-   "updated": "2026-12-25T01:59:06Z",
+   "updated": "2026-12-25T02:09:06Z",
    "failing": false,
    "videos": [
     {
@@ -1057,7 +1057,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 187,
+     "views": 210,
      "likes": 4,
      "comments": 1,
      "since_yesterday": null
@@ -1067,7 +1067,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 4737,
+     "views": 4767,
      "likes": 71,
      "comments": 1,
      "since_yesterday": null
@@ -1077,8 +1077,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 3952,
-     "likes": 109,
+     "views": 4069,
+     "likes": 110,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1087,8 +1087,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 5081,
-     "likes": 117,
+     "views": 5143,
+     "likes": 119,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1097,10 +1097,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5299,
+     "views": 5302,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5293
+     "since_yesterday": 5296
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5073,
+     "views": 5074,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1157,10 +1157,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5350,
+     "views": 5351,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 35
+     "since_yesterday": 36
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -1177,20 +1177,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8055,
+     "views": 8056,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 76
+     "since_yesterday": 77
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5240,
+     "views": 5243,
      "likes": 84,
      "comments": 1,
-     "since_yesterday": 33
+     "since_yesterday": 36
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1357,10 +1357,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 5027,
+     "views": 5028,
      "likes": 46,
      "comments": 2,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -1532,19 +1532,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 255831,
+    "views": 256124,
     "followers": 171
    },
    "tiktok": {
-    "views": 15471,
+    "views": 15486,
     "followers": 6
    },
    "instagram": {
-    "views": 189542,
+    "views": 190467,
     "followers": 25
    },
    "facebook": {
-    "views": 129357,
+    "views": 129599,
     "followers": 87
    }
   }
@@ -10264,6 +10264,29 @@
    "facebook": [
     129357,
     1626,
+    87
+   ]
+  },
+  {
+   "t": "2026-12-25T02:09:06Z",
+   "youtube": [
+    256124,
+    3497,
+    171
+   ],
+   "tiktok": [
+    15486,
+    509,
+    6
+   ],
+   "instagram": [
+    190467,
+    3268,
+    25
+   ],
+   "facebook": [
+    129599,
+    1629,
     87
    ]
   }
