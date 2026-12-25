@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T02:49:06Z",
+ "checked": "2026-12-25T02:59:07Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 173,
-   "updated": "2026-12-25T02:49:06Z",
+   "updated": "2026-12-25T02:59:07Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 1011,
-     "likes": 31,
+     "views": 1209,
+     "likes": 42,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 5085,
-     "likes": 229,
+     "views": 5217,
+     "likes": 257,
      "comments": 2,
      "since_yesterday": null
     },
@@ -34,7 +34,7 @@
      "posted_at": "2026-12-24T17:15:49Z",
      "url": "https://youtube.com/shorts/AOJ4RPo7CEI",
      "views": 1404,
-     "likes": 28,
+     "likes": 29,
      "comments": 1,
      "since_yesterday": null
     },
@@ -43,8 +43,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2599,
-     "likes": 87,
+     "views": 2606,
+     "likes": 86,
      "comments": 0,
      "since_yesterday": null
     },
@@ -63,10 +63,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22640,
-     "likes": 308,
+     "views": 22654,
+     "likes": 309,
      "comments": 1,
-     "since_yesterday": 15958
+     "since_yesterday": 15972
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -103,10 +103,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1554,
+     "views": 1555,
      "likes": 38,
      "comments": 0,
-     "since_yesterday": 139
+     "since_yesterday": 140
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
@@ -133,10 +133,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 35251,
+     "views": 35274,
      "likes": 804,
      "comments": 3,
-     "since_yesterday": 240
+     "since_yesterday": 263
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 6,
-   "updated": "2026-12-25T02:49:06Z",
+   "updated": "2026-12-25T02:59:07Z",
    "failing": false,
    "videos": [
     {
@@ -361,7 +361,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 264,
+     "views": 287,
      "likes": 25,
      "comments": 2,
      "since_yesterday": null
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 307,
+     "views": 309,
      "likes": 22,
      "comments": 1,
      "since_yesterday": null
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 25,
-   "updated": "2026-12-25T02:49:06Z",
+   "updated": "2026-12-25T02:59:07Z",
    "failing": false,
    "videos": [
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 2531,
-     "likes": 53,
+     "views": 2793,
+     "likes": 57,
      "comments": 3,
      "since_yesterday": null
     },
@@ -719,8 +719,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 5419,
-     "likes": 156,
+     "views": 5465,
+     "likes": 157,
      "comments": 4,
      "since_yesterday": null
     },
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 16320,
-     "likes": 640,
+     "views": 16438,
+     "likes": 645,
      "comments": 4,
      "since_yesterday": null
     },
@@ -909,10 +909,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41170,
+     "views": 41171,
      "likes": 532,
      "comments": 0,
-     "since_yesterday": 175
+     "since_yesterday": 176
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -959,10 +959,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:17:21Z",
      "url": "https://www.instagram.com/reel/DhIhdSfBN7m/",
-     "views": 3326,
+     "views": 3327,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄",
@@ -1049,7 +1049,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 89,
-   "updated": "2026-12-25T02:49:06Z",
+   "updated": "2026-12-25T02:59:07Z",
    "failing": false,
    "videos": [
     {
@@ -1057,8 +1057,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 227,
-     "likes": 5,
+     "views": 259,
+     "likes": 7,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1067,7 +1067,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 4902,
+     "views": 4937,
      "likes": 72,
      "comments": 1,
      "since_yesterday": null
@@ -1077,8 +1077,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 4488,
-     "likes": 114,
+     "views": 4610,
+     "likes": 118,
      "comments": 4,
      "since_yesterday": null
     },
@@ -1087,7 +1087,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 5322,
+     "views": 5360,
      "likes": 121,
      "comments": 1,
      "since_yesterday": null
@@ -1097,10 +1097,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5309,
+     "views": 5312,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5303
+     "since_yesterday": 5306
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1137,10 +1137,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:35Z",
      "url": "https://www.facebook.com/reel/1509888221083806/",
-     "views": 1377,
+     "views": 1378,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "An invisibility potion leaves something behind on these Minecraft mobs.",
@@ -1157,10 +1157,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5354,
+     "views": 5355,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 39
+     "since_yesterday": 40
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -1187,20 +1187,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5252,
+     "views": 5253,
      "likes": 84,
      "comments": 1,
-     "since_yesterday": 45
+     "since_yesterday": 46
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T01:01:18Z",
      "url": "https://www.facebook.com/reel/1186812907177944/",
-     "views": 4131,
+     "views": 4132,
      "likes": 71,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Obsidian won't save your vault from a wither in Minecraft, and neither will netherite.",
@@ -1227,20 +1227,20 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5061,
+     "views": 5063,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 7
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5028,
+     "views": 5029,
      "likes": 103,
      "comments": 2,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1257,20 +1257,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5108,
+     "views": 5110,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 15
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:52:05Z",
      "url": "https://www.facebook.com/reel/4738854939727005/",
-     "views": 4975,
+     "views": 4976,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 24
+     "since_yesterday": 25
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4247,
+     "views": 4249,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 16
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1377,10 +1377,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T02:22:48Z",
      "url": "https://www.facebook.com/reel/985555661101157/",
-     "views": 4942,
+     "views": 4943,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "You lose almost all your XP when you die in Minecraft. Die at level 50 and you only get le",
@@ -1532,19 +1532,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 257711,
+    "views": 258086,
     "followers": 173
    },
    "tiktok": {
-    "views": 15656,
+    "views": 15681,
     "followers": 6
    },
    "instagram": {
-    "views": 192832,
+    "views": 193260,
     "followers": 25
    },
    "facebook": {
-    "views": 130381,
+    "views": 130624,
     "followers": 89
    }
   }
@@ -3663,29 +3663,6 @@
    "facebook": [
     90444,
     1045,
-    63
-   ]
-  },
-  {
-   "t": "2026-12-23T02:50:19Z",
-   "youtube": [
-    164214,
-    2249,
-    119
-   ],
-   "tiktok": [
-    13843,
-    419,
-    4
-   ],
-   "instagram": [
-    149349,
-    2173,
-    17
-   ],
-   "facebook": [
-    92312,
-    1063,
     63
    ]
   },
@@ -10287,6 +10264,29 @@
    "facebook": [
     130381,
     1637,
+    89
+   ]
+  },
+  {
+   "t": "2026-12-25T02:59:07Z",
+   "youtube": [
+    258086,
+    3638,
+    173
+   ],
+   "tiktok": [
+    15681,
+    526,
+    6
+   ],
+   "instagram": [
+    193260,
+    3345,
+    25
+   ],
+   "facebook": [
+    130624,
+    1643,
     89
    ]
   }
