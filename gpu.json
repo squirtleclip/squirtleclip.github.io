@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "11-metal test pictures",
-  "since": 1798202098,
-  "until": 1798203298
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 9,
-  "peak": 9,
+  "busy": 6,
+  "peak": 6,
   "mem": 0.9,
   "total": 6.0,
-  "since": 1798202098
+  "since": 1798202201
  },
- "checked": 1798202201
+ "checked": 1798202260
 }
