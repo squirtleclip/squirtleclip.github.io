@@ -5,14 +5,18 @@
   "since": 1798215824,
   "until": 1798218524
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "spruce cottage, 1 scene",
+  "until": 1798216950
+ },
  "queue": [],
  "use": {
-  "busy": 97,
-  "peak": 100,
-  "mem": 3.1,
+  "busy": 86,
+  "peak": 94,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798215824
+  "since": 1798216080
  },
- "checked": 1798216080
+ "checked": 1798216111
 }
