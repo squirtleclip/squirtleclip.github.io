@@ -5,18 +5,14 @@
   "since": 1798218302,
   "until": 1798221002
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 04 before-after test s04a 25%",
-  "until": 1798220942
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 46,
-  "peak": 76,
-  "mem": 2.2,
+  "busy": 100,
+  "peak": 100,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798219684
+  "since": 1798219742
  },
- "checked": 1798219742
+ "checked": 1798219968
 }
