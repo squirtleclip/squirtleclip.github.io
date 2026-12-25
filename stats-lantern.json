@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T22:42:59Z",
+ "checked": "2026-12-25T23:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T22:42:59Z",
+   "updated": "2026-12-25T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-25T22:42:59Z",
+   "updated": "2026-12-25T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1208,
+     "views": 1228,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 1070
+     "since_yesterday": 1090
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T22:42:59Z",
+   "updated": "2026-12-25T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -459,10 +459,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1786,
+     "views": 1788,
      "likes": 124,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T22:42:59Z",
+   "updated": "2026-12-25T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -776,11 +776,11 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3359,
+    "views": 3379,
     "followers": 3
    },
    "instagram": {
-    "views": 29202,
+    "views": 29204,
     "followers": 23
    },
    "facebook": {
@@ -6370,6 +6370,29 @@
    ],
    "instagram": [
     29202,
+    982,
+    23
+   ],
+   "facebook": [
+    32450,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T23:02:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3379,
+    147,
+    3
+   ],
+   "instagram": [
+    29204,
     982,
     23
    ],
