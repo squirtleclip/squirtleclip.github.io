@@ -5,7 +5,11 @@
   "since": 1798235716,
   "until": 1798237816
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 05 preview s03b s04a",
+  "until": 1798237058
+ },
  "queue": [
   {
    "who": "Lantern Legends",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 63,
+  "busy": 65,
   "peak": 94,
   "mem": 2.5,
   "total": 6.0,
   "since": 1798235801
  },
- "checked": 1798236158
+ "checked": 1798236161
 }
