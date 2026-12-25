@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn final pictures, part 5",
-  "since": 1798160522,
-  "until": 1798163042
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 10 shot g7",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 100,
+  "busy": 88,
   "peak": 100,
-  "mem": 4.0,
+  "mem": 3.4,
   "total": 6.0,
   "since": 1798161161
  },
- "checked": 1798161521
+ "checked": 1798161534
 }
