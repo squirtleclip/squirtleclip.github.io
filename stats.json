@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-25T04:49:08Z",
+ "checked": "2026-12-25T04:59:08Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 208,
-   "updated": "2026-12-25T04:49:08Z",
+   "followers": 207,
+   "updated": "2026-12-25T04:59:08Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 2968,
-     "likes": 115,
+     "views": 3114,
+     "likes": 109,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 9377,
-     "likes": 683,
+     "views": 10412,
+     "likes": 664,
      "comments": 2,
      "since_yesterday": null
     },
@@ -43,7 +43,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 2688,
+     "views": 2695,
      "likes": 95,
      "comments": 0,
      "since_yesterday": null
@@ -63,30 +63,30 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 22739,
+     "views": 22747,
      "likes": 310,
      "comments": 1,
-     "since_yesterday": 16057
+     "since_yesterday": 16065
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 5370,
+     "views": 5392,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 2932
+     "since_yesterday": 2954
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3539,
+     "views": 3540,
      "likes": 43,
      "comments": 1,
-     "since_yesterday": 199
+     "since_yesterday": 200
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -153,10 +153,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6850,
+     "views": 6866,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 351
+     "since_yesterday": 367
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
@@ -353,7 +353,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 7,
-   "updated": "2026-12-25T04:49:08Z",
+   "updated": "2026-12-25T04:59:08Z",
    "failing": false,
    "videos": [
     {
@@ -361,8 +361,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 1546,
-     "likes": 57,
+     "views": 1795,
+     "likes": 59,
      "comments": 2,
      "since_yesterday": null
     },
@@ -371,7 +371,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:32:28Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722971127840247070",
-     "views": 382,
+     "views": 384,
      "likes": 26,
      "comments": 1,
      "since_yesterday": null
@@ -391,7 +391,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:04:19Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722886565931797773",
-     "views": 269,
+     "views": 270,
      "likes": 18,
      "comments": 1,
      "since_yesterday": null
@@ -421,10 +421,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-23T02:31:45Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722321550627687711",
-     "views": 9,
+     "views": 10,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "My friend shrank the hole until only a pearl could fit. How would you get in?",
@@ -701,7 +701,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 27,
-   "updated": "2026-12-25T04:49:08Z",
+   "updated": "2026-12-25T04:59:08Z",
    "failing": false,
    "videos": [
     {
@@ -709,8 +709,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 7162,
-     "likes": 153,
+     "views": 7276,
+     "likes": 154,
      "comments": 3,
      "since_yesterday": null
     },
@@ -719,8 +719,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 6255,
-     "likes": 174,
+     "views": 6305,
+     "likes": 178,
      "comments": 4,
      "since_yesterday": null
     },
@@ -729,8 +729,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:15:59Z",
      "url": "https://www.instagram.com/reel/DhVt2WIhOIs/",
-     "views": 1906,
-     "likes": 43,
+     "views": 1907,
+     "likes": 44,
      "comments": 1,
      "since_yesterday": null
     },
@@ -739,8 +739,8 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 17630,
-     "likes": 676,
+     "views": 17791,
+     "likes": 679,
      "comments": 5,
      "since_yesterday": null
     },
@@ -809,10 +809,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:53:37Z",
      "url": "https://www.instagram.com/reel/DhQT_cBBhPc/",
-     "views": 13051,
+     "views": 13056,
      "likes": 194,
      "comments": 0,
-     "since_yesterday": 228
+     "since_yesterday": 233
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -829,10 +829,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19412,
+     "views": 19414,
      "likes": 474,
      "comments": 0,
-     "since_yesterday": 239
+     "since_yesterday": 241
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -939,10 +939,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:36:50Z",
      "url": "https://www.instagram.com/reel/DhI_HqDhgIy/",
-     "views": 2320,
+     "views": 2321,
      "likes": 44,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Which gun would you pick?",
@@ -1049,7 +1049,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 91,
-   "updated": "2026-12-25T04:49:08Z",
+   "updated": "2026-12-25T04:59:08Z",
    "failing": false,
    "videos": [
     {
@@ -1057,7 +1057,7 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 416,
+     "views": 424,
      "likes": 7,
      "comments": 1,
      "since_yesterday": null
@@ -1067,7 +1067,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 5272,
+     "views": 5311,
      "likes": 76,
      "comments": 1,
      "since_yesterday": null
@@ -1077,7 +1077,7 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 4754,
+     "views": 4757,
      "likes": 119,
      "comments": 4,
      "since_yesterday": null
@@ -1087,9 +1087,9 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 6029,
-     "likes": 144,
-     "comments": 1,
+     "views": 6103,
+     "likes": 145,
+     "comments": 2,
      "since_yesterday": null
     },
     {
@@ -1097,10 +1097,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5336,
+     "views": 5338,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 5330
+     "since_yesterday": 5332
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7138,
+     "views": 7139,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 88
+     "since_yesterday": 89
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5274,
+     "views": 5278,
      "likes": 85,
      "comments": 1,
-     "since_yesterday": 67
+     "since_yesterday": 71
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4256,
+     "views": 4257,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1532,19 +1532,19 @@
   {
    "date": "2026-12-24",
    "youtube": {
-    "views": 264342,
-    "followers": 208
+    "views": 265577,
+    "followers": 207
    },
    "tiktok": {
-    "views": 17028,
+    "views": 17281,
     "followers": 7
    },
    "instagram": {
-    "views": 199675,
+    "views": 200009,
     "followers": 27
    },
    "facebook": {
-    "views": 132009,
+    "views": 132141,
     "followers": 91
    }
   }
@@ -3710,29 +3710,6 @@
     94775,
     1090,
     63
-   ]
-  },
-  {
-   "t": "2026-12-23T04:50:19Z",
-   "youtube": [
-    166776,
-    2282,
-    120
-   ],
-   "tiktok": [
-    13916,
-    421,
-    4
-   ],
-   "instagram": [
-    154066,
-    2243,
-    17
-   ],
-   "facebook": [
-    96725,
-    1108,
-    65
    ]
   },
   {
@@ -10333,6 +10310,29 @@
    "facebook": [
     132009,
     1672,
+    91
+   ]
+  },
+  {
+   "t": "2026-12-25T04:59:08Z",
+   "youtube": [
+    265577,
+    4134,
+    207
+   ],
+   "tiktok": [
+    17281,
+    564,
+    7
+   ],
+   "instagram": [
+    200009,
+    3498,
+    27
+   ],
+   "facebook": [
+    132141,
+    1673,
     91
    ]
   }
