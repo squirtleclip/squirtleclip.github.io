@@ -5,14 +5,18 @@
   "since": 1798238715,
   "until": 1798241415
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "Squirtle door 3 shots",
+  "until": 1798239795
+ },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 1.9,
+  "busy": 98,
+  "peak": 98,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798239281
+  "since": 1798239299
  },
- "checked": 1798239299
+ "checked": 1798239315
 }
