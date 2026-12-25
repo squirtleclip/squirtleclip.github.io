@@ -11,14 +11,19 @@
    "who": "Iris Explains It",
    "what": "short 10 shot g5",
    "minutes": 28.0
+  },
+  {
+   "who": "Lantern Legends",
+   "what": "One More Turn final pictures, part 5",
+   "minutes": 42.0
   }
  ],
  "use": {
-  "busy": 65,
-  "peak": 99,
-  "mem": 1.8,
+  "busy": 28,
+  "peak": 28,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798159001
+  "since": 1798159302
  },
- "checked": 1798159302
+ "checked": 1798159361
 }
