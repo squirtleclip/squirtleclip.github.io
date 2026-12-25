@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn draft 2, part 10",
-  "since": 1798233222,
-  "until": 1798235922
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 05 preview s02b s03a",
@@ -14,9 +9,9 @@
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 5.6,
+  "mem": 5.2,
   "total": 6.0,
-  "since": 1798235410
+  "since": 1798235441
  },
- "checked": 1798235441
+ "checked": 1798235715
 }
