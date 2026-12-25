@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "One More Turn draft 2, part 5",
+  "since": 1798220798,
+  "until": 1798223498
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 11 shot f11",
@@ -13,5 +18,5 @@
   "total": 6.0,
   "since": 1798220562
  },
- "checked": 1798220795
+ "checked": 1798220798
 }
