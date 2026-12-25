@@ -5,18 +5,14 @@
   "since": 1798223271,
   "until": 1798225971
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "11-metal test pictures",
-  "until": 1798225307
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 99,
+  "busy": 94,
   "peak": 99,
   "mem": 2.2,
   "total": 6.0,
-  "since": 1798224694
+  "since": 1798224707
  },
- "checked": 1798224707
+ "checked": 1798224804
 }
