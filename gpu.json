@@ -5,18 +5,14 @@
   "since": 1798225747,
   "until": 1798228447
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "short 11 shot c5",
-  "until": 1798226848
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 4.3,
+  "busy": 98,
+  "peak": 99,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798226128
+  "since": 1798226442
  },
- "checked": 1798226442
+ "checked": 1798226656
 }
