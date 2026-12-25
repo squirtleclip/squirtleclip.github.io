@@ -5,18 +5,14 @@
   "since": 1798223271,
   "until": 1798225971
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "Squirtle practice valley",
-  "until": 1798224534
- },
+ "guest": null,
  "queue": [],
  "use": {
   "busy": 99,
   "peak": 99,
-  "mem": 2.2,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798223681
+  "since": 1798223694
  },
- "checked": 1798223694
+ "checked": 1798223896
 }
