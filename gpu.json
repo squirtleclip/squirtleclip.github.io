@@ -1,12 +1,12 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "warden netherite live filming",
+  "since": 1798159302,
+  "until": 1798159782
+ },
  "guest": null,
  "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "warden netherite live filming",
-   "minutes": 8.0
-  },
   {
    "who": "Iris Explains It",
    "what": "short 10 shot g5",
@@ -20,5 +20,5 @@
   "total": 6.0,
   "since": 1798159001
  },
- "checked": 1798159301
+ "checked": 1798159302
 }
