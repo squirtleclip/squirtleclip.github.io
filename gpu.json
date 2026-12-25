@@ -5,24 +5,14 @@
   "since": 1798206379,
   "until": 1798208779
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "One More Turn arm tests",
-  "until": 1798206837
- },
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 11 shot t2",
-   "minutes": 11.0
-  }
- ],
+ "guest": null,
+ "queue": [],
  "use": {
   "busy": 89,
   "peak": 89,
-  "mem": 5.3,
+  "mem": 5.5,
   "total": 6.0,
-  "since": 1798206379
+  "since": 1798206401
  },
- "checked": 1798206401
+ "checked": 1798206528
 }
