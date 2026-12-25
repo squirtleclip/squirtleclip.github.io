@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-25T17:42:57Z",
+ "checked": "2026-12-25T18:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-25T17:42:57Z",
+   "updated": "2026-12-25T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1186,
+     "views": 1187,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 27
+     "since_yesterday": 28
     },
     {
      "title": "You Are Here",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 2,
-   "updated": "2026-12-25T17:42:57Z",
+   "updated": "2026-12-25T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 866,
-     "likes": 12,
+     "views": 894,
+     "likes": 14,
      "comments": 0,
-     "since_yesterday": 728
+     "since_yesterday": 756
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 229,
-     "likes": 19,
+     "views": 230,
+     "likes": 20,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -301,10 +301,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 203,
+     "views": 204,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-25T17:42:57Z",
+   "updated": "2026-12-25T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-25T17:42:57Z",
+   "updated": "2026-12-25T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -772,11 +772,11 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 19392,
+    "views": 19393,
     "followers": 47
    },
    "tiktok": {
-    "views": 2993,
+    "views": 3023,
     "followers": 2
    },
    "instagram": {
@@ -6251,6 +6251,29 @@
    "tiktok": [
     2993,
     132,
+    2
+   ],
+   "instagram": [
+    29198,
+    982,
+    23
+   ],
+   "facebook": [
+    32441,
+    310,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-25T18:02:57Z",
+   "youtube": [
+    19393,
+    278,
+    47
+   ],
+   "tiktok": [
+    3023,
+    135,
     2
    ],
    "instagram": [
