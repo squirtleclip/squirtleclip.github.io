@@ -5,20 +5,18 @@
   "since": 1798210183,
   "until": 1798211383
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "One More Turn arm tests",
-   "minutes": 6.0
-  }
- ],
- "use": {
-  "busy": 94,
-  "peak": 100,
-  "mem": 4.8,
-  "total": 6.0,
-  "since": 1798210183
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "One More Turn arm tests",
+  "until": 1798210734
  },
- "checked": 1798210315
+ "queue": [],
+ "use": {
+  "busy": 98,
+  "peak": 100,
+  "mem": 2.8,
+  "total": 6.0,
+  "since": 1798210315
+ },
+ "checked": 1798210374
 }
