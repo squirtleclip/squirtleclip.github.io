@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn draft 2, part 9",
-  "since": 1798230740,
-  "until": 1798233440
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 05 test frames round 2",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.1,
+  "busy": 68,
+  "peak": 68,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798233081
+  "since": 1798233184
  },
- "checked": 1798233184
+ "checked": 1798233218
 }
