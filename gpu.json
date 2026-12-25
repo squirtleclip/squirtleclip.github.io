@@ -1,13 +1,22 @@
 {
- "holder": null,
- "guest": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "coliseum previews and old look export",
+  "since": 1798202599,
+  "until": 1798203499
+ },
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "11-metal test pictures",
+  "until": 1798203539
+ },
  "queue": [],
  "use": {
-  "busy": 34,
-  "peak": 36,
-  "mem": 1.5,
+  "busy": 17,
+  "peak": 17,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798202554
+  "since": 1798202599
  },
- "checked": 1798202599
+ "checked": 1798202639
 }
