@@ -5,20 +5,18 @@
   "since": 1798203404,
   "until": 1798204364
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "front door fact tests",
-   "minutes": 14.0
-  }
- ],
- "use": {
-  "busy": 98,
-  "peak": 98,
-  "mem": 2.7,
-  "total": 6.0,
-  "since": 1798205321
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "front door fact tests",
+  "until": 1798206232
  },
- "checked": 1798205392
+ "queue": [],
+ "use": {
+  "busy": 80,
+  "peak": 80,
+  "mem": 3.0,
+  "total": 6.0,
+  "since": 1798205392
+ },
+ "checked": 1798205441
 }
