@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "One More Turn final pictures, part 20",
-  "since": 1798193540,
-  "until": 1798196240
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 90,
-  "peak": 94,
-  "mem": 2.3,
+  "busy": 60,
+  "peak": 93,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798195361
+  "since": 1798195722
  },
- "checked": 1798195722
+ "checked": 1798196012
 }
