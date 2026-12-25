@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "One More Turn final pictures, part 5",
-   "minutes": 42.0
-  }
- ],
- "use": {
-  "busy": 48,
-  "peak": 80,
-  "mem": 2.1,
-  "total": 6.0,
-  "since": 1798160253
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "One More Turn final pictures, part 5",
+  "since": 1798160522,
+  "until": 1798163042
  },
- "checked": 1798160507
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 19,
+  "peak": 19,
+  "mem": 0.9,
+  "total": 6.0,
+  "since": 1798160507
+ },
+ "checked": 1798160522
 }
