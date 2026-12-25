@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 11 shot h1",
+  "since": 1798203404,
+  "until": 1798204364
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 04 preview, 16 shots",
   "until": 1798204436
  },
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 11 shot h1",
-   "minutes": 16.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.6,
+  "mem": 4.8,
   "total": 6.0,
-  "since": 1798203248
+  "since": 1798203396
  },
- "checked": 1798203396
+ "checked": 1798203404
 }
