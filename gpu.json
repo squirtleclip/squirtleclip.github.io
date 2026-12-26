@@ -5,18 +5,14 @@
   "since": 1798326329,
   "until": 1798328129
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "TNT and rarest mob camera previews",
-  "until": 1798327386
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 34,
-  "peak": 34,
-  "mem": 3.0,
+  "busy": 70,
+  "peak": 70,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798326329
+  "since": 1798326403
  },
- "checked": 1798326403
+ "checked": 1798326449
 }
