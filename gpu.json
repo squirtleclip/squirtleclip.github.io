@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "13-mirror test pictures",
-  "since": 1798296772,
-  "until": 1798297132
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 22,
-  "peak": 23,
+  "busy": 24,
+  "peak": 24,
   "mem": 0.9,
   "total": 6.0,
-  "since": 1798296747
+  "since": 1798296773
  },
- "checked": 1798296773
+ "checked": 1798296786
 }
