@@ -5,18 +5,20 @@
   "since": 1798267895,
   "until": 1798270595
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "Rare drops camera check",
-  "until": 1798269019
- },
- "queue": [],
+ "guest": null,
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 17 full size (1378 pictures left)",
+   "minutes": 19.0
+  }
+ ],
  "use": {
-  "busy": 98,
-  "peak": 98,
-  "mem": 3.4,
+  "busy": 90,
+  "peak": 91,
+  "mem": 4.3,
   "total": 6.0,
-  "since": 1798268388
+  "since": 1798268419
  },
- "checked": 1798268419
+ "checked": 1798268473
 }
