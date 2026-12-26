@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T16:22:57Z",
+ "checked": "2026-12-26T16:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T16:22:57Z",
+   "updated": "2026-12-26T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -181,7 +181,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723617525036027150",
-     "views": 89,
+     "views": 90,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -191,10 +191,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2055,
-     "likes": 47,
+     "views": 2074,
+     "likes": 48,
      "comments": 0,
-     "since_yesterday": 590
+     "since_yesterday": 609
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T16:22:57Z",
+   "updated": "2026-12-26T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -349,8 +349,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 2697,
-     "likes": 59,
+     "views": 2810,
+     "likes": 62,
      "comments": 0,
      "since_yesterday": null
     },
@@ -359,10 +359,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1799,
+     "views": 1800,
      "likes": 91,
      "comments": 0,
-     "since_yesterday": 1172
+     "since_yesterday": 1173
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -459,50 +459,50 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2517,
+     "views": 2520,
      "likes": 85,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 5
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3053,
+     "views": 3055,
      "likes": 101,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 7
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2110,
+     "views": 2113,
      "likes": 131,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 4
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1666,
+     "views": 1669,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 4
     },
     {
      "title": "Never Say Her Name Three Times...",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1789,
+     "views": 1792,
      "likes": 124,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 4
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -519,7 +519,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 38,
-   "updated": "2026-12-26T16:22:57Z",
+   "updated": "2026-12-26T16:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -527,7 +527,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 266,
+     "views": 270,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -855,15 +855,15 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 4401,
+    "views": 4421,
     "followers": 6
    },
    "instagram": {
-    "views": 33736,
+    "views": 33864,
     "followers": 23
    },
    "facebook": {
-    "views": 32989,
+    "views": 32993,
     "followers": 38
    }
   }
@@ -3787,29 +3787,6 @@
    "facebook": [
     29552,
     260,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T16:42:58Z",
-   "youtube": [
-    17894,
-    257,
-    42
-   ],
-   "tiktok": [
-    2090,
-    118,
-    1
-   ],
-   "instagram": [
-    25889,
-    879,
-    20
-   ],
-   "facebook": [
-    29554,
-    261,
     33
    ]
   },
@@ -7029,6 +7006,29 @@
    ],
    "facebook": [
     32989,
+    313,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-26T16:42:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    4421,
+    173,
+    6
+   ],
+   "instagram": [
+    33864,
+    1136,
+    23
+   ],
+   "facebook": [
+    32993,
     313,
     38
    ]
