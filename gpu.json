@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "TNT full size",
-  "since": 1798328251,
-  "until": 1798329931
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 51,
-  "peak": 71,
-  "mem": 2.0,
+  "busy": 39,
+  "peak": 70,
+  "mem": 2.2,
   "total": 6.0,
-  "since": 1798328252
+  "since": 1798328561
  },
- "checked": 1798328561
+ "checked": 1798328762
 }
