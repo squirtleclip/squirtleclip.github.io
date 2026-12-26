@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 06 preview s09c",
-  "since": 1798326329,
-  "until": 1798328129
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 70,
-  "peak": 70,
-  "mem": 2.1,
+  "busy": 7,
+  "peak": 7,
+  "mem": 0.6,
   "total": 6.0,
   "since": 1798326403
  },
- "checked": 1798326449
+ "checked": 1798326453
 }
