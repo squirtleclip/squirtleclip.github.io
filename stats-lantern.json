@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T08:22:57Z",
+ "checked": "2026-12-26T08:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 5,
-   "updated": "2026-12-26T08:22:57Z",
+   "updated": "2026-12-26T08:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1582,
+     "views": 1595,
      "likes": 39,
      "comments": 0,
-     "since_yesterday": 117
+     "since_yesterday": 130
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T08:22:57Z",
+   "updated": "2026-12-26T08:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -329,10 +329,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1747,
+     "views": 1750,
      "likes": 90,
      "comments": 0,
-     "since_yesterday": 1120
+     "since_yesterday": 1123
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -489,7 +489,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T08:22:57Z",
+   "updated": "2026-12-26T08:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -815,11 +815,11 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3747,
+    "views": 3760,
     "followers": 5
    },
    "instagram": {
-    "views": 30965,
+    "views": 30968,
     "followers": 23
    },
    "facebook": {
@@ -3562,29 +3562,6 @@
    ],
    "facebook": [
     29494,
-    260,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T08:42:57Z",
-   "youtube": [
-    17691,
-    258,
-    42
-   ],
-   "tiktok": [
-    2082,
-    117,
-    0
-   ],
-   "instagram": [
-    25837,
-    876,
-    19
-   ],
-   "facebook": [
-    29498,
     260,
     33
    ]
@@ -6777,6 +6754,29 @@
    ],
    "instagram": [
     30965,
+    1073,
+    23
+   ],
+   "facebook": [
+    32708,
+    313,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T08:42:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3760,
+    160,
+    5
+   ],
+   "instagram": [
+    30968,
     1073,
     23
    ],
