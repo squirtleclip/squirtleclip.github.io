@@ -5,11 +5,7 @@
   "since": 1798266201,
   "until": 1798267341
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 05 full size (20 parts left)",
-  "until": 1798266778
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 5.5,
+  "busy": 98,
+  "peak": 100,
+  "mem": 4.3,
   "total": 6.0,
-  "since": 1798266201
+  "since": 1798266281
  },
- "checked": 1798266281
+ "checked": 1798266601
 }
