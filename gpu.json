@@ -5,11 +5,7 @@
   "since": 1798298450,
   "until": 1798315135
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 06 preview s02b",
-  "until": 1798315040
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -23,11 +19,11 @@
   }
  ],
  "use": {
-  "busy": 100,
+  "busy": 99,
   "peak": 100,
-  "mem": 4.9,
+  "mem": 4.1,
   "total": 6.0,
-  "since": 1798314281
+  "since": 1798314641
  },
- "checked": 1798314641
+ "checked": 1798314981
 }
