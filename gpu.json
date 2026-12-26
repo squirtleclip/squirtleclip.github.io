@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 18 full size (102 pictures left)",
-  "since": 1798325862,
-  "until": 1798327662
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "TNT and rarest mob camera previews",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 8,
-  "peak": 8,
-  "mem": 2.6,
+  "busy": 72,
+  "peak": 97,
+  "mem": 2.2,
   "total": 6.0,
-  "since": 1798325853
+  "since": 1798325862
  },
- "checked": 1798325862
+ "checked": 1798326247
 }
