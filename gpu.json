@@ -5,18 +5,14 @@
   "since": 1798298450,
   "until": 1798306557
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "short 06 test stills",
-  "until": 1798306698
- },
+ "guest": null,
  "queue": [],
  "use": {
   "busy": 99,
-  "peak": 100,
-  "mem": 4.7,
+  "peak": 99,
+  "mem": 3.2,
   "total": 6.0,
-  "since": 1798305282
+  "since": 1798305641
  },
- "checked": 1798305641
+ "checked": 1798305865
 }
