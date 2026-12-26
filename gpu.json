@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 05 full size (47 parts left)",
-  "since": 1798255748,
-  "until": 1798258448
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "Rare drops previews 3",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 92,
-  "peak": 96,
-  "mem": 5.1,
+  "busy": 49,
+  "peak": 87,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798257738
+  "since": 1798258122
  },
- "checked": 1798258122
+ "checked": 1798258255
 }
