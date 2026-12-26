@@ -1,22 +1,42 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T18:02:57Z",
+ "checked": "2026-12-26T18:13:59Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 47,
-   "updated": "2026-12-25T23:17:57Z",
-   "failing": true,
+   "followers": 53,
+   "updated": "2026-12-26T18:13:59Z",
+   "failing": false,
    "videos": [
+    {
+     "title": "Would You Rather",
+     "posted": "2026-12-26",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/XKdHy1cOSPU",
+     "views": 1023,
+     "likes": 19,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "One More Turn",
+     "posted": "2026-12-26",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/8Fleaza3Pvw",
+     "views": 615,
+     "likes": 25,
+     "comments": 1,
+     "since_yesterday": null
+    },
     {
      "title": "Marco Polo",
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1190,
-     "likes": 18,
+     "views": 1543,
+     "likes": 23,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 353
     },
     {
      "title": "You Are Here",
@@ -43,10 +63,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1328,
+     "views": 1329,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -73,10 +93,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1481,
+     "views": 1488,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 7
     },
     {
      "title": "I Found a Well Behind My House",
@@ -113,10 +133,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1468,
+     "views": 1469,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -163,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T18:02:57Z",
+   "updated": "2026-12-26T18:12:57Z",
    "failing": false,
    "videos": [
     {
@@ -191,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2137,
+     "views": 2142,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 672
+     "since_yesterday": 677
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T18:02:57Z",
+   "updated": "2026-12-26T18:12:57Z",
    "failing": false,
    "videos": [
     {
@@ -349,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3252,
+     "views": 3254,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -519,7 +539,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-26T18:02:57Z",
+   "updated": "2026-12-26T18:12:57Z",
    "failing": false,
    "videos": [
     {
@@ -527,7 +547,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 277,
+     "views": 279,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -851,19 +871,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 19395,
-    "followers": 47
+    "views": 21395,
+    "followers": 53
    },
    "tiktok": {
-    "views": 4491,
+    "views": 4496,
     "followers": 6
    },
    "instagram": {
-    "views": 34345,
+    "views": 34347,
     "followers": 24
    },
    "facebook": {
-    "views": 33001,
+    "views": 33003,
     "followers": 39
    }
   }
@@ -7075,6 +7095,29 @@
    ],
    "facebook": [
     33001,
+    314,
+    39
+   ]
+  },
+  {
+   "t": "2026-12-26T18:13:59Z",
+   "youtube": [
+    21395,
+    327,
+    53
+   ],
+   "tiktok": [
+    4496,
+    173,
+    6
+   ],
+   "instagram": [
+    34347,
+    1147,
+    24
+   ],
+   "facebook": [
+    33003,
     314,
     39
    ]
