@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "13-mirror portrait",
+  "since": 1798297888,
+  "until": 1798298068
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 17,
-  "peak": 19,
-  "mem": 1.0,
+  "busy": 24,
+  "peak": 24,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798297715
+  "since": 1798297863
  },
- "checked": 1798297863
+ "checked": 1798297888
 }
