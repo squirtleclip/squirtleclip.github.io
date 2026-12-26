@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T21:51:57Z",
+ "checked": "2026-12-26T22:01:56Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 252,
-   "updated": "2026-12-26T21:51:57Z",
+   "updated": "2026-12-26T22:01:56Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 180,
-     "likes": 2,
+     "views": 231,
+     "likes": 3,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1392,
-     "likes": 42,
+     "views": 1448,
+     "likes": 44,
      "comments": 2,
      "since_yesterday": null
     },
@@ -33,10 +33,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 25708,
+     "views": 25746,
      "likes": 473,
      "comments": 7,
-     "since_yesterday": 17474
+     "since_yesterday": 17512
     },
     {
      "title": "What Survives One Hit From a Warden?",
@@ -83,40 +83,40 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2965,
+     "views": 2973,
      "likes": 69,
      "comments": 0,
-     "since_yesterday": 149
+     "since_yesterday": 157
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 24154,
+     "views": 24143,
      "likes": 314,
      "comments": 2,
-     "since_yesterday": 624
+     "since_yesterday": 613
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:37:33Z",
      "url": "https://youtube.com/shorts/baXt4sMCQhM",
-     "views": 6639,
+     "views": 6649,
      "likes": 83,
      "comments": 0,
-     "since_yesterday": 76
+     "since_yesterday": 86
     },
     {
      "title": "What's the Smallest Hole You Can Get Through in Minecraft?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3863,
+     "views": 3865,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 166
+     "since_yesterday": 168
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
@@ -183,10 +183,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6917,
+     "views": 6918,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
@@ -303,20 +303,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1839,
+     "views": 1841,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 7
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 109,
+     "views": 110,
      "likes": 1,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -383,7 +383,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T21:51:57Z",
+   "updated": "2026-12-26T22:01:56Z",
    "failing": false,
    "videos": [
     {
@@ -391,8 +391,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 5,
-     "likes": 0,
+     "views": 78,
+     "likes": 5,
      "comments": 1,
      "since_yesterday": null
     },
@@ -401,7 +401,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 353,
+     "views": 357,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -761,7 +761,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T21:51:57Z",
+   "updated": "2026-12-26T22:01:56Z",
    "failing": false,
    "videos": [
     {
@@ -769,7 +769,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 4,
+     "views": 35,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -779,7 +779,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3257,
+     "views": 3258,
      "likes": 63,
      "comments": 2,
      "since_yesterday": null
@@ -829,10 +829,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26897,
+     "views": 26898,
      "likes": 1042,
      "comments": 6,
-     "since_yesterday": 207
+     "since_yesterday": 208
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -919,10 +919,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19863,
+     "views": 19866,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 149
+     "since_yesterday": 152
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1139,7 +1139,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 112,
-   "updated": "2026-12-26T21:51:57Z",
+   "updated": "2026-12-26T22:01:56Z",
    "failing": false,
    "videos": [
     {
@@ -1147,7 +1147,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 28,
+     "views": 57,
      "likes": 1,
      "comments": 1,
      "since_yesterday": null
@@ -1157,7 +1157,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4565,
+     "views": 4604,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4946,
+     "views": 4947,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 417
+     "since_yesterday": 418
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1187,10 +1187,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7747,
+     "views": 7749,
      "likes": 109,
      "comments": 1,
-     "since_yesterday": 189
+     "since_yesterday": 191
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1207,20 +1207,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10985,
+     "views": 10992,
      "likes": 294,
      "comments": 2,
-     "since_yesterday": 541
+     "since_yesterday": 548
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5514,
+     "views": 5515,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 45
+     "since_yesterday": 46
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1247,10 +1247,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5118,
+     "views": 5119,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1287,10 +1287,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7295,
+     "views": 7296,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 46
+     "since_yesterday": 47
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1690,19 +1690,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 350738,
+    "views": 350896,
     "followers": 252
    },
    "tiktok": {
-    "views": 21622,
+    "views": 21699,
     "followers": 8
    },
    "instagram": {
-    "views": 225751,
+    "views": 225787,
     "followers": 33
    },
    "facebook": {
-    "views": 156946,
+    "views": 157027,
     "followers": 112
    }
   }
@@ -4811,29 +4811,6 @@
     119992,
     1431,
     84
-   ]
-  },
-  {
-   "t": "2026-12-24T21:58:15Z",
-   "youtube": [
-    252051,
-    3392,
-    171
-   ],
-   "tiktok": [
-    15244,
-    491,
-    6
-   ],
-   "instagram": [
-    182185,
-    2949,
-    25
-   ],
-   "facebook": [
-    121732,
-    1476,
-    85
    ]
   },
   {
@@ -11410,6 +11387,29 @@
    ],
    "facebook": [
     156946,
+    2067,
+    112
+   ]
+  },
+  {
+   "t": "2026-12-26T22:01:56Z",
+   "youtube": [
+    350896,
+    5491,
+    252
+   ],
+   "tiktok": [
+    21699,
+    675,
+    8
+   ],
+   "instagram": [
+    225787,
+    4334,
+    33
+   ],
+   "facebook": [
+    157027,
     2067,
     112
    ]
