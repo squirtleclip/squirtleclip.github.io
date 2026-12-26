@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T14:22:57Z",
+ "checked": "2026-12-26T14:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,16 +163,26 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T14:22:57Z",
+   "updated": "2026-12-26T14:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "One More Turn. She only wanted to see the fireworks. 🎆",
+     "posted": "2026-12-26",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7723618725877894413",
+     "views": 60,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723617525036027150",
-     "views": 0,
-     "likes": 0,
+     "views": 80,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -181,10 +191,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1949,
-     "likes": 45,
+     "views": 1964,
+     "likes": 47,
      "comments": 0,
-     "since_yesterday": 484
+     "since_yesterday": 499
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -331,9 +341,19 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T14:22:57Z",
+   "updated": "2026-12-26T14:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
+     "posted": "2026-12-26",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhajujzSk0a/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
      "posted": "2026-12-26",
@@ -499,9 +519,19 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T14:22:57Z",
+   "updated": "2026-12-26T14:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
+     "posted": "2026-12-26",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/4200505383576325/",
+     "views": 2,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
      "posted": "2026-12-26",
@@ -637,10 +667,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 269,
+     "views": 270,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -825,7 +855,7 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 4126,
+    "views": 4281,
     "followers": 6
    },
    "instagram": {
@@ -833,7 +863,7 @@
     "followers": 23
    },
    "facebook": {
-    "views": 32720,
+    "views": 32723,
     "followers": 37
    }
   }
@@ -3710,29 +3740,6 @@
    ],
    "facebook": [
     29551,
-    260,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T14:42:57Z",
-   "youtube": [
-    17904,
-    257,
-    42
-   ],
-   "tiktok": [
-    2087,
-    118,
-    1
-   ],
-   "instagram": [
-    25881,
-    878,
-    20
-   ],
-   "facebook": [
-    29552,
     260,
     33
    ]
@@ -6930,6 +6937,29 @@
    ],
    "facebook": [
     32720,
+    312,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T14:42:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    4281,
+    171,
+    6
+   ],
+   "instagram": [
+    31005,
+    1074,
+    23
+   ],
+   "facebook": [
+    32723,
     312,
     37
    ]
