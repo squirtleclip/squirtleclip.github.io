@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T09:22:57Z",
+ "checked": "2026-12-26T09:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 5,
-   "updated": "2026-12-26T09:22:57Z",
+   "updated": "2026-12-26T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1623,
+     "views": 1641,
      "likes": 39,
      "comments": 0,
-     "since_yesterday": 158
+     "since_yesterday": 176
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -281,20 +281,20 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 254,
+     "views": 255,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 216,
+     "views": 217,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T09:22:57Z",
+   "updated": "2026-12-26T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -489,7 +489,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T09:22:57Z",
+   "updated": "2026-12-26T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -815,7 +815,7 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3788,
+    "views": 3808,
     "followers": 5
    },
    "instagram": {
@@ -3585,29 +3585,6 @@
    ],
    "facebook": [
     29502,
-    260,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T09:42:57Z",
-   "youtube": [
-    17779,
-    258,
-    42
-   ],
-   "tiktok": [
-    2086,
-    118,
-    1
-   ],
-   "instagram": [
-    25854,
-    876,
-    19
-   ],
-   "facebook": [
-    29521,
     260,
     33
    ]
@@ -6795,6 +6772,29 @@
    ],
    "tiktok": [
     3788,
+    160,
+    5
+   ],
+   "instagram": [
+    30976,
+    1073,
+    23
+   ],
+   "facebook": [
+    32710,
+    313,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T09:42:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3808,
     160,
     5
    ],
