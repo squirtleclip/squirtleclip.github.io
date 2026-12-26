@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "Rare drops tests",
+  "since": 1798254538,
+  "until": 1798258138
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 4,
-  "peak": 4,
+  "busy": 12,
+  "peak": 12,
   "mem": 0.9,
   "total": 6.0,
-  "since": 1798254401
+  "since": 1798254530
  },
- "checked": 1798254530
+ "checked": 1798254538
 }
