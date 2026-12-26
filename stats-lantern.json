@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T17:42:57Z",
+ "checked": "2026-12-26T18:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T17:42:57Z",
+   "updated": "2026-12-26T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -191,10 +191,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2130,
+     "views": 2137,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 665
+     "since_yesterday": 672
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -301,10 +301,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 265,
+     "views": 267,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 18
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T17:42:57Z",
+   "updated": "2026-12-26T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -349,8 +349,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3182,
-     "likes": 69,
+     "views": 3252,
+     "likes": 73,
      "comments": 0,
      "since_yesterday": null
     },
@@ -359,10 +359,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1803,
+     "views": 1804,
      "likes": 91,
      "comments": 0,
-     "since_yesterday": 1176
+     "since_yesterday": 1177
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -519,7 +519,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-26T17:42:57Z",
+   "updated": "2026-12-26T18:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -527,7 +527,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 276,
+     "views": 277,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -855,15 +855,15 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 4482,
+    "views": 4491,
     "followers": 6
    },
    "instagram": {
-    "views": 34274,
+    "views": 34345,
     "followers": 24
    },
    "facebook": {
-    "views": 33000,
+    "views": 33001,
     "followers": 39
    }
   }
@@ -7052,6 +7052,29 @@
    ],
    "facebook": [
     33000,
+    314,
+    39
+   ]
+  },
+  {
+   "t": "2026-12-26T18:02:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    4491,
+    173,
+    6
+   ],
+   "instagram": [
+    34345,
+    1147,
+    24
+   ],
+   "facebook": [
+    33001,
     314,
     39
    ]
