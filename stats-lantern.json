@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T12:02:58Z",
+ "checked": "2026-12-26T12:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 5,
-   "updated": "2026-12-26T12:02:58Z",
+   "updated": "2026-12-26T12:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1793,
+     "views": 1809,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 328
+     "since_yesterday": 344
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 255,
+     "views": 256,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T12:02:58Z",
+   "updated": "2026-12-26T12:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -329,10 +329,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1776,
+     "views": 1779,
      "likes": 91,
      "comments": 0,
-     "since_yesterday": 1149
+     "since_yesterday": 1152
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -489,7 +489,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T12:02:58Z",
+   "updated": "2026-12-26T12:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -497,10 +497,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1054485664367660/",
-     "views": 239,
+     "views": 240,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -815,15 +815,15 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3961,
+    "views": 3978,
     "followers": 5
    },
    "instagram": {
-    "views": 30994,
+    "views": 30997,
     "followers": 23
    },
    "facebook": {
-    "views": 32714,
+    "views": 32715,
     "followers": 37
    }
   }
@@ -3654,29 +3654,6 @@
    ],
    "facebook": [
     29536,
-    260,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T12:22:57Z",
-   "youtube": [
-    17895,
-    257,
-    42
-   ],
-   "tiktok": [
-    2086,
-    118,
-    1
-   ],
-   "instagram": [
-    25873,
-    878,
-    20
-   ],
-   "facebook": [
-    29537,
     260,
     33
    ]
@@ -6874,6 +6851,29 @@
    ],
    "facebook": [
     32714,
+    313,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T12:22:58Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3978,
+    162,
+    5
+   ],
+   "instagram": [
+    30997,
+    1074,
+    23
+   ],
+   "facebook": [
+    32715,
     313,
     37
    ]
