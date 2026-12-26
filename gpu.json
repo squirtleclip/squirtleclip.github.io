@@ -5,18 +5,14 @@
   "since": 1798298450,
   "until": 1798313803
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "shield Short export sh_b",
-  "until": 1798313953
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 68,
-  "peak": 68,
-  "mem": 3.9,
+  "busy": 52,
+  "peak": 52,
+  "mem": 1.6,
   "total": 6.0,
-  "since": 1798312452
+  "since": 1798313087
  },
- "checked": 1798313087
+ "checked": 1798313231
 }
