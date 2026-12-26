@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T17:30:42Z",
+ "checked": "2026-12-26T17:40:42Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 252,
-   "updated": "2026-12-26T17:30:42Z",
+   "followers": 251,
+   "updated": "2026-12-26T17:40:42Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 797,
+     "views": 838,
      "likes": 39,
      "comments": 2,
      "since_yesterday": null
@@ -23,20 +23,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 24756,
-     "likes": 470,
+     "views": 24838,
+     "likes": 471,
      "comments": 7,
-     "since_yesterday": 16522
+     "since_yesterday": 16604
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 21743,
+     "views": 21750,
      "likes": 620,
      "comments": 4,
-     "since_yesterday": 5783
+     "since_yesterday": 5790
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3692,
+     "views": 3698,
      "likes": 124,
      "comments": 0,
-     "since_yesterday": 403
+     "since_yesterday": 409
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -133,10 +133,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T15:02:28Z",
      "url": "https://youtube.com/shorts/ybbeN-1mNN0",
-     "views": 28216,
+     "views": 28222,
      "likes": 367,
      "comments": 3,
-     "since_yesterday": 7
+     "since_yesterday": 13
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -373,7 +373,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T17:30:42Z",
+   "updated": "2026-12-26T17:40:42Z",
    "failing": false,
    "videos": [
     {
@@ -381,8 +381,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 249,
-     "likes": 12,
+     "views": 261,
+     "likes": 13,
      "comments": 1,
      "since_yesterday": null
     },
@@ -401,10 +401,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5122,
+     "views": 5124,
      "likes": 122,
      "comments": 2,
-     "since_yesterday": 27
+     "since_yesterday": 29
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -741,7 +741,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T17:30:42Z",
+   "updated": "2026-12-26T17:40:42Z",
    "failing": false,
    "videos": [
     {
@@ -749,7 +749,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 2942,
+     "views": 3011,
      "likes": 59,
      "comments": 2,
      "since_yesterday": null
@@ -759,20 +759,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:40:49Z",
      "url": "https://www.instagram.com/reel/DhY-tmhhUUo/",
-     "views": 2383,
+     "views": 2384,
      "likes": 29,
      "comments": 2,
-     "since_yesterday": 93
+     "since_yesterday": 94
     },
     {
      "title": "the polar bear was one health away 😭",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 12384,
+     "views": 12385,
      "likes": 326,
      "comments": 3,
-     "since_yesterday": 53
+     "since_yesterday": 54
     },
     {
      "title": "that ghast saw you way before you saw it 👀",
@@ -969,10 +969,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41470,
+     "views": 41472,
      "likes": 535,
      "comments": 0,
-     "since_yesterday": 85
+     "since_yesterday": 87
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1108,8 +1108,8 @@
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 107,
-   "updated": "2026-12-26T17:30:42Z",
+   "followers": 108,
+   "updated": "2026-12-26T17:40:42Z",
    "failing": false,
    "videos": [
     {
@@ -1117,8 +1117,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 1293,
-     "likes": 7,
+     "views": 1408,
+     "likes": 9,
      "comments": 2,
      "since_yesterday": null
     },
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4914,
+     "views": 4917,
      "likes": 57,
      "comments": 1,
-     "since_yesterday": 385
+     "since_yesterday": 388
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1147,10 +1147,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7720,
+     "views": 7723,
      "likes": 108,
      "comments": 1,
-     "since_yesterday": 162
+     "since_yesterday": 165
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1167,20 +1167,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10870,
+     "views": 10874,
      "likes": 290,
      "comments": 2,
-     "since_yesterday": 426
+     "since_yesterday": 430
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5504,
+     "views": 5505,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 35
+     "since_yesterday": 36
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1257,10 +1257,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8224,
+     "views": 8225,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 28
+     "since_yesterday": 29
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1650,20 +1650,20 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 348192,
-    "followers": 252
+    "views": 348334,
+    "followers": 251
    },
    "tiktok": {
-    "views": 21474,
+    "views": 21488,
     "followers": 8
    },
    "instagram": {
-    "views": 225293,
+    "views": 225366,
     "followers": 33
    },
    "facebook": {
-    "views": 153399,
-    "followers": 107
+    "views": 153526,
+    "followers": 108
    }
   }
  ],
@@ -4679,29 +4679,6 @@
     115414,
     1326,
     79
-   ]
-  },
-  {
-   "t": "2026-12-24T17:37:23Z",
-   "youtube": [
-    244317,
-    3255,
-    167
-   ],
-   "tiktok": [
-    14641,
-    460,
-    6
-   ],
-   "instagram": [
-    171131,
-    2586,
-    23
-   ],
-   "facebook": [
-    115785,
-    1332,
-    80
    ]
   },
   {
@@ -11280,6 +11257,29 @@
     153399,
     1993,
     107
+   ]
+  },
+  {
+   "t": "2026-12-26T17:40:42Z",
+   "youtube": [
+    348334,
+    5477,
+    251
+   ],
+   "tiktok": [
+    21488,
+    663,
+    8
+   ],
+   "instagram": [
+    225366,
+    4326,
+    33
+   ],
+   "facebook": [
+    153526,
+    1995,
+    108
    ]
   }
  ]
