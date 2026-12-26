@@ -3,7 +3,7 @@
   "who": "Iris Explains It",
   "what": "short 12 shot f2",
   "since": 1798258265,
-  "until": 1798260005
+  "until": 1798260144
  },
  "guest": {
   "who": "Now You Have",
@@ -12,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 89,
-  "peak": 94,
-  "mem": 5.5,
+  "busy": 94,
+  "peak": 98,
+  "mem": 5.4,
   "total": 6.0,
-  "since": 1798258405
+  "since": 1798258722
  },
- "checked": 1798258722
+ "checked": 1798258961
 }
