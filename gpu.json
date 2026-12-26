@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 06 preview s07a",
-  "since": 1798322293,
-  "until": 1798324093
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 18 full size (960 pictures left)",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 88,
-  "peak": 88,
-  "mem": 5.1,
+  "busy": 85,
+  "peak": 93,
+  "mem": 3.9,
   "total": 6.0,
-  "since": 1798322293
+  "since": 1798322321
  },
- "checked": 1798322321
+ "checked": 1798322583
 }
