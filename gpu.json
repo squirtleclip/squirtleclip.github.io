@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 12 shot f2",
+  "since": 1798258265,
+  "until": 1798260005
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "Rare drops previews 3",
   "until": 1798259537
  },
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 12 shot f2",
-   "minutes": 29.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 49,
-  "peak": 87,
-  "mem": 2.9,
+  "busy": 6,
+  "peak": 6,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798258122
+  "since": 1798258255
  },
- "checked": 1798258255
+ "checked": 1798258265
 }
