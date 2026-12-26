@@ -5,18 +5,14 @@
   "since": 1798270144,
   "until": 1798271284
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "Rare drops last 4 shots",
-  "until": 1798270871
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 10,
-  "peak": 10,
-  "mem": 0.7,
+  "busy": 78,
+  "peak": 78,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798270145
+  "since": 1798270151
  },
- "checked": 1798270151
+ "checked": 1798270241
 }
