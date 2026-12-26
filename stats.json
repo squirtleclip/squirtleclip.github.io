@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T17:50:43Z",
+ "checked": "2026-12-26T18:00:42Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 251,
-   "updated": "2026-12-26T17:50:43Z",
+   "updated": "2026-12-26T18:00:42Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 910,
-     "likes": 39,
+     "views": 973,
+     "likes": 34,
      "comments": 2,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 24881,
+     "views": 24921,
      "likes": 470,
      "comments": 7,
-     "since_yesterday": 16647
+     "since_yesterday": 16687
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 21778,
+     "views": 21801,
      "likes": 620,
      "comments": 4,
-     "since_yesterday": 5818
+     "since_yesterday": 5841
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3705,
+     "views": 3711,
      "likes": 124,
      "comments": 0,
-     "since_yesterday": 416
+     "since_yesterday": 422
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -373,7 +373,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T17:50:43Z",
+   "updated": "2026-12-26T18:00:42Z",
    "failing": false,
    "videos": [
     {
@@ -741,7 +741,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T17:50:43Z",
+   "updated": "2026-12-26T18:00:42Z",
    "failing": false,
    "videos": [
     {
@@ -749,7 +749,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3080,
+     "views": 3116,
      "likes": 61,
      "comments": 2,
      "since_yesterday": null
@@ -779,10 +779,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11164,
+     "views": 11165,
      "likes": 367,
      "comments": 4,
-     "since_yesterday": 71
+     "since_yesterday": 72
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -889,10 +889,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19842,
+     "views": 19843,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 128
+     "since_yesterday": 129
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1109,7 +1109,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 108,
-   "updated": "2026-12-26T17:50:43Z",
+   "updated": "2026-12-26T18:00:42Z",
    "failing": false,
    "videos": [
     {
@@ -1117,8 +1117,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 1533,
-     "likes": 10,
+     "views": 1655,
+     "likes": 12,
      "comments": 2,
      "since_yesterday": null
     },
@@ -1147,10 +1147,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7724,
+     "views": 7726,
      "likes": 108,
      "comments": 1,
-     "since_yesterday": 166
+     "since_yesterday": 168
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10878,
-     "likes": 290,
+     "views": 10885,
+     "likes": 291,
      "comments": 2,
-     "since_yesterday": 434
+     "since_yesterday": 441
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1650,7 +1650,7 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 348493,
+    "views": 348625,
     "followers": 251
    },
    "tiktok": {
@@ -1658,11 +1658,11 @@
     "followers": 8
    },
    "instagram": {
-    "views": 225441,
+    "views": 225479,
     "followers": 33
    },
    "facebook": {
-    "views": 153660,
+    "views": 153791,
     "followers": 108
    }
   }
@@ -4679,29 +4679,6 @@
     115414,
     1326,
     79
-   ]
-  },
-  {
-   "t": "2026-12-24T17:57:23Z",
-   "youtube": [
-    245098,
-    3268,
-    167
-   ],
-   "tiktok": [
-    14687,
-    461,
-    6
-   ],
-   "instagram": [
-    172631,
-    2629,
-    23
-   ],
-   "facebook": [
-    116164,
-    1338,
-    80
    ]
   },
   {
@@ -11279,6 +11256,29 @@
    "facebook": [
     153660,
     1996,
+    108
+   ]
+  },
+  {
+   "t": "2026-12-26T18:00:42Z",
+   "youtube": [
+    348625,
+    5471,
+    251
+   ],
+   "tiktok": [
+    21496,
+    663,
+    8
+   ],
+   "instagram": [
+    225479,
+    4328,
+    33
+   ],
+   "facebook": [
+    153791,
+    1999,
     108
    ]
   }
