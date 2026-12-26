@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T12:22:58Z",
+ "checked": "2026-12-26T12:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -162,8 +162,8 @@
   },
   "tiktok": {
    "account": "Lantern Legends",
-   "followers": 5,
-   "updated": "2026-12-26T12:22:58Z",
+   "followers": 6,
+   "updated": "2026-12-26T12:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1809,
-     "likes": 41,
+     "views": 1830,
+     "likes": 42,
      "comments": 0,
-     "since_yesterday": 344
+     "since_yesterday": 365
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -281,10 +281,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 256,
+     "views": 257,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T12:22:58Z",
+   "updated": "2026-12-26T12:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -329,10 +329,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1779,
+     "views": 1780,
      "likes": 91,
      "comments": 0,
-     "since_yesterday": 1152
+     "since_yesterday": 1153
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -489,7 +489,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T12:22:58Z",
+   "updated": "2026-12-26T12:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -537,10 +537,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5894,
+     "views": 5895,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -587,10 +587,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1175258362058766/",
-     "views": 1174,
+     "views": 1175,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -815,15 +815,15 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3978,
-    "followers": 5
+    "views": 4000,
+    "followers": 6
    },
    "instagram": {
-    "views": 30997,
+    "views": 30998,
     "followers": 23
    },
    "facebook": {
-    "views": 32715,
+    "views": 32717,
     "followers": 37
    }
   }
@@ -3654,29 +3654,6 @@
    ],
    "facebook": [
     29536,
-    260,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T12:42:57Z",
-   "youtube": [
-    17895,
-    257,
-    42
-   ],
-   "tiktok": [
-    2086,
-    118,
-    1
-   ],
-   "instagram": [
-    25873,
-    878,
-    20
-   ],
-   "facebook": [
-    29541,
     260,
     33
    ]
@@ -6874,6 +6851,29 @@
    ],
    "facebook": [
     32715,
+    313,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T12:42:58Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    4000,
+    163,
+    6
+   ],
+   "instagram": [
+    30998,
+    1074,
+    23
+   ],
+   "facebook": [
+    32717,
     313,
     37
    ]
