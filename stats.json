@@ -1,19 +1,29 @@
 {
  "label": "",
- "checked": "2026-12-26T21:31:57Z",
+ "checked": "2026-12-26T21:41:57Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 252,
-   "updated": "2026-12-26T21:31:57Z",
+   "updated": "2026-12-26T21:41:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
+     "posted": "2026-12-26",
+     "posted_at": "2026-12-26T21:39:56Z",
+     "url": "https://youtube.com/shorts/rJJvjNcYlig",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1313,
+     "views": 1349,
      "likes": 42,
      "comments": 2,
      "since_yesterday": null
@@ -23,10 +33,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 25655,
+     "views": 25687,
      "likes": 473,
      "comments": 7,
-     "since_yesterday": 17421
+     "since_yesterday": 17453
     },
     {
      "title": "What Survives One Hit From a Warden?",
@@ -73,10 +83,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2965,
+     "views": 2978,
      "likes": 69,
      "comments": 0,
-     "since_yesterday": 149
+     "since_yesterday": 162
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
@@ -113,10 +123,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1215,
+     "views": 1224,
      "likes": 13,
      "comments": 2,
-     "since_yesterday": 76
+     "since_yesterday": 85
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -293,20 +303,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:41:00Z",
      "url": "https://youtube.com/shorts/SjZi1v7xJ_Q",
-     "views": 1839,
+     "views": 1841,
      "likes": 18,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 7
     },
     {
      "title": "I Gave Piglins 1,000 Gold… They Gave Me 925 Gravel",
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T23:22:50Z",
      "url": "https://youtube.com/shorts/cMejrGN9Miw",
-     "views": 109,
+     "views": 110,
      "likes": 1,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "I Crashed a Plane Into the Ender Dragon",
@@ -363,17 +373,17 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-17T20:39:58Z",
      "url": "https://youtube.com/shorts/ElfdwZhSiok",
-     "views": 2924,
+     "views": 2925,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 2
+     "since_yesterday": 3
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T21:31:57Z",
+   "updated": "2026-12-26T21:41:57Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +391,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 347,
+     "views": 350,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -391,10 +401,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:43:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723391405107776799",
-     "views": 376,
+     "views": 377,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 24
+     "since_yesterday": 25
     },
     {
      "title": "the polar bear was one health away one punch each, and the warden does not hold back who a",
@@ -551,10 +561,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:22:29Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721839839234018591",
-     "views": 297,
+     "views": 298,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "For three days a year, your friend can't tell which Minecraft present is a trap. Tested in",
@@ -741,15 +751,25 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T21:31:57Z",
+   "updated": "2026-12-26T21:41:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
+     "posted": "2026-12-26",
+     "posted_at": "2026-12-26T21:39:47Z",
+     "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
+     "views": 1,
+     "likes": 0,
+     "comments": 1,
+     "since_yesterday": null
+    },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3252,
+     "views": 3257,
      "likes": 63,
      "comments": 2,
      "since_yesterday": null
@@ -779,10 +799,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11182,
+     "views": 11183,
      "likes": 368,
      "comments": 4,
-     "since_yesterday": 89
+     "since_yesterday": 90
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -1109,16 +1129,26 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 112,
-   "updated": "2026-12-26T21:31:57Z",
+   "updated": "2026-12-26T21:41:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
+     "posted": "2026-12-26",
+     "posted_at": "2026-12-26T21:40:16Z",
+     "url": "https://www.facebook.com/reel/3698280653683217/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4322,
-     "likes": 70,
+     "views": 4447,
+     "likes": 72,
      "comments": 2,
      "since_yesterday": null
     },
@@ -1137,10 +1167,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6944,
+     "views": 6946,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 198
+     "since_yesterday": 200
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -1167,20 +1197,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10982,
+     "views": 10984,
      "likes": 294,
      "comments": 2,
-     "since_yesterday": 538
+     "since_yesterday": 540
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5513,
+     "views": 5514,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 44
+     "since_yesterday": 45
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1247,10 +1277,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7292,
+     "views": 7294,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 45
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1650,19 +1680,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 350426,
+    "views": 350520,
     "followers": 252
    },
    "tiktok": {
-    "views": 21605,
+    "views": 21610,
     "followers": 8
    },
    "instagram": {
-    "views": 225739,
+    "views": 225746,
     "followers": 33
    },
    "facebook": {
-    "views": 156664,
+    "views": 156796,
     "followers": 112
    }
   }
@@ -4770,29 +4800,6 @@
    "facebook": [
     119992,
     1431,
-    84
-   ]
-  },
-  {
-   "t": "2026-12-24T21:38:16Z",
-   "youtube": [
-    251562,
-    3367,
-    171
-   ],
-   "tiktok": [
-    15212,
-    489,
-    6
-   ],
-   "instagram": [
-    181664,
-    2931,
-    25
-   ],
-   "facebook": [
-    121086,
-    1460,
     84
    ]
   },
@@ -11371,6 +11378,29 @@
    "facebook": [
     156664,
     2063,
+    112
+   ]
+  },
+  {
+   "t": "2026-12-26T21:41:57Z",
+   "youtube": [
+    350520,
+    5486,
+    252
+   ],
+   "tiktok": [
+    21610,
+    670,
+    8
+   ],
+   "instagram": [
+    225746,
+    4333,
+    33
+   ],
+   "facebook": [
+    156796,
+    2065,
     112
    ]
   }
