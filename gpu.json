@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 13 shot w8",
-  "since": 1798298450,
-  "until": 1798315135
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "refilm vindicator round",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 93,
-  "peak": 93,
-  "mem": 1.7,
+  "busy": 53,
+  "peak": 94,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798314981
+  "since": 1798314989
  },
- "checked": 1798314989
+ "checked": 1798315083
 }
