@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T02:02:58Z",
+ "checked": "2026-12-26T02:22:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-26T02:02:58Z",
+   "updated": "2026-12-26T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1368,
-     "likes": 31,
+     "views": 1379,
+     "likes": 32,
      "comments": 0,
-     "since_yesterday": 1230
+     "since_yesterday": 1241
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T02:02:58Z",
+   "updated": "2026-12-26T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -329,10 +329,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 3243,
+     "views": 3244,
      "likes": 104,
      "comments": 0,
-     "since_yesterday": 84
+     "since_yesterday": 85
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T02:02:58Z",
+   "updated": "2026-12-26T02:22:58Z",
    "failing": false,
    "videos": [
     {
@@ -487,10 +487,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2859,
+     "views": 2861,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 2000
+     "since_yesterday": 2002
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -517,10 +517,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5892,
+     "views": 5893,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -776,15 +776,15 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3526,
+    "views": 3537,
     "followers": 3
    },
    "instagram": {
-    "views": 29211,
+    "views": 29212,
     "followers": 23
    },
    "facebook": {
-    "views": 32458,
+    "views": 32461,
     "followers": 37
    }
   }
@@ -3477,29 +3477,6 @@
    ],
    "facebook": [
     29315,
-    254,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T02:22:58Z",
-   "youtube": [
-    17683,
-    257,
-    42
-   ],
-   "tiktok": [
-    2077,
-    117,
-    0
-   ],
-   "instagram": [
-    25737,
-    875,
-    19
-   ],
-   "facebook": [
-    29335,
     254,
     33
    ]
@@ -6467,6 +6444,29 @@
    ],
    "facebook": [
     32458,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T02:22:58Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3537,
+    153,
+    3
+   ],
+   "instagram": [
+    29212,
+    983,
+    23
+   ],
+   "facebook": [
+    32461,
     309,
     37
    ]
