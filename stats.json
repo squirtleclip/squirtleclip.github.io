@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T23:01:57Z",
+ "checked": "2026-12-26T23:11:57Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 253,
-   "updated": "2026-12-26T23:01:57Z",
+   "updated": "2026-12-26T23:11:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 978,
-     "likes": 23,
+     "views": 1035,
+     "likes": 33,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1549,
-     "likes": 45,
+     "views": 1552,
+     "likes": 47,
      "comments": 2,
      "since_yesterday": null
     },
@@ -73,10 +73,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3833,
-     "likes": 127,
+     "views": 3843,
+     "likes": 128,
      "comments": 0,
-     "since_yesterday": 544
+     "since_yesterday": 554
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -383,7 +383,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T23:01:57Z",
+   "updated": "2026-12-26T23:11:57Z",
    "failing": false,
    "videos": [
     {
@@ -391,7 +391,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 316,
+     "views": 322,
      "likes": 21,
      "comments": 1,
      "since_yesterday": null
@@ -401,7 +401,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 370,
+     "views": 371,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -761,7 +761,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-26T23:01:57Z",
+   "updated": "2026-12-26T23:11:57Z",
    "failing": false,
    "videos": [
     {
@@ -769,8 +769,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 2373,
-     "likes": 32,
+     "views": 2450,
+     "likes": 34,
      "comments": 1,
      "since_yesterday": null
     },
@@ -779,7 +779,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3289,
+     "views": 3290,
      "likes": 63,
      "comments": 2,
      "since_yesterday": null
@@ -789,10 +789,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:40:49Z",
      "url": "https://www.instagram.com/reel/DhY-tmhhUUo/",
-     "views": 2402,
+     "views": 2404,
      "likes": 30,
      "comments": 2,
-     "since_yesterday": 112
+     "since_yesterday": 114
     },
     {
      "title": "the polar bear was one health away 😭",
@@ -809,10 +809,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11183,
+     "views": 11186,
      "likes": 368,
      "comments": 4,
-     "since_yesterday": 90
+     "since_yesterday": 93
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -919,10 +919,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19873,
+     "views": 19875,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 159
+     "since_yesterday": 161
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -999,10 +999,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41493,
+     "views": 41495,
      "likes": 535,
      "comments": 0,
-     "since_yesterday": 108
+     "since_yesterday": 110
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1139,7 +1139,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 112,
-   "updated": "2026-12-26T23:01:57Z",
+   "updated": "2026-12-26T23:11:57Z",
    "failing": false,
    "videos": [
     {
@@ -1147,8 +1147,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 415,
-     "likes": 4,
+     "views": 506,
+     "likes": 5,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1157,7 +1157,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4660,
+     "views": 4663,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1177,10 +1177,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6952,
+     "views": 6953,
      "likes": 70,
      "comments": 1,
-     "since_yesterday": 206
+     "since_yesterday": 207
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -1207,20 +1207,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11022,
+     "views": 11025,
      "likes": 295,
      "comments": 2,
-     "since_yesterday": 578
+     "since_yesterday": 581
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5521,
+     "views": 5523,
      "likes": 72,
      "comments": 1,
-     "since_yesterday": 52
+     "since_yesterday": 54
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1267,10 +1267,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 5390,
+     "views": 5391,
      "likes": 83,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
@@ -1287,20 +1287,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7298,
+     "views": 7300,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 49
+     "since_yesterday": 51
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8231,
+     "views": 8232,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 35
+     "since_yesterday": 36
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1690,19 +1690,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 351894,
+    "views": 351964,
     "followers": 253
    },
    "tiktok": {
-    "views": 21953,
+    "views": 21960,
     "followers": 8
    },
    "instagram": {
-    "views": 228191,
+    "views": 228278,
     "followers": 34
    },
    "facebook": {
-    "views": 157512,
+    "views": 157616,
     "followers": 112
    }
   }
@@ -11434,6 +11434,29 @@
    "facebook": [
     157512,
     2073,
+    112
+   ]
+  },
+  {
+   "t": "2026-12-26T23:11:57Z",
+   "youtube": [
+    351964,
+    5526,
+    253
+   ],
+   "tiktok": [
+    21960,
+    691,
+    8
+   ],
+   "instagram": [
+    228278,
+    4368,
+    34
+   ],
+   "facebook": [
+    157616,
+    2074,
     112
    ]
   }
