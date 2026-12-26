@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T00:24:38Z",
+ "checked": "2026-12-26T00:34:38Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 228,
-   "updated": "2026-12-26T00:24:38Z",
+   "updated": "2026-12-26T00:34:38Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 547,
-     "likes": 12,
+     "views": 703,
+     "likes": 16,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 13841,
-     "likes": 541,
+     "views": 13898,
+     "likes": 545,
      "comments": 4,
-     "since_yesterday": 10727
+     "since_yesterday": 10784
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 42675,
+     "views": 42696,
      "likes": 911,
      "comments": 3,
-     "since_yesterday": 32263
+     "since_yesterday": 32284
     },
     {
      "title": "Which Minecraft Villager Makes You Rich First?",
@@ -53,10 +53,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3263,
+     "views": 3264,
      "likes": 109,
      "comments": 0,
-     "since_yesterday": 568
+     "since_yesterday": 569
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -73,10 +73,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 23311,
+     "views": 23318,
      "likes": 312,
      "comments": 1,
-     "since_yesterday": 564
+     "since_yesterday": 571
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -93,20 +93,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:03:38Z",
      "url": "https://youtube.com/shorts/BmXxWqqipwY",
-     "views": 3693,
+     "views": 3684,
      "likes": 47,
      "comments": 1,
-     "since_yesterday": 153
+     "since_yesterday": 144
     },
     {
      "title": "Which Minecraft Mobs Can You Actually Outrun?",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1131,
+     "views": 1133,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 61
+     "since_yesterday": 63
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -133,10 +133,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31332,
+     "views": 31336,
      "likes": 315,
      "comments": 1,
-     "since_yesterday": 35
+     "since_yesterday": 39
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -153,10 +153,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:25Z",
      "url": "https://youtube.com/shorts/r-iP8syOf9o",
-     "views": 1528,
+     "views": 1526,
      "likes": 32,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 14
     },
     {
      "title": "Your Wheat Farm Is Growing at Half Speed in Minecraft",
@@ -233,10 +233,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:50:36Z",
      "url": "https://youtube.com/shorts/uNeKBonHgbU",
-     "views": 1597,
+     "views": 1599,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "Something Was Watching Me in Minecraft...",
@@ -363,7 +363,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T00:24:38Z",
+   "updated": "2026-12-26T00:34:38Z",
    "failing": false,
    "videos": [
     {
@@ -371,9 +371,9 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:43:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723391405107776799",
-     "views": 136,
-     "likes": 8,
-     "comments": 0,
+     "views": 223,
+     "likes": 12,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -621,10 +621,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 59,
+     "views": 60,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -720,8 +720,8 @@
   },
   "instagram": {
    "account": "@squirtleclip",
-   "followers": 34,
-   "updated": "2026-12-26T00:24:38Z",
+   "followers": 33,
+   "updated": "2026-12-26T00:34:38Z",
    "failing": false,
    "videos": [
     {
@@ -729,8 +729,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:40:49Z",
      "url": "https://www.instagram.com/reel/DhY-tmhhUUo/",
-     "views": 754,
-     "likes": 8,
+     "views": 1484,
+     "likes": 16,
      "comments": 1,
      "since_yesterday": null
     },
@@ -739,20 +739,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 12266,
+     "views": 12267,
      "likes": 325,
      "comments": 3,
-     "since_yesterday": 4990
+     "since_yesterday": 4991
     },
     {
      "title": "that ghast saw you way before you saw it 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11064,
+     "views": 11066,
      "likes": 365,
      "comments": 4,
-     "since_yesterday": 4759
+     "since_yesterday": 4761
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -769,10 +769,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26591,
+     "views": 26595,
      "likes": 1033,
      "comments": 6,
-     "since_yesterday": 8800
+     "since_yesterday": 8804
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -859,10 +859,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19685,
+     "views": 19688,
      "likes": 482,
      "comments": 0,
-     "since_yesterday": 271
+     "since_yesterday": 274
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1079,7 +1079,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 103,
-   "updated": "2026-12-26T00:24:38Z",
+   "updated": "2026-12-26T00:34:38Z",
    "failing": false,
    "videos": [
     {
@@ -1087,8 +1087,8 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 267,
-     "likes": 3,
+     "views": 422,
+     "likes": 4,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1097,20 +1097,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6467,
+     "views": 6496,
      "likes": 61,
      "comments": 1,
-     "since_yesterday": 6043
+     "since_yesterday": 6072
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7362,
+     "views": 7367,
      "likes": 101,
      "comments": 1,
-     "since_yesterday": 2051
+     "since_yesterday": 2056
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10196,
+     "views": 10202,
      "likes": 261,
      "comments": 2,
-     "since_yesterday": 4093
+     "since_yesterday": 4099
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1217,10 +1217,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8184,
+     "views": 8186,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 123
+     "since_yesterday": 125
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1591,19 +1591,19 @@
   {
    "date": "2026-12-25",
    "youtube": {
-    "views": 312747,
+    "views": 312986,
     "followers": 228
    },
    "tiktok": {
-    "views": 20825,
+    "views": 20913,
     "followers": 8
    },
    "instagram": {
-    "views": 219931,
-    "followers": 34
+    "views": 220671,
+    "followers": 33
    },
    "facebook": {
-    "views": 145630,
+    "views": 145827,
     "followers": 103
    }
   }
@@ -4227,29 +4227,6 @@
    ],
    "facebook": [
     109410,
-    1250,
-    74
-   ]
-  },
-  {
-   "t": "2026-12-24T00:34:17Z",
-   "youtube": [
-    221269,
-    2953,
-    157
-   ],
-   "tiktok": [
-    14101,
-    425,
-    4
-   ],
-   "instagram": [
-    163897,
-    2385,
-    19
-   ],
-   "facebook": [
-    109443,
     1250,
     74
    ]
@@ -10829,6 +10806,29 @@
    "facebook": [
     145630,
     1884,
+    103
+   ]
+  },
+  {
+   "t": "2026-12-26T00:34:38Z",
+   "youtube": [
+    312986,
+    4885,
+    228
+   ],
+   "tiktok": [
+    20913,
+    637,
+    8
+   ],
+   "instagram": [
+    220671,
+    4240,
+    33
+   ],
+   "facebook": [
+    145827,
+    1885,
     103
    ]
   }
