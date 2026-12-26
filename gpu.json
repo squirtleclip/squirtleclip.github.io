@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "film TNT and rarest mob",
+  "since": 1798326730,
+  "until": 1798327570
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "film TNT and rarest mob",
-   "minutes": 14.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 9,
-  "peak": 9,
-  "mem": 0.6,
+  "busy": 8,
+  "peak": 8,
+  "mem": 0.7,
   "total": 6.0,
   "since": 1798326641
  },
- "checked": 1798326726
+ "checked": 1798326730
 }
