@@ -1,19 +1,13 @@
 {
  "holder": null,
  "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "One More Turn draft 2, to the end (Jack: nobody else until done)",
-   "minutes": 270.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 11,
-  "peak": 17,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798255001
+  "since": 1798255181
  },
- "checked": 1798255181
+ "checked": 1798255231
 }
