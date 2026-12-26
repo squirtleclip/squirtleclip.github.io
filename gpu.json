@@ -1,22 +1,18 @@
 {
  "holder": {
   "who": "Iris Explains It",
-  "what": "short 12 shot f2",
+  "what": "short 12 shot c3",
   "since": 1798258265,
-  "until": 1798260144
+  "until": 1798260709
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 05 full size (29 parts left)",
-  "until": 1798260128
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 87,
-  "peak": 93,
-  "mem": 5.5,
+  "busy": 49,
+  "peak": 92,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798259468
+  "since": 1798259801
  },
- "checked": 1798259801
+ "checked": 1798259991
 }
