@@ -5,14 +5,18 @@
   "since": 1798258265,
   "until": 1798262196
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 05 full size (24 parts left)",
+  "until": 1798262198
+ },
  "queue": [],
  "use": {
-  "busy": 74,
-  "peak": 75,
-  "mem": 2.3,
+  "busy": 99,
+  "peak": 99,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798260881
+  "since": 1798261121
  },
- "checked": 1798261121
+ "checked": 1798261238
 }
