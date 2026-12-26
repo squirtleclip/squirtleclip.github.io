@@ -8,11 +8,11 @@
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 57,
-  "peak": 57,
-  "mem": 2.2,
+  "busy": 37,
+  "peak": 51,
+  "mem": 3.7,
   "total": 6.0,
-  "since": 1798329103
+  "since": 1798329161
  },
- "checked": 1798329161
+ "checked": 1798329521
 }
