@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "Rare drops filming",
-  "since": 1798267266,
-  "until": 1798272666
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 17 full size (1542 pictures left)",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 80,
-  "peak": 94,
-  "mem": 2.6,
+  "busy": 90,
+  "peak": 95,
+  "mem": 3.4,
   "total": 6.0,
-  "since": 1798267343
+  "since": 1798267721
  },
- "checked": 1798267721
+ "checked": 1798267869
 }
