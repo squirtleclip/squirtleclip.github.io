@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T15:00:43Z",
+ "checked": "2026-12-26T15:10:43Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 253,
-   "updated": "2026-12-26T15:00:43Z",
+   "followers": 254,
+   "updated": "2026-12-26T15:10:43Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 177,
-     "likes": 4,
+     "views": 216,
+     "likes": 5,
      "comments": 2,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 23335,
+     "views": 23460,
      "likes": 465,
      "comments": 7,
-     "since_yesterday": 15101
+     "since_yesterday": 15226
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 21277,
+     "views": 21327,
      "likes": 619,
      "comments": 4,
-     "since_yesterday": 5317
+     "since_yesterday": 5367
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3540,
-     "likes": 121,
+     "views": 3554,
+     "likes": 122,
      "comments": 0,
-     "since_yesterday": 251
+     "since_yesterday": 265
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 23987,
-     "likes": 315,
+     "views": 23998,
+     "likes": 314,
      "comments": 2,
-     "since_yesterday": 457
+     "since_yesterday": 468
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -373,7 +373,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T15:00:43Z",
+   "updated": "2026-12-26T15:10:43Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +381,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 3,
+     "views": 8,
      "likes": 0,
      "comments": 1,
      "since_yesterday": null
@@ -741,7 +741,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T15:00:43Z",
+   "updated": "2026-12-26T15:10:43Z",
    "failing": false,
    "videos": [
     {
@@ -749,7 +749,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 2,
+     "views": 78,
      "likes": 0,
      "comments": 1,
      "since_yesterday": null
@@ -759,10 +759,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:40:49Z",
      "url": "https://www.instagram.com/reel/DhY-tmhhUUo/",
-     "views": 2372,
+     "views": 2373,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 82
+     "since_yesterday": 83
     },
     {
      "title": "the polar bear was one health away 😭",
@@ -779,10 +779,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11147,
+     "views": 11148,
      "likes": 367,
      "comments": 4,
-     "since_yesterday": 54
+     "since_yesterday": 55
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -799,10 +799,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26827,
+     "views": 26830,
      "likes": 1041,
      "comments": 6,
-     "since_yesterday": 137
+     "since_yesterday": 140
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -889,10 +889,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19809,
+     "views": 19810,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 95
+     "since_yesterday": 96
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -969,10 +969,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41446,
-     "likes": 534,
+     "views": 41449,
+     "likes": 535,
      "comments": 0,
-     "since_yesterday": 61
+     "since_yesterday": 64
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1109,7 +1109,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 106,
-   "updated": "2026-12-26T15:00:43Z",
+   "updated": "2026-12-26T15:10:43Z",
    "failing": false,
    "videos": [
     {
@@ -1117,7 +1117,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 42,
+     "views": 87,
      "likes": 0,
      "comments": 1,
      "since_yesterday": null
@@ -1127,20 +1127,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4898,
+     "views": 4899,
      "likes": 56,
      "comments": 1,
-     "since_yesterday": 369
+     "since_yesterday": 370
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6920,
+     "views": 6921,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 174
+     "since_yesterday": 175
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10760,
+     "views": 10768,
      "likes": 287,
      "comments": 2,
-     "since_yesterday": 316
+     "since_yesterday": 324
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1207,10 +1207,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5112,
+     "views": 5113,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1257,10 +1257,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8216,
+     "views": 8218,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 20
+     "since_yesterday": 22
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T17:43:12Z",
      "url": "https://www.facebook.com/reel/2362804331146739/",
-     "views": 5039,
+     "views": 5040,
      "likes": 104,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -1337,10 +1337,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5152,
+     "views": 5153,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 19
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1650,19 +1650,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 345215,
-    "followers": 253
+    "views": 345454,
+    "followers": 254
    },
    "tiktok": {
-    "views": 21215,
+    "views": 21220,
     "followers": 8
    },
    "instagram": {
-    "views": 222230,
+    "views": 222315,
     "followers": 33
    },
    "facebook": {
-    "views": 151950,
+    "views": 152010,
     "followers": 106
    }
   }
@@ -11209,6 +11209,29 @@
    ],
    "facebook": [
     151950,
+    1982,
+    106
+   ]
+  },
+  {
+   "t": "2026-12-26T15:10:43Z",
+   "youtube": [
+    345454,
+    5433,
+    254
+   ],
+   "tiktok": [
+    21220,
+    650,
+    8
+   ],
+   "instagram": [
+    222315,
+    4265,
+    33
+   ],
+   "facebook": [
+    152010,
     1982,
     106
    ]
