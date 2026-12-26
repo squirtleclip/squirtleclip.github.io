@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 06 preview s09b",
-  "since": 1798326253,
-  "until": 1798328053
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "TNT and rarest mob camera previews",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 38,
-  "peak": 38,
-  "mem": 1.4,
+  "busy": 47,
+  "peak": 69,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798326247
+  "since": 1798326253
  },
- "checked": 1798326253
+ "checked": 1798326329
 }
