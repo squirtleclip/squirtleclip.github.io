@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T18:13:59Z",
+ "checked": "2026-12-26T18:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 53,
-   "updated": "2026-12-26T18:13:59Z",
+   "updated": "2026-12-26T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1023,
+     "views": 1030,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1543,
+     "views": 1544,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 353
+     "since_yesterday": 354
     },
     {
      "title": "You Are Here",
@@ -63,10 +63,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1329,
+     "views": 1328,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -93,10 +93,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1488,
+     "views": 1486,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 5
     },
     {
      "title": "I Found a Well Behind My House",
@@ -133,10 +133,10 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/trnrFDe7cx8",
-     "views": 1469,
+     "views": 1468,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "He Only Stands There When It Rains",
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T18:12:57Z",
+   "updated": "2026-12-26T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2142,
+     "views": 2148,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 677
+     "since_yesterday": 683
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T18:12:57Z",
+   "updated": "2026-12-26T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3254,
+     "views": 3256,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-26T18:12:57Z",
+   "updated": "2026-12-26T18:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -637,10 +637,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6595,
+     "views": 6596,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -871,19 +871,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21395,
+    "views": 21399,
     "followers": 53
    },
    "tiktok": {
-    "views": 4496,
+    "views": 4502,
     "followers": 6
    },
    "instagram": {
-    "views": 34347,
+    "views": 34349,
     "followers": 24
    },
    "facebook": {
-    "views": 33003,
+    "views": 33004,
     "followers": 39
    }
   }
@@ -3853,29 +3853,6 @@
    "facebook": [
     29576,
     261,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T18:23:52Z",
-   "youtube": [
-    18725,
-    276,
-    47
-   ],
-   "tiktok": [
-    2103,
-    118,
-    1
-   ],
-   "instagram": [
-    27427,
-    913,
-    20
-   ],
-   "facebook": [
-    29588,
-    262,
     33
    ]
   },
@@ -7118,6 +7095,29 @@
    ],
    "facebook": [
     33003,
+    314,
+    39
+   ]
+  },
+  {
+   "t": "2026-12-26T18:22:57Z",
+   "youtube": [
+    21399,
+    327,
+    53
+   ],
+   "tiktok": [
+    4502,
+    173,
+    6
+   ],
+   "instagram": [
+    34349,
+    1147,
+    24
+   ],
+   "facebook": [
+    33004,
     314,
     39
    ]
