@@ -5,18 +5,14 @@
   "since": 1798315089,
   "until": 1798316229
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "refilm vindicator round",
-  "until": 1798315708
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 30,
-  "peak": 30,
-  "mem": 1.5,
+  "busy": 40,
+  "peak": 40,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798315083
+  "since": 1798315090
  },
- "checked": 1798315090
+ "checked": 1798315099
 }
