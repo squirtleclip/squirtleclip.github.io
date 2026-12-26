@@ -5,18 +5,14 @@
   "since": 1798255247,
   "until": 1798257047
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "lighthouse test stills",
-  "until": 1798255858
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 18,
-  "peak": 18,
+  "busy": 12,
+  "peak": 12,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798255248
+  "since": 1798255258
  },
- "checked": 1798255258
+ "checked": 1798255318
 }
