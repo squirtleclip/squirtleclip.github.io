@@ -5,13 +5,12 @@
   "since": 1798298450,
   "until": 1798315135
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "refilm vindicator round",
+  "until": 1798315708
+ },
  "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "refilm vindicator round",
-   "minutes": 12.0
-  },
   {
    "who": "Lantern Legends",
    "what": "Short 18 full size (1958 pictures left)",
@@ -19,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 99,
-  "peak": 100,
-  "mem": 4.1,
+  "busy": 93,
+  "peak": 93,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798314641
+  "since": 1798314981
  },
- "checked": 1798314981
+ "checked": 1798314989
 }
