@@ -5,14 +5,18 @@
   "since": 1798254538,
   "until": 1798258138
  },
- "guest": null,
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "12-coins test pictures",
+  "until": 1798255378
+ },
  "queue": [],
  "use": {
-  "busy": 29,
-  "peak": 43,
-  "mem": 1.4,
+  "busy": 34,
+  "peak": 34,
+  "mem": 1.1,
   "total": 6.0,
-  "since": 1798254555
+  "since": 1798254652
  },
- "checked": 1798254652
+ "checked": 1798254658
 }
