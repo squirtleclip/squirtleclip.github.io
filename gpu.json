@@ -3,7 +3,7 @@
   "who": "Iris Explains It",
   "what": "short 13 shot m2_r",
   "since": 1798298450,
-  "until": 1798301822
+  "until": 1798301475
  },
  "guest": {
   "who": "Squirtle Clips",
@@ -12,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 91,
-  "peak": 98,
-  "mem": 2.9,
+  "busy": 92,
+  "peak": 99,
+  "mem": 3.7,
   "total": 6.0,
-  "since": 1798300547
+  "since": 1798300721
  },
- "checked": 1798300721
+ "checked": 1798301081
 }
