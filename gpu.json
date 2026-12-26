@@ -1,9 +1,9 @@
 {
  "holder": {
   "who": "Iris Explains It",
-  "what": "short 12 shot f10",
+  "what": "short 12 shot p10",
   "since": 1798258265,
-  "until": 1798264940
+  "until": 1798266259
  },
  "guest": {
   "who": "Lantern Legends",
@@ -12,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.6,
+  "busy": 92,
+  "peak": 92,
+  "mem": 4.0,
   "total": 6.0,
-  "since": 1798264471
+  "since": 1798264491
  },
- "checked": 1798264491
+ "checked": 1798264601
 }
