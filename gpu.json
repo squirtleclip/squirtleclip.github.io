@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Iris Explains It",
-  "what": "12-coins test pictures",
-  "until": 1798255698
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -14,10 +10,10 @@
  ],
  "use": {
   "busy": 11,
-  "peak": 11,
+  "peak": 17,
   "mem": 0.8,
   "total": 6.0,
   "since": 1798255001
  },
- "checked": 1798255124
+ "checked": 1798255181
 }
