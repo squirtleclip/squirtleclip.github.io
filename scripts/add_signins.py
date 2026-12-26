@@ -4,7 +4,7 @@ import json
 import os
 import pathlib
 
-ALLOWED = ("iris_meta", "iris_tiktok", "rue_meta", "rue_tiktok")
+ALLOWED = ("iris_meta", "iris_tiktok", "rue_meta", "rue_tiktok", "nyh_meta", "nyh_tiktok")
 
 
 def main():
