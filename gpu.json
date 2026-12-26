@@ -5,14 +5,18 @@
   "since": 1798267895,
   "until": 1798270595
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "Rare drops camera check",
+  "until": 1798269019
+ },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 5.0,
+  "busy": 98,
+  "peak": 98,
+  "mem": 3.4,
   "total": 6.0,
-  "since": 1798268201
+  "since": 1798268388
  },
- "checked": 1798268388
+ "checked": 1798268419
 }
