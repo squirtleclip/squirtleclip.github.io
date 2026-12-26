@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "TNT fact test and camera previews",
-  "since": 1798323520,
-  "until": 1798325320
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 18 full size (496 pictures left)",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 71,
-  "peak": 83,
-  "mem": 3.1,
+  "busy": 84,
+  "peak": 84,
+  "mem": 3.8,
   "total": 6.0,
-  "since": 1798323764
+  "since": 1798324121
  },
- "checked": 1798324121
+ "checked": 1798324203
 }
