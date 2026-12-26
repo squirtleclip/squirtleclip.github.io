@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "Rare drops filming",
+  "since": 1798267266,
+  "until": 1798272666
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 12 shot h11",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 100,
-  "mem": 3.4,
+  "busy": 72,
+  "peak": 72,
+  "mem": 2.7,
   "total": 6.0,
-  "since": 1798266881
+  "since": 1798267248
  },
- "checked": 1798267248
+ "checked": 1798267266
 }
