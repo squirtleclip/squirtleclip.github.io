@@ -1093,6 +1093,10 @@ def extra_fetch(who):
             jobs["instagram"] = lambda: ig_fetch(cfg, {"meta": m})
     hist = load(history, {"days": {}})
     today, stamp = dt.date.today().isoformat(), dt.datetime.now().isoformat(timespec="seconds")
+    for d, plats in load(HERE / "seeds.json", {}).get(who, {}).items():   # numbers counted by hand before a site was connected
+        for plat, snapshot in plats.items():
+            if d < today and plat not in hist["days"].get(d, {}):
+                hist["days"].setdefault(d, {})[plat] = snapshot
     day, status = hist["days"].get(today, {}), hist.setdefault("status", {})
     for plat, fn in jobs.items():
         st = status.setdefault(plat, {})
