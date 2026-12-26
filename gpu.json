@@ -10,13 +10,19 @@
   "what": "Rare drops previews 3",
   "until": 1798259537
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "short 12 shot f2",
+   "minutes": 29.0
+  }
+ ],
  "use": {
-  "busy": 67,
-  "peak": 100,
-  "mem": 3.7,
+  "busy": 92,
+  "peak": 96,
+  "mem": 5.1,
   "total": 6.0,
-  "since": 1798257401
+  "since": 1798257738
  },
- "checked": 1798257738
+ "checked": 1798258122
 }
