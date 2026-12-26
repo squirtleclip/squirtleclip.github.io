@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T22:02:57Z",
+ "checked": "2026-12-26T22:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 53,
-   "updated": "2026-12-26T22:02:57Z",
+   "updated": "2026-12-26T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1248,
+     "views": 1259,
      "likes": 20,
      "comments": 0,
      "since_yesterday": null
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T22:02:57Z",
+   "updated": "2026-12-26T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2254,
+     "views": 2257,
      "likes": 52,
      "comments": 0,
-     "since_yesterday": 789
+     "since_yesterday": 792
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T22:02:57Z",
+   "updated": "2026-12-26T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3317,
+     "views": 3337,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -538,8 +538,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 40,
-   "updated": "2026-12-26T22:02:57Z",
+   "followers": 41,
+   "updated": "2026-12-26T22:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -547,8 +547,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 359,
-     "likes": 6,
+     "views": 365,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -871,20 +871,20 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21620,
+    "views": 21631,
     "followers": 53
    },
    "tiktok": {
-    "views": 4619,
+    "views": 4622,
     "followers": 6
    },
    "instagram": {
-    "views": 34413,
+    "views": 34433,
     "followers": 24
    },
    "facebook": {
-    "views": 33088,
-    "followers": 40
+    "views": 33094,
+    "followers": 41
    }
   }
  ],
@@ -3944,29 +3944,6 @@
    ],
    "facebook": [
     29776,
-    265,
-    34
-   ]
-  },
-  {
-   "t": "2026-12-24T22:22:57Z",
-   "youtube": [
-    19059,
-    275,
-    47
-   ],
-   "tiktok": [
-    2178,
-    123,
-    1
-   ],
-   "instagram": [
-    28839,
-    973,
-    22
-   ],
-   "facebook": [
-    29780,
     265,
     34
    ]
@@ -7212,6 +7189,29 @@
     33088,
     318,
     40
+   ]
+  },
+  {
+   "t": "2026-12-26T22:22:57Z",
+   "youtube": [
+    21631,
+    328,
+    53
+   ],
+   "tiktok": [
+    4622,
+    177,
+    6
+   ],
+   "instagram": [
+    34433,
+    1146,
+    24
+   ],
+   "facebook": [
+    33094,
+    319,
+    41
    ]
   }
  ]
