@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T18:22:57Z",
+ "checked": "2026-12-26T18:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 53,
-   "updated": "2026-12-26T18:22:57Z",
+   "updated": "2026-12-26T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1030,
+     "views": 1050,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T18:22:57Z",
+   "updated": "2026-12-26T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2148,
+     "views": 2167,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 683
+     "since_yesterday": 702
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,10 +321,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 267,
+     "views": 269,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 20
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T18:22:57Z",
+   "updated": "2026-12-26T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3256,
+     "views": 3259,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-26T18:22:57Z",
+   "updated": "2026-12-26T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -547,7 +547,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 279,
+     "views": 280,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -871,19 +871,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21399,
+    "views": 21419,
     "followers": 53
    },
    "tiktok": {
-    "views": 4502,
+    "views": 4523,
     "followers": 6
    },
    "instagram": {
-    "views": 34349,
+    "views": 34352,
     "followers": 24
    },
    "facebook": {
-    "views": 33004,
+    "views": 33005,
     "followers": 39
    }
   }
@@ -3853,29 +3853,6 @@
    "facebook": [
     29576,
     261,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T18:42:57Z",
-   "youtube": [
-    18726,
-    276,
-    47
-   ],
-   "tiktok": [
-    2109,
-    118,
-    1
-   ],
-   "instagram": [
-    28201,
-    952,
-    21
-   ],
-   "facebook": [
-    29603,
-    262,
     33
    ]
   },
@@ -7118,6 +7095,29 @@
    ],
    "facebook": [
     33004,
+    314,
+    39
+   ]
+  },
+  {
+   "t": "2026-12-26T18:42:57Z",
+   "youtube": [
+    21419,
+    327,
+    53
+   ],
+   "tiktok": [
+    4523,
+    173,
+    6
+   ],
+   "instagram": [
+    34352,
+    1147,
+    24
+   ],
+   "facebook": [
+    33005,
     314,
     39
    ]
