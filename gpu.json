@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "rarest mob full size A",
-  "since": 1798328204,
-  "until": 1798329884
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 14,
+  "busy": 15,
   "peak": 16,
   "mem": 0.5,
   "total": 6.0,
   "since": 1798327954
  },
- "checked": 1798328204
+ "checked": 1798328201
 }
