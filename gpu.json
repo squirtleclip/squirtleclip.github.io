@@ -3,20 +3,16 @@
   "who": "Iris Explains It",
   "what": "short 13 shot s6",
   "since": 1798298450,
-  "until": 1798308774
+  "until": 1798310999
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 06 preview s02a s02b",
-  "until": 1798307996
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 5.3,
+  "busy": 100,
+  "peak": 100,
+  "mem": 5.1,
   "total": 6.0,
-  "since": 1798307096
+  "since": 1798307203
  },
- "checked": 1798307203
+ "checked": 1798309813
 }
