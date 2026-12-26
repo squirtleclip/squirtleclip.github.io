@@ -3,16 +3,16 @@
   "who": "Iris Explains It",
   "what": "short 13 shot m3_r",
   "since": 1798298450,
-  "until": 1798303391
+  "until": 1798303325
  },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 80,
-  "peak": 89,
-  "mem": 2.6,
+  "busy": 70,
+  "peak": 70,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798302041
+  "since": 1798302403
  },
- "checked": 1798302403
+ "checked": 1798302523
 }
