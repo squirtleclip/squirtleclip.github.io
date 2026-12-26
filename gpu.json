@@ -5,18 +5,14 @@
   "since": 1798258265,
   "until": 1798260005
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "Rare drops previews 3",
-  "until": 1798259537
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 6,
-  "peak": 6,
-  "mem": 1.5,
+  "busy": 88,
+  "peak": 98,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798258255
+  "since": 1798258265
  },
- "checked": 1798258265
+ "checked": 1798258388
 }
