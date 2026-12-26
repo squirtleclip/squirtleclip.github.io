@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 13 shot r9",
+  "since": 1798317117,
+  "until": 1798318437
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 18 full size (1939 pictures left)",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 38,
-  "peak": 38,
-  "mem": 1.8,
+  "busy": 77,
+  "peak": 77,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798317053
+  "since": 1798317117
  },
- "checked": 1798317117
+ "checked": 1798317161
 }
