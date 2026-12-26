@@ -5,18 +5,20 @@
   "since": 1798267266,
   "until": 1798272666
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "short 12 shot h11",
-  "until": 1798268034
- },
- "queue": [],
+ "guest": null,
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 17 full size (1542 pictures left)",
+   "minutes": 19.0
+  }
+ ],
  "use": {
-  "busy": 72,
-  "peak": 72,
-  "mem": 2.7,
+  "busy": 12,
+  "peak": 12,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798267248
+  "since": 1798267266
  },
- "checked": 1798267266
+ "checked": 1798267338
 }
