@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "refilm and export vindicator round 2",
-  "since": 1798319533,
-  "until": 1798320133
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 18 full size (1645 pictures left)",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 88,
-  "peak": 88,
-  "mem": 1.9,
+  "busy": 59,
+  "peak": 74,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798319528
+  "since": 1798319533
  },
- "checked": 1798319533
+ "checked": 1798319813
 }
