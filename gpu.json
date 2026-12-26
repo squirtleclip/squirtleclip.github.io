@@ -5,18 +5,14 @@
   "since": 1798254538,
   "until": 1798258138
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 05 test frames round 3",
-  "until": 1798255155
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 16,
-  "peak": 16,
-  "mem": 0.9,
+  "busy": 29,
+  "peak": 43,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798254538
+  "since": 1798254555
  },
- "checked": 1798254555
+ "checked": 1798254652
 }
