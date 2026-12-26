@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T20:01:57Z",
+ "checked": "2026-12-26T20:11:56Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 251,
-   "updated": "2026-12-26T20:01:57Z",
+   "updated": "2026-12-26T20:11:56Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1109,
-     "likes": 36,
+     "views": 1117,
+     "likes": 37,
      "comments": 2,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 25372,
+     "views": 25400,
      "likes": 472,
      "comments": 7,
-     "since_yesterday": 17138
+     "since_yesterday": 17166
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 22096,
+     "views": 22104,
      "likes": 621,
      "comments": 4,
-     "since_yesterday": 6136
+     "since_yesterday": 6144
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -373,7 +373,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T20:01:57Z",
+   "updated": "2026-12-26T20:11:56Z",
    "failing": false,
    "videos": [
     {
@@ -381,7 +381,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 328,
+     "views": 334,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -401,10 +401,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5132,
+     "views": 5133,
      "likes": 122,
      "comments": 3,
-     "since_yesterday": 37
+     "since_yesterday": 38
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -741,7 +741,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T20:01:57Z",
+   "updated": "2026-12-26T20:11:56Z",
    "failing": false,
    "videos": [
     {
@@ -749,7 +749,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3217,
+     "views": 3218,
      "likes": 63,
      "comments": 2,
      "since_yesterday": null
@@ -759,30 +759,30 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:40:49Z",
      "url": "https://www.instagram.com/reel/DhY-tmhhUUo/",
-     "views": 2389,
+     "views": 2391,
      "likes": 30,
      "comments": 2,
-     "since_yesterday": 99
+     "since_yesterday": 101
     },
     {
      "title": "the polar bear was one health away 😭",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 12389,
+     "views": 12390,
      "likes": 326,
      "comments": 3,
-     "since_yesterday": 58
+     "since_yesterday": 59
     },
     {
      "title": "that ghast saw you way before you saw it 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11176,
+     "views": 11177,
      "likes": 367,
      "comments": 4,
-     "since_yesterday": 83
+     "since_yesterday": 84
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -889,10 +889,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19852,
+     "views": 19855,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 138
+     "since_yesterday": 141
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1109,7 +1109,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 110,
-   "updated": "2026-12-26T20:01:57Z",
+   "updated": "2026-12-26T20:11:56Z",
    "failing": false,
    "videos": [
     {
@@ -1117,8 +1117,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 3192,
-     "likes": 44,
+     "views": 3325,
+     "likes": 48,
      "comments": 2,
      "since_yesterday": null
     },
@@ -1127,10 +1127,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4936,
+     "views": 4937,
      "likes": 57,
      "comments": 1,
-     "since_yesterday": 407
+     "since_yesterday": 408
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1167,20 +1167,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10936,
+     "views": 10938,
      "likes": 293,
      "comments": 2,
-     "since_yesterday": 492
+     "since_yesterday": 494
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5508,
+     "views": 5509,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 39
+     "since_yesterday": 40
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1207,10 +1207,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5115,
+     "views": 5117,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 16
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1247,10 +1247,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7275,
+     "views": 7277,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 26
+     "since_yesterday": 28
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1650,19 +1650,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 349696,
+    "views": 349740,
     "followers": 251
    },
    "tiktok": {
-    "views": 21573,
+    "views": 21580,
     "followers": 8
    },
    "instagram": {
-    "views": 225654,
+    "views": 225662,
     "followers": 33
    },
    "facebook": {
-    "views": 155436,
+    "views": 155577,
     "followers": 110
    }
   }
@@ -11325,6 +11325,29 @@
    "facebook": [
     155436,
     2033,
+    110
+   ]
+  },
+  {
+   "t": "2026-12-26T20:11:56Z",
+   "youtube": [
+    349740,
+    5479,
+    251
+   ],
+   "tiktok": [
+    21580,
+    669,
+    8
+   ],
+   "instagram": [
+    225662,
+    4332,
+    33
+   ],
+   "facebook": [
+    155577,
+    2037,
     110
    ]
   }
