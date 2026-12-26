@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "cafe test stills",
-  "since": 1798324215,
-  "until": 1798324695
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 18 full size (496 pictures left)",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 99,
+  "busy": 95,
   "peak": 100,
-  "mem": 4.6,
+  "mem": 3.5,
   "total": 6.0,
-  "since": 1798324215
+  "since": 1798324361
  },
- "checked": 1798324361
+ "checked": 1798324605
 }
