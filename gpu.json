@@ -3,16 +3,16 @@
   "who": "Iris Explains It",
   "what": "short 12 shot c4",
   "since": 1798258265,
-  "until": 1798262004
+  "until": 1798262100
  },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 91,
-  "peak": 97,
-  "mem": 3.8,
+  "busy": 74,
+  "peak": 80,
+  "mem": 2.2,
   "total": 6.0,
-  "since": 1798260281
+  "since": 1798260546
  },
- "checked": 1798260546
+ "checked": 1798260881
 }
