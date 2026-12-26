@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 17 full size (910 pictures left)",
-  "since": 1798272379,
-  "until": 1798273519
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 84,
-  "peak": 93,
-  "mem": 1.7,
+  "busy": 65,
+  "peak": 96,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798272762
+  "since": 1798273121
  },
- "checked": 1798273121
+ "checked": 1798273420
 }
