@@ -10,13 +10,19 @@
   "what": "12-coins test pictures",
   "until": 1798255698
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "One More Turn draft 2, to the end (Jack: nobody else until done)",
+   "minutes": 270.0
+  }
+ ],
  "use": {
-  "busy": 32,
+  "busy": 30,
   "peak": 32,
-  "mem": 1.3,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798254853
+  "since": 1798254858
  },
- "checked": 1798254858
+ "checked": 1798255001
 }
