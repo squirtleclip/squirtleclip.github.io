@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T03:02:57Z",
+ "checked": "2026-12-26T03:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 3,
-   "updated": "2026-12-26T03:02:57Z",
+   "updated": "2026-12-26T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,10 +171,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 1404,
+     "views": 1414,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 1266
+     "since_yesterday": 1276
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,7 +321,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T03:02:57Z",
+   "updated": "2026-12-26T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -479,7 +479,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 37,
-   "updated": "2026-12-26T03:02:57Z",
+   "updated": "2026-12-26T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -776,7 +776,7 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 3562,
+    "views": 3572,
     "followers": 3
    },
    "instagram": {
@@ -3500,29 +3500,6 @@
    ],
    "facebook": [
     29355,
-    255,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T03:22:57Z",
-   "youtube": [
-    17686,
-    257,
-    42
-   ],
-   "tiktok": [
-    2077,
-    117,
-    0
-   ],
-   "instagram": [
-    25752,
-    876,
-    19
-   ],
-   "facebook": [
-    29370,
     255,
     33
    ]
@@ -6480,6 +6457,29 @@
    ],
    "tiktok": [
     3562,
+    154,
+    3
+   ],
+   "instagram": [
+    29212,
+    983,
+    23
+   ],
+   "facebook": [
+    32463,
+    309,
+    37
+   ]
+  },
+  {
+   "t": "2026-12-26T03:22:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    3572,
     154,
     3
    ],
