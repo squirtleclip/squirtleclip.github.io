@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T23:11:57Z",
+ "checked": "2026-12-26T23:21:56Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 253,
-   "updated": "2026-12-26T23:11:57Z",
+   "followers": 254,
+   "updated": "2026-12-26T23:21:56Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 1035,
-     "likes": 33,
+     "views": 1081,
+     "likes": 41,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,7 +23,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1552,
+     "views": 1558,
      "likes": 47,
      "comments": 2,
      "since_yesterday": null
@@ -53,10 +53,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 43303,
+     "views": 43332,
      "likes": 915,
      "comments": 3,
-     "since_yesterday": 217
+     "since_yesterday": 246
     },
     {
      "title": "Which Minecraft Villager Makes You Rich First?",
@@ -73,10 +73,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3843,
+     "views": 3848,
      "likes": 128,
      "comments": 0,
-     "since_yesterday": 554
+     "since_yesterday": 559
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -383,7 +383,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T23:11:57Z",
+   "updated": "2026-12-26T23:21:56Z",
    "failing": false,
    "videos": [
     {
@@ -391,7 +391,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 322,
+     "views": 338,
      "likes": 21,
      "comments": 1,
      "since_yesterday": null
@@ -401,7 +401,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 371,
+     "views": 373,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -421,10 +421,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5138,
+     "views": 5139,
      "likes": 122,
      "comments": 3,
-     "since_yesterday": 43
+     "since_yesterday": 44
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -441,10 +441,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:18:57Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722921251014053151",
-     "views": 328,
+     "views": 329,
      "likes": 12,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "gave my fox a sword and now i have no chickens every pet in minecraft has its own power an",
@@ -651,20 +651,20 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 68,
+     "views": 69,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 65,
+     "views": 66,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -761,7 +761,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-26T23:11:57Z",
+   "updated": "2026-12-26T23:21:56Z",
    "failing": false,
    "videos": [
     {
@@ -769,8 +769,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 2450,
-     "likes": 34,
+     "views": 2534,
+     "likes": 35,
      "comments": 1,
      "since_yesterday": null
     },
@@ -779,7 +779,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3290,
+     "views": 3300,
      "likes": 63,
      "comments": 2,
      "since_yesterday": null
@@ -800,7 +800,7 @@
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
      "views": 12393,
-     "likes": 326,
+     "likes": 327,
      "comments": 3,
      "since_yesterday": 62
     },
@@ -809,10 +809,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11186,
+     "views": 11188,
      "likes": 368,
      "comments": 4,
-     "since_yesterday": 93
+     "since_yesterday": 95
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -829,10 +829,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26911,
+     "views": 26912,
      "likes": 1043,
      "comments": 6,
-     "since_yesterday": 221
+     "since_yesterday": 222
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -919,10 +919,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19875,
+     "views": 19877,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 161
+     "since_yesterday": 163
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1139,7 +1139,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 112,
-   "updated": "2026-12-26T23:11:57Z",
+   "updated": "2026-12-26T23:21:56Z",
    "failing": false,
    "videos": [
     {
@@ -1147,7 +1147,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 506,
+     "views": 598,
      "likes": 5,
      "comments": 1,
      "since_yesterday": null
@@ -1157,7 +1157,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4663,
+     "views": 4668,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1167,50 +1167,50 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4953,
+     "views": 4954,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 424
+     "since_yesterday": 425
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6953,
+     "views": 6954,
      "likes": 70,
      "comments": 1,
-     "since_yesterday": 207
+     "since_yesterday": 208
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7763,
+     "views": 7765,
      "likes": 109,
      "comments": 1,
-     "since_yesterday": 205
+     "since_yesterday": 207
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 5137,
+     "views": 5138,
      "likes": 120,
      "comments": 5,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11025,
+     "views": 11029,
      "likes": 295,
      "comments": 2,
-     "since_yesterday": 581
+     "since_yesterday": 585
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1690,19 +1690,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 351964,
-    "followers": 253
+    "views": 352050,
+    "followers": 254
    },
    "tiktok": {
-    "views": 21960,
+    "views": 21982,
     "followers": 8
    },
    "instagram": {
-    "views": 228278,
+    "views": 228377,
     "followers": 34
    },
    "facebook": {
-    "views": 157616,
+    "views": 157722,
     "followers": 112
    }
   }
@@ -4856,29 +4856,6 @@
    "facebook": [
     124447,
     1536,
-    87
-   ]
-  },
-  {
-   "t": "2026-12-24T23:18:15Z",
-   "youtube": [
-    253186,
-    3405,
-    171
-   ],
-   "tiktok": [
-    15316,
-    497,
-    6
-   ],
-   "instagram": [
-    184647,
-    3048,
-    25
-   ],
-   "facebook": [
-    124852,
-    1545,
     87
    ]
   },
@@ -11456,6 +11433,29 @@
    ],
    "facebook": [
     157616,
+    2074,
+    112
+   ]
+  },
+  {
+   "t": "2026-12-26T23:21:56Z",
+   "youtube": [
+    352050,
+    5534,
+    254
+   ],
+   "tiktok": [
+    21982,
+    691,
+    8
+   ],
+   "instagram": [
+    228377,
+    4370,
+    34
+   ],
+   "facebook": [
+    157722,
     2074,
     112
    ]
