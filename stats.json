@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-26T16:20:42Z",
+ "checked": "2026-12-26T16:30:42Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 253,
-   "updated": "2026-12-26T16:20:42Z",
+   "updated": "2026-12-26T16:30:42Z",
    "failing": false,
    "videos": [
     {
@@ -23,20 +23,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 24180,
-     "likes": 468,
+     "views": 24286,
+     "likes": 469,
      "comments": 7,
-     "since_yesterday": 15946
+     "since_yesterday": 16052
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 21611,
+     "views": 21633,
      "likes": 620,
      "comments": 4,
-     "since_yesterday": 5651
+     "since_yesterday": 5673
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3632,
+     "views": 3638,
      "likes": 124,
      "comments": 0,
-     "since_yesterday": 343
+     "since_yesterday": 349
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 24015,
+     "views": 24046,
      "likes": 314,
      "comments": 2,
-     "since_yesterday": 485
+     "since_yesterday": 516
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -373,7 +373,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-26T16:20:42Z",
+   "updated": "2026-12-26T16:30:42Z",
    "failing": false,
    "videos": [
     {
@@ -381,8 +381,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 104,
-     "likes": 3,
+     "views": 117,
+     "likes": 5,
      "comments": 1,
      "since_yesterday": null
     },
@@ -641,10 +641,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T16:43:09Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721056573287664927",
-     "views": 61,
+     "views": 62,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -741,7 +741,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 33,
-   "updated": "2026-12-26T16:20:42Z",
+   "updated": "2026-12-26T16:30:42Z",
    "failing": false,
    "videos": [
     {
@@ -749,8 +749,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 2204,
-     "likes": 48,
+     "views": 2306,
+     "likes": 50,
      "comments": 2,
      "since_yesterday": null
     },
@@ -759,10 +759,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:40:49Z",
      "url": "https://www.instagram.com/reel/DhY-tmhhUUo/",
-     "views": 2379,
+     "views": 2380,
      "likes": 29,
      "comments": 2,
-     "since_yesterday": 89
+     "since_yesterday": 90
     },
     {
      "title": "the polar bear was one health away 😭",
@@ -799,20 +799,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26841,
-     "likes": 1041,
+     "views": 26844,
+     "likes": 1042,
      "comments": 6,
-     "since_yesterday": 151
+     "since_yesterday": 154
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1836,
+     "views": 1837,
      "likes": 49,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -889,10 +889,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19819,
+     "views": 19825,
      "likes": 483,
      "comments": 0,
-     "since_yesterday": 105
+     "since_yesterday": 111
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1109,7 +1109,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 107,
-   "updated": "2026-12-26T16:20:42Z",
+   "updated": "2026-12-26T16:30:42Z",
    "failing": false,
    "videos": [
     {
@@ -1117,7 +1117,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 725,
+     "views": 780,
      "likes": 4,
      "comments": 2,
      "since_yesterday": null
@@ -1127,30 +1127,30 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4907,
+     "views": 4908,
      "likes": 57,
      "comments": 1,
-     "since_yesterday": 378
+     "since_yesterday": 379
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6928,
+     "views": 6933,
      "likes": 68,
      "comments": 1,
-     "since_yesterday": 182
+     "since_yesterday": 187
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7715,
+     "views": 7716,
      "likes": 108,
      "comments": 1,
-     "since_yesterday": 157
+     "since_yesterday": 158
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1167,10 +1167,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 10825,
+     "views": 10830,
      "likes": 288,
      "comments": 2,
-     "since_yesterday": 381
+     "since_yesterday": 386
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1337,10 +1337,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5155,
+     "views": 5157,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 23
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1650,19 +1650,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 347245,
+    "views": 347410,
     "followers": 253
    },
    "tiktok": {
-    "views": 21321,
+    "views": 21335,
     "followers": 8
    },
    "instagram": {
-    "views": 224499,
+    "views": 224612,
     "followers": 33
    },
    "facebook": {
-    "views": 152744,
+    "views": 152813,
     "followers": 107
    }
   }
@@ -4654,29 +4654,6 @@
    ],
    "facebook": [
     114927,
-    1320,
-    77
-   ]
-  },
-  {
-   "t": "2026-12-24T16:27:24Z",
-   "youtube": [
-    241330,
-    3217,
-    165
-   ],
-   "tiktok": [
-    14521,
-    451,
-    4
-   ],
-   "instagram": [
-    168540,
-    2498,
-    20
-   ],
-   "facebook": [
-    115007,
     1320,
     77
    ]
@@ -11255,6 +11232,29 @@
    ],
    "facebook": [
     152744,
+    1988,
+    107
+   ]
+  },
+  {
+   "t": "2026-12-26T16:30:42Z",
+   "youtube": [
+    347410,
+    5468,
+    253
+   ],
+   "tiktok": [
+    21335,
+    655,
+    8
+   ],
+   "instagram": [
+    224612,
+    4317,
+    33
+   ],
+   "facebook": [
+    152813,
     1988,
     107
    ]
