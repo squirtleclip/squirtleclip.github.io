@@ -1,6 +1,6 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T15:42:57Z",
+ "checked": "2026-12-26T16:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
@@ -163,7 +163,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T15:42:57Z",
+   "updated": "2026-12-26T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -171,7 +171,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723618725877894413",
-     "views": 79,
+     "views": 80,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -191,10 +191,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2024,
+     "views": 2047,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 559
+     "since_yesterday": 582
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,7 +341,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 23,
-   "updated": "2026-12-26T15:42:57Z",
+   "updated": "2026-12-26T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -349,8 +349,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 1827,
-     "likes": 42,
+     "views": 2508,
+     "likes": 60,
      "comments": 0,
      "since_yesterday": null
     },
@@ -359,10 +359,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1796,
+     "views": 1798,
      "likes": 91,
      "comments": 0,
-     "since_yesterday": 1169
+     "since_yesterday": 1171
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -389,10 +389,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2328,
+     "views": 2329,
      "likes": 45,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -519,7 +519,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 38,
-   "updated": "2026-12-26T15:42:57Z",
+   "updated": "2026-12-26T16:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -527,7 +527,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 255,
+     "views": 261,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -855,15 +855,15 @@
     "followers": 47
    },
    "tiktok": {
-    "views": 4369,
+    "views": 4393,
     "followers": 6
    },
    "instagram": {
-    "views": 32862,
+    "views": 33546,
     "followers": 23
    },
    "facebook": {
-    "views": 32978,
+    "views": 32984,
     "followers": 38
    }
   }
@@ -7006,6 +7006,29 @@
    ],
    "facebook": [
     32978,
+    313,
+    38
+   ]
+  },
+  {
+   "t": "2026-12-26T16:02:57Z",
+   "youtube": [
+    19395,
+    278,
+    47
+   ],
+   "tiktok": [
+    4393,
+    172,
+    6
+   ],
+   "instagram": [
+    33546,
+    1134,
+    23
+   ],
+   "facebook": [
+    32984,
     313,
     38
    ]
