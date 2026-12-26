@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T19:02:57Z",
+ "checked": "2026-12-26T19:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 53,
-   "updated": "2026-12-26T19:02:57Z",
+   "updated": "2026-12-26T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1071,
+     "views": 1093,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -23,7 +23,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 615,
+     "views": 616,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T19:02:57Z",
+   "updated": "2026-12-26T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2181,
+     "views": 2190,
      "likes": 49,
      "comments": 0,
-     "since_yesterday": 716
+     "since_yesterday": 725
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,10 +321,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 270,
+     "views": 271,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T19:02:57Z",
+   "updated": "2026-12-26T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3263,
+     "views": 3265,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -500,7 +500,7 @@
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
      "views": 2113,
-     "likes": 131,
+     "likes": 130,
      "comments": 1,
      "since_yesterday": 4
     },
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 39,
-   "updated": "2026-12-26T19:02:57Z",
+   "updated": "2026-12-26T19:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -547,8 +547,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 289,
-     "likes": 2,
+     "views": 294,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -697,10 +697,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4734554430147410/",
-     "views": 240,
+     "views": 241,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -871,19 +871,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21440,
+    "views": 21463,
     "followers": 53
    },
    "tiktok": {
-    "views": 4538,
+    "views": 4548,
     "followers": 6
    },
    "instagram": {
-    "views": 34356,
+    "views": 34358,
     "followers": 24
    },
    "facebook": {
-    "views": 33015,
+    "views": 33021,
     "followers": 39
    }
   }
@@ -3875,29 +3875,6 @@
    ],
    "facebook": [
     29609,
-    262,
-    33
-   ]
-  },
-  {
-   "t": "2026-12-24T19:22:57Z",
-   "youtube": [
-    18726,
-    276,
-    47
-   ],
-   "tiktok": [
-    2151,
-    121,
-    1
-   ],
-   "instagram": [
-    28401,
-    958,
-    21
-   ],
-   "facebook": [
-    29624,
     262,
     33
    ]
@@ -7142,6 +7119,29 @@
    "facebook": [
     33015,
     314,
+    39
+   ]
+  },
+  {
+   "t": "2026-12-26T19:22:57Z",
+   "youtube": [
+    21463,
+    327,
+    53
+   ],
+   "tiktok": [
+    4548,
+    174,
+    6
+   ],
+   "instagram": [
+    34358,
+    1146,
+    24
+   ],
+   "facebook": [
+    33021,
+    315,
     39
    ]
   }
