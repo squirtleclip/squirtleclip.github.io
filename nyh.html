@@ -113,6 +113,8 @@
   .pill { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:999px; font-size:12.5px; font-weight:600; }
   .pill.up { background:rgba(92,211,138,.13); color:var(--up); } .pill.down { background:rgba(255,255,255,.06); color:var(--text-2); }
   .up { color:var(--up); } .down { color:var(--text-2); }
+  .hero-24 { margin-top:8px; font-size:14px; color:var(--text-2); }
+  .hero-24 b { font-size:20px; color:var(--text); font-weight:700; margin-right:4px; }
   .minis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:18px; }
   .mini { background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:11px 13px; }
   .mini .k { font-size:12px; color:var(--text-2); display:flex; align-items:center; gap:6px; } .mini .v { font-size:21px; font-weight:700; margin-top:3px; letter-spacing:-.01em; }
@@ -552,11 +554,21 @@ function yesterdaySoFar() {
   }
   return Math.max(0, tot);
 }
+// views in the 24 hours up to the newest numbers (back=1: the 24 hours before that), from the live points
+function past24(back = 0) {
+  const L = D.live || []; if (L.length < 2) return null;
+  const end = new Date(L.at(-1).t) - back * 864e5;
+  const pick = w => { let b = null, bo = Infinity; for (const pt of L) { const o = Math.abs(new Date(pt.t) - w); if (o < bo) { bo = o; b = pt; } } return bo <= 45 * 60e3 ? b : null; };
+  const a = pick(end - 864e5), z = back ? pick(end) : L.at(-1); if (!a || !z) return null;
+  let tot = 0; for (const p of P) if (z[p] && a[p]) tot += z[p][0] - a[p][0];
+  return Math.max(0, tot);
+}
 function hero() {
   const t = dayTotals(sel), y = dayTotals(addDays(sel, -1)), isToday = sel === TODAY;
   const label = isToday ? "Views today" : "Views on " + nice(sel, {weekday:"long", month:"short", day:"numeric"});
   const soFar = isToday ? yesterdaySoFar() : null, than = isToday ? soFar : y.known ? y.total : null;
   const diff = t.known && than != null ? t.total - than : null;
+  const p24 = isToday ? past24() : null, prev24 = p24 != null ? past24(1) : null;
   const posted = postedOn(sel);
   const wk = (() => { let a = 0; for (let i = 0; i < 7; i++) a += dayTotals(addDays(sel, -i)).total; return a; })();
   const best = S.map(s => ({s, g: shortGain(s, sel, sel)})).filter(x => x.g.known && x.g.total > 0).sort((a, b) => b.g.total - a.g.total)[0];
@@ -573,6 +585,7 @@ function hero() {
       <div class="hero-v num" id="hero-v">${t.known ? full(t.total) : "–"}</div>
       <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? (isToday && y.known ? `Yesterday: ${full(y.total)} views all day` : "YouTube, TikTok, Instagram and Facebook together") :
         `<span class="pill ${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> ${isToday ? `<span title="${full(than)} views by this time yesterday, ${full(y.total)} all day">vs this time yesterday</span>` : "vs the day before"}`}</div>
+      ${p24 != null ? `<div class="hero-24">Past 24 hours: <b class="num">${full(p24)}</b>${prev24 != null ? ` <span class="pill ${p24 >= prev24 ? "up" : "down"}">${p24 >= prev24 ? "▲" : "▼"} ${full(Math.abs(p24 - prev24))}</span> <span title="${full(prev24)} views in the 24 hours before">vs the 24 hours before</span>` : ""}</div>` : ""}
       </div><svg class="spark" id="spark" aria-hidden="true"></svg></div>
     <div class="minis">
       <div class="mini"><div class="k">${KI.week}Last 7 days</div><div class="v num">${fmt(wk)}</div></div>
