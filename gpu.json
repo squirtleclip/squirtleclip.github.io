@@ -5,14 +5,18 @@
   "since": 1798385502,
   "until": 1798385802
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "structure previews",
+  "until": 1798387321
+ },
  "queue": [],
  "use": {
-  "busy": 14,
-  "peak": 16,
-  "mem": 0.6,
+  "busy": 9,
+  "peak": 9,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798385436
+  "since": 1798385502
  },
- "checked": 1798385502
+ "checked": 1798385521
 }
