@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T05:22:57Z",
+ "checked": "2026-12-27T05:32:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T05:22:57Z",
+   "updated": "2026-12-27T05:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1449,
+     "views": 1532,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 83
     },
     {
      "title": "One More Turn",
@@ -53,10 +53,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/DsRP6LnXTJE",
-     "views": 1299,
+     "views": 1301,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": -2
+     "since_yesterday": 0
     },
     {
      "title": "My Neighbors Are Made of Cardboard",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T05:22:57Z",
+   "updated": "2026-12-27T05:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 758,
-     "likes": 21,
+     "views": 788,
+     "likes": 24,
      "comments": 0,
-     "since_yesterday": 281
+     "since_yesterday": 311
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2498,
+     "views": 2512,
      "likes": 59,
      "comments": 0,
-     "since_yesterday": 26
+     "since_yesterday": 40
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T05:22:57Z",
+   "updated": "2026-12-27T05:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -568,8 +568,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 43,
-   "updated": "2026-12-27T05:22:57Z",
+   "followers": 44,
+   "updated": "2026-12-27T05:32:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,20 +577,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 863,
-     "likes": 14,
+     "views": 908,
+     "likes": 15,
      "comments": 0,
-     "since_yesterday": 105
+     "since_yesterday": 150
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 690,
+     "views": 704,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 35
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -930,11 +930,11 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 22919,
+    "views": 23004,
     "followers": 55
    },
    "tiktok": {
-    "views": 5632,
+    "views": 5676,
     "followers": 6
    },
    "instagram": {
@@ -942,8 +942,8 @@
     "followers": 24
    },
    "facebook": {
-    "views": 34300,
-    "followers": 43
+    "views": 34359,
+    "followers": 44
    }
   }
  ],
@@ -4169,29 +4169,6 @@
    ]
   },
   {
-   "t": "2026-12-25T05:42:57Z",
-   "youtube": [
-    19078,
-    275,
-    47
-   ],
-   "tiktok": [
-    2266,
-    124,
-    1
-   ],
-   "instagram": [
-    29124,
-    981,
-    22
-   ],
-   "facebook": [
-    30604,
-    281,
-    35
-   ]
-  },
-  {
    "t": "2026-12-25T06:02:57Z",
    "youtube": [
     19078,
@@ -4211,29 +4188,6 @@
    "facebook": [
     30692,
     282,
-    35
-   ]
-  },
-  {
-   "t": "2026-12-25T06:22:57Z",
-   "youtube": [
-    19081,
-    275,
-    47
-   ],
-   "tiktok": [
-    2282,
-    124,
-    1
-   ],
-   "instagram": [
-    29130,
-    981,
-    22
-   ],
-   "facebook": [
-    30789,
-    284,
     35
    ]
   },
@@ -7432,6 +7386,29 @@
     34300,
     340,
     43
+   ]
+  },
+  {
+   "t": "2026-12-27T05:32:57Z",
+   "youtube": [
+    23004,
+    341,
+    55
+   ],
+   "tiktok": [
+    5676,
+    208,
+    6
+   ],
+   "instagram": [
+    36977,
+    1216,
+    24
+   ],
+   "facebook": [
+    34359,
+    341,
+    44
    ]
   }
  ]
