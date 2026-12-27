@@ -3,7 +3,7 @@
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot t5",
-  "until": 1798391782
+  "until": 1798391752
  },
  "queue": [
   {
@@ -18,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 90,
-  "peak": 90,
+  "busy": 88,
+  "peak": 92,
   "mem": 2.5,
   "total": 6.0,
-  "since": 1798390121
+  "since": 1798390481
  },
- "checked": 1798390481
+ "checked": 1798390841
 }
