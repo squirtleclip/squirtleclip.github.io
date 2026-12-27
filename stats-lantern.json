@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-26T23:42:58Z",
+ "checked": "2026-12-27T00:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 53,
-   "updated": "2026-12-26T23:42:58Z",
+   "updated": "2026-12-27T00:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 620,
+     "views": 624,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -33,40 +33,40 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1545,
+     "views": 1549,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 355
+     "since_yesterday": 359
     },
     {
      "title": "You Are Here",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/DsRP6LnXTJE",
-     "views": 1295,
+     "views": 1299,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 5
     },
     {
      "title": "My Neighbors Are Made of Cardboard",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1266,
+     "views": 1271,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 5
     },
     {
      "title": "Everyone Stopped at Midnight Except Me",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1328,
+     "views": 1332,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 4
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -83,20 +83,20 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1371,
+     "views": 1375,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 4
     },
     {
      "title": "There's a Man in My Class Photo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1486,
+     "views": 1490,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 9
     },
     {
      "title": "I Found a Well Behind My House",
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-26T23:42:58Z",
+   "updated": "2026-12-27T00:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2300,
+     "views": 2305,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 835
+     "since_yesterday": 840
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,10 +321,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 280,
+     "views": 281,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 31
+     "since_yesterday": 32
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-26T23:42:58Z",
+   "updated": "2026-12-27T00:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3369,
+     "views": 3370,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 41,
-   "updated": "2026-12-26T23:42:58Z",
+   "updated": "2026-12-27T00:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -547,7 +547,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 429,
+     "views": 455,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -871,19 +871,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21705,
+    "views": 21734,
     "followers": 53
    },
    "tiktok": {
-    "views": 4671,
+    "views": 4677,
     "followers": 6
    },
    "instagram": {
-    "views": 34465,
+    "views": 34466,
     "followers": 24
    },
    "facebook": {
-    "views": 33161,
+    "views": 33187,
     "followers": 41
    }
   }
@@ -7233,6 +7233,29 @@
    ],
    "facebook": [
     33161,
+    320,
+    41
+   ]
+  },
+  {
+   "t": "2026-12-27T00:02:58Z",
+   "youtube": [
+    21734,
+    327,
+    53
+   ],
+   "tiktok": [
+    4677,
+    179,
+    6
+   ],
+   "instagram": [
+    34466,
+    1146,
+    24
+   ],
+   "facebook": [
+    33187,
     320,
     41
    ]
