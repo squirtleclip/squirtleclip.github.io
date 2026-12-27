@@ -10,13 +10,19 @@
   "what": "short 16 shot z6",
   "until": 1798393983
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "test pictures Hide and Seek",
+   "minutes": 4.0
+  }
+ ],
  "use": {
-  "busy": 95,
-  "peak": 96,
-  "mem": 1.8,
+  "busy": 100,
+  "peak": 100,
+  "mem": 3.6,
   "total": 6.0,
-  "since": 1798392281
+  "since": 1798392423
  },
- "checked": 1798392423
+ "checked": 1798392521
 }
