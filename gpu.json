@@ -7,6 +7,11 @@
  },
  "queue": [
   {
+   "who": "Lantern Legends",
+   "what": "test pictures Hide and Seek",
+   "minutes": 6.0
+  },
+  {
    "who": "Squirtle Clips",
    "what": "rarest structure filming",
    "minutes": 60.0
@@ -18,11 +23,11 @@
   }
  ],
  "use": {
-  "busy": 88,
-  "peak": 92,
-  "mem": 2.5,
+  "busy": 87,
+  "peak": 90,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798390481
+  "since": 1798390841
  },
- "checked": 1798390841
+ "checked": 1798391081
 }
