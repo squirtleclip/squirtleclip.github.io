@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T13:42:57Z",
+ "checked": "2026-12-27T14:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T13:42:57Z",
+   "updated": "2026-12-27T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,20 +23,20 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1604,
-     "likes": 20,
+     "views": 1605,
+     "likes": 21,
      "comments": 0,
-     "since_yesterday": 155
+     "since_yesterday": 156
     },
     {
      "title": "One More Turn",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 678,
+     "views": 677,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 42
     },
     {
      "title": "Marco Polo",
@@ -192,8 +192,8 @@
   },
   "tiktok": {
    "account": "Lantern Legends",
-   "followers": 6,
-   "updated": "2026-12-27T13:42:57Z",
+   "followers": 7,
+   "updated": "2026-12-27T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 891,
+     "views": 893,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 414
+     "since_yesterday": 416
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2848,
+     "views": 2866,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 376
+     "since_yesterday": 394
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T13:42:57Z",
+   "updated": "2026-12-27T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-27T13:42:57Z",
+   "updated": "2026-12-27T14:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,20 +577,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1751,
+     "views": 1764,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 993
+     "since_yesterday": 1006
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1154,
+     "views": 1160,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 485
+     "since_yesterday": 491
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -677,10 +677,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6601,
+     "views": 6602,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -934,15 +934,15 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6117,
-    "followers": 6
+    "views": 6137,
+    "followers": 7
    },
    "instagram": {
     "views": 37036,
     "followers": 24
    },
    "facebook": {
-    "views": 35661,
+    "views": 35681,
     "followers": 48
    }
   }
@@ -7568,6 +7568,29 @@
    ],
    "facebook": [
     35661,
+    361,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-27T14:02:57Z",
+   "youtube": [
+    23132,
+    343,
+    55
+   ],
+   "tiktok": [
+    6137,
+    224,
+    7
+   ],
+   "instagram": [
+    37036,
+    1217,
+    24
+   ],
+   "facebook": [
+    35681,
     361,
     48
    ]
