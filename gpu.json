@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 16 two frame fix",
-  "since": 1798402129,
-  "until": 1798402429
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 5,
-  "peak": 13,
-  "mem": 1.1,
+  "busy": 0,
+  "peak": 0,
+  "mem": 1.3,
   "total": 6.0,
-  "since": 1798401825
+  "since": 1798402130
  },
- "checked": 1798402130
+ "checked": 1798402160
 }
