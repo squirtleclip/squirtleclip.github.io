@@ -1,28 +1,22 @@
 {
  "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 20 full film",
-  "since": 1798403066,
-  "until": 1798404866
+  "who": "Now You Have",
+  "what": "Short 07 check stills (3 frames)",
+  "since": 1798406677,
+  "until": 1798407037
  },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot c1",
   "until": 1798407192
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 07 check stills (3 frames)",
-   "minutes": 6.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 5.4,
+  "mem": 5.5,
   "total": 6.0,
-  "since": 1798406081
+  "since": 1798406441
  },
- "checked": 1798406441
+ "checked": 1798406677
 }
