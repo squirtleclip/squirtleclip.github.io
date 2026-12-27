@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "rarest mob reveal shot",
+  "since": 1798330159,
+  "until": 1798330759
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 27,
-  "peak": 46,
-  "mem": 2.2,
+  "busy": 14,
+  "peak": 15,
+  "mem": 0.4,
   "total": 6.0,
-  "since": 1798329808
+  "since": 1798330073
  },
- "checked": 1798330073
+ "checked": 1798330159
 }
