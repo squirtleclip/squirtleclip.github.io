@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Iris Explains It",
-  "what": "short 16 shot d6",
-  "until": 1798392077
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -23,11 +19,11 @@
   }
  ],
  "use": {
-  "busy": 86,
-  "peak": 86,
-  "mem": 2.4,
+  "busy": 46,
+  "peak": 85,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798391398
+  "since": 1798391441
  },
- "checked": 1798391441
+ "checked": 1798391597
 }
