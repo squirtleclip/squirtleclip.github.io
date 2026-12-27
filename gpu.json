@@ -5,11 +5,7 @@
   "since": 1798339107,
   "until": 1798340907
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "render speed test",
-  "until": 1798340532
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 98,
-  "peak": 98,
-  "mem": 5.1,
+  "busy": 96,
+  "peak": 96,
+  "mem": 4.5,
   "total": 6.0,
-  "since": 1798339121
+  "since": 1798339242
  },
- "checked": 1798339242
+ "checked": 1798339322
 }
