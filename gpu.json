@@ -5,20 +5,18 @@
   "since": 1798392168,
   "until": 1798393968
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "test pictures Hide and Seek",
-   "minutes": 15.0
-  }
- ],
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "test pictures Hide and Seek",
+  "until": 1798393081
+ },
+ "queue": [],
  "use": {
   "busy": 15,
   "peak": 15,
-  "mem": 0.6,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798392162
+  "since": 1798392168
  },
- "checked": 1798392168
+ "checked": 1798392181
 }
