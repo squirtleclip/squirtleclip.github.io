@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "camera previews rarest death three",
-  "since": 1798410818,
-  "until": 1798412618
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 07 full size (208 parts left)",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 86,
+  "busy": 100,
   "peak": 100,
-  "mem": 3.8,
+  "mem": 4.8,
   "total": 6.0,
-  "since": 1798410818
+  "since": 1798411121
  },
- "checked": 1798411121
+ "checked": 1798411205
 }
