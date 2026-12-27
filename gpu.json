@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 20 last shot fix (Jack: card priority)",
-   "minutes": 30.0
-  }
- ],
- "use": {
-  "busy": 65,
-  "peak": 100,
-  "mem": 2.6,
-  "total": 6.0,
-  "since": 1798413338
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 20 last shot fix (Jack: card priority)",
+  "since": 1798413558,
+  "until": 1798415358
  },
- "checked": 1798413546
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.6,
+  "total": 6.0,
+  "since": 1798413546
+ },
+ "checked": 1798413558
 }
