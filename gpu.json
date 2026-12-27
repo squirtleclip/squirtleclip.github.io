@@ -5,11 +5,7 @@
   "since": 1798392168,
   "until": 1798393968
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "test pictures Hide and Seek",
-  "until": 1798393081
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 84,
-  "peak": 84,
+  "busy": 96,
+  "peak": 96,
   "mem": 1.8,
   "total": 6.0,
-  "since": 1798392181
+  "since": 1798392281
  },
- "checked": 1798392281
+ "checked": 1798392421
 }
