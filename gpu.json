@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 14 shot h11",
-  "since": 1798348282,
-  "until": 1798354700
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 93,
-  "peak": 94,
-  "mem": 2.3,
+  "busy": 47,
+  "peak": 83,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798353401
+  "since": 1798353761
  },
- "checked": 1798353761
+ "checked": 1798353931
 }
