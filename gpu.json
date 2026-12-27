@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "stronghold scouting",
+  "since": 1798385094,
+  "until": 1798385574
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 12,
-  "peak": 12,
-  "mem": 1.4,
+  "busy": 21,
+  "peak": 22,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798385051
+  "since": 1798385061
  },
- "checked": 1798385061
+ "checked": 1798385094
 }
