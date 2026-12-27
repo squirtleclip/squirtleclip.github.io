@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T03:42:57Z",
+ "checked": "2026-12-27T04:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 54,
-   "updated": "2026-12-27T03:42:57Z",
+   "updated": "2026-12-27T04:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://youtube.com/shorts/835JASaTSRE",
-     "views": 1040,
+     "views": 1042,
      "likes": 13,
      "comments": 0,
      "since_yesterday": null
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T03:42:57Z",
+   "updated": "2026-12-27T04:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 92,
+     "views": 100,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2425,
+     "views": 2434,
      "likes": 55,
      "comments": 0,
-     "since_yesterday": 960
+     "since_yesterday": 969
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T03:42:57Z",
+   "updated": "2026-12-27T04:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,7 +389,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2463,
+     "views": 2473,
      "likes": 68,
      "comments": 0,
      "since_yesterday": null
@@ -409,10 +409,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1805,
-     "likes": 91,
+     "views": 1806,
+     "likes": 92,
      "comments": 0,
-     "since_yesterday": 1178
+     "since_yesterday": 1179
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -568,8 +568,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 42,
-   "updated": "2026-12-27T03:42:57Z",
+   "followers": 43,
+   "updated": "2026-12-27T04:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,7 +577,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 529,
+     "views": 565,
      "likes": 7,
      "comments": 0,
      "since_yesterday": null
@@ -587,8 +587,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 584,
-     "likes": 11,
+     "views": 595,
+     "likes": 12,
      "comments": 0,
      "since_yesterday": null
     },
@@ -607,10 +607,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2873,
+     "views": 2874,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -647,10 +647,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5713,
+     "views": 5714,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -911,20 +911,20 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 22911,
+    "views": 22913,
     "followers": 54
    },
    "tiktok": {
-    "views": 4893,
+    "views": 4910,
     "followers": 6
    },
    "instagram": {
-    "views": 36955,
+    "views": 36966,
     "followers": 24
    },
    "facebook": {
-    "views": 33856,
-    "followers": 42
+    "views": 33905,
+    "followers": 43
    }
   }
  ],
@@ -7367,6 +7367,29 @@
     33856,
     330,
     42
+   ]
+  },
+  {
+   "t": "2026-12-27T04:02:57Z",
+   "youtube": [
+    22913,
+    340,
+    54
+   ],
+   "tiktok": [
+    4910,
+    184,
+    6
+   ],
+   "instagram": [
+    36966,
+    1216,
+    24
+   ],
+   "facebook": [
+    33905,
+    331,
+    43
    ]
   }
  ]
