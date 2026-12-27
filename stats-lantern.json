@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T03:22:57Z",
+ "checked": "2026-12-27T03:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 54,
-   "updated": "2026-12-27T03:22:57Z",
+   "updated": "2026-12-27T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://youtube.com/shorts/835JASaTSRE",
-     "views": 984,
+     "views": 1040,
      "likes": 13,
      "comments": 0,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1549,
+     "views": 1551,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 359
+     "since_yesterday": 361
     },
     {
      "title": "You Are Here",
@@ -83,10 +83,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1251,
+     "views": 1252,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Don't Open Door 24",
@@ -103,10 +103,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1490,
+     "views": 1492,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 11
     },
     {
      "title": "I Found a Well Behind My House",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T03:22:57Z",
+   "updated": "2026-12-27T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723617525036027150",
-     "views": 91,
+     "views": 92,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2412,
+     "views": 2425,
      "likes": 55,
      "comments": 0,
-     "since_yesterday": 947
+     "since_yesterday": 960
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,10 +341,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 283,
+     "views": 284,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 34
+     "since_yesterday": 35
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T03:22:57Z",
+   "updated": "2026-12-27T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,7 +389,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2461,
+     "views": 2463,
      "likes": 68,
      "comments": 0,
      "since_yesterday": null
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-27T03:22:57Z",
+   "updated": "2026-12-27T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,7 +577,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 474,
+     "views": 529,
      "likes": 7,
      "comments": 0,
      "since_yesterday": null
@@ -587,7 +587,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 574,
+     "views": 584,
      "likes": 11,
      "comments": 0,
      "since_yesterday": null
@@ -627,10 +627,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 1786,
+     "views": 1787,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -911,19 +911,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 22850,
+    "views": 22911,
     "followers": 54
    },
    "tiktok": {
-    "views": 4878,
+    "views": 4893,
     "followers": 6
    },
    "instagram": {
-    "views": 36953,
+    "views": 36955,
     "followers": 24
    },
    "facebook": {
-    "views": 33790,
+    "views": 33856,
     "followers": 42
    }
   }
@@ -4099,29 +4099,6 @@
    ],
    "facebook": [
     30087,
-    275,
-    35
-   ]
-  },
-  {
-   "t": "2026-12-25T03:42:58Z",
-   "youtube": [
-    19077,
-    275,
-    47
-   ],
-   "tiktok": [
-    2223,
-    124,
-    1
-   ],
-   "instagram": [
-    29085,
-    981,
-    22
-   ],
-   "facebook": [
-    30128,
     275,
     35
    ]
@@ -7365,6 +7342,29 @@
    ],
    "facebook": [
     33790,
+    330,
+    42
+   ]
+  },
+  {
+   "t": "2026-12-27T03:42:57Z",
+   "youtube": [
+    22911,
+    340,
+    54
+   ],
+   "tiktok": [
+    4893,
+    184,
+    6
+   ],
+   "instagram": [
+    36955,
+    1215,
+    24
+   ],
+   "facebook": [
+    33856,
     330,
     42
    ]
