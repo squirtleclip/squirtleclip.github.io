@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T06:42:57Z",
+ "checked": "2026-12-27T07:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T06:42:57Z",
+   "updated": "2026-12-27T07:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,20 +23,20 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1545,
+     "views": 1532,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 96
+     "since_yesterday": 83
     },
     {
      "title": "One More Turn",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 635,
+     "views": 636,
      "likes": 26,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Marco Polo",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T06:42:57Z",
+   "updated": "2026-12-27T07:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 879,
+     "views": 882,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 402
+     "since_yesterday": 405
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2564,
+     "views": 2581,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 92
+     "since_yesterday": 109
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T06:42:57Z",
+   "updated": "2026-12-27T07:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2480,
+     "views": 2482,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -568,8 +568,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 44,
-   "updated": "2026-12-27T06:42:57Z",
+   "followers": 45,
+   "updated": "2026-12-27T07:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,40 +577,40 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1100,
+     "views": 1142,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 342
+     "since_yesterday": 384
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 867,
+     "views": 954,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 198
+     "since_yesterday": 285
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1054485664367660/",
-     "views": 246,
+     "views": 247,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2876,
+     "views": 2877,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -677,10 +677,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6599,
+     "views": 6600,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -930,20 +930,20 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 23029,
+    "views": 23017,
     "followers": 55
    },
    "tiktok": {
-    "views": 5821,
+    "views": 5841,
     "followers": 6
    },
    "instagram": {
-    "views": 36983,
+    "views": 36985,
     "followers": 24
    },
    "facebook": {
-    "views": 34716,
-    "followers": 44
+    "views": 34848,
+    "followers": 45
    }
   }
  ],
@@ -7409,6 +7409,29 @@
     34716,
     346,
     44
+   ]
+  },
+  {
+   "t": "2026-12-27T07:02:57Z",
+   "youtube": [
+    23017,
+    341,
+    55
+   ],
+   "tiktok": [
+    5841,
+    219,
+    6
+   ],
+   "instagram": [
+    36985,
+    1216,
+    24
+   ],
+   "facebook": [
+    34848,
+    346,
+    45
    ]
   }
  ]
