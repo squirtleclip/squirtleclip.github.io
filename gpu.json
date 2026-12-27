@@ -3,16 +3,16 @@
   "who": "Lantern Legends",
   "what": "Short 20 last shot fix (Jack: card priority)",
   "since": 1798413558,
-  "until": 1798415358
+  "until": 1798416258
  },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 36,
-  "peak": 65,
-  "mem": 1.7,
+  "busy": 100,
+  "peak": 100,
+  "mem": 4.6,
   "total": 6.0,
-  "since": 1798413558
+  "since": 1798413881
  },
- "checked": 1798413881
+ "checked": 1798414001
 }
