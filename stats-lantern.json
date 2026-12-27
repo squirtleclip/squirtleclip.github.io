@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T00:02:58Z",
+ "checked": "2026-12-27T00:17:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 53,
-   "updated": "2026-12-27T00:02:58Z",
+   "updated": "2026-12-27T00:17:58Z",
    "failing": false,
    "videos": [
     {
@@ -73,10 +73,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/0XueGlKawAc",
-     "views": 1249,
+     "views": 1251,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Don't Open Door 24",
@@ -93,10 +93,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1490,
+     "views": 1486,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 5
     },
     {
      "title": "I Found a Well Behind My House",
@@ -183,7 +183,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T00:02:58Z",
+   "updated": "2026-12-27T00:17:58Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2305,
+     "views": 2310,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 840
+     "since_yesterday": 845
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -361,7 +361,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T00:02:58Z",
+   "updated": "2026-12-27T00:17:58Z",
    "failing": false,
    "videos": [
     {
@@ -369,7 +369,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3370,
+     "views": 3372,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -539,7 +539,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 41,
-   "updated": "2026-12-27T00:02:58Z",
+   "updated": "2026-12-27T00:17:58Z",
    "failing": false,
    "videos": [
     {
@@ -547,7 +547,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 455,
+     "views": 468,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -597,10 +597,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5895,
+     "views": 5896,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -871,19 +871,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21734,
+    "views": 21732,
     "followers": 53
    },
    "tiktok": {
-    "views": 4677,
+    "views": 4682,
     "followers": 6
    },
    "instagram": {
-    "views": 34466,
+    "views": 34468,
     "followers": 24
    },
    "facebook": {
-    "views": 33187,
+    "views": 33201,
     "followers": 41
    }
   }
@@ -3990,29 +3990,6 @@
    ],
    "facebook": [
     29846,
-    265,
-    34
-   ]
-  },
-  {
-   "t": "2026-12-25T00:22:57Z",
-   "youtube": [
-    19062,
-    275,
-    47
-   ],
-   "tiktok": [
-    2186,
-    123,
-    1
-   ],
-   "instagram": [
-    28947,
-    977,
-    22
-   ],
-   "facebook": [
-    29874,
     265,
     34
    ]
@@ -7256,6 +7233,29 @@
    ],
    "facebook": [
     33187,
+    320,
+    41
+   ]
+  },
+  {
+   "t": "2026-12-27T00:17:58Z",
+   "youtube": [
+    21732,
+    327,
+    53
+   ],
+   "tiktok": [
+    4682,
+    179,
+    6
+   ],
+   "instagram": [
+    34468,
+    1146,
+    24
+   ],
+   "facebook": [
+    33201,
     320,
     41
    ]
