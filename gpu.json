@@ -1,12 +1,12 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "rarest structure filming",
+  "since": 1798391611,
+  "until": 1798395211
+ },
  "guest": null,
  "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "rarest structure filming",
-   "minutes": 60.0
-  },
   {
    "who": "Now You Have",
    "what": "Short 07 40% preview",
@@ -19,11 +19,11 @@
   }
  ],
  "use": {
-  "busy": 46,
-  "peak": 85,
-  "mem": 1.5,
+  "busy": 12,
+  "peak": 12,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798391441
+  "since": 1798391597
  },
- "checked": 1798391597
+ "checked": 1798391611
 }
