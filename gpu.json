@@ -5,11 +5,7 @@
   "since": 1798407932,
   "until": 1798409132
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "rarest death fact test",
-  "until": 1798408669
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 88,
-  "peak": 88,
-  "mem": 3.5,
+  "busy": 87,
+  "peak": 87,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798407949
+  "since": 1798408001
  },
- "checked": 1798408001
+ "checked": 1798408088
 }
