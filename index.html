@@ -176,8 +176,9 @@
   .day { aspect-ratio:1/1; border-radius:10px; border:1px solid transparent; background:var(--surface-2); cursor:pointer; position:relative;
          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; padding:0; min-height:34px; transition:border-color .12s; }
   .day .n { font-size:13px; font-variant-numeric:tabular-nums; }
-  .day .dots { display:flex; gap:3px; height:5px; }
+  .day .dots { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:2px 3px; min-height:5px; max-width:90%; }
   .day .dots i { width:5px; height:5px; border-radius:50%; background:var(--text); }
+  .day .dots b { width:13px; height:5px; border-radius:3px; background:var(--text); }
   .day.today .n { font-weight:750; text-decoration:underline; text-underline-offset:3px; }
   .day.sel { border-color:var(--text); box-shadow:0 0 0 1px var(--text) inset; }
   .day.out { visibility:hidden; }
@@ -327,7 +328,7 @@
         </div>
       </div>
       <div class="cal" id="cal"></div>
-      <div class="cal-legend"><span>Fewer<span class="ramp" id="ramp"></span>more views that day</span><span><span class="dot" style="background:var(--text);width:6px;height:6px"></span> a Short went up</span></div>
+      <div class="cal-legend"><span>Fewer<span class="ramp" id="ramp"></span>more views that day</span><span><span class="dot" style="background:var(--text);width:6px;height:6px"></span> 1 Short <span class="dot" style="background:var(--text);width:14px;height:6px;border-radius:3px;margin-left:6px"></span> 5 Shorts</span></div>
       <div class="posted-list" id="posted"></div>
     </div>
   </section>
@@ -659,7 +660,7 @@ function calendar() {
     const a = t.known && t.total > 0 ? 0.12 + 0.6 * Math.sqrt(t.total / max) : 0;
     h += `<button class="day ${d === TODAY ? "today" : ""} ${d === sel ? "sel" : ""} ${fut ? "future" : ""}" data-d="${d}" ${fut ? "disabled" : ""}
       style="${a ? `background:rgba(var(--heat),${a.toFixed(2)})` : ""}" aria-label="${nice(d, {weekday:"long", month:"long", day:"numeric"})}: ${t.known ? full(t.total) + " views" : "no numbers"}${n ? `, ${n} Short${n > 1 ? "s" : ""} posted` : ""}">
-      <span class="n">${i}</span><span class="dots">${"<i></i>".repeat(Math.min(n, 3))}</span></button>`;
+      <span class="n">${i}</span><span class="dots">${"<b></b>".repeat(Math.floor(n / 5))}${"<i></i>".repeat(n % 5)}</span></button>`;
   }
   const cal = document.getElementById("cal"); cal.innerHTML = h;
   cal.querySelectorAll(".day[data-d]:not(.future)").forEach(b => {
