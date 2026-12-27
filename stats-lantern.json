@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T01:42:57Z",
+ "checked": "2026-12-27T02:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 54,
-   "updated": "2026-12-27T01:42:57Z",
+   "updated": "2026-12-27T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T01:42:57Z",
+   "updated": "2026-12-27T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 83,
+     "views": 84,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2336,
+     "views": 2346,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 871
+     "since_yesterday": 881
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T01:42:57Z",
+   "updated": "2026-12-27T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,8 +389,8 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 1334,
-     "likes": 44,
+     "views": 2157,
+     "likes": 65,
      "comments": 0,
      "since_yesterday": null
     },
@@ -399,7 +399,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3382,
+     "views": 3384,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -409,10 +409,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1804,
+     "views": 1805,
      "likes": 91,
      "comments": 0,
-     "since_yesterday": 1177
+     "since_yesterday": 1178
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 41,
-   "updated": "2026-12-27T01:42:57Z",
+   "updated": "2026-12-27T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,7 +577,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 304,
+     "views": 334,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -587,7 +587,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 527,
+     "views": 543,
      "likes": 10,
      "comments": 0,
      "since_yesterday": null
@@ -915,15 +915,15 @@
     "followers": 54
    },
    "tiktok": {
-    "views": 4792,
+    "views": 4803,
     "followers": 6
    },
    "instagram": {
-    "views": 35812,
+    "views": 36638,
     "followers": 24
    },
    "facebook": {
-    "views": 33569,
+    "views": 33615,
     "followers": 41
    }
   }
@@ -7319,6 +7319,29 @@
    ],
    "facebook": [
     33569,
+    324,
+    41
+   ]
+  },
+  {
+   "t": "2026-12-27T02:02:57Z",
+   "youtube": [
+    22518,
+    341,
+    54
+   ],
+   "tiktok": [
+    4803,
+    183,
+    6
+   ],
+   "instagram": [
+    36638,
+    1211,
+    24
+   ],
+   "facebook": [
+    33615,
     324,
     41
    ]
