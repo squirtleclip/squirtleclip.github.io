@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "test pictures Hide and Seek",
-  "since": 1798385547,
-  "until": 1798386267
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "structure previews",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 31,
-  "peak": 31,
-  "mem": 0.7,
+  "busy": 67,
+  "peak": 92,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798385532
+  "since": 1798385548
  },
- "checked": 1798385548
+ "checked": 1798385742
 }
