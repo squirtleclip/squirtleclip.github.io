@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "structure previews 2",
-  "since": 1798385997,
-  "until": 1798387677
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "16-deck test pictures",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 19,
-  "peak": 19,
-  "mem": 1.0,
+  "busy": 15,
+  "peak": 15,
+  "mem": 0.6,
   "total": 6.0,
   "since": 1798386545
  },
- "checked": 1798386626
+ "checked": 1798386631
 }
