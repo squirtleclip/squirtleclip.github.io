@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T03:13:36Z",
+ "checked": "2026-12-27T03:23:36Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 253,
-   "updated": "2026-12-27T03:13:36Z",
+   "updated": "2026-12-27T03:23:36Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
      "views": 893,
-     "likes": 23,
+     "likes": 24,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 2053,
-     "likes": 60,
+     "views": 2063,
+     "likes": 61,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1670,
+     "views": 1674,
      "likes": 53,
      "comments": 2,
      "since_yesterday": null
@@ -83,30 +83,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3939,
+     "views": 3947,
      "likes": 128,
      "comments": 0,
-     "since_yesterday": 650
+     "since_yesterday": 658
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 2988,
+     "views": 2994,
      "likes": 69,
      "comments": 0,
-     "since_yesterday": 172
+     "since_yesterday": 178
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 24189,
+     "views": 24215,
      "likes": 314,
      "comments": 2,
-     "since_yesterday": 659
+     "since_yesterday": 685
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -173,10 +173,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:37:04Z",
      "url": "https://youtube.com/shorts/F5a23-ytjNY",
-     "views": 35551,
+     "views": 35554,
      "likes": 808,
      "comments": 3,
-     "since_yesterday": 90
+     "since_yesterday": 93
     },
     {
      "title": "Your Friend's Water Bucket Won't Save Them From This Chimney (Minecraft Trap)",
@@ -393,7 +393,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-27T03:13:36Z",
+   "updated": "2026-12-27T03:23:36Z",
    "failing": false,
    "videos": [
     {
@@ -401,8 +401,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-27T01:22:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723788009333607694",
-     "views": 131,
-     "likes": 12,
+     "views": 144,
+     "likes": 14,
      "comments": 1,
      "since_yesterday": null
     },
@@ -411,8 +411,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 1502,
-     "likes": 38,
+     "views": 1683,
+     "likes": 42,
      "comments": 1,
      "since_yesterday": null
     },
@@ -421,7 +421,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 394,
+     "views": 398,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -781,7 +781,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-27T03:13:36Z",
+   "updated": "2026-12-27T03:23:36Z",
    "failing": false,
    "videos": [
     {
@@ -789,8 +789,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:33Z",
      "url": "https://www.instagram.com/reel/Dhbu64fhnMo/",
-     "views": 2127,
-     "likes": 35,
+     "views": 2199,
+     "likes": 39,
      "comments": 2,
      "since_yesterday": null
     },
@@ -799,7 +799,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3312,
+     "views": 3320,
      "likes": 45,
      "comments": 1,
      "since_yesterday": null
@@ -809,7 +809,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3370,
+     "views": 3377,
      "likes": 64,
      "comments": 2,
      "since_yesterday": null
@@ -839,10 +839,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11199,
+     "views": 11201,
      "likes": 369,
      "comments": 4,
-     "since_yesterday": 106
+     "since_yesterday": 108
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -949,10 +949,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19902,
+     "views": 19903,
      "likes": 485,
      "comments": 0,
-     "since_yesterday": 188
+     "since_yesterday": 189
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1169,7 +1169,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 115,
-   "updated": "2026-12-27T03:13:36Z",
+   "updated": "2026-12-27T03:23:36Z",
    "failing": false,
    "videos": [
     {
@@ -1177,8 +1177,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 1032,
-     "likes": 16,
+     "views": 1149,
+     "likes": 17,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1187,8 +1187,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 4140,
-     "likes": 25,
+     "views": 4307,
+     "likes": 27,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1197,7 +1197,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4723,
+     "views": 4725,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1207,10 +1207,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4969,
+     "views": 4970,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 440
+     "since_yesterday": 441
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1227,10 +1227,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7803,
+     "views": 7806,
      "likes": 111,
      "comments": 1,
-     "since_yesterday": 245
+     "since_yesterday": 248
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1247,10 +1247,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11124,
+     "views": 11130,
      "likes": 297,
      "comments": 2,
-     "since_yesterday": 680
+     "since_yesterday": 686
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1317,10 +1317,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:54:56Z",
      "url": "https://www.facebook.com/reel/3182728458725553/",
-     "views": 5396,
+     "views": 5397,
      "likes": 69,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -1347,10 +1347,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5332,
+     "views": 5333,
      "likes": 85,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1517,10 +1517,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:02:17Z",
      "url": "https://www.facebook.com/reel/995451550020449/",
-     "views": 5067,
+     "views": 5068,
      "likes": 46,
      "comments": 2,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Never throw snowballs at the Warden. One snowball sends it to check the noise, but every t",
@@ -1730,19 +1730,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 354648,
+    "views": 354705,
     "followers": 253
    },
    "tiktok": {
-    "views": 23325,
+    "views": 23523,
     "followers": 8
    },
    "instagram": {
-    "views": 231461,
+    "views": 231551,
     "followers": 34
    },
    "facebook": {
-    "views": 162586,
+    "views": 162885,
     "followers": 115
    }
   }
@@ -4988,29 +4988,6 @@
    "facebook": [
     130814,
     1645,
-    90
-   ]
-  },
-  {
-   "t": "2026-12-25T03:19:07Z",
-   "youtube": [
-    259263,
-    3761,
-    182
-   ],
-   "tiktok": [
-    15737,
-    530,
-    6
-   ],
-   "instagram": [
-    194620,
-    3370,
-    26
-   ],
-   "facebook": [
-    130922,
-    1648,
     90
    ]
   },
@@ -11589,6 +11566,29 @@
    "facebook": [
     162586,
     2114,
+    115
+   ]
+  },
+  {
+   "t": "2026-12-27T03:23:36Z",
+   "youtube": [
+    354705,
+    5587,
+    253
+   ],
+   "tiktok": [
+    23523,
+    726,
+    8
+   ],
+   "instagram": [
+    231551,
+    4425,
+    34
+   ],
+   "facebook": [
+    162885,
+    2117,
     115
    ]
   }
