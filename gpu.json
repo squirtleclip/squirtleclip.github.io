@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "14-twenty test pictures",
+  "since": 1798340578,
+  "until": 1798341058
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "render speed test",
   "until": 1798341303
  },
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "14-twenty test pictures",
-   "minutes": 8.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 82,
+  "busy": 96,
   "peak": 100,
-  "mem": 3.2,
+  "mem": 3.3,
   "total": 6.0,
   "since": 1798340321
  },
- "checked": 1798340576
+ "checked": 1798340578
 }
