@@ -5,20 +5,18 @@
   "since": 1798334193,
   "until": 1798335993
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "14-twenty test pictures",
-   "minutes": 9.0
-  }
- ],
- "use": {
-  "busy": 78,
-  "peak": 78,
-  "mem": 4.1,
-  "total": 6.0,
-  "since": 1798336361
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "14-twenty test pictures",
+  "until": 1798337032
  },
- "checked": 1798336481
+ "queue": [],
+ "use": {
+  "busy": 36,
+  "peak": 36,
+  "mem": 1.3,
+  "total": 6.0,
+  "since": 1798336481
+ },
+ "checked": 1798336493
 }
