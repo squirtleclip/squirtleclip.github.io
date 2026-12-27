@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T11:22:58Z",
+ "checked": "2026-12-27T11:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T11:22:58Z",
+   "updated": "2026-12-27T11:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -33,10 +33,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 651,
+     "views": 652,
      "likes": 26,
      "comments": 1,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "Marco Polo",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T11:22:58Z",
+   "updated": "2026-12-27T11:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2747,
-     "likes": 64,
+     "views": 2764,
+     "likes": 66,
      "comments": 0,
-     "since_yesterday": 275
+     "since_yesterday": 292
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T11:22:58Z",
+   "updated": "2026-12-27T11:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2495,
+     "views": 2497,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 17
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-27T11:22:58Z",
+   "updated": "2026-12-27T11:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -577,20 +577,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1614,
+     "views": 1647,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 856
+     "since_yesterday": 889
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1129,
+     "views": 1132,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 460
+     "since_yesterday": 463
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -607,10 +607,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2878,
+     "views": 2879,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -930,19 +930,19 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 23098,
+    "views": 23099,
     "followers": 55
    },
    "tiktok": {
-    "views": 6015,
+    "views": 6032,
     "followers": 6
    },
    "instagram": {
-    "views": 37026,
+    "views": 37028,
     "followers": 24
    },
    "facebook": {
-    "views": 35497,
+    "views": 35534,
     "followers": 47
    }
   }
@@ -4307,29 +4307,6 @@
    ]
   },
   {
-   "t": "2026-12-25T11:42:57Z",
-   "youtube": [
-    19364,
-    278,
-    47
-   ],
-   "tiktok": [
-    2565,
-    128,
-    1
-   ],
-   "instagram": [
-    29163,
-    982,
-    23
-   ],
-   "facebook": [
-    32349,
-    309,
-    37
-   ]
-  },
-  {
    "t": "2026-12-25T12:02:57Z",
    "youtube": [
     19364,
@@ -7522,6 +7499,29 @@
    ],
    "facebook": [
     35497,
+    358,
+    47
+   ]
+  },
+  {
+   "t": "2026-12-27T11:42:58Z",
+   "youtube": [
+    23099,
+    341,
+    55
+   ],
+   "tiktok": [
+    6032,
+    224,
+    6
+   ],
+   "instagram": [
+    37028,
+    1217,
+    24
+   ],
+   "facebook": [
+    35534,
     358,
     47
    ]
