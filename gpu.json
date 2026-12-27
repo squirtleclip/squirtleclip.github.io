@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 07 40% preview",
-  "since": 1798392168,
-  "until": 1798393968
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot s8",
@@ -14,9 +9,9 @@
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.5,
+  "mem": 4.1,
   "total": 6.0,
-  "since": 1798395281
+  "since": 1798395641
  },
- "checked": 1798395641
+ "checked": 1798395880
 }
