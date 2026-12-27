@@ -3,11 +3,11 @@
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 15,
-  "peak": 15,
-  "mem": 0.5,
+  "busy": 18,
+  "peak": 21,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798372241
+  "since": 1798372601
  },
- "checked": 1798372601
+ "checked": 1798372961
 }
