@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T12:42:57Z",
+ "checked": "2026-12-27T13:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T12:42:57Z",
+   "updated": "2026-12-27T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T12:42:57Z",
+   "updated": "2026-12-27T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2805,
+     "views": 2818,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 333
+     "since_yesterday": 346
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T12:42:57Z",
+   "updated": "2026-12-27T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2498,
+     "views": 2501,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 21
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -568,8 +568,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 47,
-   "updated": "2026-12-27T12:42:57Z",
+   "followers": 48,
+   "updated": "2026-12-27T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,20 +577,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1707,
-     "likes": 27,
+     "views": 1726,
+     "likes": 29,
      "comments": 0,
-     "since_yesterday": 949
+     "since_yesterday": 968
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1142,
+     "views": 1145,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 473
+     "since_yesterday": 476
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -934,16 +934,16 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6073,
+    "views": 6086,
     "followers": 6
    },
    "instagram": {
-    "views": 37032,
+    "views": 37035,
     "followers": 24
    },
    "facebook": {
-    "views": 35605,
-    "followers": 47
+    "views": 35627,
+    "followers": 48
    }
   }
  ],
@@ -7547,6 +7547,29 @@
     35605,
     359,
     47
+   ]
+  },
+  {
+   "t": "2026-12-27T13:02:57Z",
+   "youtube": [
+    23123,
+    341,
+    55
+   ],
+   "tiktok": [
+    6086,
+    224,
+    6
+   ],
+   "instagram": [
+    37035,
+    1217,
+    24
+   ],
+   "facebook": [
+    35627,
+    361,
+    48
    ]
   }
  ]
