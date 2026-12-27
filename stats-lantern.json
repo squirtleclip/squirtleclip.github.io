@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T04:42:57Z",
+ "checked": "2026-12-27T05:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T04:42:57Z",
+   "updated": "2026-12-27T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -16,7 +16,7 @@
      "views": 1042,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Would You Rather",
@@ -26,17 +26,17 @@
      "views": 1449,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "One More Turn",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 633,
+     "views": 636,
      "likes": 26,
      "comments": 1,
-     "since_yesterday": null
+     "since_yesterday": 1
     },
     {
      "title": "Marco Polo",
@@ -46,7 +46,7 @@
      "views": 1551,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 361
+     "since_yesterday": 0
     },
     {
      "title": "You Are Here",
@@ -56,7 +56,7 @@
      "views": 1301,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "My Neighbors Are Made of Cardboard",
@@ -66,7 +66,7 @@
      "views": 1273,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "Everyone Stopped at Midnight Except Me",
@@ -76,7 +76,7 @@
      "views": 1334,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "The Doll I Won Was Warm",
@@ -86,7 +86,7 @@
      "views": 1252,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Don't Open Door 24",
@@ -96,7 +96,7 @@
      "views": 1375,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -106,7 +106,7 @@
      "views": 1492,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 11
+     "since_yesterday": 0
     },
     {
      "title": "I Found a Well Behind My House",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T04:42:57Z",
+   "updated": "2026-12-27T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 377,
-     "likes": 11,
+     "views": 549,
+     "likes": 15,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 72
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -214,7 +214,7 @@
      "views": 83,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -224,17 +224,17 @@
      "views": 92,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2458,
+     "views": 2475,
      "likes": 57,
      "comments": 0,
-     "since_yesterday": 993
+     "since_yesterday": 3
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -304,7 +304,7 @@
      "views": 201,
      "likes": 10,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -344,7 +344,7 @@
      "views": 284,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 35
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -354,7 +354,7 @@
      "views": 220,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -364,7 +364,7 @@
      "views": 207,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T04:42:57Z",
+   "updated": "2026-12-27T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,10 +389,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2476,
+     "views": 2480,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -402,7 +402,7 @@
      "views": 3399,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -412,7 +412,7 @@
      "views": 1806,
      "likes": 92,
      "comments": 0,
-     "since_yesterday": 1179
+     "since_yesterday": 0
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -422,7 +422,7 @@
      "views": 3258,
      "likes": 104,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 0
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -432,7 +432,7 @@
      "views": 505,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -442,7 +442,7 @@
      "views": 2340,
      "likes": 45,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 0
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -452,7 +452,7 @@
      "views": 876,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -462,7 +462,7 @@
      "views": 1768,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -472,7 +472,7 @@
      "views": 2345,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -482,7 +482,7 @@
      "views": 2730,
      "likes": 65,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
@@ -492,7 +492,7 @@
      "views": 2006,
      "likes": 61,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -502,7 +502,7 @@
      "views": 2315,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -512,7 +512,7 @@
      "views": 2520,
      "likes": 85,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
@@ -522,7 +522,7 @@
      "views": 3055,
      "likes": 101,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
@@ -532,7 +532,7 @@
      "views": 2113,
      "likes": 130,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -542,7 +542,7 @@
      "views": 1669,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -552,7 +552,7 @@
      "views": 1792,
      "likes": 124,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 43,
-   "updated": "2026-12-27T04:42:57Z",
+   "updated": "2026-12-27T05:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,20 +577,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 691,
-     "likes": 8,
+     "views": 782,
+     "likes": 12,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 24
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 645,
+     "views": 672,
      "likes": 14,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 3
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -600,7 +600,7 @@
      "views": 246,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 0
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
@@ -610,7 +610,7 @@
      "views": 2875,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 0
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -620,7 +620,7 @@
      "views": 332,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -630,7 +630,7 @@
      "views": 1787,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -640,7 +640,7 @@
      "views": 5896,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -650,7 +650,7 @@
      "views": 5714,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -660,7 +660,7 @@
      "views": 5283,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -670,7 +670,7 @@
      "views": 1006,
      "likes": 5,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
@@ -680,7 +680,7 @@
      "views": 6598,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -690,7 +690,7 @@
      "views": 1176,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
@@ -730,7 +730,7 @@
      "views": 271,
      "likes": 5,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Never Say Her Name Three Times...",
@@ -740,7 +740,7 @@
      "views": 241,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Always count your friends before you turn off the lights... 🏮 Legend",
@@ -750,7 +750,7 @@
      "views": 344,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     }
    ]
   }
@@ -911,19 +911,38 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 22918,
+    "views": 22920,
     "followers": 55
    },
    "tiktok": {
-    "views": 5211,
+    "views": 5325,
     "followers": 6
    },
    "instagram": {
-    "views": 36973,
+    "views": 36977,
     "followers": 24
    },
    "facebook": {
-    "views": 34083,
+    "views": 34174,
+    "followers": 43
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "youtube": {
+    "views": 22921,
+    "followers": 55
+   },
+   "tiktok": {
+    "views": 5400,
+    "followers": 6
+   },
+   "instagram": {
+    "views": 36977,
+    "followers": 24
+   },
+   "facebook": {
+    "views": 34201,
     "followers": 43
    }
   }
@@ -7389,6 +7408,29 @@
    "facebook": [
     34083,
     334,
+    43
+   ]
+  },
+  {
+   "t": "2026-12-27T05:02:57Z",
+   "youtube": [
+    22921,
+    341,
+    55
+   ],
+   "tiktok": [
+    5400,
+    197,
+    6
+   ],
+   "instagram": [
+    36977,
+    1216,
+    24
+   ],
+   "facebook": [
+    34201,
+    338,
     43
    ]
   }
