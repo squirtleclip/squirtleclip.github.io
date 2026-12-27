@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T02:02:57Z",
+ "checked": "2026-12-27T02:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 54,
-   "updated": "2026-12-27T02:02:57Z",
+   "updated": "2026-12-27T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T02:02:57Z",
+   "updated": "2026-12-27T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 84,
+     "views": 85,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2346,
+     "views": 2367,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 881
+     "since_yesterday": 902
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,10 +341,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 282,
+     "views": 283,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 33
+     "since_yesterday": 34
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T02:02:57Z",
+   "updated": "2026-12-27T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,8 +389,8 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2157,
-     "likes": 65,
+     "views": 2423,
+     "likes": 67,
      "comments": 0,
      "since_yesterday": null
     },
@@ -568,8 +568,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 41,
-   "updated": "2026-12-27T02:02:57Z",
+   "followers": 42,
+   "updated": "2026-12-27T02:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,8 +577,8 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 334,
-     "likes": 2,
+     "views": 350,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -587,8 +587,8 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 543,
-     "likes": 10,
+     "views": 551,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -677,10 +677,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6597,
+     "views": 6598,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -915,16 +915,16 @@
     "followers": 54
    },
    "tiktok": {
-    "views": 4803,
+    "views": 4826,
     "followers": 6
    },
    "instagram": {
-    "views": 36638,
+    "views": 36904,
     "followers": 24
    },
    "facebook": {
-    "views": 33615,
-    "followers": 41
+    "views": 33640,
+    "followers": 42
    }
   }
  ],
@@ -4078,29 +4078,6 @@
     29996,
     271,
     34
-   ]
-  },
-  {
-   "t": "2026-12-25T02:23:00Z",
-   "youtube": [
-    19076,
-    275,
-    47
-   ],
-   "tiktok": [
-    2192,
-    123,
-    1
-   ],
-   "instagram": [
-    29033,
-    979,
-    22
-   ],
-   "facebook": [
-    30038,
-    273,
-    35
    ]
   },
   {
@@ -7344,6 +7321,29 @@
     33615,
     324,
     41
+   ]
+  },
+  {
+   "t": "2026-12-27T02:22:57Z",
+   "youtube": [
+    22518,
+    341,
+    54
+   ],
+   "tiktok": [
+    4826,
+    183,
+    6
+   ],
+   "instagram": [
+    36904,
+    1213,
+    24
+   ],
+   "facebook": [
+    33640,
+    327,
+    42
    ]
   }
  ]
