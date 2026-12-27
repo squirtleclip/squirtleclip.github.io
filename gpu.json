@@ -5,11 +5,7 @@
   "since": 1798339107,
   "until": 1798340907
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "set test: coliseum",
-  "until": 1798340571
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -23,11 +19,11 @@
   }
  ],
  "use": {
-  "busy": 32,
-  "peak": 32,
-  "mem": 3.3,
+  "busy": 99,
+  "peak": 100,
+  "mem": 4.8,
   "total": 6.0,
-  "since": 1798339322
+  "since": 1798339371
  },
- "checked": 1798339371
+ "checked": 1798339541
 }
