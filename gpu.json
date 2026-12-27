@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "rarest mob one shot",
-  "since": 1798331408,
-  "until": 1798331708
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 06 arm fix check stills",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 8,
-  "peak": 8,
-  "mem": 0.9,
+  "busy": 18,
+  "peak": 18,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798331456
+  "since": 1798331470
  },
- "checked": 1798331470
+ "checked": 1798331517
 }
