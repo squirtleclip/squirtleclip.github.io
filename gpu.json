@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "set test: highland",
-  "since": 1798340892,
-  "until": 1798342092
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "render speed test",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 36,
-  "peak": 36,
-  "mem": 1.4,
+  "busy": 34,
+  "peak": 34,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798340892
+  "since": 1798340921
  },
- "checked": 1798340921
+ "checked": 1798341021
 }
