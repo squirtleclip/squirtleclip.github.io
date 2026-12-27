@@ -8,17 +8,22 @@
  "guest": null,
  "queue": [
   {
+   "who": "Now You Have",
+   "what": "Short 07 test stills (7 frames)",
+   "minutes": 10.0
+  },
+  {
    "who": "Iris Explains It",
    "what": "short 16 shot c1",
    "minutes": 27.0
   }
  ],
  "use": {
-  "busy": 96,
-  "peak": 99,
-  "mem": 3.7,
+  "busy": 98,
+  "peak": 100,
+  "mem": 4.4,
   "total": 6.0,
-  "since": 1798403441
+  "since": 1798403801
  },
- "checked": 1798403801
+ "checked": 1798404161
 }
