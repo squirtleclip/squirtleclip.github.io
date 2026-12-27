@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T00:23:36Z",
+ "checked": "2026-12-27T00:33:35Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 253,
-   "updated": "2026-12-27T00:21:56Z",
+   "updated": "2026-12-27T00:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 1348,
+     "views": 1417,
      "likes": 57,
      "comments": 1,
      "since_yesterday": null
@@ -23,7 +23,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1574,
+     "views": 1580,
      "likes": 51,
      "comments": 2,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 22181,
+     "views": 22352,
      "likes": 621,
      "comments": 4,
-     "since_yesterday": 6221
+     "since_yesterday": 6392
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -153,10 +153,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31413,
+     "views": 31417,
      "likes": 315,
      "comments": 1,
-     "since_yesterday": 68
+     "since_yesterday": 72
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -383,7 +383,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-27T00:21:56Z",
+   "updated": "2026-12-27T00:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -391,8 +391,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 399,
-     "likes": 22,
+     "views": 444,
+     "likes": 25,
      "comments": 1,
      "since_yesterday": null
     },
@@ -401,7 +401,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 381,
+     "views": 382,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -761,7 +761,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-27T00:21:56Z",
+   "updated": "2026-12-27T00:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -769,8 +769,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3052,
-     "likes": 38,
+     "views": 3173,
+     "likes": 40,
      "comments": 1,
      "since_yesterday": null
     },
@@ -779,7 +779,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3322,
+     "views": 3325,
      "likes": 64,
      "comments": 2,
      "since_yesterday": null
@@ -1139,7 +1139,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 114,
-   "updated": "2026-12-27T00:21:56Z",
+   "updated": "2026-12-27T00:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -1147,8 +1147,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 1397,
-     "likes": 14,
+     "views": 1587,
+     "likes": 16,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1157,7 +1157,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4679,
+     "views": 4681,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1177,50 +1177,50 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 6962,
+     "views": 6963,
      "likes": 70,
      "comments": 1,
-     "since_yesterday": 216
+     "since_yesterday": 217
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7783,
+     "views": 7785,
      "likes": 110,
      "comments": 1,
-     "since_yesterday": 225
+     "since_yesterday": 227
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 5142,
+     "views": 5143,
      "likes": 120,
      "comments": 5,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11046,
+     "views": 11051,
      "likes": 295,
      "comments": 2,
-     "since_yesterday": 602
+     "since_yesterday": 607
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5524,
+     "views": 5525,
      "likes": 72,
      "comments": 1,
-     "since_yesterday": 55
+     "since_yesterday": 56
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1437,10 +1437,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4306,
+     "views": 4307,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -1690,19 +1690,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 352412,
+    "views": 352662,
     "followers": 253
    },
    "tiktok": {
-    "views": 22059,
+    "views": 22105,
     "followers": 8
    },
    "instagram": {
-    "views": 228960,
+    "views": 229084,
     "followers": 34
    },
    "facebook": {
-    "views": 158591,
+    "views": 158794,
     "followers": 114
    }
   }
@@ -4879,29 +4879,6 @@
    "facebook": [
     126273,
     1572,
-    87
-   ]
-  },
-  {
-   "t": "2026-12-25T00:28:15Z",
-   "youtube": [
-    254250,
-    3404,
-    169
-   ],
-   "tiktok": [
-    15341,
-    498,
-    6
-   ],
-   "instagram": [
-    187192,
-    3148,
-    25
-   ],
-   "facebook": [
-    126863,
-    1584,
     87
    ]
   },
@@ -11480,6 +11457,29 @@
    "facebook": [
     158591,
     2084,
+    114
+   ]
+  },
+  {
+   "t": "2026-12-27T00:33:35Z",
+   "youtube": [
+    352662,
+    5555,
+    253
+   ],
+   "tiktok": [
+    22105,
+    696,
+    8
+   ],
+   "instagram": [
+    229084,
+    4379,
+    34
+   ],
+   "facebook": [
+    158794,
+    2086,
     114
    ]
   }
