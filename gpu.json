@@ -1,17 +1,13 @@
 {
  "holder": null,
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "structure previews",
-  "until": 1798387321
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 56,
-  "peak": 100,
-  "mem": 2.6,
+  "busy": 18,
+  "peak": 18,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798385768
+  "since": 1798385843
  },
- "checked": 1798385843
+ "checked": 1798385907
 }
