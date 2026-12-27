@@ -113,6 +113,10 @@
   .pill { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:999px; font-size:12.5px; font-weight:600; }
   .pill.up { background:rgba(92,211,138,.13); color:var(--up); } .pill.down { background:rgba(255,255,255,.06); color:var(--text-2); }
   .up { color:var(--up); } .down { color:var(--text-2); }
+  .seg.hero-pf { margin-bottom:14px; display:flex; flex-wrap:nowrap; max-width:100%; }
+  .seg.hero-pf button { flex:1 1 auto; white-space:nowrap; }
+  .hero-pf .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:middle; }
+  @media (max-width:430px) { .seg.hero-pf button { padding:5px 6px; font-size:12px; } .hero-pf .dot { display:none; } }
   .hero-24 { margin-top:8px; font-size:14px; color:var(--text-2); }
   .hero-24 b { font-size:20px; color:var(--text); font-weight:700; margin-right:4px; }
   .minis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:18px; }
@@ -433,6 +437,9 @@ const S = (D.shorts || []).map((s, i) => {
   const likes = on.reduce((a, p) => a + (per[p].likes || 0), 0), comments = on.reduce((a, p) => a + (per[p].comments || 0), 0);
   return {...s, i, on, per, views, likes, comments, eng: views ? (likes + comments) / views * 100 : 0};
 }).filter(s => s.on.length);
+// top card platform toggle: hp = one platform, or null for all
+const HPS = () => hp && latest[hp] ? [hp] : P;
+const sumP = o => HPS().reduce((a, p) => a + (o[p] || 0), 0);
 // views a Short (or everything) gained between two days, per platform
 function shortGain(s, from, to) {
   const out = {}; let any = false;
@@ -472,8 +479,8 @@ const SK = "sq-state-" + (D.page || "index.html");
 const saved = JSON.parse(sessionStorage.getItem(SK) || "{}");
 let sel = saved.wasToday || !saved.sel || saved.sel > TODAY ? TODAY : saved.sel;
 let calMonth = saved.calMonth && !saved.wasToday ? saved.calMonth : sel.slice(0, 7);
-let range = saved.range || "7", topRange = saved.topRange || "day", pf = saved.pf || null, sortBy = saved.sortBy || "posted", view = saved.view || "grid";
-function keep() { sessionStorage.setItem(SK, JSON.stringify({sel, wasToday: sel === TODAY, calMonth, range, topRange, pf, sortBy, view, scroll: scrollY})); }
+let range = saved.range || "7", topRange = saved.topRange || "day", pf = saved.pf || null, hp = saved.hp || null, sortBy = saved.sortBy || "posted", view = saved.view || "grid";
+function keep() { sessionStorage.setItem(SK, JSON.stringify({sel, wasToday: sel === TODAY, calMonth, range, topRange, pf, hp, sortBy, view, scroll: scrollY})); }
 addEventListener("beforeunload", keep);
 
 // ---------- tooltip ----------
@@ -534,7 +541,7 @@ function lastUp() {
 
 // ---------- hero ----------
 function countUp(el, to) {
-  const key = "sq-hero-" + (D.page || "") + sel, from = Number(sessionStorage.getItem(key) ?? to); sessionStorage.setItem(key, to);
+  const key = "sq-hero-" + (D.page || "") + sel + (hp || ""), from = Number(sessionStorage.getItem(key) ?? to); sessionStorage.setItem(key, to);
   if (from === to || matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = full(to); return; }
   const t0 = performance.now(), dur = 1100;
   const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = full(from + (to - from) * e); if (k < 1) requestAnimationFrame(step); };
@@ -547,7 +554,7 @@ function yesterdaySoFar() {
   const pt = (D.live || []).filter(pt => pt.t.slice(0, 10) === y).sort((a, b) => off(a) - off(b))[0];
   if (!pt || off(pt) > 45 * 60e3) return null;
   let tot = 0;
-  for (const p of P) {
+  for (const p of HPS()) {
     if (!latest[p]) continue;
     const d = snapOn(p, addDays(y, -1)); if (!d || !pt[p]) return null;   // no numbers to start from
     tot += pt[p][0] - D.days[d][p].videos.reduce((a, v) => a + v.views, 0);
@@ -560,40 +567,47 @@ function past24(back = 0) {
   const end = new Date(L.at(-1).t) - back * 864e5;
   const pick = w => { let b = null, bo = Infinity; for (const pt of L) { const o = Math.abs(new Date(pt.t) - w); if (o < bo) { bo = o; b = pt; } } return bo <= 45 * 60e3 ? b : null; };
   const a = pick(end - 864e5), z = back ? pick(end) : L.at(-1); if (!a || !z) return null;
-  let tot = 0; for (const p of P) if (z[p] && a[p]) tot += z[p][0] - a[p][0];
+  let tot = 0; for (const p of HPS()) if (z[p] && a[p]) tot += z[p][0] - a[p][0];
   return Math.max(0, tot);
 }
 function hero() {
-  const t = dayTotals(sel), y = dayTotals(addDays(sel, -1)), isToday = sel === TODAY;
+  const t0 = dayTotals(sel), y0 = dayTotals(addDays(sel, -1)), isToday = sel === TODAY, ps = HPS(), one = ps.length === 1 ? ps[0] : null;
+  const t = {known: t0.known, total: sumP(t0)}, y = {known: y0.known, total: sumP(y0)};
   const label = isToday ? "Views today" : "Views on " + nice(sel, {weekday:"long", month:"short", day:"numeric"});
   const soFar = isToday ? yesterdaySoFar() : null, than = isToday ? soFar : y.known ? y.total : null;
   const diff = t.known && than != null ? t.total - than : null;
   const p24 = isToday ? past24() : null, prev24 = p24 != null ? past24(1) : null;
   const posted = postedOn(sel);
-  const wk = (() => { let a = 0; for (let i = 0; i < 7; i++) a += dayTotals(addDays(sel, -i)).total; return a; })();
-  const best = S.map(s => ({s, g: shortGain(s, sel, sel)})).filter(x => x.g.known && x.g.total > 0).sort((a, b) => b.g.total - a.g.total)[0];
+  const wk = (() => { let a = 0; for (let i = 0; i < 7; i++) a += sumP(dayTotals(addDays(sel, -i))); return a; })();
+  const best = S.filter(s => !one || s.on.includes(one)).map(s => { const g = shortGain(s, sel, sel); return {s, g: {known: g.known, total: sumP(g)}}; }).filter(x => x.g.known && x.g.total > 0).sort((a, b) => b.g.total - a.g.total)[0];
   const share = P.filter(p => latest[p]).map(p => ({p, v: latest[p].videos.reduce((a, v) => a + v.views, 0)})).sort((a, b) => b.v - a.v);
   const ins = [];
-  for (const p of P) { const n = staleNote(p); if (n) ins.push(`<div class="insight warn">${badge(p)}<div><b>${NAME[p]}:</b> ${esc(n)}</div></div>`); }
-  if (best) ins.push(`<div class="insight">${badge(best.s.on[0])}<div>Best Short ${isToday ? "today" : "that day"}: <b>${esc(best.s.title)}</b>, <span class="up">+${full(best.g.total)}</span> views</div></div>`);
-  if (share.length && totalViews) ins.push(`<div class="insight">${badge(share[0].p)}<div><b>${NAME[share[0].p]}</b> brings ${Math.round(share[0].v / totalViews * 100)}% of all your views${share[1] ? `, then ${NAME[share[1].p]} with ${Math.round(share[1].v / totalViews * 100)}%` : ""}.</div></div>`);
-  const week = S.filter(s => s.posted > addDays(sel, -7) && s.posted <= sel).length;
-  ins.push(`<div class="insight"><span class="dot" style="background:var(--text)"></span><div>${week} Short${week === 1 ? "" : "s"} went up in the 7 days to ${isToday ? "today" : nice(sel)}${posted.length ? `, ${posted.length} of them ${isToday ? "today" : "that day"}` : ""}.</div></div>`);
-  document.getElementById("hero").innerHTML = `
+  for (const p of ps) { const n = staleNote(p); if (n) ins.push(`<div class="insight warn">${badge(p)}<div><b>${NAME[p]}:</b> ${esc(n)}</div></div>`); }
+  if (best) ins.push(`<div class="insight">${badge(one || best.s.on[0])}<div>Best Short ${isToday ? "today" : "that day"}: <b>${esc(best.s.title)}</b>, <span class="up">+${full(best.g.total)}</span> views</div></div>`);
+  if (one && totalViews) { const v = latest[one].videos.reduce((a, v) => a + v.views, 0); ins.push(`<div class="insight">${badge(one)}<div><b>${NAME[one]}</b> brings ${Math.round(v / totalViews * 100)}% of all your views.</div></div>`); }
+  else if (share.length && totalViews) ins.push(`<div class="insight">${badge(share[0].p)}<div><b>${NAME[share[0].p]}</b> brings ${Math.round(share[0].v / totalViews * 100)}% of all your views${share[1] ? `, then ${NAME[share[1].p]} with ${Math.round(share[1].v / totalViews * 100)}%` : ""}.</div></div>`);
+  const inP = s => !one || s.on.includes(one), week = S.filter(s => inP(s) && s.posted > addDays(sel, -7) && s.posted <= sel).length, postedHere = posted.filter(inP);
+  ins.push(`<div class="insight"><span class="dot" style="background:var(--text)"></span><div>${week} Short${week === 1 ? "" : "s"} went up in the 7 days to ${isToday ? "today" : nice(sel)}${one ? ` on ${NAME[one]}` : ""}${postedHere.length ? `, ${postedHere.length} of them ${isToday ? "today" : "that day"}` : ""}.</div></div>`);
+  const vT = ps.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + v.views, 0) || 0), 0);
+  const lT = ps.reduce((a, p) => a + (latest[p]?.videos.reduce((b, v) => b + (v.likes || 0), 0) || 0), 0);
+  const fT = ps.reduce((a, p) => a + (latest[p]?.followers || 0), 0);
+  const tog = `<div class="seg hero-pf" role="group" aria-label="Platform">${[null, ...P.filter(p => latest[p])].map(p => `<button class="${(one || null) === p ? "on" : ""}" data-p="${p}">${p ? `<i class="dot" style="background:${col(p)}"></i>${NAME[p]}` : "All"}</button>`).join("")}</div>`;
+  document.getElementById("hero").innerHTML = tog + `
     <div class="hero-top"><div>
       <div class="hero-k">${label}${isToday ? ' <span class="pulse" title="live"></span>' : ""}</div>
       <div class="hero-v num" id="hero-v">${t.known ? full(t.total) : "–"}</div>
-      <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? (isToday && y.known ? `Yesterday: ${full(y.total)} views all day` : "YouTube, TikTok, Instagram and Facebook together") :
+      <div class="hero-s">${!t.known ? "No numbers saved for this day." : diff == null ? (isToday && y.known ? `Yesterday: ${full(y.total)} views all day` : (one ? NAME[one] + " only" : "YouTube, TikTok, Instagram and Facebook together")) :
         `<span class="pill ${diff >= 0 ? "up" : "down"}">${diff >= 0 ? "▲" : "▼"} ${full(Math.abs(diff))}</span> ${isToday ? `<span title="${full(than)} views by this time yesterday, ${full(y.total)} all day">vs this time yesterday</span>` : "vs the day before"}`}</div>
       ${p24 != null ? `<div class="hero-24">Past 24 hours: <b class="num">${full(p24)}</b>${prev24 != null ? ` <span class="pill ${p24 >= prev24 ? "up" : "down"}">${p24 >= prev24 ? "▲" : "▼"} ${full(Math.abs(p24 - prev24))}</span> <span title="${full(prev24)} views in the 24 hours before">vs the 24 hours before</span>` : ""}</div>` : ""}
       </div><svg class="spark" id="spark" aria-hidden="true"></svg></div>
     <div class="minis">
       <div class="mini"><div class="k">${KI.week}Last 7 days</div><div class="v num">${fmt(wk)}</div></div>
-      <div class="mini"><div class="k">${KI.eye}Total views</div><div class="v num">${fmt(totalViews)}</div></div>
-      <div class="mini"><div class="k">${KI.heart}Likes</div><div class="v num">${fmt(totalLikes)}</div></div>
-      <div class="mini"><div class="k">${KI.user}Followers</div><div class="v num">${fmt(followers)}</div></div>
+      <div class="mini"><div class="k">${KI.eye}Total views</div><div class="v num">${fmt(vT)}</div></div>
+      <div class="mini"><div class="k">${KI.heart}Likes</div><div class="v num">${fmt(lT)}</div></div>
+      <div class="mini"><div class="k">${KI.user}Followers</div><div class="v num">${fmt(fT)}</div></div>
     </div>
     <div class="insights">${ins.join("")}</div>`;
+  document.querySelectorAll("#hero .hero-pf button").forEach(b => b.onclick = () => { hp = b.dataset.p === "null" ? null : b.dataset.p; keep(); hero(); });
   if (t.known) countUp(document.getElementById("hero-v"), t.total);
   spark();
 }
@@ -603,7 +617,7 @@ function todayPoints() {
   for (const p of P) { const d = snapOn(p, y); base[p] = d ? D.days[d][p].videos.reduce((a, v) => a + v.views, 0) : null; }
   return (D.live || []).filter(pt => pt.t.slice(0, 10) === TODAY).map(pt => {
     const o = {t: new Date(pt.t)}; let tot = 0;
-    for (const p of P) if (pt[p] && base[p] != null) { o[p] = pt[p][0] - base[p]; tot += o[p]; }
+    for (const p of HPS()) if (pt[p] && base[p] != null) { o[p] = pt[p][0] - base[p]; tot += o[p]; }
     o.total = tot; return o;
   });
 }
@@ -615,7 +629,7 @@ function spark() {
     pts = tp.map(o => ({x: (o.t - t0) / span, v: o.total, l: o.t.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}));
     label = "since midnight";
   } else {
-    pts = []; for (let i = -13; i <= 0; i++) { const d = addDays(sel, i), t = dayTotals(d); if (t.known) pts.push({x: (i + 13) / 13, v: t.total, l: nice(d), d}); }
+    pts = []; for (let i = -13; i <= 0; i++) { const d = addDays(sel, i), t = dayTotals(d); if (t.known) pts.push({x: (i + 13) / 13, v: sumP(t), l: nice(d), d}); }
     label = "daily, 2 weeks";
   }
   svg.style.display = pts.length < 2 ? "none" : "";
