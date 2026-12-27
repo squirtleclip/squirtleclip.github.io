@@ -1,13 +1,23 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T00:17:58Z",
+ "checked": "2026-12-27T00:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 53,
-   "updated": "2026-12-27T00:17:58Z",
+   "followers": 54,
+   "updated": "2026-12-27T00:42:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your Shadow Leaves at Sunset",
+     "posted": "2026-12-27",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/835JASaTSRE",
+     "views": 125,
+     "likes": 2,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Would You Rather",
      "posted": "2026-12-26",
@@ -93,10 +103,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://youtube.com/shorts/j_uNwVzX9yw",
-     "views": 1486,
+     "views": 1490,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 9
     },
     {
      "title": "I Found a Well Behind My House",
@@ -183,9 +193,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T00:17:58Z",
+   "updated": "2026-12-27T00:42:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
+     "posted": "2026-12-26",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
+     "views": 6,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
      "posted": "2026-12-26",
@@ -211,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2310,
+     "views": 2314,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 845
+     "since_yesterday": 849
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -321,10 +341,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 281,
+     "views": 282,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 32
+     "since_yesterday": 33
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -361,15 +381,25 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T00:17:58Z",
+   "updated": "2026-12-27T00:42:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
+     "posted": "2026-12-27",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3372,
+     "views": 3373,
      "likes": 73,
      "comments": 0,
      "since_yesterday": null
@@ -539,15 +569,25 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 41,
-   "updated": "2026-12-27T00:17:58Z",
+   "updated": "2026-12-27T00:42:58Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
+     "posted": "2026-12-27",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/2347563266064331/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 468,
+     "views": 481,
      "likes": 8,
      "comments": 0,
      "since_yesterday": null
@@ -871,19 +911,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 21732,
-    "followers": 53
+    "views": 21861,
+    "followers": 54
    },
    "tiktok": {
-    "views": 4682,
+    "views": 4693,
     "followers": 6
    },
    "instagram": {
-    "views": 34468,
+    "views": 34469,
     "followers": 24
    },
    "facebook": {
-    "views": 33201,
+    "views": 33214,
     "followers": 41
    }
   }
@@ -3990,29 +4030,6 @@
    ],
    "facebook": [
     29846,
-    265,
-    34
-   ]
-  },
-  {
-   "t": "2026-12-25T00:43:00Z",
-   "youtube": [
-    19062,
-    275,
-    47
-   ],
-   "tiktok": [
-    2186,
-    123,
-    1
-   ],
-   "instagram": [
-    28954,
-    977,
-    22
-   ],
-   "facebook": [
-    29892,
     265,
     34
    ]
@@ -7256,6 +7273,29 @@
    ],
    "facebook": [
     33201,
+    320,
+    41
+   ]
+  },
+  {
+   "t": "2026-12-27T00:42:58Z",
+   "youtube": [
+    21861,
+    329,
+    54
+   ],
+   "tiktok": [
+    4693,
+    179,
+    6
+   ],
+   "instagram": [
+    34469,
+    1146,
+    24
+   ],
+   "facebook": [
+    33214,
     320,
     41
    ]
