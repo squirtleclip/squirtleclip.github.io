@@ -5,11 +5,7 @@
   "since": 1798403066,
   "until": 1798404866
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 07 test stills (7 frames)",
-  "until": 1798405851
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 99,
+  "busy": 96,
   "peak": 100,
-  "mem": 4.2,
+  "mem": 4.4,
   "total": 6.0,
-  "since": 1798404881
+  "since": 1798405252
  },
- "checked": 1798405252
+ "checked": 1798405572
 }
