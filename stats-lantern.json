@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T09:42:57Z",
+ "checked": "2026-12-27T10:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T09:42:57Z",
+   "updated": "2026-12-27T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1591,
+     "views": 1597,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 142
+     "since_yesterday": 148
     },
     {
      "title": "One More Turn",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T09:42:57Z",
+   "updated": "2026-12-27T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2681,
+     "views": 2689,
      "likes": 63,
      "comments": 0,
-     "since_yesterday": 209
+     "since_yesterday": 217
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T09:42:57Z",
+   "updated": "2026-12-27T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 47,
-   "updated": "2026-12-27T09:42:57Z",
+   "updated": "2026-12-27T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,20 +577,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1426,
+     "views": 1456,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 668
+     "since_yesterday": 698
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1119,
+     "views": 1121,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 450
+     "since_yesterday": 452
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -930,11 +930,11 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 23092,
+    "views": 23098,
     "followers": 55
    },
    "tiktok": {
-    "views": 5949,
+    "views": 5957,
     "followers": 6
    },
    "instagram": {
@@ -942,7 +942,7 @@
     "followers": 24
    },
    "facebook": {
-    "views": 35297,
+    "views": 35329,
     "followers": 47
    }
   }
@@ -7476,6 +7476,29 @@
    ],
    "facebook": [
     35297,
+    356,
+    47
+   ]
+  },
+  {
+   "t": "2026-12-27T10:02:57Z",
+   "youtube": [
+    23098,
+    341,
+    55
+   ],
+   "tiktok": [
+    5957,
+    221,
+    6
+   ],
+   "instagram": [
+    37023,
+    1217,
+    24
+   ],
+   "facebook": [
+    35329,
     356,
     47
    ]
