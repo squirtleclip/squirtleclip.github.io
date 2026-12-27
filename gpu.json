@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "camera previews rarest death",
+  "since": 1798409760,
+  "until": 1798411560
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 0,
-  "peak": 0,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.4,
   "total": 6.0,
-  "since": 1798409710
+  "since": 1798409743
  },
- "checked": 1798409743
+ "checked": 1798409760
 }
