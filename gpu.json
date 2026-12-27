@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "rarest structure filming",
-  "since": 1798391611,
-  "until": 1798395211
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -19,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 39,
-  "peak": 53,
-  "mem": 1.7,
+  "busy": 13,
+  "peak": 15,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798391611
+  "since": 1798391921
  },
- "checked": 1798391921
+ "checked": 1798392162
 }
