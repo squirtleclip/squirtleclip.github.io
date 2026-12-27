@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 07 test stills",
-  "since": 1798387562,
-  "until": 1798388162
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot c2",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 53,
-  "peak": 77,
-  "mem": 1.9,
+  "busy": 70,
+  "peak": 94,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798387241
+  "since": 1798387562
  },
- "checked": 1798387562
+ "checked": 1798387949
 }
