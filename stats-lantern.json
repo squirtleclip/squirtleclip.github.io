@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T15:22:57Z",
+ "checked": "2026-12-27T15:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T15:22:57Z",
+   "updated": "2026-12-27T15:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-27T15:22:57Z",
+   "updated": "2026-12-27T15:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2929,
+     "views": 2941,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 457
+     "since_yesterday": 469
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T15:22:57Z",
+   "updated": "2026-12-27T15:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-27T15:22:57Z",
+   "updated": "2026-12-27T15:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,10 +577,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1835,
+     "views": 1848,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 1077
+     "since_yesterday": 1090
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -934,7 +934,7 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6202,
+    "views": 6214,
     "followers": 7
    },
    "instagram": {
@@ -942,7 +942,7 @@
     "followers": 24
    },
    "facebook": {
-    "views": 35772,
+    "views": 35785,
     "followers": 48
    }
   }
@@ -4399,29 +4399,6 @@
    ]
   },
   {
-   "t": "2026-12-25T15:42:57Z",
-   "youtube": [
-    19387,
-    278,
-    47
-   ],
-   "tiktok": [
-    2863,
-    131,
-    2
-   ],
-   "instagram": [
-    29181,
-    982,
-    23
-   ],
-   "facebook": [
-    32436,
-    309,
-    37
-   ]
-  },
-  {
    "t": "2026-12-25T16:02:57Z",
    "youtube": [
     19387,
@@ -7614,6 +7591,29 @@
    ],
    "facebook": [
     35772,
+    361,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-27T15:42:57Z",
+   "youtube": [
+    23121,
+    343,
+    55
+   ],
+   "tiktok": [
+    6214,
+    224,
+    7
+   ],
+   "instagram": [
+    37043,
+    1217,
+    24
+   ],
+   "facebook": [
+    35785,
     361,
     48
    ]
