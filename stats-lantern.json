@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T21:02:57Z",
+ "checked": "2026-12-27T21:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T21:02:57Z",
+   "updated": "2026-12-27T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -23,10 +23,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1608,
+     "views": 1612,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 159
+     "since_yesterday": 163
     },
     {
      "title": "One More Turn",
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-27T21:02:57Z",
+   "updated": "2026-12-27T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +201,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 901,
+     "views": 902,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 424
+     "since_yesterday": 425
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3056,
+     "views": 3062,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 584
+     "since_yesterday": 590
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,10 +341,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 289,
-     "likes": 20,
+     "views": 290,
+     "likes": 21,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-27T21:02:57Z",
+   "updated": "2026-12-27T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-27T21:02:57Z",
+   "updated": "2026-12-27T21:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -930,11 +930,11 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 23161,
+    "views": 23165,
     "followers": 55
    },
    "tiktok": {
-    "views": 6348,
+    "views": 6356,
     "followers": 7
    },
    "instagram": {
@@ -4537,29 +4537,6 @@
    ]
   },
   {
-   "t": "2026-12-25T21:22:57Z",
-   "youtube": [
-    19396,
-    278,
-    47
-   ],
-   "tiktok": [
-    3257,
-    141,
-    3
-   ],
-   "instagram": [
-    29202,
-    982,
-    23
-   ],
-   "facebook": [
-    32448,
-    309,
-    37
-   ]
-  },
-  {
    "t": "2026-12-25T21:42:57Z",
    "youtube": [
     19395,
@@ -7743,6 +7720,29 @@
    "tiktok": [
     6348,
     225,
+    7
+   ],
+   "instagram": [
+    37044,
+    1217,
+    25
+   ],
+   "facebook": [
+    35847,
+    363,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-27T21:22:57Z",
+   "youtube": [
+    23165,
+    344,
+    55
+   ],
+   "tiktok": [
+    6356,
+    226,
     7
    ],
    "instagram": [
