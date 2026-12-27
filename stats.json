@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T03:03:36Z",
+ "checked": "2026-12-27T03:13:36Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 252,
-   "updated": "2026-12-27T03:03:36Z",
+   "followers": 253,
+   "updated": "2026-12-27T03:13:36Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
      "views": 893,
-     "likes": 21,
+     "likes": 23,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 2000,
-     "likes": 57,
+     "views": 2053,
+     "likes": 60,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,8 +33,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1663,
-     "likes": 52,
+     "views": 1670,
+     "likes": 53,
      "comments": 2,
      "since_yesterday": null
     },
@@ -83,10 +83,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3918,
+     "views": 3939,
      "likes": 128,
      "comments": 0,
-     "since_yesterday": 629
+     "since_yesterday": 650
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -393,7 +393,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-27T03:03:36Z",
+   "updated": "2026-12-27T03:13:36Z",
    "failing": false,
    "videos": [
     {
@@ -401,8 +401,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-27T01:22:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723788009333607694",
-     "views": 114,
-     "likes": 9,
+     "views": 131,
+     "likes": 12,
      "comments": 1,
      "since_yesterday": null
     },
@@ -411,7 +411,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 1335,
+     "views": 1502,
      "likes": 38,
      "comments": 1,
      "since_yesterday": null
@@ -661,10 +661,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T00:05:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721170685124529439",
-     "views": 210,
+     "views": 211,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -781,7 +781,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-27T03:03:36Z",
+   "updated": "2026-12-27T03:13:36Z",
    "failing": false,
    "videos": [
     {
@@ -789,7 +789,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:33Z",
      "url": "https://www.instagram.com/reel/Dhbu64fhnMo/",
-     "views": 2074,
+     "views": 2127,
      "likes": 35,
      "comments": 2,
      "since_yesterday": null
@@ -799,7 +799,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3307,
+     "views": 3312,
      "likes": 45,
      "comments": 1,
      "since_yesterday": null
@@ -809,7 +809,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3369,
+     "views": 3370,
      "likes": 64,
      "comments": 2,
      "since_yesterday": null
@@ -839,10 +839,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11197,
+     "views": 11199,
      "likes": 369,
      "comments": 4,
-     "since_yesterday": 104
+     "since_yesterday": 106
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -859,10 +859,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26944,
+     "views": 26947,
      "likes": 1045,
      "comments": 6,
-     "since_yesterday": 254
+     "since_yesterday": 257
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1169,7 +1169,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 115,
-   "updated": "2026-12-27T03:03:36Z",
+   "updated": "2026-12-27T03:13:36Z",
    "failing": false,
    "videos": [
     {
@@ -1177,8 +1177,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 882,
-     "likes": 15,
+     "views": 1032,
+     "likes": 16,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1187,8 +1187,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 3969,
-     "likes": 24,
+     "views": 4140,
+     "likes": 25,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1197,7 +1197,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4721,
+     "views": 4723,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1207,10 +1207,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4968,
+     "views": 4969,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 439
+     "since_yesterday": 440
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1227,10 +1227,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7802,
+     "views": 7803,
      "likes": 111,
      "comments": 1,
-     "since_yesterday": 244
+     "since_yesterday": 245
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1247,10 +1247,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11118,
+     "views": 11124,
      "likes": 297,
      "comments": 2,
-     "since_yesterday": 674
+     "since_yesterday": 680
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1287,10 +1287,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5122,
+     "views": 5123,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1377,10 +1377,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T04:09:46Z",
      "url": "https://www.facebook.com/reel/1776843647194782/",
-     "views": 1358,
+     "views": 1359,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "I dropped 100 blocks onto every block in Minecraft to rank which ones save you. Hay bales ",
@@ -1730,19 +1730,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 354567,
-    "followers": 252
+    "views": 354648,
+    "followers": 253
    },
    "tiktok": {
-    "views": 23140,
+    "views": 23325,
     "followers": 8
    },
    "instagram": {
-    "views": 231397,
+    "views": 231461,
     "followers": 34
    },
    "facebook": {
-    "views": 162253,
+    "views": 162586,
     "followers": 115
    }
   }
@@ -11566,6 +11566,29 @@
    "facebook": [
     162253,
     2112,
+    115
+   ]
+  },
+  {
+   "t": "2026-12-27T03:13:36Z",
+   "youtube": [
+    354648,
+    5585,
+    253
+   ],
+   "tiktok": [
+    23325,
+    720,
+    8
+   ],
+   "instagram": [
+    231461,
+    4421,
+    34
+   ],
+   "facebook": [
+    162586,
+    2114,
     115
    ]
   }
