@@ -5,13 +5,12 @@
   "since": 1798403066,
   "until": 1798404866
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 07 test stills (7 frames)",
+  "until": 1798405851
+ },
  "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 07 test stills (7 frames)",
-   "minutes": 10.0
-  },
   {
    "who": "Iris Explains It",
    "what": "short 16 shot c1",
@@ -19,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 89,
-  "peak": 99,
-  "mem": 3.7,
+  "busy": 99,
+  "peak": 100,
+  "mem": 4.2,
   "total": 6.0,
   "since": 1798404881
  },
- "checked": 1798405242
+ "checked": 1798405252
 }
