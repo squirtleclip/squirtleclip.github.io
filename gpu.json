@@ -1,24 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 20 full film, last pictures (Jack: goes first)",
+  "since": 1798407932,
+  "until": 1798409132
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 16 shot c1",
-   "minutes": 13.0
-  },
-  {
-   "who": "Lantern Legends",
-   "what": "Short 20 full film, last pictures (Jack: goes first)",
-   "minutes": 20.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.8,
+  "mem": 3.6,
   "total": 6.0,
-  "since": 1798407641
+  "since": 1798407902
  },
- "checked": 1798407902
+ "checked": 1798407932
 }
