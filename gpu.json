@@ -3,15 +3,15 @@
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot h11",
-  "until": 1798402495
+  "until": 1798402144
  },
  "queue": [],
  "use": {
-  "busy": 90,
-  "peak": 92,
-  "mem": 2.4,
+  "busy": 91,
+  "peak": 96,
+  "mem": 2.5,
   "total": 6.0,
-  "since": 1798401096
+  "since": 1798401401
  },
- "checked": 1798401401
+ "checked": 1798401641
 }
