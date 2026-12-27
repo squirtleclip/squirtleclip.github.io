@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "movement test Hide and Seek",
-  "since": 1798400818,
-  "until": 1798402318
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot h11",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 83,
-  "peak": 83,
-  "mem": 2.5,
+  "busy": 97,
+  "peak": 98,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798400801
+  "since": 1798400818
  },
- "checked": 1798400818
+ "checked": 1798401096
 }
