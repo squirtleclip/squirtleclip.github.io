@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 06 full size (39 parts left)",
-  "since": 1798336768,
-  "until": 1798338568
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "render speed test",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 17,
-  "peak": 17,
-  "mem": 2.7,
+  "busy": 82,
+  "peak": 87,
+  "mem": 3.8,
   "total": 6.0,
-  "since": 1798338761
+  "since": 1798338853
  },
- "checked": 1798338853
+ "checked": 1798339106
 }
