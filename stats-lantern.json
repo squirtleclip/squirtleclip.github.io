@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T02:42:57Z",
+ "checked": "2026-12-27T03:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 54,
-   "updated": "2026-12-27T02:42:57Z",
+   "updated": "2026-12-27T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": null,
      "url": "https://youtube.com/shorts/835JASaTSRE",
      "views": 782,
-     "likes": 14,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 624,
+     "views": 628,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 6,
-   "updated": "2026-12-27T02:42:57Z",
+   "updated": "2026-12-27T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,7 +201,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 86,
+     "views": 91,
      "likes": 4,
      "comments": 0,
      "since_yesterday": null
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 2388,
-     "likes": 54,
+     "views": 2399,
+     "likes": 55,
      "comments": 0,
-     "since_yesterday": 923
+     "since_yesterday": 934
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 24,
-   "updated": "2026-12-27T02:42:57Z",
+   "updated": "2026-12-27T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -389,7 +389,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2450,
+     "views": 2455,
      "likes": 68,
      "comments": 0,
      "since_yesterday": null
@@ -399,7 +399,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3388,
+     "views": 3390,
      "likes": 74,
      "comments": 0,
      "since_yesterday": null
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 42,
-   "updated": "2026-12-27T02:42:57Z",
+   "updated": "2026-12-27T03:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -577,8 +577,8 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 360,
-     "likes": 4,
+     "views": 406,
+     "likes": 6,
      "comments": 0,
      "since_yesterday": null
     },
@@ -587,7 +587,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 562,
+     "views": 567,
      "likes": 11,
      "comments": 0,
      "since_yesterday": null
@@ -607,10 +607,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2871,
+     "views": 2873,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 8
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -911,19 +911,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 22638,
+    "views": 22642,
     "followers": 54
    },
    "tiktok": {
-    "views": 4848,
+    "views": 4864,
     "followers": 6
    },
    "instagram": {
-    "views": 36935,
+    "views": 36942,
     "followers": 24
    },
    "facebook": {
-    "views": 33662,
+    "views": 33715,
     "followers": 42
    }
   }
@@ -7343,6 +7343,29 @@
    "facebook": [
     33662,
     327,
+    42
+   ]
+  },
+  {
+   "t": "2026-12-27T03:02:57Z",
+   "youtube": [
+    22642,
+    340,
+    54
+   ],
+   "tiktok": [
+    4864,
+    184,
+    6
+   ],
+   "instagram": [
+    36942,
+    1215,
+    24
+   ],
+   "facebook": [
+    33715,
+    329,
     42
    ]
   }
