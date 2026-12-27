@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "test pictures Hide and Seek",
-  "since": 1798385423,
-  "until": 1798385783
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 15,
-  "peak": 15,
-  "mem": 0.6,
+  "busy": 7,
+  "peak": 7,
+  "mem": 0.5,
   "total": 6.0,
-  "since": 1798385373
+  "since": 1798385423
  },
- "checked": 1798385423
+ "checked": 1798385436
 }
