@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "film rarest mob hillside",
-  "since": 1798330461,
-  "until": 1798331361
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 13,
-  "peak": 15,
-  "mem": 0.4,
+  "busy": 24,
+  "peak": 34,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798330338
+  "since": 1798330461
  },
- "checked": 1798330461
+ "checked": 1798330848
 }
