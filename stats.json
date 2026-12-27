@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T13:16:12Z",
+ "checked": "2026-12-27T13:26:12Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 259,
-   "updated": "2026-12-27T13:16:12Z",
+   "updated": "2026-12-27T13:26:12Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 682,
-     "likes": 20,
+     "views": 838,
+     "likes": 23,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 2965,
-     "likes": 88,
+     "views": 2978,
+     "likes": 91,
      "comments": 2,
-     "since_yesterday": 1758
+     "since_yesterday": 1771
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 4469,
-     "likes": 179,
+     "views": 4552,
+     "likes": 182,
      "comments": 1,
-     "since_yesterday": 2288
+     "since_yesterday": 2371
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -63,10 +63,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 24047,
+     "views": 24058,
      "likes": 635,
      "comments": 4,
-     "since_yesterday": 1171
+     "since_yesterday": 1182
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -93,20 +93,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 4362,
-     "likes": 131,
+     "views": 4376,
+     "likes": 132,
      "comments": 0,
-     "since_yesterday": 353
+     "since_yesterday": 367
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 3034,
-     "likes": 69,
+     "views": 3037,
+     "likes": 70,
      "comments": 0,
-     "since_yesterday": 40
+     "since_yesterday": 43
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
@@ -403,7 +403,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-27T13:16:12Z",
+   "updated": "2026-12-27T13:26:12Z",
    "failing": false,
    "videos": [
     {
@@ -411,8 +411,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:02:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723952589661900062",
-     "views": 189,
-     "likes": 10,
+     "views": 211,
+     "likes": 11,
      "comments": 1,
      "since_yesterday": null
     },
@@ -801,7 +801,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 35,
-   "updated": "2026-12-27T13:16:12Z",
+   "updated": "2026-12-27T13:26:12Z",
    "failing": false,
    "videos": [
     {
@@ -809,8 +809,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 3477,
-     "likes": 63,
+     "views": 3821,
+     "likes": 71,
      "comments": 2,
      "since_yesterday": null
     },
@@ -819,30 +819,30 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:33Z",
      "url": "https://www.instagram.com/reel/Dhbu64fhnMo/",
-     "views": 2864,
+     "views": 2866,
      "likes": 49,
      "comments": 2,
-     "since_yesterday": 284
+     "since_yesterday": 286
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3581,
+     "views": 3582,
      "likes": 52,
      "comments": 1,
-     "since_yesterday": 209
+     "since_yesterday": 210
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3676,
+     "views": 3688,
      "likes": 72,
      "comments": 2,
-     "since_yesterday": 262
+     "since_yesterday": 274
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which on",
@@ -979,10 +979,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20003,
-     "likes": 487,
+     "views": 20010,
+     "likes": 488,
      "comments": 0,
-     "since_yesterday": 86
+     "since_yesterday": 93
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1059,10 +1059,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41574,
+     "views": 41575,
      "likes": 538,
      "comments": 0,
-     "since_yesterday": 54
+     "since_yesterday": 55
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1198,8 +1198,8 @@
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 119,
-   "updated": "2026-12-27T13:16:12Z",
+   "followers": 120,
+   "updated": "2026-12-27T13:26:12Z",
    "failing": false,
    "videos": [
     {
@@ -1207,7 +1207,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 563,
+     "views": 667,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -1217,30 +1217,30 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 4907,
+     "views": 4908,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 2506
+     "since_yesterday": 2507
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 4972,
+     "views": 4976,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 151
+     "since_yesterday": 155
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4789,
+     "views": 4790,
      "likes": 74,
      "comments": 3,
-     "since_yesterday": 45
+     "since_yesterday": 46
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -1287,10 +1287,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11352,
+     "views": 11357,
      "likes": 303,
      "comments": 2,
-     "since_yesterday": 178
+     "since_yesterday": 183
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1789,20 +1789,20 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 362307,
+    "views": 362587,
     "followers": 259
    },
    "tiktok": {
-    "views": 26617,
+    "views": 26639,
     "followers": 9
    },
    "instagram": {
-    "views": 236570,
+    "views": 236937,
     "followers": 35
    },
    "facebook": {
-    "views": 168442,
-    "followers": 119
+    "views": 168557,
+    "followers": 120
    }
   }
  ],
@@ -5278,29 +5278,6 @@
     140050,
     1778,
     95
-   ]
-  },
-  {
-   "t": "2026-12-25T13:21:48Z",
-   "youtube": [
-    298774,
-    4628,
-    220
-   ],
-   "tiktok": [
-    20105,
-    611,
-    8
-   ],
-   "instagram": [
-    214429,
-    4025,
-    29
-   ],
-   "facebook": [
-    140351,
-    1783,
-    97
    ]
   },
   {
@@ -11879,6 +11856,29 @@
     168442,
     2169,
     119
+   ]
+  },
+  {
+   "t": "2026-12-27T13:26:12Z",
+   "youtube": [
+    362587,
+    5815,
+    259
+   ],
+   "tiktok": [
+    26639,
+    779,
+    9
+   ],
+   "instagram": [
+    236937,
+    4528,
+    35
+   ],
+   "facebook": [
+    168557,
+    2169,
+    120
    ]
   }
  ]
