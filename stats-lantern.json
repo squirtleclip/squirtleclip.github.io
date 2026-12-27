@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-27T21:42:57Z",
+ "checked": "2026-12-27T22:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-27T21:42:57Z",
+   "updated": "2026-12-27T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -193,7 +193,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-27T21:42:57Z",
+   "updated": "2026-12-27T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -231,10 +231,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3066,
+     "views": 3070,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 594
+     "since_yesterday": 598
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,7 +381,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-27T21:42:57Z",
+   "updated": "2026-12-27T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -569,7 +569,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-27T21:42:57Z",
+   "updated": "2026-12-27T22:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -934,7 +934,7 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6360,
+    "views": 6364,
     "followers": 7
    },
    "instagram": {
@@ -7742,6 +7742,29 @@
    ],
    "tiktok": [
     6360,
+    226,
+    7
+   ],
+   "instagram": [
+    37044,
+    1217,
+    25
+   ],
+   "facebook": [
+    35847,
+    363,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-27T22:02:58Z",
+   "youtube": [
+    23166,
+    344,
+    55
+   ],
+   "tiktok": [
+    6364,
     226,
     7
    ],
