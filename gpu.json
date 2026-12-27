@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "render motion test",
+  "since": 1798343431,
+  "until": 1798344931
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 06 full size (3 parts left)",
   "until": 1798343911
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "render motion test",
-   "minutes": 25.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 5.5,
+  "busy": 97,
+  "peak": 97,
+  "mem": 5.4,
   "total": 6.0,
-  "since": 1798343321
+  "since": 1798343421
  },
- "checked": 1798343421
+ "checked": 1798343432
 }
