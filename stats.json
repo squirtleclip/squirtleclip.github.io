@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T20:57:56Z",
+ "checked": "2026-12-27T21:07:56Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 273,
-   "updated": "2026-12-27T20:57:56Z",
+   "followers": 274,
+   "updated": "2026-12-27T21:07:56Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 2054,
-     "likes": 88,
+     "views": 2361,
+     "likes": 109,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 3097,
-     "likes": 122,
+     "views": 3123,
+     "likes": 124,
      "comments": 5,
      "since_yesterday": null
     },
@@ -33,30 +33,30 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 4599,
-     "likes": 152,
+     "views": 4652,
+     "likes": 153,
      "comments": 2,
-     "since_yesterday": 3392
+     "since_yesterday": 3445
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 8401,
+     "views": 8499,
      "likes": 212,
      "comments": 2,
-     "since_yesterday": 6220
+     "since_yesterday": 6318
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1928,
-     "likes": 60,
+     "views": 1958,
+     "likes": 61,
      "comments": 2,
-     "since_yesterday": 213
+     "since_yesterday": 243
     },
     {
      "title": "Which Minecraft Mobs Can Get Through Your Front Door?",
@@ -413,7 +413,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 9,
-   "updated": "2026-12-27T20:57:56Z",
+   "updated": "2026-12-27T21:07:56Z",
    "failing": false,
    "videos": [
     {
@@ -421,8 +421,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 268,
-     "likes": 22,
+     "views": 281,
+     "likes": 23,
      "comments": 1,
      "since_yesterday": null
     },
@@ -451,10 +451,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 4392,
+     "views": 4393,
      "likes": 77,
      "comments": 1,
-     "since_yesterday": 145
+     "since_yesterday": 146
     },
     {
      "title": "The rarest mob drops in Minecraft, and how many kills each one takes",
@@ -820,8 +820,8 @@
   },
   "instagram": {
    "account": "@squirtleclip",
-   "followers": 36,
-   "updated": "2026-12-27T20:57:56Z",
+   "followers": 37,
+   "updated": "2026-12-27T21:07:56Z",
    "failing": false,
    "videos": [
     {
@@ -829,9 +829,9 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 4313,
-     "likes": 80,
-     "comments": 2,
+     "views": 5529,
+     "likes": 100,
+     "comments": 3,
      "since_yesterday": null
     },
     {
@@ -839,8 +839,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 18551,
-     "likes": 447,
+     "views": 18651,
+     "likes": 449,
      "comments": 6,
      "since_yesterday": null
     },
@@ -859,20 +859,20 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3614,
+     "views": 3615,
      "likes": 52,
      "comments": 1,
-     "since_yesterday": 242
+     "since_yesterday": 243
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3794,
+     "views": 3795,
      "likes": 73,
      "comments": 2,
-     "since_yesterday": 380
+     "since_yesterday": 381
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which on",
@@ -1089,10 +1089,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41681,
+     "views": 41682,
      "likes": 543,
      "comments": 0,
-     "since_yesterday": 161
+     "since_yesterday": 162
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1229,7 +1229,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 120,
-   "updated": "2026-12-27T20:57:56Z",
+   "updated": "2026-12-27T21:07:56Z",
    "failing": false,
    "videos": [
     {
@@ -1237,8 +1237,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 1038,
-     "likes": 17,
+     "views": 1117,
+     "likes": 22,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1247,8 +1247,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 4810,
-     "likes": 58,
+     "views": 4827,
+     "likes": 59,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1257,40 +1257,40 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 4967,
+     "views": 4969,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 2566
+     "since_yesterday": 2568
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5025,
+     "views": 5028,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 204
+     "since_yesterday": 207
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4809,
+     "views": 4810,
      "likes": 75,
      "comments": 3,
-     "since_yesterday": 65
+     "since_yesterday": 66
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 5019,
+     "views": 5020,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 40
+     "since_yesterday": 41
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1327,10 +1327,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11470,
+     "views": 11472,
      "likes": 309,
      "comments": 2,
-     "since_yesterday": 296
+     "since_yesterday": 298
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1367,10 +1367,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T23:04:10Z",
      "url": "https://www.facebook.com/reel/3464008803783483/",
-     "views": 5145,
+     "views": 5146,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1829,19 +1829,19 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 373541,
-    "followers": 273
+    "views": 374055,
+    "followers": 274
    },
    "tiktok": {
-    "views": 27124,
+    "views": 27138,
     "followers": 9
    },
    "instagram": {
-    "views": 256549,
-    "followers": 36
+    "views": 257868,
+    "followers": 37
    },
    "facebook": {
-    "views": 174101,
+    "views": 174207,
     "followers": 120
    }
   }
@@ -12079,6 +12079,29 @@
    "facebook": [
     174101,
     2249,
+    120
+   ]
+  },
+  {
+   "t": "2026-12-27T21:07:56Z",
+   "youtube": [
+    374055,
+    6135,
+    274
+   ],
+   "tiktok": [
+    27138,
+    804,
+    9
+   ],
+   "instagram": [
+    257868,
+    5017,
+    37
+   ],
+   "facebook": [
+    174207,
+    2255,
     120
    ]
   }
