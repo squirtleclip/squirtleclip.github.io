@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T04:03:35Z",
+ "checked": "2026-12-27T04:13:35Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 253,
-   "updated": "2026-12-27T04:03:35Z",
+   "updated": "2026-12-27T04:13:35Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 958,
+     "views": 1031,
      "likes": 24,
      "comments": 1,
      "since_yesterday": null
@@ -23,8 +23,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 2117,
-     "likes": 63,
+     "views": 2132,
+     "likes": 65,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,7 +33,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1687,
+     "views": 1695,
      "likes": 54,
      "comments": 2,
      "since_yesterday": null
@@ -53,10 +53,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 22739,
+     "views": 22774,
      "likes": 624,
      "comments": 4,
-     "since_yesterday": 6779
+     "since_yesterday": 6814
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 3970,
+     "views": 3975,
      "likes": 129,
      "comments": 0,
-     "since_yesterday": 681
+     "since_yesterday": 686
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -393,7 +393,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-27T04:03:35Z",
+   "updated": "2026-12-27T04:13:35Z",
    "failing": false,
    "videos": [
     {
@@ -401,7 +401,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-27T01:22:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723788009333607694",
-     "views": 235,
+     "views": 241,
      "likes": 21,
      "comments": 1,
      "since_yesterday": null
@@ -411,8 +411,8 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 2777,
-     "likes": 59,
+     "views": 3270,
+     "likes": 63,
      "comments": 1,
      "since_yesterday": null
     },
@@ -441,10 +441,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5150,
+     "views": 5151,
      "likes": 122,
      "comments": 3,
-     "since_yesterday": 55
+     "since_yesterday": 56
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -781,7 +781,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-27T04:03:35Z",
+   "updated": "2026-12-27T04:13:35Z",
    "failing": false,
    "videos": [
     {
@@ -789,7 +789,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:33Z",
      "url": "https://www.instagram.com/reel/Dhbu64fhnMo/",
-     "views": 2393,
+     "views": 2432,
      "likes": 41,
      "comments": 2,
      "since_yesterday": null
@@ -799,7 +799,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3337,
+     "views": 3340,
      "likes": 45,
      "comments": 1,
      "since_yesterday": null
@@ -859,10 +859,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 26949,
+     "views": 26950,
      "likes": 1045,
      "comments": 6,
-     "since_yesterday": 259
+     "since_yesterday": 260
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -949,10 +949,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19909,
+     "views": 19910,
      "likes": 485,
      "comments": 0,
-     "since_yesterday": 195
+     "since_yesterday": 196
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -979,10 +979,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T19:18:54Z",
      "url": "https://www.instagram.com/reel/DhONhimhsIg/",
-     "views": 1712,
+     "views": 1713,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "For three days a year, your friend can't tell which present is a trap 🎁 Would you have ope",
@@ -1169,7 +1169,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 115,
-   "updated": "2026-12-27T04:03:35Z",
+   "updated": "2026-12-27T04:13:35Z",
    "failing": false,
    "videos": [
     {
@@ -1177,8 +1177,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 1603,
-     "likes": 22,
+     "views": 1734,
+     "likes": 25,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1187,7 +1187,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 4765,
+     "views": 4774,
      "likes": 31,
      "comments": 1,
      "since_yesterday": null
@@ -1197,7 +1197,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4734,
+     "views": 4738,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1207,10 +1207,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 4971,
+     "views": 4973,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 442
+     "since_yesterday": 444
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1247,20 +1247,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11155,
-     "likes": 297,
+     "views": 11160,
+     "likes": 298,
      "comments": 2,
-     "since_yesterday": 711
+     "since_yesterday": 716
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5534,
+     "views": 5535,
      "likes": 72,
      "comments": 1,
-     "since_yesterday": 65
+     "since_yesterday": 66
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1307,10 +1307,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 5394,
+     "views": 5395,
      "likes": 83,
      "comments": 0,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
@@ -1337,10 +1337,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8237,
+     "views": 8238,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 41
+     "since_yesterday": 42
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1730,19 +1730,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 355050,
+    "views": 355186,
     "followers": 253
    },
    "tiktok": {
-    "views": 24720,
+    "views": 25220,
     "followers": 8
    },
    "instagram": {
-    "views": 231800,
+    "views": 231845,
     "followers": 34
    },
    "facebook": {
-    "views": 163853,
+    "views": 164007,
     "followers": 115
    }
   }
@@ -11589,6 +11589,29 @@
    "facebook": [
     163853,
     2126,
+    115
+   ]
+  },
+  {
+   "t": "2026-12-27T04:13:35Z",
+   "youtube": [
+    355186,
+    5593,
+    253
+   ],
+   "tiktok": [
+    25220,
+    754,
+    8
+   ],
+   "instagram": [
+    231845,
+    4428,
+    34
+   ],
+   "facebook": [
+    164007,
+    2130,
     115
    ]
   }
