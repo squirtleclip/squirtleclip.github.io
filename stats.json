@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-27T01:23:35Z",
+ "checked": "2026-12-27T01:33:35Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 252,
-   "updated": "2026-12-27T01:23:35Z",
+   "updated": "2026-12-27T01:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -13,9 +13,9 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 0,
+     "views": 106,
      "likes": 0,
-     "comments": 0,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -23,7 +23,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 1696,
+     "views": 1735,
      "likes": 59,
      "comments": 1,
      "since_yesterday": null
@@ -33,7 +33,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:31Z",
      "url": "https://youtube.com/shorts/hhfZ1faM3XU",
-     "views": 1621,
+     "views": 1627,
      "likes": 52,
      "comments": 2,
      "since_yesterday": null
@@ -393,7 +393,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 8,
-   "updated": "2026-12-27T01:23:35Z",
+   "updated": "2026-12-27T01:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -401,9 +401,9 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-27T01:22:31Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723788009333607694",
-     "views": 0,
-     "likes": 0,
-     "comments": 0,
+     "views": 9,
+     "likes": 1,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -411,7 +411,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 724,
+     "views": 767,
      "likes": 29,
      "comments": 1,
      "since_yesterday": null
@@ -421,7 +421,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 387,
+     "views": 388,
      "likes": 19,
      "comments": 1,
      "since_yesterday": null
@@ -441,10 +441,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5141,
+     "views": 5142,
      "likes": 123,
      "comments": 3,
-     "since_yesterday": 46
+     "since_yesterday": 47
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -651,10 +651,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 320,
+     "views": 321,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -781,7 +781,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 34,
-   "updated": "2026-12-27T01:23:35Z",
+   "updated": "2026-12-27T01:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -789,9 +789,9 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:33Z",
      "url": "https://www.instagram.com/reel/Dhbu64fhnMo/",
-     "views": 0,
+     "views": 8,
      "likes": 0,
-     "comments": 0,
+     "comments": 1,
      "since_yesterday": null
     },
     {
@@ -799,7 +799,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:47Z",
      "url": "https://www.instagram.com/reel/DhbVpsGhhAL/",
-     "views": 3230,
+     "views": 3233,
      "likes": 44,
      "comments": 1,
      "since_yesterday": null
@@ -809,7 +809,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3335,
+     "views": 3340,
      "likes": 64,
      "comments": 2,
      "since_yesterday": null
@@ -949,10 +949,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 19888,
+     "views": 19890,
      "likes": 484,
      "comments": 0,
-     "since_yesterday": 174
+     "since_yesterday": 176
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1169,7 +1169,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 114,
-   "updated": "2026-12-27T01:23:35Z",
+   "updated": "2026-12-27T01:33:35Z",
    "failing": false,
    "videos": [
     {
@@ -1177,7 +1177,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 1,
+     "views": 21,
      "likes": 0,
      "comments": 1,
      "since_yesterday": null
@@ -1187,7 +1187,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 2338,
+     "views": 2470,
      "likes": 21,
      "comments": 1,
      "since_yesterday": null
@@ -1197,7 +1197,7 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4692,
+     "views": 4695,
      "likes": 73,
      "comments": 3,
      "since_yesterday": null
@@ -1227,30 +1227,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7790,
+     "views": 7791,
      "likes": 110,
      "comments": 1,
-     "since_yesterday": 232
+     "since_yesterday": 233
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 5145,
+     "views": 5150,
      "likes": 120,
      "comments": 5,
-     "since_yesterday": 29
+     "since_yesterday": 34
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11070,
+     "views": 11076,
      "likes": 295,
      "comments": 2,
-     "since_yesterday": 626
+     "since_yesterday": 632
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1307,10 +1307,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 5392,
+     "views": 5393,
      "likes": 83,
      "comments": 0,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
@@ -1730,19 +1730,19 @@
   {
    "date": "2026-12-26",
    "youtube": {
-    "views": 353016,
+    "views": 353167,
     "followers": 252
    },
    "tiktok": {
-    "views": 22395,
+    "views": 22450,
     "followers": 8
    },
    "instagram": {
-    "views": 229169,
+    "views": 229187,
     "followers": 34
    },
    "facebook": {
-    "views": 159601,
+    "views": 159769,
     "followers": 114
    }
   }
@@ -4942,29 +4942,6 @@
    "facebook": [
     127826,
     1597,
-    87
-   ]
-  },
-  {
-   "t": "2026-12-25T01:29:07Z",
-   "youtube": [
-    255064,
-    3430,
-    169
-   ],
-   "tiktok": [
-    15358,
-    500,
-    6
-   ],
-   "instagram": [
-    188811,
-    3218,
-    25
-   ],
-   "facebook": [
-    128430,
-    1611,
     87
    ]
   },
@@ -11542,6 +11519,29 @@
    ],
    "facebook": [
     159601,
+    2091,
+    114
+   ]
+  },
+  {
+   "t": "2026-12-27T01:33:35Z",
+   "youtube": [
+    353167,
+    5557,
+    252
+   ],
+   "tiktok": [
+    22450,
+    701,
+    8
+   ],
+   "instagram": [
+    229187,
+    4383,
+    34
+   ],
+   "facebook": [
+    159769,
     2091,
     114
    ]
