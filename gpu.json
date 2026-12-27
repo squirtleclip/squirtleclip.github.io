@@ -5,20 +5,18 @@
   "since": 1798336768,
   "until": 1798338568
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "render speed test",
-   "minutes": 28.0
-  }
- ],
- "use": {
-  "busy": 99,
-  "peak": 100,
-  "mem": 5.4,
-  "total": 6.0,
-  "since": 1798338521
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "render speed test",
+  "until": 1798340532
  },
- "checked": 1798338761
+ "queue": [],
+ "use": {
+  "busy": 17,
+  "peak": 17,
+  "mem": 2.7,
+  "total": 6.0,
+  "since": 1798338761
+ },
+ "checked": 1798338853
 }
