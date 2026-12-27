@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "test pictures Hide and Seek",
-  "since": 1798398778,
-  "until": 1798399078
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 16 shot f10",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 91,
-  "peak": 91,
-  "mem": 5.4,
+  "busy": 98,
+  "peak": 100,
+  "mem": 5.1,
   "total": 6.0,
-  "since": 1798398761
+  "since": 1798398779
  },
- "checked": 1798398779
+ "checked": 1798399034
 }
