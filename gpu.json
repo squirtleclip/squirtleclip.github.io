@@ -5,11 +5,7 @@
   "since": 1798435424,
   "until": 1798436924
  },
- "guest": {
-  "who": "Iris Explains It",
-  "what": "18-disc test pictures",
-  "until": 1798436812
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 34,
-  "peak": 34,
+  "busy": 22,
+  "peak": 22,
   "mem": 1.0,
   "total": 6.0,
-  "since": 1798436092
+  "since": 1798436201
  },
- "checked": 1798436201
+ "checked": 1798436293
 }
