@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T22:42:57Z",
+ "checked": "2026-12-28T23:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T22:42:57Z",
+   "updated": "2026-12-28T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -113,10 +113,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/pDipYo95vWU",
-     "views": 1375,
+     "views": 1376,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "There's a Man in My Class Photo",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T22:42:57Z",
+   "updated": "2026-12-28T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3877,
+     "views": 3884,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 648
+     "since_yesterday": 655
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-28T22:42:57Z",
+   "updated": "2026-12-28T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T22:42:57Z",
+   "updated": "2026-12-28T23:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -717,10 +717,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5898,
+     "views": 5899,
      "likes": 37,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
@@ -1029,11 +1029,11 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24388,
+    "views": 24389,
     "followers": 55
    },
    "tiktok": {
-    "views": 7368,
+    "views": 7375,
     "followers": 7
    },
    "instagram": {
@@ -1041,7 +1041,7 @@
     "followers": 27
    },
    "facebook": {
-    "views": 36392,
+    "views": 36393,
     "followers": 48
    }
   }
@@ -8150,6 +8150,29 @@
    ],
    "facebook": [
     36392,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T23:02:57Z",
+   "youtube": [
+    24389,
+    367,
+    55
+   ],
+   "tiktok": [
+    7375,
+    239,
+    7
+   ],
+   "instagram": [
+    40759,
+    1273,
+    27
+   ],
+   "facebook": [
+    36393,
     367,
     48
    ]
