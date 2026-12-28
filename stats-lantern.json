@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T18:22:57Z",
+ "checked": "2026-12-28T18:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T18:22:57Z",
+   "updated": "2026-12-28T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 120,
+     "views": 126,
      "likes": 5,
      "comments": 0,
      "since_yesterday": null
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T18:22:57Z",
+   "updated": "2026-12-28T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723618725877894413",
-     "views": 83,
+     "views": 84,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3826,
+     "views": 3830,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 597
+     "since_yesterday": 601
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 26,
-   "updated": "2026-12-28T18:22:57Z",
+   "updated": "2026-12-28T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -429,8 +429,8 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
-     "views": 1852,
-     "likes": 17,
+     "views": 1873,
+     "likes": 18,
      "comments": 0,
      "since_yesterday": null
     },
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T18:22:57Z",
+   "updated": "2026-12-28T18:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -637,7 +637,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1909771640073136/",
-     "views": 144,
+     "views": 154,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -647,10 +647,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 315,
+     "views": 316,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 52
+     "since_yesterday": 53
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -707,10 +707,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2033085910985442/",
-     "views": 1787,
+     "views": 1788,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -1029,19 +1029,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24300,
+    "views": 24306,
     "followers": 55
    },
    "tiktok": {
-    "views": 7315,
+    "views": 7320,
     "followers": 7
    },
    "instagram": {
-    "views": 40700,
+    "views": 40721,
     "followers": 26
    },
    "facebook": {
-    "views": 36336,
+    "views": 36348,
     "followers": 48
    }
   }
@@ -5119,29 +5119,6 @@
    ]
   },
   {
-   "t": "2026-12-26T18:42:57Z",
-   "youtube": [
-    21419,
-    327,
-    53
-   ],
-   "tiktok": [
-    4523,
-    173,
-    6
-   ],
-   "instagram": [
-    34352,
-    1147,
-    24
-   ],
-   "facebook": [
-    33005,
-    314,
-    39
-   ]
-  },
-  {
    "t": "2026-12-26T19:02:57Z",
    "youtube": [
     21440,
@@ -8058,6 +8035,29 @@
    ],
    "facebook": [
     36336,
+    366,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T18:42:57Z",
+   "youtube": [
+    24306,
+    366,
+    55
+   ],
+   "tiktok": [
+    7320,
+    239,
+    7
+   ],
+   "instagram": [
+    40721,
+    1271,
+    26
+   ],
+   "facebook": [
+    36348,
     366,
     48
    ]
