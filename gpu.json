@@ -5,11 +5,7 @@
   "since": 1798449242,
   "until": 1798450742
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 FINAL render (goes first tonight), turn 12",
-  "until": 1798450386
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 64,
-  "peak": 72,
-  "mem": 2.8,
+  "busy": 12,
+  "peak": 12,
+  "mem": 1.0,
   "total": 6.0,
-  "since": 1798449402
+  "since": 1798449761
  },
- "checked": 1798449761
+ "checked": 1798449810
 }
