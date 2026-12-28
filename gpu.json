@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "horse 6 smoother shots",
+  "since": 1798454085,
+  "until": 1798454985
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 62,
-  "peak": 94,
-  "mem": 3.3,
+  "busy": 3,
+  "peak": 3,
+  "mem": 0.4,
   "total": 6.0,
-  "since": 1798453722
+  "since": 1798454078
  },
- "checked": 1798454078
+ "checked": 1798454085
 }
