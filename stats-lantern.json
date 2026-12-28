@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T15:07:57Z",
+ "checked": "2026-12-28T15:42:55Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T15:07:57Z",
+   "updated": "2026-12-28T15:42:55Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T15:07:57Z",
+   "updated": "2026-12-28T15:42:55Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3757,
+     "views": 3768,
      "likes": 75,
      "comments": 0,
-     "since_yesterday": 528
+     "since_yesterday": 539
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T15:07:57Z",
+   "updated": "2026-12-28T15:42:55Z",
    "failing": false,
    "videos": [
     {
@@ -409,10 +409,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1711,
+     "views": 1719,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 403
+     "since_yesterday": 411
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T15:07:57Z",
+   "updated": "2026-12-28T15:42:55Z",
    "failing": false,
    "videos": [
     {
@@ -993,11 +993,11 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7164,
+    "views": 7175,
     "followers": 7
    },
    "instagram": {
-    "views": 38832,
+    "views": 38840,
     "followers": 25
    },
    "facebook": {
@@ -5010,29 +5010,6 @@
    ]
   },
   {
-   "t": "2026-12-26T15:42:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    4369,
-    172,
-    6
-   ],
-   "instagram": [
-    32862,
-    1116,
-    23
-   ],
-   "facebook": [
-    32978,
-    313,
-    38
-   ]
-  },
-  {
    "t": "2026-12-26T16:02:57Z",
    "youtube": [
     19395,
@@ -7967,6 +7944,29 @@
    ],
    "instagram": [
     38832,
+    1253,
+    25
+   ],
+   "facebook": [
+    36178,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T15:42:55Z",
+   "youtube": [
+    24186,
+    361,
+    55
+   ],
+   "tiktok": [
+    7175,
+    236,
+    7
+   ],
+   "instagram": [
+    38840,
     1253,
     25
    ],
