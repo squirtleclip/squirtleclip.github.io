@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T16:42:57Z",
+ "checked": "2026-12-28T17:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T16:42:57Z",
+   "updated": "2026-12-28T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 87,
+     "views": 95,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T16:42:57Z",
+   "updated": "2026-12-28T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -221,7 +221,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724384406885928206",
-     "views": 77,
+     "views": 78,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3801,
+     "views": 3810,
      "likes": 75,
      "comments": 0,
-     "since_yesterday": 572
+     "since_yesterday": 581
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -381,10 +381,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 293,
+     "views": 294,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T16:42:57Z",
+   "updated": "2026-12-28T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -429,8 +429,8 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
-     "views": 167,
-     "likes": 2,
+     "views": 639,
+     "likes": 8,
      "comments": 0,
      "since_yesterday": null
     },
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T16:42:57Z",
+   "updated": "2026-12-28T17:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -637,7 +637,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1909771640073136/",
-     "views": 6,
+     "views": 8,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -647,10 +647,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 311,
+     "views": 312,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 48
+     "since_yesterday": 49
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -1029,19 +1029,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24265,
+    "views": 24273,
     "followers": 55
    },
    "tiktok": {
-    "views": 7285,
+    "views": 7296,
     "followers": 7
    },
    "instagram": {
-    "views": 39015,
+    "views": 39487,
     "followers": 25
    },
    "facebook": {
-    "views": 36192,
+    "views": 36195,
     "followers": 48
    }
   }
@@ -8035,6 +8035,29 @@
    ],
    "facebook": [
     36192,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T17:02:57Z",
+   "youtube": [
+    24273,
+    362,
+    55
+   ],
+   "tiktok": [
+    7296,
+    238,
+    7
+   ],
+   "instagram": [
+    39487,
+    1261,
+    25
+   ],
+   "facebook": [
+    36195,
     365,
     48
    ]
