@@ -1,13 +1,23 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T15:42:55Z",
+ "checked": "2026-12-28T16:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T15:42:55Z",
+   "updated": "2026-12-28T16:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Turn Around in Duck Duck Goose",
+     "posted": "2026-12-28",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/jC-WTues3ow",
+     "views": 8,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Whole Town Plays Hide and Seek",
      "posted": "2026-12-28",
@@ -203,9 +213,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T15:42:55Z",
+   "updated": "2026-12-28T16:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
+     "posted": "2026-12-28",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7724384406885928206",
+     "views": 7,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
      "posted": "2026-12-27",
@@ -251,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3768,
+     "views": 3779,
      "likes": 75,
      "comments": 0,
-     "since_yesterday": 539
+     "since_yesterday": 550
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,18 +421,28 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T15:42:55Z",
+   "updated": "2026-12-28T16:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
+     "posted": "2026-12-28",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1719,
+     "views": 1721,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 411
+     "since_yesterday": 413
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -429,10 +459,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3438,
+     "views": 3443,
      "likes": 75,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 6
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -599,18 +629,28 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T15:42:55Z",
+   "updated": "2026-12-28T16:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
+     "posted": "2026-12-28",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/1909771640073136/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 304,
+     "views": 306,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 41
+     "since_yesterday": 43
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -989,19 +1029,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24186,
+    "views": 24194,
     "followers": 55
    },
    "tiktok": {
-    "views": 7175,
+    "views": 7193,
     "followers": 7
    },
    "instagram": {
-    "views": 38840,
+    "views": 38847,
     "followers": 25
    },
    "facebook": {
-    "views": 36178,
+    "views": 36180,
     "followers": 48
    }
   }
@@ -7972,6 +8012,29 @@
    ],
    "facebook": [
     36178,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T16:02:57Z",
+   "youtube": [
+    24194,
+    362,
+    55
+   ],
+   "tiktok": [
+    7193,
+    237,
+    7
+   ],
+   "instagram": [
+    38847,
+    1253,
+    25
+   ],
+   "facebook": [
+    36180,
     365,
     48
    ]
