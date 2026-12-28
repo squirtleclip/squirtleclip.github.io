@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "horse odds count",
-  "since": 1798433600,
-  "until": 1798434140
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 18,
-  "peak": 18,
-  "mem": 0.8,
+  "busy": 1,
+  "peak": 1,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798433582
+  "since": 1798433600
  },
- "checked": 1798433600
+ "checked": 1798433655
 }
