@@ -1,22 +1,32 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T00:42:57Z",
+ "checked": "2026-12-28T01:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T00:42:57Z",
+   "updated": "2026-12-28T01:02:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "The Whole Town Plays Hide and Seek",
+     "posted": "2026-12-28",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/cMr5Qzm_u58",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Your Shadow Leaves at Sunset",
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://youtube.com/shorts/835JASaTSRE",
-     "views": 1052,
+     "views": 1053,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "Would You Rather",
@@ -193,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T00:42:57Z",
+   "updated": "2026-12-28T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -201,10 +211,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 915,
+     "views": 919,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 438
+     "since_yesterday": 442
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -231,10 +241,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3116,
+     "views": 3120,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 644
+     "since_yesterday": 648
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -341,10 +351,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 290,
+     "views": 291,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
@@ -381,7 +391,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T00:42:57Z",
+   "updated": "2026-12-28T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -569,7 +579,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T00:42:57Z",
+   "updated": "2026-12-28T01:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -647,10 +657,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5715,
+     "views": 5716,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -930,11 +940,11 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 23171,
+    "views": 23172,
     "followers": 55
    },
    "tiktok": {
-    "views": 6423,
+    "views": 6432,
     "followers": 7
    },
    "instagram": {
@@ -942,7 +952,7 @@
     "followers": 25
    },
    "facebook": {
-    "views": 35854,
+    "views": 35855,
     "followers": 48
    }
   }
@@ -7821,6 +7831,29 @@
    ],
    "facebook": [
     35854,
+    363,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T01:02:57Z",
+   "youtube": [
+    23172,
+    344,
+    55
+   ],
+   "tiktok": [
+    6432,
+    226,
+    7
+   ],
+   "instagram": [
+    37045,
+    1217,
+    25
+   ],
+   "facebook": [
+    35855,
     363,
     48
    ]
