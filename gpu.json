@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "villager library cameras",
+  "since": 1798475182,
+  "until": 1798475662
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 19 shot c1",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 94,
-  "peak": 94,
-  "mem": 3.0,
+  "busy": 99,
+  "peak": 99,
+  "mem": 3.1,
   "total": 6.0,
   "since": 1798475113
  },
- "checked": 1798475179
+ "checked": 1798475182
 }
