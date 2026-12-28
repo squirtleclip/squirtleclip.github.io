@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "horse previews 2",
-  "since": 1798435424,
-  "until": 1798436924
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 21 FINAL render (goes first tonight), turn 2",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 94,
-  "peak": 99,
-  "mem": 3.3,
+  "busy": 92,
+  "peak": 92,
+  "mem": 3.6,
   "total": 6.0,
-  "since": 1798438361
+  "since": 1798438721
  },
- "checked": 1798438721
+ "checked": 1798438735
 }
