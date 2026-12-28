@@ -5,14 +5,18 @@
   "since": 1798474739,
   "until": 1798475939
  },
- "guest": null,
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "19-boil test pictures",
+  "until": 1798475248
+ },
  "queue": [],
  "use": {
-  "busy": 24,
-  "peak": 43,
-  "mem": 2.5,
+  "busy": 28,
+  "peak": 28,
+  "mem": 1.5,
   "total": 6.0,
-  "since": 1798474569
+  "since": 1798474739
  },
- "checked": 1798474739
+ "checked": 1798474769
 }
