@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "horse camera check",
+  "since": 1798451669,
+  "until": 1798452389
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 18 shot f2",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 2.9,
+  "busy": 70,
+  "peak": 70,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798451441
+  "since": 1798451660
  },
- "checked": 1798451660
+ "checked": 1798451669
 }
