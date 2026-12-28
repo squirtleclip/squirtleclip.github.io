@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-28T20:04:41Z",
+ "checked": "2026-12-28T20:14:40Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 295,
-   "updated": "2026-12-28T20:04:41Z",
+   "updated": "2026-12-28T20:14:40Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
      "views": 818,
-     "likes": 39,
+     "likes": 41,
      "comments": 2,
      "since_yesterday": null
     },
@@ -23,7 +23,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 1373,
+     "views": 1376,
      "likes": 38,
      "comments": 1,
      "since_yesterday": null
@@ -33,40 +33,40 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 11761,
+     "views": 11765,
      "likes": 191,
      "comments": 15,
-     "since_yesterday": 6341
+     "since_yesterday": 6345
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 23765,
-     "likes": 600,
+     "views": 23774,
+     "likes": 601,
      "comments": 4,
-     "since_yesterday": 4987
+     "since_yesterday": 4996
     },
     {
      "title": "Which Mob Will Most Players Never See?",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 21852,
-     "likes": 421,
+     "views": 21854,
+     "likes": 422,
      "comments": 22,
-     "since_yesterday": 5865
+     "since_yesterday": 5867
     },
     {
      "title": "One TNT vs Every Mob. Who Survives?",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 7570,
+     "views": 7562,
      "likes": 163,
      "comments": 2,
-     "since_yesterday": 492
+     "since_yesterday": 484
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
@@ -93,30 +93,30 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 25949,
+     "views": 25950,
      "likes": 470,
      "comments": 7,
-     "since_yesterday": 43
+     "since_yesterday": 44
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 25736,
+     "views": 25728,
      "likes": 645,
      "comments": 4,
-     "since_yesterday": 323
+     "since_yesterday": 315
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 43614,
+     "views": 43612,
      "likes": 916,
      "comments": 3,
-     "since_yesterday": 73
+     "since_yesterday": 71
     },
     {
      "title": "Which Minecraft Villager Makes You Rich First?",
@@ -133,10 +133,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 4696,
+     "views": 4694,
      "likes": 141,
      "comments": 0,
-     "since_yesterday": 104
+     "since_yesterday": 102
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -443,7 +443,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 15,
-   "updated": "2026-12-28T20:04:41Z",
+   "updated": "2026-12-28T20:14:40Z",
    "failing": false,
    "videos": [
     {
@@ -451,7 +451,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:20:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724421479714082078",
-     "views": 136,
+     "views": 147,
      "likes": 8,
      "comments": 3,
      "since_yesterday": null
@@ -461,7 +461,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724367552939379999",
-     "views": 367,
+     "views": 371,
      "likes": 28,
      "comments": 1,
      "since_yesterday": null
@@ -471,20 +471,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 820,
-     "likes": 33,
+     "views": 826,
+     "likes": 34,
      "comments": 1,
-     "since_yesterday": 498
+     "since_yesterday": 504
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know not the mansion, ",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 11121,
-     "likes": 391,
+     "views": 11158,
+     "likes": 394,
      "comments": 4,
-     "since_yesterday": 4281
+     "since_yesterday": 4318
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -881,7 +881,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 41,
-   "updated": "2026-12-28T20:04:41Z",
+   "updated": "2026-12-28T20:14:40Z",
    "failing": false,
    "videos": [
     {
@@ -889,8 +889,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 2157,
-     "likes": 65,
+     "views": 2196,
+     "likes": 69,
      "comments": 1,
      "since_yesterday": null
     },
@@ -899,7 +899,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:50:11Z",
      "url": "https://www.instagram.com/reel/DhfwXgyBlgr/",
-     "views": 1984,
+     "views": 1988,
      "likes": 42,
      "comments": 1,
      "since_yesterday": null
@@ -909,30 +909,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:54:07Z",
      "url": "https://www.instagram.com/reel/DheQpmvhaXe/",
-     "views": 4472,
+     "views": 4478,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 1176
+     "since_yesterday": 1182
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know 👁️",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 37760,
-     "likes": 730,
+     "views": 37807,
+     "likes": 731,
      "comments": 7,
-     "since_yesterday": 11292
+     "since_yesterday": 11339
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 21877,
+     "views": 21882,
      "likes": 528,
      "comments": 6,
-     "since_yesterday": 1764
+     "since_yesterday": 1769
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1009,10 +1009,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 27541,
+     "views": 27542,
      "likes": 1056,
      "comments": 6,
-     "since_yesterday": 266
+     "since_yesterday": 267
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1179,20 +1179,20 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41950,
+     "views": 41952,
      "likes": 549,
      "comments": 0,
-     "since_yesterday": 204
+     "since_yesterday": 206
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T01:54:19Z",
      "url": "https://www.instagram.com/reel/DhJxMFcBgcM/",
-     "views": 3799,
+     "views": 3800,
      "likes": 78,
      "comments": 0,
-     "since_yesterday": 22
+     "since_yesterday": 23
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -1319,7 +1319,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 145,
-   "updated": "2026-12-28T20:04:41Z",
+   "updated": "2026-12-28T20:14:40Z",
    "failing": false,
    "videos": [
     {
@@ -1327,8 +1327,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 933,
-     "likes": 19,
+     "views": 1023,
+     "likes": 21,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1337,8 +1337,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 3298,
-     "likes": 69,
+     "views": 3394,
+     "likes": 76,
      "comments": 2,
      "since_yesterday": null
     },
@@ -1347,30 +1347,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 5061,
+     "views": 5063,
      "likes": 41,
      "comments": 1,
-     "since_yesterday": 1832
+     "since_yesterday": 1834
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 25904,
-     "likes": 244,
+     "views": 25992,
+     "likes": 245,
      "comments": 4,
-     "since_yesterday": 15710
+     "since_yesterday": 15798
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5653,
+     "views": 5654,
      "likes": 66,
      "comments": 5,
-     "since_yesterday": 382
+     "since_yesterday": 383
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1447,20 +1447,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11702,
+     "views": 11703,
      "likes": 316,
      "comments": 2,
-     "since_yesterday": 143
+     "since_yesterday": 144
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5596,
+     "views": 5597,
      "likes": 72,
      "comments": 1,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1537,10 +1537,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:36:47Z",
      "url": "https://www.facebook.com/reel/1235204155672411/",
-     "views": 8275,
+     "views": 8276,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1968,19 +1968,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 435530,
+    "views": 435529,
     "followers": 295
    },
    "tiktok": {
-    "views": 39523,
+    "views": 39581,
     "followers": 15
    },
    "instagram": {
-    "views": 303171,
+    "views": 303276,
     "followers": 41
    },
    "facebook": {
-    "views": 209966,
+    "views": 210246,
     "followers": 145
    }
   }
@@ -6169,29 +6169,6 @@
    "facebook": [
     155436,
     2033,
-    110
-   ]
-  },
-  {
-   "t": "2026-12-26T20:11:56Z",
-   "youtube": [
-    349740,
-    5479,
-    251
-   ],
-   "tiktok": [
-    21580,
-    669,
-    8
-   ],
-   "instagram": [
-    225662,
-    4332,
-    33
-   ],
-   "facebook": [
-    155577,
-    2037,
     110
    ]
   },
@@ -12770,6 +12747,29 @@
    "facebook": [
     209966,
     2619,
+    145
+   ]
+  },
+  {
+   "t": "2026-12-28T20:14:40Z",
+   "youtube": [
+    435529,
+    7235,
+    295
+   ],
+   "tiktok": [
+    39581,
+    1249,
+    15
+   ],
+   "instagram": [
+    303276,
+    5907,
+    41
+   ],
+   "facebook": [
+    210246,
+    2629,
     145
    ]
   }
