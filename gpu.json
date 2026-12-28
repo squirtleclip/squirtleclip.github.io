@@ -8,15 +8,15 @@
  "guest": {
   "who": "Iris Explains It",
   "what": "short 18 shot k4",
-  "until": 1798453591
+  "until": 1798453360
  },
  "queue": [],
  "use": {
-  "busy": 97,
-  "peak": 100,
-  "mem": 4.1,
+  "busy": 86,
+  "peak": 97,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798452413
+  "since": 1798452761
  },
- "checked": 1798452761
+ "checked": 1798453002
 }
