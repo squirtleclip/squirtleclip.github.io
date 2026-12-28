@@ -5,18 +5,14 @@
   "since": 1798469452,
   "until": 1798471252
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 arm fix, check pictures",
-  "until": 1798470368
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 88,
-  "peak": 99,
-  "mem": 3.3,
+  "busy": 90,
+  "peak": 100,
+  "mem": 4.7,
   "total": 6.0,
-  "since": 1798469819
+  "since": 1798470008
  },
- "checked": 1798470008
+ "checked": 1798470169
 }
