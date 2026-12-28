@@ -4,10 +4,10 @@
  "queue": [],
  "use": {
   "busy": 0,
-  "peak": 0,
+  "peak": 1,
   "mem": 0.4,
   "total": 6.0,
-  "since": 1798501721
+  "since": 1798501736
  },
- "checked": 1798501736
+ "checked": 1798502081
 }
