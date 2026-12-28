@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T11:02:57Z",
+ "checked": "2026-12-28T12:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T11:02:57Z",
+   "updated": "2026-12-28T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T11:02:57Z",
+   "updated": "2026-12-28T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -211,10 +211,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724154375597198606",
-     "views": 82,
+     "views": 84,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3570,
+     "views": 3631,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 341
+     "since_yesterday": 402
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -371,10 +371,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 225,
+     "views": 227,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 3
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T11:02:57Z",
+   "updated": "2026-12-28T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -409,10 +409,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1682,
+     "views": 1688,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 374
+     "since_yesterday": 380
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T11:02:57Z",
+   "updated": "2026-12-28T12:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -607,10 +607,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 293,
+     "views": 294,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 30
+     "since_yesterday": 31
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -647,10 +647,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2882,
+     "views": 2883,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -993,15 +993,15 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6972,
+    "views": 7037,
     "followers": 7
    },
    "instagram": {
-    "views": 38802,
+    "views": 38808,
     "followers": 25
    },
    "facebook": {
-    "views": 36161,
+    "views": 36163,
     "followers": 48
    }
   }
@@ -4941,29 +4941,6 @@
    ]
   },
   {
-   "t": "2026-12-26T12:22:58Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3978,
-    162,
-    5
-   ],
-   "instagram": [
-    30997,
-    1074,
-    23
-   ],
-   "facebook": [
-    32715,
-    313,
-    37
-   ]
-  },
-  {
    "t": "2026-12-26T12:42:58Z",
    "youtube": [
     19395,
@@ -7949,6 +7926,29 @@
    ],
    "facebook": [
     36161,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T12:22:57Z",
+   "youtube": [
+    24185,
+    361,
+    55
+   ],
+   "tiktok": [
+    7037,
+    235,
+    7
+   ],
+   "instagram": [
+    38808,
+    1253,
+    25
+   ],
+   "facebook": [
+    36163,
     365,
     48
    ]
