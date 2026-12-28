@@ -10,13 +10,19 @@
   "what": "Short 08 full size (204 parts left)",
   "until": 1798436074
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 21 speed and flicker test",
+   "minutes": 5.0
+  }
+ ],
  "use": {
-  "busy": 97,
-  "peak": 97,
-  "mem": 5.4,
+  "busy": 95,
+  "peak": 100,
+  "mem": 5.0,
   "total": 6.0,
-  "since": 1798435378
+  "since": 1798435424
  },
- "checked": 1798435424
+ "checked": 1798435722
 }
