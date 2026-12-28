@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 18 shot L6",
+  "since": 1798454391,
+  "until": 1798456131
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 08 full size (85 parts left)",
   "until": 1798454948
  },
- "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 18 shot L6",
-   "minutes": 29.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 88,
-  "peak": 92,
-  "mem": 4.0,
+  "busy": 91,
+  "peak": 99,
+  "mem": 4.2,
   "total": 6.0,
   "since": 1798454201
  },
- "checked": 1798454388
+ "checked": 1798454391
 }
