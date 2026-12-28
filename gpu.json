@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 08 fix stills",
-  "since": 1798469383,
-  "until": 1798469863
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 0,
-  "peak": 0,
-  "mem": 0.9,
+  "busy": 2,
+  "peak": 2,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798469321
+  "since": 1798469383
  },
- "checked": 1798469383
+ "checked": 1798469428
 }
