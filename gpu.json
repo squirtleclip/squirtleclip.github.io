@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager cure close-up",
-  "since": 1798478269,
-  "until": 1798478749
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 19 shot g3",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
+  "busy": 91,
   "peak": 99,
-  "mem": 2.5,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798478262
+  "since": 1798478269
  },
- "checked": 1798478269
+ "checked": 1798478348
 }
