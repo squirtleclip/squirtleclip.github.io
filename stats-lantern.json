@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T10:42:57Z",
+ "checked": "2026-12-28T11:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T10:42:57Z",
+   "updated": "2026-12-28T11:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T10:42:57Z",
+   "updated": "2026-12-28T11:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3548,
+     "views": 3570,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 319
+     "since_yesterday": 341
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T10:42:57Z",
+   "updated": "2026-12-28T11:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -409,10 +409,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1681,
+     "views": 1682,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 373
+     "since_yesterday": 374
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T10:42:57Z",
+   "updated": "2026-12-28T11:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -607,10 +607,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 291,
+     "views": 293,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 28
+     "since_yesterday": 30
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -993,15 +993,15 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6950,
+    "views": 6972,
     "followers": 7
    },
    "instagram": {
-    "views": 38801,
+    "views": 38802,
     "followers": 25
    },
    "facebook": {
-    "views": 36159,
+    "views": 36161,
     "followers": 48
    }
   }
@@ -7972,6 +7972,29 @@
    ],
    "facebook": [
     36159,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T11:02:57Z",
+   "youtube": [
+    24185,
+    361,
+    55
+   ],
+   "tiktok": [
+    6972,
+    235,
+    7
+   ],
+   "instagram": [
+    38802,
+    1253,
+    25
+   ],
+   "facebook": [
+    36161,
     365,
     48
    ]
