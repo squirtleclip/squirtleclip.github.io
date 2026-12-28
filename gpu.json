@@ -5,18 +5,14 @@
   "since": 1798469452,
   "until": 1798471252
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 arm test pictures",
-  "until": 1798469913
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 82,
-  "peak": 97,
-  "mem": 3.2,
+  "busy": 100,
+  "peak": 100,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798469452
+  "since": 1798469613
  },
- "checked": 1798469613
+ "checked": 1798469622
 }
