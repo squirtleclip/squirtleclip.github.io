@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T13:07:57Z",
+ "checked": "2026-12-28T14:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T13:07:57Z",
+   "updated": "2026-12-28T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T13:07:57Z",
+   "updated": "2026-12-28T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3664,
-     "likes": 74,
+     "views": 3720,
+     "likes": 75,
      "comments": 0,
-     "since_yesterday": 435
+     "since_yesterday": 491
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T13:07:57Z",
+   "updated": "2026-12-28T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -409,10 +409,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1694,
+     "views": 1707,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 386
+     "since_yesterday": 399
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T13:07:57Z",
+   "updated": "2026-12-28T14:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -607,30 +607,30 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 297,
+     "views": 301,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 34
+     "since_yesterday": 38
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1906,
+     "views": 1907,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1194,
+     "views": 1195,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -993,15 +993,15 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7070,
+    "views": 7126,
     "followers": 7
    },
    "instagram": {
-    "views": 38814,
+    "views": 38827,
     "followers": 25
    },
    "facebook": {
-    "views": 36167,
+    "views": 36173,
     "followers": 48
    }
   }
@@ -4987,29 +4987,6 @@
    ]
   },
   {
-   "t": "2026-12-26T14:22:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    4126,
-    166,
-    6
-   ],
-   "instagram": [
-    31005,
-    1074,
-    23
-   ],
-   "facebook": [
-    32720,
-    312,
-    37
-   ]
-  },
-  {
    "t": "2026-12-26T14:42:57Z",
    "youtube": [
     19395,
@@ -7949,6 +7926,29 @@
    ],
    "facebook": [
     36167,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T14:22:57Z",
+   "youtube": [
+    24186,
+    361,
+    55
+   ],
+   "tiktok": [
+    7126,
+    236,
+    7
+   ],
+   "instagram": [
+    38827,
+    1253,
+    25
+   ],
+   "facebook": [
+    36173,
     365,
     48
    ]
