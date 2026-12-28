@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 08 full size (26 parts left)",
-  "since": 1798471182,
-  "until": 1798472982
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 21 arm fix, two shots, turn 1",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 51,
-  "peak": 62,
-  "mem": 3.7,
+  "busy": 6,
+  "peak": 6,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798471964
+  "since": 1798472322
  },
- "checked": 1798472322
+ "checked": 1798472448
 }
