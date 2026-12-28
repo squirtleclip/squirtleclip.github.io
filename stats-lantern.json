@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T12:42:57Z",
+ "checked": "2026-12-28T13:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T12:42:57Z",
+   "updated": "2026-12-28T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 965,
+     "views": 966,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Your Shadow Leaves at Sunset",
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T12:42:57Z",
+   "updated": "2026-12-28T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3648,
+     "views": 3663,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 419
+     "since_yesterday": 434
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T12:42:57Z",
+   "updated": "2026-12-28T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T12:42:57Z",
+   "updated": "2026-12-28T13:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -607,10 +607,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 295,
+     "views": 297,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 32
+     "since_yesterday": 34
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -647,10 +647,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2883,
+     "views": 2884,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -989,11 +989,11 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24185,
+    "views": 24186,
     "followers": 55
    },
    "tiktok": {
-    "views": 7054,
+    "views": 7069,
     "followers": 7
    },
    "instagram": {
@@ -1001,7 +1001,7 @@
     "followers": 25
    },
    "facebook": {
-    "views": 36164,
+    "views": 36167,
     "followers": 48
    }
   }
@@ -7949,6 +7949,29 @@
    ],
    "facebook": [
     36164,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T13:02:57Z",
+   "youtube": [
+    24186,
+    361,
+    55
+   ],
+   "tiktok": [
+    7069,
+    235,
+    7
+   ],
+   "instagram": [
+    38814,
+    1253,
+    25
+   ],
+   "facebook": [
+    36167,
     365,
     48
    ]
