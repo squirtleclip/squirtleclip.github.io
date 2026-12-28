@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T13:02:57Z",
+ "checked": "2026-12-28T13:07:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T13:02:57Z",
+   "updated": "2026-12-28T13:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T13:02:57Z",
+   "updated": "2026-12-28T13:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3663,
+     "views": 3664,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 434
+     "since_yesterday": 435
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T13:02:57Z",
+   "updated": "2026-12-28T13:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T13:02:57Z",
+   "updated": "2026-12-28T13:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -993,7 +993,7 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7069,
+    "views": 7070,
     "followers": 7
    },
    "instagram": {
@@ -4964,52 +4964,6 @@
    ]
   },
   {
-   "t": "2026-12-26T13:22:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    4056,
-    165,
-    6
-   ],
-   "instagram": [
-    31001,
-    1074,
-    23
-   ],
-   "facebook": [
-    32718,
-    313,
-    37
-   ]
-  },
-  {
-   "t": "2026-12-26T13:42:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    4077,
-    166,
-    6
-   ],
-   "instagram": [
-    31002,
-    1074,
-    23
-   ],
-   "facebook": [
-    32718,
-    313,
-    37
-   ]
-  },
-  {
    "t": "2026-12-26T14:02:57Z",
    "youtube": [
     19395,
@@ -7962,6 +7916,29 @@
    ],
    "tiktok": [
     7069,
+    235,
+    7
+   ],
+   "instagram": [
+    38814,
+    1253,
+    25
+   ],
+   "facebook": [
+    36167,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T13:07:57Z",
+   "youtube": [
+    24186,
+    361,
+    55
+   ],
+   "tiktok": [
+    7070,
     235,
     7
    ],
