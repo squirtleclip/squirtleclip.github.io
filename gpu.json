@@ -3,7 +3,7 @@
   "who": "Iris Explains It",
   "what": "short 18 shot m3",
   "since": 1798438737,
-  "until": 1798441911
+  "until": 1798442039
  },
  "guest": {
   "who": "Lantern Legends",
@@ -12,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
+  "busy": 100,
   "peak": 100,
-  "mem": 5.0,
+  "mem": 4.4,
   "total": 6.0,
-  "since": 1798440641
+  "since": 1798441001
  },
- "checked": 1798441001
+ "checked": 1798441241
 }
