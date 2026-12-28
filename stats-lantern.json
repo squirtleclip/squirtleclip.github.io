@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T07:22:57Z",
+ "checked": "2026-12-28T07:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T07:22:57Z",
+   "updated": "2026-12-28T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T07:22:57Z",
+   "updated": "2026-12-28T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3395,
-     "likes": 70,
+     "views": 3411,
+     "likes": 71,
      "comments": 0,
-     "since_yesterday": 166
+     "since_yesterday": 182
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T07:22:57Z",
+   "updated": "2026-12-28T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -409,10 +409,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1659,
+     "views": 1661,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 351
+     "since_yesterday": 353
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T07:22:57Z",
+   "updated": "2026-12-28T07:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -607,10 +607,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 271,
+     "views": 272,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -993,15 +993,15 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 6797,
+    "views": 6813,
     "followers": 7
    },
    "instagram": {
-    "views": 38775,
+    "views": 38777,
     "followers": 25
    },
    "facebook": {
-    "views": 36135,
+    "views": 36136,
     "followers": 48
    }
   }
@@ -4826,29 +4826,6 @@
    ]
   },
   {
-   "t": "2026-12-26T07:42:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3723,
-    159,
-    5
-   ],
-   "instagram": [
-    30954,
-    1073,
-    23
-   ],
-   "facebook": [
-    32705,
-    313,
-    37
-   ]
-  },
-  {
    "t": "2026-12-26T08:02:57Z",
    "youtube": [
     19395,
@@ -4872,52 +4849,6 @@
    ]
   },
   {
-   "t": "2026-12-26T08:22:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3747,
-    160,
-    5
-   ],
-   "instagram": [
-    30965,
-    1073,
-    23
-   ],
-   "facebook": [
-    32708,
-    313,
-    37
-   ]
-  },
-  {
-   "t": "2026-12-26T08:42:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3760,
-    160,
-    5
-   ],
-   "instagram": [
-    30968,
-    1073,
-    23
-   ],
-   "facebook": [
-    32708,
-    313,
-    37
-   ]
-  },
-  {
    "t": "2026-12-26T09:02:57Z",
    "youtube": [
     19395,
@@ -4936,52 +4867,6 @@
    ],
    "facebook": [
     32709,
-    313,
-    37
-   ]
-  },
-  {
-   "t": "2026-12-26T09:22:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3788,
-    160,
-    5
-   ],
-   "instagram": [
-    30976,
-    1073,
-    23
-   ],
-   "facebook": [
-    32710,
-    313,
-    37
-   ]
-  },
-  {
-   "t": "2026-12-26T09:42:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3808,
-    160,
-    5
-   ],
-   "instagram": [
-    30976,
-    1073,
-    23
-   ],
-   "facebook": [
-    32710,
     313,
     37
    ]
@@ -8064,6 +7949,29 @@
    ],
    "facebook": [
     36135,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T07:42:57Z",
+   "youtube": [
+    24182,
+    361,
+    55
+   ],
+   "tiktok": [
+    6813,
+    232,
+    7
+   ],
+   "instagram": [
+    38777,
+    1251,
+    25
+   ],
+   "facebook": [
+    36136,
     365,
     48
    ]
