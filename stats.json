@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-28T03:10:38Z",
+ "checked": "2026-12-28T03:20:38Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 293,
-   "updated": "2026-12-28T03:09:18Z",
+   "updated": "2026-12-28T03:20:38Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 3365,
+     "views": 3431,
      "likes": 107,
      "comments": 1,
      "since_yesterday": null
@@ -23,8 +23,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 13659,
-     "likes": 558,
+     "views": 14383,
+     "likes": 560,
      "comments": 4,
      "since_yesterday": null
     },
@@ -33,9 +33,9 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 10946,
-     "likes": 411,
-     "comments": 19,
+     "views": 12024,
+     "likes": 414,
+     "comments": 20,
      "since_yesterday": null
     },
     {
@@ -43,20 +43,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 6473,
+     "views": 6583,
      "likes": 162,
      "comments": 2,
-     "since_yesterday": 5266
+     "since_yesterday": 5376
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 10632,
+     "views": 10725,
      "likes": 226,
      "comments": 2,
-     "since_yesterday": 8451
+     "since_yesterday": 8544
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -83,10 +83,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 25395,
+     "views": 25406,
      "likes": 643,
      "comments": 4,
-     "since_yesterday": 2519
+     "since_yesterday": 2530
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -423,7 +423,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 12,
-   "updated": "2026-12-28T03:09:18Z",
+   "updated": "2026-12-28T03:20:38Z",
    "failing": false,
    "videos": [
     {
@@ -431,8 +431,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 236,
-     "likes": 20,
+     "views": 259,
+     "likes": 24,
      "comments": 1,
      "since_yesterday": null
     },
@@ -441,8 +441,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 5288,
-     "likes": 170,
+     "views": 5413,
+     "likes": 173,
      "comments": 3,
      "since_yesterday": null
     },
@@ -481,10 +481,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:45:14Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723623762666507551",
-     "views": 426,
+     "views": 427,
      "likes": 19,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "i got an iron door to keep them out and then ruined it myself. Which mob would you hate to",
@@ -841,7 +841,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 38,
-   "updated": "2026-12-28T03:09:18Z",
+   "updated": "2026-12-28T03:20:38Z",
    "failing": false,
    "videos": [
     {
@@ -849,7 +849,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:54:07Z",
      "url": "https://www.instagram.com/reel/DheQpmvhaXe/",
-     "views": 2614,
+     "views": 2711,
      "likes": 28,
      "comments": 1,
      "since_yesterday": null
@@ -859,8 +859,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 23355,
-     "likes": 443,
+     "views": 23679,
+     "likes": 453,
      "comments": 5,
      "since_yesterday": null
     },
@@ -869,7 +869,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 19971,
+     "views": 19989,
      "likes": 476,
      "comments": 6,
      "since_yesterday": null
@@ -899,10 +899,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:42:45Z",
      "url": "https://www.instagram.com/reel/Dhal5h_hv2S/",
-     "views": 3800,
+     "views": 3802,
      "likes": 74,
      "comments": 2,
-     "since_yesterday": 386
+     "since_yesterday": 388
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which on",
@@ -949,10 +949,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 27232,
+     "views": 27233,
      "likes": 1048,
      "comments": 6,
-     "since_yesterday": 277
+     "since_yesterday": 278
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1039,10 +1039,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20144,
+     "views": 20150,
      "likes": 489,
      "comments": 0,
-     "since_yesterday": 227
+     "since_yesterday": 233
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1119,10 +1119,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 41725,
+     "views": 41732,
      "likes": 544,
      "comments": 0,
-     "since_yesterday": 205
+     "since_yesterday": 212
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1259,7 +1259,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 129,
-   "updated": "2026-12-28T03:09:18Z",
+   "updated": "2026-12-28T03:20:38Z",
    "failing": false,
    "videos": [
     {
@@ -1267,7 +1267,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 1839,
+     "views": 2018,
      "likes": 13,
      "comments": 1,
      "since_yesterday": null
@@ -1277,8 +1277,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 7416,
-     "likes": 103,
+     "views": 7740,
+     "likes": 106,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1287,7 +1287,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5147,
+     "views": 5163,
      "likes": 64,
      "comments": 4,
      "since_yesterday": null
@@ -1297,20 +1297,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 4997,
+     "views": 5000,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 2596
+     "since_yesterday": 2599
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5064,
+     "views": 5065,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 243
+     "since_yesterday": 244
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1327,10 +1327,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 5029,
+     "views": 5032,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 50
+     "since_yesterday": 53
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1367,20 +1367,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11529,
+     "views": 11530,
      "likes": 312,
      "comments": 2,
-     "since_yesterday": 355
+     "since_yesterday": 356
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5578,
+     "views": 5579,
      "likes": 72,
      "comments": 1,
-     "since_yesterday": 39
+     "since_yesterday": 40
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1869,19 +1869,19 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 401257,
+    "views": 403339,
     "followers": 293
    },
    "tiktok": {
-    "views": 32462,
+    "views": 32611,
     "followers": 12
    },
    "instagram": {
-    "views": 279899,
+    "views": 280354,
     "followers": 38
    },
    "facebook": {
-    "views": 182887,
+    "views": 183415,
     "followers": 129
    }
   }
@@ -5679,29 +5679,6 @@
    "facebook": [
     148602,
     1922,
-    103
-   ]
-  },
-  {
-   "t": "2026-12-26T03:18:16Z",
-   "youtube": [
-    319666,
-    5013,
-    232
-   ],
-   "tiktok": [
-    21073,
-    646,
-    8
-   ],
-   "instagram": [
-    221630,
-    4256,
-    33
-   ],
-   "facebook": [
-    148793,
-    1923,
     103
    ]
   },
@@ -12280,6 +12257,29 @@
    "facebook": [
     182887,
     2357,
+    129
+   ]
+  },
+  {
+   "t": "2026-12-28T03:20:38Z",
+   "youtube": [
+    403339,
+    7015,
+    293
+   ],
+   "tiktok": [
+    32611,
+    980,
+    12
+   ],
+   "instagram": [
+    280354,
+    5430,
+    38
+   ],
+   "facebook": [
+    183415,
+    2360,
     129
    ]
   }
