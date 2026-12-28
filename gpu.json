@@ -5,14 +5,18 @@
   "since": 1798426980,
   "until": 1798428780
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "serpent dancer pictures",
+  "until": 1798429258
+ },
  "queue": [],
  "use": {
-  "busy": 94,
+  "busy": 98,
   "peak": 100,
-  "mem": 4.7,
+  "mem": 3.8,
   "total": 6.0,
-  "since": 1798427321
+  "since": 1798427539
  },
- "checked": 1798427539
+ "checked": 1798427758
 }
