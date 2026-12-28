@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "horse final 2 of 3",
+  "since": 1798452044,
+  "until": 1798453844
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 18 shot k4",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 91,
-  "peak": 98,
-  "mem": 2.3,
+  "busy": 88,
+  "peak": 92,
+  "mem": 3.3,
   "total": 6.0,
   "since": 1798451913
  },
- "checked": 1798452043
+ "checked": 1798452161
 }
