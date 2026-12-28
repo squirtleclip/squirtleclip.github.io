@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T21:42:57Z",
+ "checked": "2026-12-28T22:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T21:42:57Z",
+   "updated": "2026-12-28T22:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T21:42:57Z",
+   "updated": "2026-12-28T22:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3867,
+     "views": 3871,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 638
+     "since_yesterday": 642
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 26,
-   "updated": "2026-12-28T21:42:57Z",
+   "updated": "2026-12-28T22:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -449,10 +449,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2520,
+     "views": 2521,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T21:42:57Z",
+   "updated": "2026-12-28T22:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -637,7 +637,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1909771640073136/",
-     "views": 195,
+     "views": 197,
      "likes": 2,
      "comments": 0,
      "since_yesterday": null
@@ -1033,15 +1033,15 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7357,
+    "views": 7361,
     "followers": 7
    },
    "instagram": {
-    "views": 40755,
+    "views": 40756,
     "followers": 26
    },
    "facebook": {
-    "views": 36390,
+    "views": 36392,
     "followers": 48
    }
   }
@@ -8127,6 +8127,29 @@
    ],
    "facebook": [
     36390,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T22:02:57Z",
+   "youtube": [
+    24312,
+    366,
+    55
+   ],
+   "tiktok": [
+    7361,
+    239,
+    7
+   ],
+   "instagram": [
+    40756,
+    1273,
+    26
+   ],
+   "facebook": [
+    36392,
     367,
     48
    ]
