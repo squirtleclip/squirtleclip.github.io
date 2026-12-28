@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T14:42:57Z",
+ "checked": "2026-12-28T15:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T14:42:57Z",
+   "updated": "2026-12-28T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T14:42:57Z",
+   "updated": "2026-12-28T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3733,
-     "likes": 75,
+     "views": 3754,
+     "likes": 76,
      "comments": 0,
-     "since_yesterday": 504
+     "since_yesterday": 525
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T14:42:57Z",
+   "updated": "2026-12-28T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -409,10 +409,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1709,
+     "views": 1710,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 401
+     "since_yesterday": 402
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T14:42:57Z",
+   "updated": "2026-12-28T15:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -993,11 +993,11 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7140,
+    "views": 7161,
     "followers": 7
    },
    "instagram": {
-    "views": 38830,
+    "views": 38831,
     "followers": 25
    },
    "facebook": {
@@ -7944,6 +7944,29 @@
    ],
    "instagram": [
     38830,
+    1253,
+    25
+   ],
+   "facebook": [
+    36178,
+    365,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T15:02:57Z",
+   "youtube": [
+    24186,
+    361,
+    55
+   ],
+   "tiktok": [
+    7161,
+    237,
+    7
+   ],
+   "instagram": [
+    38831,
     1253,
     25
    ],
