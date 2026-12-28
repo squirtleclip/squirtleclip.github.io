@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-28T02:19:19Z",
+ "checked": "2026-12-28T02:29:19Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 288,
-   "updated": "2026-12-28T02:19:19Z",
+   "followers": 289,
+   "updated": "2026-12-28T02:29:19Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 2175,
-     "likes": 50,
+     "views": 2531,
+     "likes": 64,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,9 +23,9 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 11484,
-     "likes": 500,
-     "comments": 3,
+     "views": 11911,
+     "likes": 511,
+     "comments": 4,
      "since_yesterday": null
     },
     {
@@ -33,9 +33,9 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 8254,
-     "likes": 373,
-     "comments": 16,
+     "views": 8743,
+     "likes": 378,
+     "comments": 17,
      "since_yesterday": null
     },
     {
@@ -43,20 +43,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 6055,
+     "views": 6147,
      "likes": 163,
      "comments": 2,
-     "since_yesterday": 4848
+     "since_yesterday": 4940
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 10403,
+     "views": 10461,
      "likes": 225,
      "comments": 2,
-     "since_yesterday": 8222
+     "since_yesterday": 8280
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -83,10 +83,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 25361,
+     "views": 25368,
      "likes": 643,
      "comments": 4,
-     "since_yesterday": 2485
+     "since_yesterday": 2492
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -133,10 +133,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:17:32Z",
      "url": "https://youtube.com/shorts/1Qp8Cd2jY80",
-     "views": 24297,
+     "views": 24299,
      "likes": 315,
      "comments": 2,
-     "since_yesterday": 90
+     "since_yesterday": 92
     },
     {
      "title": "Fire Does Something Different to These Minecraft Mobs",
@@ -423,7 +423,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 11,
-   "updated": "2026-12-28T02:19:19Z",
+   "updated": "2026-12-28T02:29:19Z",
    "failing": false,
    "videos": [
     {
@@ -431,8 +431,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 132,
-     "likes": 10,
+     "views": 154,
+     "likes": 11,
      "comments": 1,
      "since_yesterday": null
     },
@@ -441,8 +441,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 4869,
-     "likes": 159,
+     "views": 4944,
+     "likes": 160,
      "comments": 2,
      "since_yesterday": null
     },
@@ -841,7 +841,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 38,
-   "updated": "2026-12-28T02:19:19Z",
+   "updated": "2026-12-28T02:29:19Z",
    "failing": false,
    "videos": [
     {
@@ -849,7 +849,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:54:07Z",
      "url": "https://www.instagram.com/reel/DheQpmvhaXe/",
-     "views": 2217,
+     "views": 2282,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -859,8 +859,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 21788,
-     "likes": 420,
+     "views": 22113,
+     "likes": 425,
      "comments": 5,
      "since_yesterday": null
     },
@@ -869,7 +869,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 19916,
+     "views": 19930,
      "likes": 475,
      "comments": 6,
      "since_yesterday": null
@@ -1259,7 +1259,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 127,
-   "updated": "2026-12-28T02:19:19Z",
+   "updated": "2026-12-28T02:29:19Z",
    "failing": false,
    "videos": [
     {
@@ -1267,8 +1267,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 1081,
-     "likes": 4,
+     "views": 1239,
+     "likes": 6,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1277,8 +1277,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 6342,
-     "likes": 96,
+     "views": 6538,
+     "likes": 97,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1287,7 +1287,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5087,
+     "views": 5098,
      "likes": 64,
      "comments": 3,
      "since_yesterday": null
@@ -1297,10 +1297,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 4988,
+     "views": 4989,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 2587
+     "since_yesterday": 2588
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
@@ -1347,30 +1347,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 7897,
+     "views": 7898,
      "likes": 111,
      "comments": 1,
-     "since_yesterday": 81
+     "since_yesterday": 82
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 5178,
+     "views": 5179,
      "likes": 120,
      "comments": 5,
-     "since_yesterday": 24
+     "since_yesterday": 25
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11519,
+     "views": 11522,
      "likes": 312,
      "comments": 2,
-     "since_yesterday": 345
+     "since_yesterday": 348
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1387,20 +1387,20 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 4991,
+     "views": 4992,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5172,
+     "views": 5173,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -1869,19 +1869,19 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 394515,
-    "followers": 288
+    "views": 395946,
+    "followers": 289
    },
    "tiktok": {
-    "views": 31927,
+    "views": 32024,
     "followers": 11
    },
    "instagram": {
-    "views": 277838,
+    "views": 278242,
     "followers": 38
    },
    "facebook": {
-    "views": 180959,
+    "views": 181332,
     "followers": 127
    }
   }
@@ -5656,29 +5656,6 @@
    "facebook": [
     147525,
     1907,
-    103
-   ]
-  },
-  {
-   "t": "2026-12-26T02:24:38Z",
-   "youtube": [
-    317429,
-    4992,
-    230
-   ],
-   "tiktok": [
-    21027,
-    646,
-    8
-   ],
-   "instagram": [
-    221460,
-    4254,
-    33
-   ],
-   "facebook": [
-    147845,
-    1914,
     103
    ]
   },
@@ -12257,6 +12234,29 @@
    "facebook": [
     180959,
     2341,
+    127
+   ]
+  },
+  {
+   "t": "2026-12-28T02:29:19Z",
+   "youtube": [
+    395946,
+    6887,
+    289
+   ],
+   "tiktok": [
+    32024,
+    954,
+    11
+   ],
+   "instagram": [
+    278242,
+    5397,
+    38
+   ],
+   "facebook": [
+    181332,
+    2344,
     127
    ]
   }
