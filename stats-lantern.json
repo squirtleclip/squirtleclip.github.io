@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T18:42:57Z",
+ "checked": "2026-12-28T19:02:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-28T18:42:57Z",
+   "updated": "2026-12-28T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 126,
+     "views": 130,
      "likes": 5,
      "comments": 0,
      "since_yesterday": null
@@ -23,10 +23,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 958,
+     "views": 960,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Your Shadow Leaves at Sunset",
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T18:42:57Z",
+   "updated": "2026-12-28T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3830,
+     "views": 3834,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 601
+     "since_yesterday": 605
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 26,
-   "updated": "2026-12-28T18:42:57Z",
+   "updated": "2026-12-28T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -429,8 +429,8 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
-     "views": 1873,
-     "likes": 18,
+     "views": 1890,
+     "likes": 20,
      "comments": 0,
      "since_yesterday": null
     },
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T18:42:57Z",
+   "updated": "2026-12-28T19:02:58Z",
    "failing": false,
    "videos": [
     {
@@ -637,8 +637,8 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1909771640073136/",
-     "views": 154,
-     "likes": 1,
+     "views": 161,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1029,19 +1029,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24306,
+    "views": 24312,
     "followers": 55
    },
    "tiktok": {
-    "views": 7320,
+    "views": 7324,
     "followers": 7
    },
    "instagram": {
-    "views": 40721,
+    "views": 40738,
     "followers": 26
    },
    "facebook": {
-    "views": 36348,
+    "views": 36355,
     "followers": 48
    }
   }
@@ -8059,6 +8059,29 @@
    "facebook": [
     36348,
     366,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T19:02:58Z",
+   "youtube": [
+    24312,
+    366,
+    55
+   ],
+   "tiktok": [
+    7324,
+    239,
+    7
+   ],
+   "instagram": [
+    40738,
+    1273,
+    26
+   ],
+   "facebook": [
+    36355,
+    367,
     48
    ]
   }
