@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-28T03:22:57Z",
+ "checked": "2026-12-28T03:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-28T03:22:57Z",
+   "updated": "2026-12-28T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 732,
+     "views": 802,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -203,7 +203,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-28T03:22:57Z",
+   "updated": "2026-12-28T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -251,10 +251,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3165,
+     "views": 3174,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 693
+     "since_yesterday": 702
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -401,7 +401,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 25,
-   "updated": "2026-12-28T03:22:57Z",
+   "updated": "2026-12-28T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -409,8 +409,8 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 586,
-     "likes": 11,
+     "views": 712,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -419,10 +419,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2514,
+     "views": 2515,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 34
+     "since_yesterday": 35
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -499,30 +499,30 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
-     "views": 2349,
+     "views": 2350,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2732,
+     "views": 2734,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 2008,
-     "likes": 61,
+     "views": 2009,
+     "likes": 62,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -599,7 +599,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-28T03:22:57Z",
+   "updated": "2026-12-28T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -607,7 +607,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 254,
+     "views": 256,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -970,19 +970,19 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 23921,
+    "views": 23991,
     "followers": 56
    },
    "tiktok": {
-    "views": 6563,
+    "views": 6572,
     "followers": 7
    },
    "instagram": {
-    "views": 37692,
+    "views": 37823,
     "followers": 25
    },
    "facebook": {
-    "views": 36115,
+    "views": 36117,
     "followers": 48
    }
   }
@@ -4715,29 +4715,6 @@
    ]
   },
   {
-   "t": "2026-12-26T03:42:57Z",
-   "youtube": [
-    19395,
-    278,
-    47
-   ],
-   "tiktok": [
-    3579,
-    154,
-    3
-   ],
-   "instagram": [
-    29212,
-    983,
-    23
-   ],
-   "facebook": [
-    32465,
-    309,
-    37
-   ]
-  },
-  {
    "t": "2026-12-26T04:02:57Z",
    "youtube": [
     19395,
@@ -7930,6 +7907,29 @@
    ],
    "facebook": [
     36115,
+    364,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-28T03:42:57Z",
+   "youtube": [
+    23991,
+    363,
+    56
+   ],
+   "tiktok": [
+    6572,
+    229,
+    7
+   ],
+   "instagram": [
+    37823,
+    1238,
+    25
+   ],
+   "facebook": [
+    36117,
     364,
     48
    ]
