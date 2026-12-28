@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 07 full size (105 parts left)",
+  "since": 1798421277,
+  "until": 1798423077
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 17 shot h12",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 94,
+  "busy": 98,
   "peak": 98,
-  "mem": 2.1,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798421081
+  "since": 1798421265
  },
- "checked": 1798421265
+ "checked": 1798421278
 }
