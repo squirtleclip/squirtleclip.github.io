@@ -5,18 +5,14 @@
   "since": 1798438737,
   "until": 1798445559
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 FINAL render (goes first tonight), turn 5",
-  "until": 1798444643
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 5.4,
+  "busy": 72,
+  "peak": 72,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798444121
+  "since": 1798444481
  },
- "checked": 1798444481
+ "checked": 1798444553
 }
