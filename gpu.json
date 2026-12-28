@@ -1,17 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 09 full size (195 parts left)",
+  "since": 1798478406,
+  "until": 1798480206
+ },
  "guest": {
   "who": "Iris Explains It",
-  "what": "short 19 shot g3",
-  "until": 1798478535
+  "what": "short 19 shot b3",
+  "until": 1798479158
  },
  "queue": [],
  "use": {
-  "busy": 91,
-  "peak": 99,
-  "mem": 3.0,
+  "busy": 17,
+  "peak": 17,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798478269
+  "since": 1798478348
  },
- "checked": 1798478348
+ "checked": 1798478406
 }
