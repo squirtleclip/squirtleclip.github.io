@@ -5,14 +5,18 @@
   "since": 1798415695,
   "until": 1798417495
  },
- "guest": null,
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "17-slits test pictures",
+  "until": 1798417824
+ },
  "queue": [],
  "use": {
-  "busy": 83,
-  "peak": 98,
-  "mem": 3.5,
+  "busy": 67,
+  "peak": 100,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798416422
+  "since": 1798416762
  },
- "checked": 1798416762
+ "checked": 1798417105
 }
