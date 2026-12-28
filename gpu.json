@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager village and curing full quality",
-  "since": 1798476059,
-  "until": 1798477859
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 19 shot c1",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 18,
-  "peak": 18,
-  "mem": 2.9,
+  "busy": 85,
+  "peak": 98,
+  "mem": 3.5,
   "total": 6.0,
-  "since": 1798476053
+  "since": 1798476059
  },
- "checked": 1798476059
+ "checked": 1798476393
 }
