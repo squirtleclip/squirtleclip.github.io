@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "villager street retake",
+  "since": 1798476400,
+  "until": 1798477300
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 19 shot c1",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 85,
+  "busy": 98,
   "peak": 98,
-  "mem": 3.5,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798476059
+  "since": 1798476393
  },
- "checked": 1798476393
+ "checked": 1798476400
 }
