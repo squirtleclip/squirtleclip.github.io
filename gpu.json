@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager proof test",
-  "since": 1798472990,
-  "until": 1798473470
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 6,
-  "peak": 6,
+  "busy": 8,
+  "peak": 10,
   "mem": 1.1,
   "total": 6.0,
-  "since": 1798472837
+  "since": 1798472990
  },
- "checked": 1798472990
+ "checked": 1798473108
 }
