@@ -8,9 +8,9 @@
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 16,
-  "peak": 18,
-  "mem": 3.5,
+  "busy": 19,
+  "peak": 24,
+  "mem": 3.4,
   "total": 6.0,
   "since": 1798434149
  },
