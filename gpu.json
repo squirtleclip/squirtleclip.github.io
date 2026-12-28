@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 18 shot h12",
-  "since": 1798438737,
-  "until": 1798449842
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 21 FINAL render (goes first tonight), turn 12",
@@ -16,7 +11,7 @@
   "peak": 99,
   "mem": 4.4,
   "total": 6.0,
-  "since": 1798448681
+  "since": 1798449042
  },
- "checked": 1798449042
+ "checked": 1798449231
 }
