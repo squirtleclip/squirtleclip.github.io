@@ -3,20 +3,16 @@
   "who": "Iris Explains It",
   "what": "short 18 shot h12",
   "since": 1798438737,
-  "until": 1798449572
+  "until": 1798449842
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 FINAL render (goes first tonight), turn 11",
-  "until": 1798450044
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 90,
-  "peak": 90,
-  "mem": 2.2,
+  "busy": 58,
+  "peak": 91,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798448304
+  "since": 1798448321
  },
- "checked": 1798448321
+ "checked": 1798448645
 }
