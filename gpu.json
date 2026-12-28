@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "statue shader pictures",
-  "since": 1798420962,
-  "until": 1798422642
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 17 shot h12",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 89,
-  "peak": 93,
-  "mem": 2.5,
+  "busy": 94,
+  "peak": 98,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798420946
+  "since": 1798421081
  },
- "checked": 1798421081
+ "checked": 1798421265
 }
