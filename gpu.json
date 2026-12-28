@@ -1,22 +1,18 @@
 {
  "holder": {
   "who": "Iris Explains It",
-  "what": "short 18 shot k4",
+  "what": "short 18 shot z4",
   "since": 1798438737,
-  "until": 1798443045
+  "until": 1798444068
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 FINAL render (goes first tonight), turn 4",
-  "until": 1798442993
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 99,
+  "busy": 78,
   "peak": 100,
-  "mem": 5.1,
+  "mem": 3.5,
   "total": 6.0,
-  "since": 1798442441
+  "since": 1798442681
  },
- "checked": 1798442681
+ "checked": 1798442903
 }
