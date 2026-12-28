@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager street and library full quality",
-  "since": 1798475389,
-  "until": 1798477189
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 19 shot c1",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 57,
-  "peak": 57,
-  "mem": 3.0,
+  "busy": 95,
+  "peak": 98,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798475378
+  "since": 1798475389
  },
- "checked": 1798475389
+ "checked": 1798476053
 }
