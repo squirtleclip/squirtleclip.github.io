@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 07 full size (76 parts left)",
-  "since": 1798426980,
-  "until": 1798428780
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 88,
-  "peak": 100,
-  "mem": 3.1,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.5,
   "total": 6.0,
-  "since": 1798428177
+  "since": 1798428521
  },
- "checked": 1798428521
+ "checked": 1798428629
 }
