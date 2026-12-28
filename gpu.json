@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "short Minecraft test film",
-   "minutes": 20.0
-  }
- ],
- "use": {
-  "busy": 1,
-  "peak": 1,
-  "mem": 0.4,
-  "total": 6.0,
-  "since": 1798498681
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "short Minecraft test film",
+  "since": 1798498701,
+  "until": 1798499901
  },
- "checked": 1798498687
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 6,
+  "peak": 6,
+  "mem": 0.5,
+  "total": 6.0,
+  "since": 1798498687
+ },
+ "checked": 1798498701
 }
