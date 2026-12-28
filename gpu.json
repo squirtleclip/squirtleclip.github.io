@@ -5,14 +5,18 @@
   "since": 1798469452,
   "until": 1798471252
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 21 arm fix, two shots, turn 1",
+  "until": 1798472216
+ },
  "queue": [],
  "use": {
-  "busy": 92,
-  "peak": 100,
-  "mem": 3.3,
+  "busy": 36,
+  "peak": 36,
+  "mem": 1.8,
   "total": 6.0,
-  "since": 1798470281
+  "since": 1798470427
  },
- "checked": 1798470427
+ "checked": 1798470476
 }
