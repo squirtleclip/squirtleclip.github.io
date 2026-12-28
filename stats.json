@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-28T01:49:18Z",
+ "checked": "2026-12-28T01:59:18Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 287,
-   "updated": "2026-12-28T01:49:18Z",
+   "updated": "2026-12-28T01:59:18Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 1005,
-     "likes": 21,
+     "views": 1330,
+     "likes": 22,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 10866,
-     "likes": 464,
+     "views": 11183,
+     "likes": 477,
      "comments": 3,
      "since_yesterday": null
     },
@@ -33,8 +33,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 7242,
-     "likes": 348,
+     "views": 7682,
+     "likes": 350,
      "comments": 15,
      "since_yesterday": null
     },
@@ -43,20 +43,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 5817,
+     "views": 5926,
      "likes": 162,
      "comments": 2,
-     "since_yesterday": 4610
+     "since_yesterday": 4719
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 10142,
-     "likes": 224,
+     "views": 10258,
+     "likes": 225,
      "comments": 2,
-     "since_yesterday": 7961
+     "since_yesterday": 8077
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -73,30 +73,30 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 25891,
+     "views": 25895,
      "likes": 469,
      "comments": 7,
-     "since_yesterday": 37
+     "since_yesterday": 41
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 25341,
+     "views": 25352,
      "likes": 643,
      "comments": 4,
-     "since_yesterday": 2465
+     "since_yesterday": 2476
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 43516,
+     "views": 43518,
      "likes": 915,
      "comments": 3,
-     "since_yesterday": 160
+     "since_yesterday": 162
     },
     {
      "title": "Which Minecraft Villager Makes You Rich First?",
@@ -123,10 +123,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:40Z",
      "url": "https://youtube.com/shorts/1anQSsXr17Y",
-     "views": 3081,
-     "likes": 73,
+     "views": 3082,
+     "likes": 74,
      "comments": 0,
-     "since_yesterday": 87
+     "since_yesterday": 88
     },
     {
      "title": "4 Clues Your Friend Robbed Your Minecraft Base",
@@ -223,10 +223,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6939,
+     "views": 6940,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 19
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
@@ -333,10 +333,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3530,
+     "views": 3531,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -423,7 +423,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 11,
-   "updated": "2026-12-28T01:49:18Z",
+   "updated": "2026-12-28T01:59:18Z",
    "failing": false,
    "videos": [
     {
@@ -431,8 +431,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 59,
-     "likes": 0,
+     "views": 87,
+     "likes": 3,
      "comments": 1,
      "since_yesterday": null
     },
@@ -441,8 +441,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 4558,
-     "likes": 151,
+     "views": 4737,
+     "likes": 155,
      "comments": 2,
      "since_yesterday": null
     },
@@ -471,10 +471,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 4400,
+     "views": 4402,
      "likes": 77,
      "comments": 1,
-     "since_yesterday": 153
+     "since_yesterday": 155
     },
     {
      "title": "The rarest mob drops in Minecraft, and how many kills each one takes",
@@ -841,7 +841,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 38,
-   "updated": "2026-12-28T01:49:18Z",
+   "updated": "2026-12-28T01:59:18Z",
    "failing": false,
    "videos": [
     {
@@ -849,8 +849,8 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:54:07Z",
      "url": "https://www.instagram.com/reel/DheQpmvhaXe/",
-     "views": 1695,
-     "likes": 18,
+     "views": 2110,
+     "likes": 23,
      "comments": 1,
      "since_yesterday": null
     },
@@ -859,8 +859,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 20780,
-     "likes": 405,
+     "views": 21114,
+     "likes": 411,
      "comments": 5,
      "since_yesterday": null
     },
@@ -869,7 +869,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 19869,
+     "views": 19877,
      "likes": 475,
      "comments": 6,
      "since_yesterday": null
@@ -949,20 +949,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 27207,
+     "views": 27209,
      "likes": 1048,
      "comments": 6,
-     "since_yesterday": 252
+     "since_yesterday": 254
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:45:17Z",
      "url": "https://www.instagram.com/reel/DhUX7lqhOM6/",
-     "views": 1845,
+     "views": 1846,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1259,7 +1259,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 127,
-   "updated": "2026-12-28T01:49:18Z",
+   "updated": "2026-12-28T01:59:18Z",
    "failing": false,
    "videos": [
     {
@@ -1267,7 +1267,7 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 623,
+     "views": 774,
      "likes": 3,
      "comments": 1,
      "since_yesterday": null
@@ -1277,8 +1277,8 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 5585,
-     "likes": 81,
+     "views": 5827,
+     "likes": 86,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1287,7 +1287,7 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5055,
+     "views": 5067,
      "likes": 62,
      "comments": 3,
      "since_yesterday": null
@@ -1307,10 +1307,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5060,
+     "views": 5062,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 239
+     "since_yesterday": 241
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1337,10 +1337,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 7034,
+     "views": 7035,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 52
+     "since_yesterday": 53
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -1367,10 +1367,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11512,
+     "views": 11515,
      "likes": 311,
      "comments": 2,
-     "since_yesterday": 338
+     "since_yesterday": 341
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1427,10 +1427,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:11:08Z",
      "url": "https://www.facebook.com/reel/1880200986640271/",
-     "views": 5408,
+     "views": 5409,
      "likes": 84,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
@@ -1467,10 +1467,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:16Z",
      "url": "https://www.facebook.com/reel/4637787819839699/",
-     "views": 5346,
+     "views": 5348,
      "likes": 85,
      "comments": 1,
-     "since_yesterday": 13
+     "since_yesterday": 15
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -1869,19 +1869,19 @@
   {
    "date": "2026-12-27",
    "youtube": {
-    "views": 391124,
+    "views": 392451,
     "followers": 287
    },
    "tiktok": {
-    "views": 31537,
+    "views": 31746,
     "followers": 11
    },
    "instagram": {
-    "views": 276243,
+    "views": 277003,
     "followers": 38
    },
    "facebook": {
-    "views": 179692,
+    "views": 180106,
     "followers": 127
    }
   }
@@ -5633,29 +5633,6 @@
    "facebook": [
     146423,
     1892,
-    103
-   ]
-  },
-  {
-   "t": "2026-12-26T01:54:39Z",
-   "youtube": [
-    316248,
-    4954,
-    229
-   ],
-   "tiktok": [
-    21004,
-    646,
-    8
-   ],
-   "instagram": [
-    221329,
-    4251,
-    33
-   ],
-   "facebook": [
-    147354,
-    1905,
     103
    ]
   },
@@ -12234,6 +12211,29 @@
    "facebook": [
     179692,
     2322,
+    127
+   ]
+  },
+  {
+   "t": "2026-12-28T01:59:18Z",
+   "youtube": [
+    392451,
+    6780,
+    287
+   ],
+   "tiktok": [
+    31746,
+    941,
+    11
+   ],
+   "instagram": [
+    277003,
+    5381,
+    38
+   ],
+   "facebook": [
+    180106,
+    2327,
     127
    ]
   }
