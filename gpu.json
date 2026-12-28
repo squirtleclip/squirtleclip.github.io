@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "villager street and library preview",
+  "since": 1798473511,
+  "until": 1798475011
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 8,
-  "peak": 16,
-  "mem": 1.0,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798473360
+  "since": 1798473475
  },
- "checked": 1798473475
+ "checked": 1798473511
 }
