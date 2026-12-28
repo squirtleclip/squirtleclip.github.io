@@ -1,22 +1,23 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 21 fixed shots and quality test",
-  "since": 1798435363,
-  "until": 1798435663
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 08 full size (204 parts left)",
   "until": 1798436074
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 21 final quality test",
+   "minutes": 5.0
+  }
+ ],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.9,
+  "busy": 81,
+  "peak": 93,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798435358
+  "since": 1798435001
  },
- "checked": 1798435363
+ "checked": 1798435361
 }
