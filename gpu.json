@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "villager border and cure preview",
-  "since": 1798474400,
-  "until": 1798475900
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 28,
+  "busy": 26,
   "peak": 43,
-  "mem": 2.7,
+  "mem": 2.5,
   "total": 6.0,
   "since": 1798474569
  },
- "checked": 1798474733
+ "checked": 1798474737
 }
