@@ -5,20 +5,18 @@
   "since": 1798435424,
   "until": 1798436924
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 21 speed and flicker test",
-   "minutes": 5.0
-  }
- ],
- "use": {
-  "busy": 17,
-  "peak": 17,
-  "mem": 1.2,
-  "total": 6.0,
-  "since": 1798435722
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 21 speed and flicker test",
+  "until": 1798436243
  },
- "checked": 1798435937
+ "queue": [],
+ "use": {
+  "busy": 35,
+  "peak": 35,
+  "mem": 1.0,
+  "total": 6.0,
+  "since": 1798435937
+ },
+ "checked": 1798435943
 }
