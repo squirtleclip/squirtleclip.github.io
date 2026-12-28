@@ -5,14 +5,18 @@
   "since": 1798417377,
   "until": 1798419177
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "statue shore scout",
+  "until": 1798418493
+ },
  "queue": [],
  "use": {
-  "busy": 1,
-  "peak": 1,
-  "mem": 0.7,
+  "busy": 90,
+  "peak": 90,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798417492
+  "since": 1798417762
  },
- "checked": 1798417762
+ "checked": 1798417774
 }
