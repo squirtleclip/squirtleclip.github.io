@@ -5,18 +5,20 @@
   "since": 1798435424,
   "until": 1798436924
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 21 speed and flicker test",
-  "until": 1798436243
- },
- "queue": [],
+ "guest": null,
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "18-disc test pictures",
+   "minutes": 12.0
+  }
+ ],
  "use": {
-  "busy": 35,
-  "peak": 35,
-  "mem": 1.0,
+  "busy": 17,
+  "peak": 22,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798435937
+  "since": 1798435943
  },
- "checked": 1798435943
+ "checked": 1798436086
 }
