@@ -5,14 +5,18 @@
   "since": 1798433730,
   "until": 1798435470
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 21 small movement preview",
+  "until": 1798434455
+ },
  "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 12,
+  "peak": 12,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798433725
+  "since": 1798433730
  },
- "checked": 1798433730
+ "checked": 1798433736
 }
