@@ -5,14 +5,18 @@
   "since": 1798515959,
   "until": 1798517639
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "bees test stills 3",
+  "until": 1798516891
+ },
  "queue": [],
  "use": {
-  "busy": 4,
-  "peak": 4,
-  "mem": 0.6,
+  "busy": 27,
+  "peak": 27,
+  "mem": 1.0,
   "total": 6.0,
-  "since": 1798515949
+  "since": 1798515959
  },
- "checked": 1798515959
+ "checked": 1798515991
 }
