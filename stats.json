@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-29T20:11:01Z",
+ "checked": "2026-12-29T20:21:01Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 314,
-   "updated": "2026-12-29T20:11:01Z",
+   "updated": "2026-12-29T20:21:01Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 2913,
-     "likes": 53,
+     "views": 2932,
+     "likes": 56,
      "comments": 0,
      "since_yesterday": null
     },
@@ -33,30 +33,30 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 2463,
+     "views": 2469,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 1337
+     "since_yesterday": 1343
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 2764,
+     "views": 2767,
      "likes": 78,
      "comments": 2,
-     "since_yesterday": 1147
+     "since_yesterday": 1150
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 23586,
-     "likes": 463,
+     "views": 23593,
+     "likes": 462,
      "comments": 5,
-     "since_yesterday": 17235
+     "since_yesterday": 17242
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
@@ -163,10 +163,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 4717,
+     "views": 4718,
      "likes": 142,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -473,7 +473,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 16,
-   "updated": "2026-12-29T20:11:01Z",
+   "updated": "2026-12-29T20:21:01Z",
    "failing": false,
    "videos": [
     {
@@ -481,7 +481,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 332,
+     "views": 333,
      "likes": 20,
      "comments": 0,
      "since_yesterday": null
@@ -501,10 +501,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-29T02:04:38Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724541060512255245",
-     "views": 949,
+     "views": 959,
      "likes": 32,
      "comments": 0,
-     "since_yesterday": 686
+     "since_yesterday": 696
     },
     {
      "title": "spending a golden apple on a guy who will never work a day in his life The swamp nitwit is",
@@ -541,10 +541,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 17011,
+     "views": 17033,
      "likes": 692,
      "comments": 6,
-     "since_yesterday": 3696
+     "since_yesterday": 3718
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -571,10 +571,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 4417,
+     "views": 4419,
      "likes": 78,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 3
     },
     {
      "title": "The rarest mob drops in Minecraft, and how many kills each one takes",
@@ -941,7 +941,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-29T20:11:01Z",
+   "updated": "2026-12-29T20:21:01Z",
    "failing": false,
    "videos": [
     {
@@ -949,8 +949,8 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:23Z",
      "url": "https://www.instagram.com/reel/DhieMp7BkSl/",
-     "views": 2266,
-     "likes": 21,
+     "views": 2268,
+     "likes": 22,
      "comments": 0,
      "since_yesterday": null
     },
@@ -979,10 +979,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6295,
+     "views": 6311,
      "likes": 274,
      "comments": 3,
-     "since_yesterday": 2377
+     "since_yesterday": 2393
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1009,10 +1009,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 40100,
+     "views": 40101,
      "likes": 762,
      "comments": 7,
-     "since_yesterday": 746
+     "since_yesterday": 747
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1079,10 +1079,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11445,
+     "views": 11447,
      "likes": 372,
      "comments": 4,
-     "since_yesterday": 43
+     "since_yesterday": 45
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -1409,7 +1409,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 163,
-   "updated": "2026-12-29T20:11:01Z",
+   "updated": "2026-12-29T20:21:01Z",
    "failing": false,
    "videos": [
     {
@@ -1417,8 +1417,8 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 2756,
-     "likes": 25,
+     "views": 2888,
+     "likes": 26,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1427,8 +1427,8 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:55Z",
      "url": "https://www.facebook.com/reel/1514552134155381/",
-     "views": 1577,
-     "likes": 6,
+     "views": 1593,
+     "likes": 7,
      "comments": 1,
      "since_yesterday": null
     },
@@ -1437,30 +1437,30 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5333,
+     "views": 5338,
      "likes": 55,
      "comments": 0,
-     "since_yesterday": 3989
+     "since_yesterday": 3994
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 8160,
+     "views": 8175,
      "likes": 134,
      "comments": 3,
-     "since_yesterday": 2909
+     "since_yesterday": 2924
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 9922,
-     "likes": 168,
+     "views": 9942,
+     "likes": 170,
      "comments": 3,
-     "since_yesterday": 3873
+     "since_yesterday": 3893
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1477,20 +1477,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 34749,
+     "views": 34793,
      "likes": 323,
      "comments": 5,
-     "since_yesterday": 5464
+     "since_yesterday": 5508
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5727,
+     "views": 5728,
      "likes": 66,
      "comments": 5,
-     "since_yesterday": 47
+     "since_yesterday": 48
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1517,10 +1517,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 4986,
+     "views": 4987,
      "likes": 76,
      "comments": 3,
-     "since_yesterday": 86
+     "since_yesterday": 87
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -1577,30 +1577,30 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5641,
+     "views": 5642,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 5017,
+     "views": 5018,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:29:01Z",
      "url": "https://www.facebook.com/reel/2224703018471907/",
-     "views": 5200,
+     "views": 5201,
      "likes": 45,
      "comments": 1,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -1647,10 +1647,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:04Z",
      "url": "https://www.facebook.com/reel/1147829751352808/",
-     "views": 7452,
+     "views": 7453,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 53
+     "since_yesterday": 54
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -2107,19 +2107,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 493723,
+    "views": 493759,
     "followers": 314
    },
    "tiktok": {
-    "views": 47706,
+    "views": 47741,
     "followers": 16
    },
    "instagram": {
-    "views": 317602,
+    "views": 317623,
     "followers": 43
    },
    "facebook": {
-    "views": 243407,
+    "views": 243645,
     "followers": 163
    }
   }
@@ -6860,29 +6860,6 @@
    "facebook": [
     173298,
     2236,
-    120
-   ]
-  },
-  {
-   "t": "2026-12-27T20:17:55Z",
-   "youtube": [
-    371569,
-    5997,
-    271
-   ],
-   "tiktok": [
-    27001,
-    793,
-    9
-   ],
-   "instagram": [
-    253138,
-    4936,
-    35
-   ],
-   "facebook": [
-    173487,
-    2238,
     120
    ]
   },
@@ -13461,6 +13438,29 @@
    "facebook": [
     243407,
     3015,
+    163
+   ]
+  },
+  {
+   "t": "2026-12-29T20:21:01Z",
+   "youtube": [
+    493759,
+    8102,
+    314
+   ],
+   "tiktok": [
+    47741,
+    1633,
+    16
+   ],
+   "instagram": [
+    317623,
+    6256,
+    43
+   ],
+   "facebook": [
+    243645,
+    3019,
     163
    ]
   }
