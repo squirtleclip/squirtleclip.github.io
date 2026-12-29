@@ -5,18 +5,14 @@
   "since": 1798517048,
   "until": 1798518848
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Two Truths design pictures",
-  "until": 1798517307
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 97,
-  "peak": 97,
-  "mem": 1.6,
+  "busy": 20,
+  "peak": 20,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798516995
+  "since": 1798517048
  },
- "checked": 1798517048
+ "checked": 1798517086
 }
