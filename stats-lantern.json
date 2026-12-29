@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T11:42:57Z",
+ "checked": "2026-12-29T12:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T11:42:57Z",
+   "updated": "2026-12-29T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T11:42:57Z",
+   "updated": "2026-12-29T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4112,
+     "views": 4118,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 116
+     "since_yesterday": 122
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -411,10 +411,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 231,
+     "views": 232,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T11:42:57Z",
+   "updated": "2026-12-29T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T11:42:57Z",
+   "updated": "2026-12-29T12:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,10 +667,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 278,
+     "views": 280,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 98
+     "since_yesterday": 100
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -1092,7 +1092,7 @@
     "followers": 56
    },
    "tiktok": {
-    "views": 7683,
+    "views": 7690,
     "followers": 7
    },
    "instagram": {
@@ -1100,7 +1100,7 @@
     "followers": 28
    },
    "facebook": {
-    "views": 36701,
+    "views": 36703,
     "followers": 48
    }
   }
@@ -8301,6 +8301,29 @@
    ],
    "facebook": [
     36701,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T12:02:57Z",
+   "youtube": [
+    25586,
+    384,
+    56
+   ],
+   "tiktok": [
+    7690,
+    243,
+    7
+   ],
+   "instagram": [
+    43411,
+    1301,
+    28
+   ],
+   "facebook": [
+    36703,
     368,
     48
    ]
