@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "race Short export: rc_nether",
-  "since": 1798518098,
-  "until": 1798519598
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 45,
-  "peak": 45,
-  "mem": 1.9,
+  "busy": 4,
+  "peak": 4,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798518098
+  "since": 1798518161
  },
- "checked": 1798518161
+ "checked": 1798518205
 }
