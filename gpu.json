@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "race Short export: rc_finish",
-  "since": 1798517997,
-  "until": 1798519497
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 28,
-  "peak": 28,
-  "mem": 1.5,
+  "busy": 8,
+  "peak": 8,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798517997
+  "since": 1798518041
  },
- "checked": 1798518041
+ "checked": 1798518098
 }
