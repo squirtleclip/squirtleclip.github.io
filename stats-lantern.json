@@ -1,13 +1,23 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T03:02:58Z",
+ "checked": "2026-12-29T03:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-29T03:02:58Z",
+   "updated": "2026-12-29T03:22:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Lose at I Spy",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/SkXdjkARIsI",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Turn Around in Duck Duck Goose",
      "posted": "2026-12-28",
@@ -213,9 +223,19 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T03:02:58Z",
+   "updated": "2026-12-29T03:22:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Lose at I Spy. In this town, when the radio says I spy, you'd better find it fast.",
+     "posted": "2026-12-28",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7724560509189606686",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
@@ -271,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3955,
+     "views": 3967,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 726
+     "since_yesterday": 738
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,9 +441,19 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-29T03:02:58Z",
+   "updated": "2026-12-29T03:22:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Lose at I Spy. In this town, when the radio says I spy, you'd better find it fast.",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhhGdUmSuTa/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
@@ -629,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T03:02:58Z",
+   "updated": "2026-12-29T03:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -647,10 +677,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 321,
+     "views": 322,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 58
+     "since_yesterday": 59
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -737,10 +767,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5283,
+     "views": 5284,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
@@ -757,10 +787,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6607,
+     "views": 6608,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -1033,7 +1063,7 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7449,
+    "views": 7461,
     "followers": 7
    },
    "instagram": {
@@ -1041,7 +1071,7 @@
     "followers": 27
    },
    "facebook": {
-    "views": 36400,
+    "views": 36403,
     "followers": 48
    }
   }
@@ -5326,29 +5356,6 @@
    ]
   },
   {
-   "t": "2026-12-27T03:22:57Z",
-   "youtube": [
-    22850,
-    340,
-    54
-   ],
-   "tiktok": [
-    4878,
-    184,
-    6
-   ],
-   "instagram": [
-    36953,
-    1215,
-    24
-   ],
-   "facebook": [
-    33790,
-    330,
-    42
-   ]
-  },
-  {
    "t": "2026-12-27T03:42:57Z",
    "youtube": [
     22911,
@@ -8265,6 +8272,29 @@
    ],
    "facebook": [
     36400,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T03:22:57Z",
+   "youtube": [
+    24419,
+    368,
+    55
+   ],
+   "tiktok": [
+    7461,
+    240,
+    7
+   ],
+   "instagram": [
+    40769,
+    1273,
+    27
+   ],
+   "facebook": [
+    36403,
     367,
     48
    ]
