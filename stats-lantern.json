@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T01:22:57Z",
+ "checked": "2026-12-29T01:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-29T01:22:57Z",
+   "updated": "2026-12-29T01:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T01:22:57Z",
+   "updated": "2026-12-29T01:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3923,
+     "views": 3928,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 694
+     "since_yesterday": 699
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -391,10 +391,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 227,
+     "views": 228,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-29T01:22:57Z",
+   "updated": "2026-12-29T01:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -459,10 +459,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3445,
+     "views": 3447,
      "likes": 75,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 10
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T01:22:57Z",
+   "updated": "2026-12-29T01:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -1033,11 +1033,11 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7416,
+    "views": 7422,
     "followers": 7
    },
    "instagram": {
-    "views": 40763,
+    "views": 40765,
     "followers": 27
    },
    "facebook": {
@@ -5280,29 +5280,6 @@
    ]
   },
   {
-   "t": "2026-12-27T01:42:57Z",
-   "youtube": [
-    22518,
-    341,
-    54
-   ],
-   "tiktok": [
-    4792,
-    183,
-    6
-   ],
-   "instagram": [
-    35812,
-    1190,
-    24
-   ],
-   "facebook": [
-    33569,
-    324,
-    41
-   ]
-  },
-  {
    "t": "2026-12-27T02:02:57Z",
    "youtube": [
     22518,
@@ -8214,6 +8191,29 @@
    ],
    "instagram": [
     40763,
+    1273,
+    27
+   ],
+   "facebook": [
+    36396,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T01:42:57Z",
+   "youtube": [
+    24389,
+    367,
+    55
+   ],
+   "tiktok": [
+    7422,
+    240,
+    7
+   ],
+   "instagram": [
+    40765,
     1273,
     27
    ],
