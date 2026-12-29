@@ -5,11 +5,7 @@
   "since": 1798515959,
   "until": 1798517639
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "bees test stills 4",
-  "until": 1798517627
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 20,
-  "peak": 20,
-  "mem": 0.8,
+  "busy": 31,
+  "peak": 54,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798516127
+  "since": 1798516241
  },
- "checked": 1798516241
+ "checked": 1798516400
 }
