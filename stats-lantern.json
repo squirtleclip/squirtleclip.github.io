@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T01:42:57Z",
+ "checked": "2026-12-29T02:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-29T01:42:57Z",
+   "updated": "2026-12-29T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 206,
+     "views": 227,
      "likes": 6,
      "comments": 0,
      "since_yesterday": null
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T01:42:57Z",
+   "updated": "2026-12-29T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3928,
+     "views": 3934,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 699
+     "since_yesterday": 705
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-29T01:42:57Z",
+   "updated": "2026-12-29T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -429,7 +429,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
-     "views": 1908,
+     "views": 1909,
      "likes": 20,
      "comments": 0,
      "since_yesterday": null
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T01:42:57Z",
+   "updated": "2026-12-29T02:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -657,10 +657,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1908,
+     "views": 1910,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 6
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -1029,19 +1029,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24389,
+    "views": 24410,
     "followers": 55
    },
    "tiktok": {
-    "views": 7422,
+    "views": 7428,
     "followers": 7
    },
    "instagram": {
-    "views": 40765,
+    "views": 40766,
     "followers": 27
    },
    "facebook": {
-    "views": 36396,
+    "views": 36398,
     "followers": 48
    }
   }
@@ -8219,6 +8219,29 @@
    ],
    "facebook": [
     36396,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T02:02:57Z",
+   "youtube": [
+    24410,
+    367,
+    55
+   ],
+   "tiktok": [
+    7428,
+    240,
+    7
+   ],
+   "instagram": [
+    40766,
+    1273,
+    27
+   ],
+   "facebook": [
+    36398,
     367,
     48
    ]
