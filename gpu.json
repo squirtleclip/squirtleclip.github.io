@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "race previews 3",
-  "since": 1798515959,
-  "until": 1798517639
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 3,
-  "peak": 3,
+  "busy": 1,
+  "peak": 1,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798516424
+  "since": 1798516481
  },
- "checked": 1798516481
+ "checked": 1798516585
 }
