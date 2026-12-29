@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T07:02:58Z",
+ "checked": "2026-12-29T09:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T07:02:58Z",
+   "updated": "2026-12-29T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,30 +13,30 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 478,
-     "likes": 13,
+     "views": 737,
+     "likes": 12,
      "comments": 0,
-     "since_yesterday": 277
+     "since_yesterday": 536
     },
     {
      "title": "Never Turn Around in Duck Duck Goose",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 287,
+     "views": 318,
      "likes": 7,
      "comments": 0,
-     "since_yesterday": 55
+     "since_yesterday": 86
     },
     {
      "title": "The Whole Town Plays Hide and Seek",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 1217,
+     "views": 1218,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 257
+     "since_yesterday": 258
     },
     {
      "title": "Your Shadow Leaves at Sunset",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T07:02:58Z",
+   "updated": "2026-12-29T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4038,
-     "likes": 78,
+     "views": 4073,
+     "likes": 80,
      "comments": 0,
-     "since_yesterday": 42
+     "since_yesterday": 77
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T07:02:58Z",
+   "updated": "2026-12-29T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -449,10 +449,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhhGdUmSuTa/",
-     "views": 2617,
+     "views": 2623,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 180
+     "since_yesterday": 186
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -509,10 +509,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 3268,
+     "views": 3270,
      "likes": 105,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 3
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T07:02:58Z",
+   "updated": "2026-12-29T09:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,10 +667,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 225,
+     "views": 252,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 45
+     "since_yesterday": 72
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -697,20 +697,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1910,
+     "views": 1911,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1200,
+     "views": 1201,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -797,10 +797,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6608,
+     "views": 6609,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -1088,19 +1088,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 25208,
+    "views": 25499,
     "followers": 56
    },
    "tiktok": {
-    "views": 7607,
+    "views": 7642,
     "followers": 7
    },
    "instagram": {
-    "views": 43393,
+    "views": 43401,
     "followers": 28
    },
    "facebook": {
-    "views": 36640,
+    "views": 36670,
     "followers": 48
    }
   }
@@ -5523,29 +5523,6 @@
    ]
   },
   {
-   "t": "2026-12-27T09:22:57Z",
-   "youtube": [
-    23099,
-    341,
-    55
-   ],
-   "tiktok": [
-    5933,
-    221,
-    6
-   ],
-   "instagram": [
-    37020,
-    1217,
-    24
-   ],
-   "facebook": [
-    35263,
-    355,
-    47
-   ]
-  },
-  {
    "t": "2026-12-27T09:42:57Z",
    "youtube": [
     23092,
@@ -8301,6 +8278,29 @@
    ],
    "facebook": [
     36640,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T09:22:57Z",
+   "youtube": [
+    25499,
+    383,
+    56
+   ],
+   "tiktok": [
+    7642,
+    243,
+    7
+   ],
+   "instagram": [
+    43401,
+    1301,
+    28
+   ],
+   "facebook": [
+    36670,
     368,
     48
    ]
