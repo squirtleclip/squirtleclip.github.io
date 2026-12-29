@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 22 new pictures",
-  "since": 1798513224,
-  "until": 1798514724
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "race timing test",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 96,
-  "peak": 96,
-  "mem": 2.1,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798513602
+  "since": 1798513651
  },
- "checked": 1798513651
+ "checked": 1798513706
 }
