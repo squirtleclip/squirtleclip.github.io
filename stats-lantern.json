@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T06:22:57Z",
+ "checked": "2026-12-29T06:42:58Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T06:22:57Z",
+   "updated": "2026-12-29T06:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 400,
-     "likes": 11,
+     "views": 432,
+     "likes": 12,
      "comments": 0,
-     "since_yesterday": 199
+     "since_yesterday": 231
     },
     {
      "title": "Never Turn Around in Duck Duck Goose",
@@ -33,10 +33,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 1218,
+     "views": 1217,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 258
+     "since_yesterday": 257
     },
     {
      "title": "Your Shadow Leaves at Sunset",
@@ -73,10 +73,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1558,
+     "views": 1559,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "You Are Here",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T06:22:57Z",
+   "updated": "2026-12-29T06:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4028,
+     "views": 4035,
      "likes": 78,
      "comments": 0,
-     "since_yesterday": 32
+     "since_yesterday": 39
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T06:22:57Z",
+   "updated": "2026-12-29T06:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -529,10 +529,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2347,
+     "views": 2348,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T06:22:57Z",
+   "updated": "2026-12-29T06:42:58Z",
    "failing": false,
    "videos": [
     {
@@ -667,10 +667,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 219,
+     "views": 222,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 39
+     "since_yesterday": 42
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -1088,19 +1088,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 25128,
+    "views": 25160,
     "followers": 56
    },
    "tiktok": {
-    "views": 7597,
+    "views": 7604,
     "followers": 7
    },
    "instagram": {
-    "views": 43390,
+    "views": 43391,
     "followers": 28
    },
    "facebook": {
-    "views": 36631,
+    "views": 36634,
     "followers": 48
    }
   }
@@ -8347,6 +8347,29 @@
    ],
    "facebook": [
     36631,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T06:42:58Z",
+   "youtube": [
+    25160,
+    383,
+    56
+   ],
+   "tiktok": [
+    7604,
+    241,
+    7
+   ],
+   "instagram": [
+    43391,
+    1301,
+    28
+   ],
+   "facebook": [
+    36634,
     368,
     48
    ]
