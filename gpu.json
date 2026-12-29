@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 23 door tests",
-  "since": 1798549767,
-  "until": 1798550067
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 40,
-  "peak": 40,
-  "mem": 1.2,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798549747
+  "since": 1798549767
  },
- "checked": 1798549767
+ "checked": 1798549811
 }
