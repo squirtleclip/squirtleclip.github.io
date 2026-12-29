@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "bees v3 test stills",
-  "since": 1798558028,
-  "until": 1798558628
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 38,
-  "peak": 38,
-  "mem": 0.8,
+  "busy": 1,
+  "peak": 1,
+  "mem": 1.0,
   "total": 6.0,
-  "since": 1798558001
+  "since": 1798558028
  },
- "checked": 1798558028
+ "checked": 1798558114
 }
