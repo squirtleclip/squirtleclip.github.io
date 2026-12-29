@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T11:22:57Z",
+ "checked": "2026-12-29T11:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T11:22:57Z",
+   "updated": "2026-12-29T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T11:22:57Z",
+   "updated": "2026-12-29T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4106,
+     "views": 4112,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 110
+     "since_yesterday": 116
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -411,10 +411,10 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 230,
+     "views": 231,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T11:22:57Z",
+   "updated": "2026-12-29T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -459,10 +459,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
-     "views": 1920,
+     "views": 1921,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T11:22:57Z",
+   "updated": "2026-12-29T11:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,10 +667,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 276,
+     "views": 278,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 96
+     "since_yesterday": 98
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -697,10 +697,10 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1912,
+     "views": 1913,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
@@ -767,10 +767,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5719,
+     "views": 5721,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 3
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -1092,15 +1092,15 @@
     "followers": 56
    },
    "tiktok": {
-    "views": 7676,
+    "views": 7683,
     "followers": 7
    },
    "instagram": {
-    "views": 43410,
+    "views": 43411,
     "followers": 28
    },
    "facebook": {
-    "views": 36696,
+    "views": 36701,
     "followers": 48
    }
   }
@@ -5569,29 +5569,6 @@
    ]
   },
   {
-   "t": "2026-12-27T11:42:58Z",
-   "youtube": [
-    23099,
-    341,
-    55
-   ],
-   "tiktok": [
-    6032,
-    224,
-    6
-   ],
-   "instagram": [
-    37028,
-    1217,
-    24
-   ],
-   "facebook": [
-    35534,
-    358,
-    47
-   ]
-  },
-  {
    "t": "2026-12-27T12:02:58Z",
    "youtube": [
     23123,
@@ -8301,6 +8278,29 @@
    ],
    "facebook": [
     36696,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T11:42:57Z",
+   "youtube": [
+    25586,
+    384,
+    56
+   ],
+   "tiktok": [
+    7683,
+    243,
+    7
+   ],
+   "instagram": [
+    43411,
+    1301,
+    28
+   ],
+   "facebook": [
+    36701,
     368,
     48
    ]
