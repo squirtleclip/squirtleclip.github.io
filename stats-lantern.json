@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T03:22:57Z",
+ "checked": "2026-12-29T03:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-29T03:22:57Z",
+   "updated": "2026-12-29T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 0,
-     "likes": 0,
+     "views": 32,
+     "likes": 1,
      "comments": 0,
      "since_yesterday": null
     },
@@ -73,10 +73,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1556,
+     "views": 1558,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 8
     },
     {
      "title": "You Are Here",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T03:22:57Z",
+   "updated": "2026-12-29T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -231,7 +231,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724560509189606686",
-     "views": 0,
+     "views": 37,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3967,
+     "views": 3969,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 738
+     "since_yesterday": 740
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-29T03:22:57Z",
+   "updated": "2026-12-29T03:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -659,9 +659,19 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T03:22:57Z",
+   "updated": "2026-12-29T03:42:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Lose at I Spy. In this town, when the radio says I spy, you'd better find it fast.",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/29826032487007551/",
+     "views": 7,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
@@ -757,10 +767,10 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1653058392758502/",
-     "views": 5716,
+     "views": 5718,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
@@ -1059,11 +1069,11 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24419,
+    "views": 24453,
     "followers": 55
    },
    "tiktok": {
-    "views": 7461,
+    "views": 7500,
     "followers": 7
    },
    "instagram": {
@@ -1071,7 +1081,7 @@
     "followers": 27
    },
    "facebook": {
-    "views": 36403,
+    "views": 36412,
     "followers": 48
    }
   }
@@ -5356,29 +5366,6 @@
    ]
   },
   {
-   "t": "2026-12-27T03:42:57Z",
-   "youtube": [
-    22911,
-    340,
-    54
-   ],
-   "tiktok": [
-    4893,
-    184,
-    6
-   ],
-   "instagram": [
-    36955,
-    1215,
-    24
-   ],
-   "facebook": [
-    33856,
-    330,
-    42
-   ]
-  },
-  {
    "t": "2026-12-27T04:02:57Z",
    "youtube": [
     22913,
@@ -8295,6 +8282,29 @@
    ],
    "facebook": [
     36403,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T03:42:57Z",
+   "youtube": [
+    24453,
+    369,
+    55
+   ],
+   "tiktok": [
+    7500,
+    240,
+    7
+   ],
+   "instagram": [
+    40769,
+    1273,
+    27
+   ],
+   "facebook": [
+    36412,
     367,
     48
    ]
