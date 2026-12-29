@@ -5,14 +5,18 @@
   "since": 1798528684,
   "until": 1798530484
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 23 full pictures",
+  "until": 1798530191
+ },
  "queue": [],
  "use": {
   "busy": 0,
   "peak": 0,
   "mem": 0.5,
   "total": 6.0,
-  "since": 1798528671
+  "since": 1798528677
  },
- "checked": 1798528684
+ "checked": 1798528692
 }
