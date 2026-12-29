@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "race timing test 2",
-  "since": 1798513926,
-  "until": 1798514406
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
   "busy": 12,
-  "peak": 27,
+  "peak": 24,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798513706
+  "since": 1798513926
  },
- "checked": 1798513926
+ "checked": 1798514060
 }
