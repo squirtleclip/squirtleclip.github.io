@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T09:22:57Z",
+ "checked": "2026-12-29T09:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T09:22:57Z",
+   "updated": "2026-12-29T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 737,
+     "views": 748,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 536
+     "since_yesterday": 547
     },
     {
      "title": "Never Turn Around in Duck Duck Goose",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T09:22:57Z",
+   "updated": "2026-12-29T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4073,
+     "views": 4080,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 77
+     "since_yesterday": 84
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T09:22:57Z",
+   "updated": "2026-12-29T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -449,10 +449,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhhGdUmSuTa/",
-     "views": 2623,
+     "views": 2624,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 186
+     "since_yesterday": 187
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T09:22:57Z",
+   "updated": "2026-12-29T09:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,20 +667,20 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 252,
+     "views": 257,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 72
+     "since_yesterday": 77
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1909771640073136/",
-     "views": 199,
+     "views": 200,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
@@ -1088,19 +1088,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 25499,
+    "views": 25510,
     "followers": 56
    },
    "tiktok": {
-    "views": 7642,
+    "views": 7649,
     "followers": 7
    },
    "instagram": {
-    "views": 43401,
+    "views": 43402,
     "followers": 28
    },
    "facebook": {
-    "views": 36670,
+    "views": 36676,
     "followers": 48
    }
   }
@@ -5523,29 +5523,6 @@
    ]
   },
   {
-   "t": "2026-12-27T09:42:57Z",
-   "youtube": [
-    23092,
-    341,
-    55
-   ],
-   "tiktok": [
-    5949,
-    221,
-    6
-   ],
-   "instagram": [
-    37023,
-    1217,
-    24
-   ],
-   "facebook": [
-    35297,
-    356,
-    47
-   ]
-  },
-  {
    "t": "2026-12-27T10:02:57Z",
    "youtube": [
     23098,
@@ -8301,6 +8278,29 @@
    ],
    "facebook": [
     36670,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T09:42:57Z",
+   "youtube": [
+    25510,
+    383,
+    56
+   ],
+   "tiktok": [
+    7649,
+    243,
+    7
+   ],
+   "instagram": [
+    43402,
+    1301,
+    28
+   ],
+   "facebook": [
+    36676,
     368,
     48
    ]
