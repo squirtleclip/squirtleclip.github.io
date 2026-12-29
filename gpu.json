@@ -10,13 +10,19 @@
   "what": "short 20 shot a1",
   "until": 1798525209
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 23 full pictures",
+   "minutes": 25.0
+  }
+ ],
  "use": {
-  "busy": 78,
-  "peak": 98,
-  "mem": 2.7,
+  "busy": 91,
+  "peak": 91,
+  "mem": 3.7,
   "total": 6.0,
-  "since": 1798524041
+  "since": 1798524249
  },
- "checked": 1798524249
+ "checked": 1798524281
 }
