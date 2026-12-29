@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "race previews 5",
-  "since": 1798517048,
-  "until": 1798518848
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Two Truths final designs",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 35,
-  "peak": 35,
-  "mem": 1.2,
+  "busy": 66,
+  "peak": 97,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798517490
+  "since": 1798517510
  },
- "checked": 1798517510
+ "checked": 1798517682
 }
