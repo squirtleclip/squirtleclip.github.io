@@ -5,14 +5,18 @@
   "since": 1798517048,
   "until": 1798518848
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "scarier stranger tests",
+  "until": 1798517682
+ },
  "queue": [],
  "use": {
-  "busy": 12,
-  "peak": 12,
+  "busy": 38,
+  "peak": 38,
   "mem": 1.2,
   "total": 6.0,
-  "since": 1798517334
+  "since": 1798517361
  },
- "checked": 1798517361
+ "checked": 1798517382
 }
