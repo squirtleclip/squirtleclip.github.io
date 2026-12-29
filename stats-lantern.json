@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T10:02:57Z",
+ "checked": "2026-12-29T10:07:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T10:02:57Z",
+   "updated": "2026-12-29T10:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,20 +13,20 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 804,
+     "views": 819,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 603
+     "since_yesterday": 618
     },
     {
      "title": "Never Turn Around in Duck Duck Goose",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 318,
+     "views": 317,
      "likes": 7,
      "comments": 0,
-     "since_yesterday": 86
+     "since_yesterday": 85
     },
     {
      "title": "The Whole Town Plays Hide and Seek",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T10:02:57Z",
+   "updated": "2026-12-29T10:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4083,
+     "views": 4084,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 87
+     "since_yesterday": 88
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T10:02:57Z",
+   "updated": "2026-12-29T10:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -449,10 +449,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhhGdUmSuTa/",
-     "views": 2624,
+     "views": 2626,
      "likes": 28,
      "comments": 0,
-     "since_yesterday": 187
+     "since_yesterday": 189
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T10:02:57Z",
+   "updated": "2026-12-29T10:07:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,10 +667,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 261,
+     "views": 262,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 81
+     "since_yesterday": 82
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -1088,19 +1088,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 25568,
+    "views": 25582,
     "followers": 56
    },
    "tiktok": {
-    "views": 7652,
+    "views": 7653,
     "followers": 7
    },
    "instagram": {
-    "views": 43402,
+    "views": 43404,
     "followers": 28
    },
    "facebook": {
-    "views": 36680,
+    "views": 36681,
     "followers": 48
    }
   }
@@ -5546,52 +5546,6 @@
    ]
   },
   {
-   "t": "2026-12-27T10:22:57Z",
-   "youtube": [
-    23092,
-    341,
-    55
-   ],
-   "tiktok": [
-    5973,
-    222,
-    6
-   ],
-   "instagram": [
-    37023,
-    1217,
-    24
-   ],
-   "facebook": [
-    35375,
-    356,
-    47
-   ]
-  },
-  {
-   "t": "2026-12-27T10:42:58Z",
-   "youtube": [
-    23092,
-    341,
-    55
-   ],
-   "tiktok": [
-    5981,
-    222,
-    6
-   ],
-   "instagram": [
-    37025,
-    1217,
-    24
-   ],
-   "facebook": [
-    35415,
-    357,
-    47
-   ]
-  },
-  {
    "t": "2026-12-27T11:02:58Z",
    "youtube": [
     23092,
@@ -8324,6 +8278,29 @@
    ],
    "facebook": [
     36680,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T10:07:57Z",
+   "youtube": [
+    25582,
+    383,
+    56
+   ],
+   "tiktok": [
+    7653,
+    243,
+    7
+   ],
+   "instagram": [
+    43404,
+    1301,
+    28
+   ],
+   "facebook": [
+    36681,
     368,
     48
    ]
