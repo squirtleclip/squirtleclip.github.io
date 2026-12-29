@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T09:42:57Z",
+ "checked": "2026-12-29T10:02:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 56,
-   "updated": "2026-12-29T09:42:57Z",
+   "updated": "2026-12-29T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 748,
+     "views": 804,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 547
+     "since_yesterday": 603
     },
     {
      "title": "Never Turn Around in Duck Duck Goose",
@@ -33,10 +33,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 1218,
+     "views": 1220,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 258
+     "since_yesterday": 260
     },
     {
      "title": "Your Shadow Leaves at Sunset",
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T09:42:57Z",
+   "updated": "2026-12-29T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4080,
+     "views": 4083,
      "likes": 80,
      "comments": 0,
-     "since_yesterday": 84
+     "since_yesterday": 87
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 28,
-   "updated": "2026-12-29T09:42:57Z",
+   "updated": "2026-12-29T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T09:42:57Z",
+   "updated": "2026-12-29T10:02:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,10 +667,10 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 257,
+     "views": 261,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 77
+     "since_yesterday": 81
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
@@ -1088,11 +1088,11 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 25510,
+    "views": 25568,
     "followers": 56
    },
    "tiktok": {
-    "views": 7649,
+    "views": 7652,
     "followers": 7
    },
    "instagram": {
@@ -1100,7 +1100,7 @@
     "followers": 28
    },
    "facebook": {
-    "views": 36676,
+    "views": 36680,
     "followers": 48
    }
   }
@@ -8301,6 +8301,29 @@
    ],
    "facebook": [
     36676,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T10:02:57Z",
+   "youtube": [
+    25568,
+    383,
+    56
+   ],
+   "tiktok": [
+    7652,
+    243,
+    7
+   ],
+   "instagram": [
+    43402,
+    1301,
+    28
+   ],
+   "facebook": [
+    36680,
     368,
     48
    ]
