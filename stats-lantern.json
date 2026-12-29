@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T04:02:57Z",
+ "checked": "2026-12-29T04:22:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-29T04:02:57Z",
+   "updated": "2026-12-29T04:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 56,
-     "likes": 2,
+     "views": 95,
+     "likes": 3,
      "comments": 0,
      "since_yesterday": null
     },
@@ -34,7 +34,7 @@
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
      "views": 960,
-     "likes": 20,
+     "likes": 21,
      "comments": 0,
      "since_yesterday": 2
     },
@@ -223,7 +223,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T04:02:57Z",
+   "updated": "2026-12-29T04:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -231,7 +231,7 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724560509189606686",
-     "views": 47,
+     "views": 64,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -291,10 +291,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3976,
+     "views": 3984,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 747
+     "since_yesterday": 755
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -441,7 +441,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-29T04:02:57Z",
+   "updated": "2026-12-29T04:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -449,8 +449,8 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhhGdUmSuTa/",
-     "views": 222,
-     "likes": 3,
+     "views": 1487,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -659,7 +659,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T04:02:57Z",
+   "updated": "2026-12-29T04:22:57Z",
    "failing": false,
    "videos": [
     {
@@ -667,7 +667,7 @@
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 48,
+     "views": 97,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -737,10 +737,10 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29922204334071329/",
-     "views": 332,
+     "views": 334,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
@@ -1069,19 +1069,19 @@
   {
    "date": "2026-12-28",
    "youtube": {
-    "views": 24473,
+    "views": 24512,
     "followers": 55
    },
    "tiktok": {
-    "views": 7517,
+    "views": 7542,
     "followers": 7
    },
    "instagram": {
-    "views": 40991,
+    "views": 42256,
     "followers": 27
    },
    "facebook": {
-    "views": 36453,
+    "views": 36504,
     "followers": 48
    }
   }
@@ -5389,29 +5389,6 @@
    ]
   },
   {
-   "t": "2026-12-27T04:22:57Z",
-   "youtube": [
-    22916,
-    341,
-    55
-   ],
-   "tiktok": [
-    5159,
-    192,
-    6
-   ],
-   "instagram": [
-    36971,
-    1216,
-    24
-   ],
-   "facebook": [
-    33996,
-    332,
-    43
-   ]
-  },
-  {
    "t": "2026-12-27T04:42:57Z",
    "youtube": [
     22918,
@@ -8328,6 +8305,29 @@
    ],
    "facebook": [
     36453,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T04:22:57Z",
+   "youtube": [
+    24512,
+    375,
+    55
+   ],
+   "tiktok": [
+    7542,
+    240,
+    7
+   ],
+   "instagram": [
+    42256,
+    1286,
+    27
+   ],
+   "facebook": [
+    36504,
     367,
     48
    ]
