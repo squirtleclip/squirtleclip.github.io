@@ -5,14 +5,24 @@
   "since": 1798520687,
   "until": 1798522487
  },
- "guest": null,
- "queue": [],
- "use": {
-  "busy": 42,
-  "peak": 52,
-  "mem": 2.0,
-  "total": 6.0,
-  "since": 1798521184
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 23 full pictures",
+  "until": 1798522931
  },
- "checked": 1798521422
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "20-hole test pictures",
+   "minutes": 25.0
+  }
+ ],
+ "use": {
+  "busy": 100,
+  "peak": 100,
+  "mem": 5.4,
+  "total": 6.0,
+  "since": 1798521422
+ },
+ "checked": 1798521522
 }
