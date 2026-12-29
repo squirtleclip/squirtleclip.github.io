@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T00:22:58Z",
+ "checked": "2026-12-29T00:42:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 55,
-   "updated": "2026-12-29T00:22:58Z",
+   "updated": "2026-12-29T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -213,7 +213,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 7,
-   "updated": "2026-12-29T00:22:58Z",
+   "updated": "2026-12-29T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -271,10 +271,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 3902,
+     "views": 3913,
      "likes": 77,
      "comments": 0,
-     "since_yesterday": 673
+     "since_yesterday": 684
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -421,7 +421,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 27,
-   "updated": "2026-12-29T00:22:58Z",
+   "updated": "2026-12-29T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -629,7 +629,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 48,
-   "updated": "2026-12-29T00:22:58Z",
+   "updated": "2026-12-29T00:42:57Z",
    "failing": false,
    "videos": [
     {
@@ -647,10 +647,10 @@
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 317,
+     "views": 318,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 54
+     "since_yesterday": 55
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
@@ -1033,7 +1033,7 @@
     "followers": 55
    },
    "tiktok": {
-    "views": 7393,
+    "views": 7404,
     "followers": 7
    },
    "instagram": {
@@ -1041,7 +1041,7 @@
     "followers": 27
    },
    "facebook": {
-    "views": 36394,
+    "views": 36395,
     "followers": 48
    }
   }
@@ -5257,29 +5257,6 @@
    ]
   },
   {
-   "t": "2026-12-27T00:42:58Z",
-   "youtube": [
-    21861,
-    329,
-    54
-   ],
-   "tiktok": [
-    4693,
-    179,
-    6
-   ],
-   "instagram": [
-    34469,
-    1146,
-    24
-   ],
-   "facebook": [
-    33214,
-    320,
-    41
-   ]
-  },
-  {
    "t": "2026-12-27T01:02:58Z",
    "youtube": [
     21955,
@@ -8196,6 +8173,29 @@
    ],
    "facebook": [
     36394,
+    367,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T00:42:57Z",
+   "youtube": [
+    24389,
+    367,
+    55
+   ],
+   "tiktok": [
+    7404,
+    240,
+    7
+   ],
+   "instagram": [
+    40760,
+    1273,
+    27
+   ],
+   "facebook": [
+    36395,
     367,
     48
    ]
