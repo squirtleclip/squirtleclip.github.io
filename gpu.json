@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Two Truths last design fixes",
+  "since": 1798517707,
+  "until": 1798517947
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 52,
-  "peak": 97,
-  "mem": 1.3,
+  "busy": 1,
+  "peak": 1,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798517510
+  "since": 1798517694
  },
- "checked": 1798517694
+ "checked": 1798517708
 }
