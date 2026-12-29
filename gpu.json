@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "20-hole test pictures",
-  "since": 1798514734,
-  "until": 1798515034
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "race previews 1",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 15,
-  "peak": 15,
-  "mem": 1.1,
+  "busy": 28,
+  "peak": 30,
+  "mem": 1.3,
   "total": 6.0,
-  "since": 1798514688
+  "since": 1798514734
  },
- "checked": 1798514734
+ "checked": 1798514854
 }
