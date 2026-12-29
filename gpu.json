@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "race camera check",
-  "since": 1798517816,
-  "until": 1798518416
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 5,
-  "peak": 5,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798517801
+  "since": 1798517816
  },
- "checked": 1798517816
+ "checked": 1798517900
 }
