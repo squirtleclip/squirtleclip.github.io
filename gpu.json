@@ -5,14 +5,18 @@
   "since": 1798513224,
   "until": 1798514724
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "race timing test",
+  "until": 1798514371
+ },
  "queue": [],
  "use": {
-  "busy": 98,
-  "peak": 100,
-  "mem": 3.2,
+  "busy": 96,
+  "peak": 96,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798513225
+  "since": 1798513602
  },
- "checked": 1798513602
+ "checked": 1798513651
 }
