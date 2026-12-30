@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-30T09:15:55Z",
+ "checked": "2026-12-30T09:25:55Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 330,
-   "updated": "2026-12-30T09:15:55Z",
+   "updated": "2026-12-30T09:25:55Z",
    "failing": false,
    "videos": [
     {
@@ -13,20 +13,20 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:39:08Z",
      "url": "https://youtube.com/shorts/Jr_WXCloFaM",
-     "views": 6500,
-     "likes": 222,
+     "views": 6892,
+     "likes": 227,
      "comments": 1,
-     "since_yesterday": 4906
+     "since_yesterday": 5298
     },
     {
      "title": "What Can the Warden Actually Hear in Minecraft?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 16897,
-     "likes": 350,
+     "views": 16993,
+     "likes": 352,
      "comments": 7,
-     "since_yesterday": 4704
+     "since_yesterday": 4800
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -43,30 +43,30 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 3301,
+     "views": 3306,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 319
+     "since_yesterday": 324
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 3954,
+     "views": 3960,
      "likes": 97,
      "comments": 4,
-     "since_yesterday": 555
+     "since_yesterday": 561
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 25714,
+     "views": 25725,
      "likes": 469,
      "comments": 5,
-     "since_yesterday": 325
+     "since_yesterday": 336
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
@@ -233,10 +233,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T17:10:26Z",
      "url": "https://youtube.com/shorts/HDAI0rcpWhY",
-     "views": 1766,
+     "views": 1767,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Shears Do Something Different to These Minecraft Mobs",
@@ -483,7 +483,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 16,
-   "updated": "2026-12-30T09:15:55Z",
+   "updated": "2026-12-30T09:25:55Z",
    "failing": false,
    "videos": [
     {
@@ -491,10 +491,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 1633,
+     "views": 1670,
      "likes": 53,
      "comments": 0,
-     "since_yesterday": 1216
+     "since_yesterday": 1253
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
@@ -531,10 +531,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:20:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724421479714082078",
-     "views": 529,
+     "views": 530,
      "likes": 26,
      "comments": 2,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 1 in 3.5 million, and ",
@@ -561,10 +561,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 18691,
+     "views": 18697,
      "likes": 773,
      "comments": 6,
-     "since_yesterday": 305
+     "since_yesterday": 311
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -741,10 +741,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 879,
+     "views": 880,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -761,10 +761,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 372,
+     "views": 373,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "bro brought a wither to my obsidian vault... Obsidian, ancient debris, even netherite. One",
@@ -961,7 +961,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2026-12-30T09:15:55Z",
+   "updated": "2026-12-30T09:25:55Z",
    "failing": false,
    "videos": [
     {
@@ -989,10 +989,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:36Z",
      "url": "https://www.instagram.com/reel/DhiJbCVhIv3/",
-     "views": 1896,
+     "views": 1897,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
@@ -1009,20 +1009,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6452,
+     "views": 6454,
      "likes": 278,
      "comments": 3,
-     "since_yesterday": 30
+     "since_yesterday": 32
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:50:11Z",
      "url": "https://www.instagram.com/reel/DhfwXgyBlgr/",
-     "views": 2709,
-     "likes": 64,
+     "views": 2712,
+     "likes": 65,
      "comments": 1,
-     "since_yesterday": 13
+     "since_yesterday": 16
     },
     {
      "title": "someone spent 150 hours just to die 💀",
@@ -1039,20 +1039,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 40521,
+     "views": 40524,
      "likes": 767,
      "comments": 7,
-     "since_yesterday": 116
+     "since_yesterday": 119
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 22076,
+     "views": 22077,
      "likes": 531,
      "comments": 6,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1129,10 +1129,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 27949,
+     "views": 27952,
      "likes": 1064,
      "comments": 6,
-     "since_yesterday": 24
+     "since_yesterday": 27
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20592,
+     "views": 20593,
      "likes": 492,
      "comments": 0,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1399,10 +1399,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2431,
+     "views": 2432,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -1439,7 +1439,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 170,
-   "updated": "2026-12-30T09:15:55Z",
+   "updated": "2026-12-30T09:25:55Z",
    "failing": false,
    "videos": [
     {
@@ -1447,40 +1447,40 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:28:08Z",
      "url": "https://www.facebook.com/reel/29413186454974529/",
-     "views": 5140,
+     "views": 5146,
      "likes": 63,
      "comments": 0,
-     "since_yesterday": 1627
+     "since_yesterday": 1633
     },
     {
      "title": "I hid from the Warden behind a wool wall. It didn't need to hear me. Tested in Java 26.4.",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 6467,
+     "views": 6478,
      "likes": 60,
      "comments": 0,
-     "since_yesterday": 368
+     "since_yesterday": 379
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:55Z",
      "url": "https://www.facebook.com/reel/1514552134155381/",
-     "views": 3188,
+     "views": 3192,
      "likes": 21,
      "comments": 1,
-     "since_yesterday": 281
+     "since_yesterday": 285
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5574,
+     "views": 5575,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 18
+     "since_yesterday": 19
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
@@ -1497,10 +1497,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10643,
+     "views": 10644,
      "likes": 189,
      "comments": 3,
-     "since_yesterday": 73
+     "since_yesterday": 74
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1517,10 +1517,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 37065,
+     "views": 37083,
      "likes": 341,
      "comments": 5,
-     "since_yesterday": 556
+     "since_yesterday": 574
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1607,20 +1607,20 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11906,
+     "views": 11907,
      "likes": 325,
      "comments": 2,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T04:43:03Z",
      "url": "https://www.facebook.com/reel/1976044410470937/",
-     "views": 5664,
+     "views": 5665,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -2166,19 +2166,19 @@
   {
    "date": "2026-12-30",
    "youtube": {
-    "views": 520430,
+    "views": 520941,
     "followers": 330
    },
    "tiktok": {
-    "views": 51787,
+    "views": 51833,
     "followers": 16
    },
    "instagram": {
-    "views": 321121,
+    "views": 321136,
     "followers": 44
    },
    "facebook": {
-    "views": 257839,
+    "views": 257882,
     "followers": 170
    }
   }
@@ -7218,29 +7218,6 @@
    "facebook": [
     194116,
     2442,
-    134
-   ]
-  },
-  {
-   "t": "2026-12-28T09:21:52Z",
-   "youtube": [
-    418080,
-    7057,
-    290
-   ],
-   "tiktok": [
-    36494,
-    1106,
-    14
-   ],
-   "instagram": [
-    290404,
-    5619,
-    39
-   ],
-   "facebook": [
-    194369,
-    2443,
     134
    ]
   },
@@ -13818,6 +13795,29 @@
    ],
    "facebook": [
     257839,
+    3173,
+    170
+   ]
+  },
+  {
+   "t": "2026-12-30T09:25:55Z",
+   "youtube": [
+    520941,
+    8664,
+    330
+   ],
+   "tiktok": [
+    51833,
+    1786,
+    16
+   ],
+   "instagram": [
+    321136,
+    6317,
+    44
+   ],
+   "facebook": [
+    257882,
     3173,
     170
    ]
