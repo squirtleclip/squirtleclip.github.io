@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-30T00:53:02Z",
+ "checked": "2026-12-30T01:03:03Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 319,
-   "updated": "2026-12-30T00:53:02Z",
+   "followers": 320,
+   "updated": "2026-12-30T01:03:03Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:39:08Z",
      "url": "https://youtube.com/shorts/Jr_WXCloFaM",
-     "views": 107,
-     "likes": 7,
+     "views": 218,
+     "likes": 15,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 6076,
-     "likes": 255,
+     "views": 6431,
+     "likes": 265,
      "comments": 2,
      "since_yesterday": null
     },
@@ -43,20 +43,20 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 2742,
+     "views": 2768,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 1616
+     "since_yesterday": 1642
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 3137,
+     "views": 3150,
      "likes": 85,
      "comments": 3,
-     "since_yesterday": 1520
+     "since_yesterday": 1533
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
@@ -483,7 +483,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 16,
-   "updated": "2026-12-30T00:53:02Z",
+   "updated": "2026-12-30T01:03:03Z",
    "failing": false,
    "videos": [
     {
@@ -491,7 +491,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 11,
+     "views": 13,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -501,7 +501,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 406,
+     "views": 407,
      "likes": 22,
      "comments": 0,
      "since_yesterday": null
@@ -521,10 +521,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-29T02:04:38Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724541060512255245",
-     "views": 1282,
+     "views": 1287,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 1019
+     "since_yesterday": 1024
     },
     {
      "title": "spending a golden apple on a guy who will never work a day in his life The swamp nitwit is",
@@ -541,10 +541,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724367552939379999",
-     "views": 474,
+     "views": 475,
      "likes": 28,
      "comments": 1,
-     "since_yesterday": 26
+     "since_yesterday": 27
     },
     {
      "title": "the game has a death message you can't get A minecart breaks one of them. The world border",
@@ -561,10 +561,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 17710,
-     "likes": 725,
+     "views": 17737,
+     "likes": 726,
      "comments": 6,
-     "since_yesterday": 4395
+     "since_yesterday": 4422
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -871,10 +871,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:14:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721018320975056158",
-     "views": 340,
+     "views": 341,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
@@ -961,7 +961,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-30T00:53:02Z",
+   "updated": "2026-12-30T01:03:03Z",
    "failing": false,
    "videos": [
     {
@@ -969,8 +969,8 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:30:45Z",
      "url": "https://www.instagram.com/reel/DhjXmiYByrC/",
-     "views": 52,
-     "likes": 1,
+     "views": 294,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1039,10 +1039,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 40282,
+     "views": 40287,
      "likes": 765,
      "comments": 7,
-     "since_yesterday": 928
+     "since_yesterday": 933
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1129,10 +1129,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 27906,
+     "views": 27907,
      "likes": 1064,
      "comments": 6,
-     "since_yesterday": 246
+     "since_yesterday": 247
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1439,7 +1439,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 167,
-   "updated": "2026-12-30T00:53:02Z",
+   "updated": "2026-12-30T01:03:03Z",
    "failing": false,
    "videos": [
     {
@@ -1447,8 +1447,8 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:28:08Z",
      "url": "https://www.facebook.com/reel/29413186454974529/",
-     "views": 184,
-     "likes": 3,
+     "views": 259,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1457,7 +1457,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 5402,
+     "views": 5453,
      "likes": 54,
      "comments": 0,
      "since_yesterday": null
@@ -1467,7 +1467,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:55Z",
      "url": "https://www.facebook.com/reel/1514552134155381/",
-     "views": 2420,
+     "views": 2455,
      "likes": 13,
      "comments": 1,
      "since_yesterday": null
@@ -1477,30 +1477,30 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5501,
+     "views": 5508,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 4157
+     "since_yesterday": 4164
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 8332,
+     "views": 8336,
      "likes": 136,
      "comments": 3,
-     "since_yesterday": 3081
+     "since_yesterday": 3085
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10423,
+     "views": 10437,
      "likes": 182,
      "comments": 3,
-     "since_yesterday": 4374
+     "since_yesterday": 4388
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1517,10 +1517,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 35919,
-     "likes": 328,
+     "views": 35954,
+     "likes": 329,
      "comments": 5,
-     "since_yesterday": 6634
+     "since_yesterday": 6669
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1547,70 +1547,70 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5168,
+     "views": 5170,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 58
+     "since_yesterday": 60
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5014,
+     "views": 5015,
      "likes": 76,
      "comments": 3,
-     "since_yesterday": 114
+     "since_yesterday": 115
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 5095,
+     "views": 5096,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 31
+     "since_yesterday": 32
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 7090,
+     "views": 7091,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 8049,
+     "views": 8050,
      "likes": 114,
      "comments": 1,
-     "since_yesterday": 75
+     "since_yesterday": 76
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 5262,
+     "views": 5264,
      "likes": 120,
      "comments": 5,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11871,
+     "views": 11873,
      "likes": 324,
      "comments": 2,
-     "since_yesterday": 108
+     "since_yesterday": 110
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1747,10 +1747,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-21T01:03:12Z",
      "url": "https://www.facebook.com/reel/3805247269642226/",
-     "views": 5082,
+     "views": 5083,
      "likes": 51,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "A creeper head hides you from the locator bar in Minecraft, and you can still see.",
@@ -2147,19 +2147,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 499984,
-    "followers": 319
+    "views": 500489,
+    "followers": 320
    },
    "tiktok": {
-    "views": 48878,
+    "views": 48915,
     "followers": 16
    },
    "instagram": {
-    "views": 318096,
+    "views": 318344,
     "followers": 43
    },
    "facebook": {
-    "views": 249327,
+    "views": 249559,
     "followers": 167
    }
   }
@@ -6993,29 +6993,6 @@
     176978,
     2290,
     124
-   ]
-  },
-  {
-   "t": "2026-12-28T00:59:18Z",
-   "youtube": [
-    387614,
-    6553,
-    284
-   ],
-   "tiktok": [
-    29045,
-    870,
-    10
-   ],
-   "instagram": [
-    272357,
-    5312,
-    38
-   ],
-   "facebook": [
-    177984,
-    2304,
-    126
    ]
   },
   {
@@ -13593,6 +13570,29 @@
    "facebook": [
     249327,
     3076,
+    167
+   ]
+  },
+  {
+   "t": "2026-12-30T01:03:03Z",
+   "youtube": [
+    500489,
+    8345,
+    320
+   ],
+   "tiktok": [
+    48915,
+    1680,
+    16
+   ],
+   "instagram": [
+    318344,
+    6265,
+    43
+   ],
+   "facebook": [
+    249559,
+    3078,
     167
    ]
   }
