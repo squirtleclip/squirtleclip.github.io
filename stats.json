@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-30T02:03:02Z",
+ "checked": "2026-12-30T02:13:03Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 323,
-   "updated": "2026-12-30T02:03:02Z",
+   "updated": "2026-12-30T02:13:03Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:39:08Z",
      "url": "https://youtube.com/shorts/Jr_WXCloFaM",
-     "views": 976,
-     "likes": 33,
+     "views": 982,
+     "likes": 34,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 7856,
-     "likes": 285,
+     "views": 7972,
+     "likes": 291,
      "comments": 2,
      "since_yesterday": null
     },
@@ -53,20 +53,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 3224,
+     "views": 3227,
      "likes": 86,
      "comments": 3,
-     "since_yesterday": 1607
+     "since_yesterday": 1610
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 25112,
+     "views": 25127,
      "likes": 466,
      "comments": 5,
-     "since_yesterday": 18761
+     "since_yesterday": 18776
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
@@ -103,10 +103,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 8494,
+     "views": 8529,
      "likes": 167,
      "comments": 2,
-     "since_yesterday": 382
+     "since_yesterday": 417
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
@@ -483,7 +483,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 16,
-   "updated": "2026-12-30T02:03:02Z",
+   "updated": "2026-12-30T02:13:03Z",
    "failing": false,
    "videos": [
     {
@@ -851,10 +851,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 91,
+     "views": 92,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 6
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
@@ -961,7 +961,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-30T02:03:02Z",
+   "updated": "2026-12-30T02:13:03Z",
    "failing": false,
    "videos": [
     {
@@ -969,7 +969,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:30:45Z",
      "url": "https://www.instagram.com/reel/DhjXmiYByrC/",
-     "views": 2020,
+     "views": 2060,
      "likes": 26,
      "comments": 0,
      "since_yesterday": null
@@ -979,7 +979,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:23Z",
      "url": "https://www.instagram.com/reel/DhieMp7BkSl/",
-     "views": 2295,
+     "views": 2296,
      "likes": 22,
      "comments": 0,
      "since_yesterday": null
@@ -1009,10 +1009,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6393,
+     "views": 6394,
      "likes": 277,
      "comments": 3,
-     "since_yesterday": 2475
+     "since_yesterday": 2476
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1039,10 +1039,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 40323,
+     "views": 40326,
      "likes": 765,
      "comments": 7,
-     "since_yesterday": 969
+     "since_yesterday": 972
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1409,10 +1409,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T12:11:47Z",
      "url": "https://www.instagram.com/reel/DhFuSiIhr4X/",
-     "views": 7506,
+     "views": 7508,
      "likes": 55,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "Brittle ice drops your friend in 3.6 seconds 🧊",
@@ -1439,7 +1439,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 167,
-   "updated": "2026-12-30T02:03:02Z",
+   "updated": "2026-12-30T02:13:03Z",
    "failing": false,
    "videos": [
     {
@@ -1447,8 +1447,8 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:28:08Z",
      "url": "https://www.facebook.com/reel/29413186454974529/",
-     "views": 957,
-     "likes": 15,
+     "views": 1105,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1457,7 +1457,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 5636,
+     "views": 5663,
      "likes": 56,
      "comments": 0,
      "since_yesterday": null
@@ -1467,7 +1467,7 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:55Z",
      "url": "https://www.facebook.com/reel/1514552134155381/",
-     "views": 2602,
+     "views": 2625,
      "likes": 14,
      "comments": 1,
      "since_yesterday": null
@@ -1477,10 +1477,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5535,
+     "views": 5538,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 4191
+     "since_yesterday": 4194
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
@@ -1497,30 +1497,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10484,
-     "likes": 184,
+     "views": 10488,
+     "likes": 185,
      "comments": 3,
-     "since_yesterday": 4435
+     "since_yesterday": 4439
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 5281,
+     "views": 5282,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 137
+     "since_yesterday": 138
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 36118,
+     "views": 36152,
      "likes": 333,
      "comments": 5,
-     "since_yesterday": 6833
+     "since_yesterday": 6867
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1607,10 +1607,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11881,
-     "likes": 324,
+     "views": 11882,
+     "likes": 325,
      "comments": 2,
-     "since_yesterday": 118
+     "since_yesterday": 119
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1627,10 +1627,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 5025,
+     "views": 5026,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1837,10 +1837,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T04:43:56Z",
      "url": "https://www.facebook.com/reel/4554455881491847/",
-     "views": 4328,
+     "views": 4329,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -2147,19 +2147,19 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 503064,
+    "views": 503239,
     "followers": 323
    },
    "tiktok": {
-    "views": 49281,
+    "views": 49282,
     "followers": 16
    },
    "instagram": {
-    "views": 320168,
+    "views": 320215,
     "followers": 43
    },
    "facebook": {
-    "views": 250865,
+    "views": 251108,
     "followers": 167
    }
   }
@@ -13616,6 +13616,29 @@
    "facebook": [
     250865,
     3099,
+    167
+   ]
+  },
+  {
+   "t": "2026-12-30T02:13:03Z",
+   "youtube": [
+    503239,
+    8391,
+    323
+   ],
+   "tiktok": [
+    49282,
+    1698,
+    16
+   ],
+   "instagram": [
+    320215,
+    6290,
+    43
+   ],
+   "facebook": [
+    251108,
+    3103,
     167
    ]
   }
