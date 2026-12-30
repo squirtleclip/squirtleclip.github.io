@@ -1,22 +1,32 @@
 {
  "label": "",
- "checked": "2026-12-30T18:48:13Z",
+ "checked": "2026-12-30T18:58:14Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 352,
-   "updated": "2026-12-30T18:48:13Z",
+   "updated": "2026-12-30T18:58:14Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
+     "posted": "2026-12-30",
+     "posted_at": "2026-12-30T18:53:37Z",
+     "url": "https://youtube.com/shorts/SzUQEqPIZJM",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:39:08Z",
      "url": "https://youtube.com/shorts/Jr_WXCloFaM",
-     "views": 27169,
+     "views": 27393,
      "likes": 629,
      "comments": 3,
-     "since_yesterday": 25575
+     "since_yesterday": 25799
     },
     {
      "title": "What Can the Warden Actually Hear in Minecraft?",
@@ -483,7 +493,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-30T18:48:13Z",
+   "updated": "2026-12-30T18:58:14Z",
    "failing": false,
    "videos": [
     {
@@ -491,20 +501,20 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 3613,
+     "views": 3625,
      "likes": 100,
      "comments": 1,
-     "since_yesterday": 3196
+     "since_yesterday": 3208
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 547,
+     "views": 550,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 94
+     "since_yesterday": 97
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -551,20 +561,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 971,
+     "views": 982,
      "likes": 35,
      "comments": 1,
-     "since_yesterday": 10
+     "since_yesterday": 21
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know not the mansion, ",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 19358,
-     "likes": 804,
+     "views": 19376,
+     "likes": 805,
      "comments": 6,
-     "since_yesterday": 972
+     "since_yesterday": 990
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -621,10 +631,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5277,
-     "likes": 132,
+     "views": 5278,
+     "likes": 133,
      "comments": 3,
-     "since_yesterday": 30
+     "since_yesterday": 31
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -741,10 +751,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 903,
+     "views": 904,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 32
+     "since_yesterday": 33
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -961,9 +971,19 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2026-12-30T18:48:13Z",
+   "updated": "2026-12-30T18:58:14Z",
    "failing": false,
    "videos": [
+    {
+     "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
+     "posted": "2026-12-30",
+     "posted_at": "2026-12-30T18:55:50Z",
+     "url": "https://www.instagram.com/reel/DhlWEvWhtC9/",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
      "posted": "2026-12-30",
@@ -989,10 +1009,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:36Z",
      "url": "https://www.instagram.com/reel/DhiJbCVhIv3/",
-     "views": 1913,
+     "views": 1914,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 28
+     "since_yesterday": 29
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
@@ -1039,10 +1059,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 40792,
+     "views": 40801,
      "likes": 771,
      "comments": 7,
-     "since_yesterday": 387
+     "since_yesterday": 396
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1219,10 +1239,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20688,
+     "views": 20690,
      "likes": 492,
      "comments": 0,
-     "since_yesterday": 122
+     "since_yesterday": 124
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1439,38 +1459,48 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-30T18:48:13Z",
+   "updated": "2026-12-30T18:58:14Z",
    "failing": false,
    "videos": [
+    {
+     "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
+     "posted": "2026-12-30",
+     "posted_at": "2026-12-30T18:53:40Z",
+     "url": "https://www.facebook.com/reel/2436038593832396/",
+     "views": 3,
+     "likes": 0,
+     "comments": 0,
+     "since_yesterday": null
+    },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:28:08Z",
      "url": "https://www.facebook.com/reel/29413186454974529/",
-     "views": 5626,
+     "views": 5630,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 2113
+     "since_yesterday": 2117
     },
     {
      "title": "I hid from the Warden behind a wool wall. It didn't need to hear me. Tested in Java 26.4.",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7115,
+     "views": 7116,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 1016
+     "since_yesterday": 1017
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:55Z",
      "url": "https://www.facebook.com/reel/1514552134155381/",
-     "views": 3251,
+     "views": 3252,
      "likes": 21,
      "comments": 1,
-     "since_yesterday": 344
+     "since_yesterday": 345
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
@@ -1497,10 +1527,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10729,
+     "views": 10730,
      "likes": 191,
      "comments": 3,
-     "since_yesterday": 159
+     "since_yesterday": 160
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1517,10 +1547,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 38035,
+     "views": 38049,
      "likes": 348,
      "comments": 5,
-     "since_yesterday": 1526
+     "since_yesterday": 1540
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1537,10 +1567,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 5155,
+     "views": 5156,
      "likes": 51,
      "comments": 1,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
@@ -1557,10 +1587,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5046,
+     "views": 5047,
      "likes": 76,
      "comments": 3,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -2166,19 +2196,19 @@
   {
    "date": "2026-12-30",
    "youtube": {
-    "views": 545796,
+    "views": 546020,
     "followers": 352
    },
    "tiktok": {
-    "views": 54632,
+    "views": 54678,
     "followers": 17
    },
    "instagram": {
-    "views": 322018,
+    "views": 322030,
     "followers": 44
    },
    "facebook": {
-    "views": 260320,
+    "views": 260346,
     "followers": 171
    }
   }
@@ -7425,29 +7455,6 @@
    "facebook": [
     206192,
     2567,
-    143
-   ]
-  },
-  {
-   "t": "2026-12-28T18:53:01Z",
-   "youtube": [
-    431759,
-    7207,
-    293
-   ],
-   "tiktok": [
-    39183,
-    1226,
-    15
-   ],
-   "instagram": [
-    300615,
-    5830,
-    41
-   ],
-   "facebook": [
-    207799,
-    2585,
     143
    ]
   },
@@ -14025,6 +14032,29 @@
    ],
    "facebook": [
     260320,
+    3193,
+    171
+   ]
+  },
+  {
+   "t": "2026-12-30T18:58:14Z",
+   "youtube": [
+    546020,
+    9083,
+    352
+   ],
+   "tiktok": [
+    54678,
+    1867,
+    17
+   ],
+   "instagram": [
+    322030,
+    6324,
+    44
+   ],
+   "facebook": [
+    260346,
     3193,
     171
    ]
