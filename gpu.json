@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 24 full pictures",
-  "since": 1798722863,
-  "until": 1798724543
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 11 stills round 3 (5 shots)",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 97,
-  "peak": 99,
-  "mem": 3.0,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.4,
   "total": 6.0,
-  "since": 1798724238
+  "since": 1798724366
  },
- "checked": 1798724366
+ "checked": 1798724448
 }
