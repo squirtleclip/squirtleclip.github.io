@@ -1,17 +1,16 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "armor previews",
+  "since": 1798749191,
+  "until": 1798750691
+ },
  "guest": {
   "who": "Iris Explains It",
-  "what": "short 22 shot r3",
-  "until": 1798749375
+  "what": "short 22 shot p10",
+  "until": 1798750811
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "armor previews",
-   "minutes": 25.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 2,
   "peak": 2,
@@ -19,5 +18,5 @@
   "total": 6.0,
   "since": 1798749161
  },
- "checked": 1798749190
+ "checked": 1798749191
 }
