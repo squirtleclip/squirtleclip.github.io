@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 11 full size (9 parts left)",
-  "since": 1798747164,
-  "until": 1798748964
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 25 design tests",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 24,
-  "peak": 38,
-  "mem": 2.1,
+  "busy": 31,
+  "peak": 57,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798747164
+  "since": 1798747285
  },
- "checked": 1798747285
+ "checked": 1798747433
 }
