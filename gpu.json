@@ -1,16 +1,16 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Iris Explains It",
+  "what": "short 22 shot a1 redo",
+  "since": 1798753036,
+  "until": 1798753516
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 25 full pictures",
   "until": 1798754327
  },
  "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 22 shot a1 redo",
-   "minutes": 8.0
-  },
   {
    "who": "Now You Have",
    "what": "Short 12 test stills round 2",
@@ -24,5 +24,5 @@
   "total": 6.0,
   "since": 1798752761
  },
- "checked": 1798753034
+ "checked": 1798753036
 }
