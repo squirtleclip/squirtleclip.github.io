@@ -5,11 +5,7 @@
   "since": 1798733192,
   "until": 1798734992
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "loudest highland and warden export",
-  "until": 1798733709
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 65,
-  "peak": 99,
-  "mem": 4.3,
+  "busy": 99,
+  "peak": 100,
+  "mem": 5.4,
   "total": 6.0,
-  "since": 1798733192
+  "since": 1798733321
  },
- "checked": 1798733321
+ "checked": 1798733460
 }
