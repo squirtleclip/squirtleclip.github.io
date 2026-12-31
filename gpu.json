@@ -1,28 +1,22 @@
 {
  "holder": {
-  "who": "Squirtle Clips",
-  "what": "loudest tnt cams preview 2",
-  "since": 1798702663,
-  "until": 1798703263
+  "who": "Lantern Legends",
+  "what": "Short 24 full pictures",
+  "since": 1798702745,
+  "until": 1798704425
  },
  "guest": {
   "who": "Now You Have",
   "what": "Short 11 full size (35 parts left)",
   "until": 1798704485
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 24 full pictures",
-   "minutes": 28.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 78,
-  "peak": 78,
-  "mem": 4.2,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.5,
   "total": 6.0,
-  "since": 1798702685
+  "since": 1798702721
  },
- "checked": 1798702721
+ "checked": 1798702745
 }
