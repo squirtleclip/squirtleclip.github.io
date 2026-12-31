@@ -5,11 +5,7 @@
   "since": 1798700980,
   "until": 1798702780
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "loudest previews 2",
-  "until": 1798702067
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 80,
-  "peak": 80,
-  "mem": 5.2,
+  "busy": 82,
+  "peak": 82,
+  "mem": 4.9,
   "total": 6.0,
-  "since": 1798700980
+  "since": 1798701041
  },
- "checked": 1798701041
+ "checked": 1798701086
 }
