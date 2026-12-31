@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 11 test stills",
-  "since": 1798692709,
-  "until": 1798693609
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -19,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 51,
-  "peak": 79,
-  "mem": 3.5,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.3,
   "total": 6.0,
-  "since": 1798692761
+  "since": 1798693020
  },
- "checked": 1798693020
+ "checked": 1798693087
 }
