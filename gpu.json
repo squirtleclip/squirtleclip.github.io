@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 24 full pictures",
+  "since": 1798704350,
+  "until": 1798706030
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "loudest export nt+dd",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 57,
-  "peak": 95,
-  "mem": 3.1,
+  "busy": 26,
+  "peak": 26,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798704218
+  "since": 1798704330
  },
- "checked": 1798704330
+ "checked": 1798704351
 }
