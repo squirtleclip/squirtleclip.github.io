@@ -5,18 +5,14 @@
   "since": 1798689889,
   "until": 1798691509
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "export sound test 5",
-  "until": 1798690853
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 97,
-  "peak": 97,
-  "mem": 2.7,
+  "busy": 69,
+  "peak": 89,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798689889
+  "since": 1798689953
  },
- "checked": 1798689953
+ "checked": 1798690314
 }
