@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 22 shot a1 redo",
-  "since": 1798753036,
-  "until": 1798753516
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 25 full pictures",
@@ -25,9 +20,9 @@
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.8,
+  "mem": 3.8,
   "total": 6.0,
-  "since": 1798753036
+  "since": 1798753121
  },
- "checked": 1798753121
+ "checked": 1798753316
 }
