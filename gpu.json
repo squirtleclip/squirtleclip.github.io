@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 25 full pictures",
+  "since": 1798755054,
+  "until": 1798756734
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "armor previews 3",
   "until": 1798755750
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 25 full pictures",
-   "minutes": 28.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 6,
-  "peak": 9,
-  "mem": 1.1,
+  "busy": 10,
+  "peak": 10,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798754682
+  "since": 1798755036
  },
- "checked": 1798755036
+ "checked": 1798755054
 }
