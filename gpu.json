@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "loudest previews 2",
+  "since": 1798698805,
+  "until": 1798700305
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 11 full size (191 parts left)",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 100,
-  "mem": 4.2,
+  "busy": 84,
+  "peak": 84,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798698641
+  "since": 1798698794
  },
- "checked": 1798698794
+ "checked": 1798698805
 }
