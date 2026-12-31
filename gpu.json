@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 25 test pictures",
-  "since": 1798748888,
-  "until": 1798749968
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 22 shot r3",
@@ -16,7 +11,7 @@
   "peak": 0,
   "mem": 0.5,
   "total": 6.0,
-  "since": 1798748998
+  "since": 1798749016
  },
- "checked": 1798749016
+ "checked": 1798749034
 }
