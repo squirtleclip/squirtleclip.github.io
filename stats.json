@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T02:50:44Z",
+ "checked": "2026-12-31T03:00:44Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 353,
-   "updated": "2026-12-31T02:50:44Z",
+   "followers": 352,
+   "updated": "2026-12-31T03:00:44Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 6055,
+     "views": 6166,
      "likes": 82,
      "comments": 0,
      "since_yesterday": null
@@ -33,10 +33,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 20757,
+     "views": 20760,
      "likes": 366,
      "comments": 9,
-     "since_yesterday": 8564
+     "since_yesterday": 8567
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -263,10 +263,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T12:10:21Z",
      "url": "https://youtube.com/shorts/GZfslM3rEnA",
-     "views": 31446,
-     "likes": 316,
+     "views": 31448,
+     "likes": 315,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 5
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -493,7 +493,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T02:50:44Z",
+   "updated": "2026-12-31T03:00:44Z",
    "failing": false,
    "videos": [
     {
@@ -501,7 +501,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725173366776237325",
-     "views": 561,
+     "views": 562,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -511,20 +511,20 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 3960,
+     "views": 3965,
      "likes": 105,
      "comments": 1,
-     "since_yesterday": 3543
+     "since_yesterday": 3548
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 659,
+     "views": 664,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 206
+     "since_yesterday": 211
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -581,10 +581,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 19989,
-     "likes": 829,
+     "views": 19998,
+     "likes": 830,
      "comments": 6,
-     "since_yesterday": 1603
+     "since_yesterday": 1612
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -741,10 +741,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T14:57:05Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7722142452588530975",
-     "views": 273,
+     "views": 274,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -921,10 +921,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:58:27Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
-     "views": 267,
+     "views": 268,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
@@ -981,7 +981,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-31T02:50:44Z",
+   "updated": "2026-12-31T03:00:44Z",
    "failing": false,
    "videos": [
     {
@@ -989,7 +989,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:55:50Z",
      "url": "https://www.instagram.com/reel/DhlWEvWhtC9/",
-     "views": 3152,
+     "views": 3155,
      "likes": 30,
      "comments": 0,
      "since_yesterday": null
@@ -1049,10 +1049,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:50:11Z",
      "url": "https://www.instagram.com/reel/DhfwXgyBlgr/",
-     "views": 2757,
+     "views": 2761,
      "likes": 66,
      "comments": 1,
-     "since_yesterday": 61
+     "since_yesterday": 65
     },
     {
      "title": "someone spent 150 hours just to die 💀",
@@ -1069,10 +1069,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 40968,
+     "views": 40973,
      "likes": 774,
      "comments": 7,
-     "since_yesterday": 563
+     "since_yesterday": 568
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1469,7 +1469,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-31T02:50:44Z",
+   "updated": "2026-12-31T03:00:44Z",
    "failing": false,
    "videos": [
     {
@@ -1477,7 +1477,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:53:40Z",
      "url": "https://www.facebook.com/reel/2436038593832396/",
-     "views": 4778,
+     "views": 4783,
      "likes": 41,
      "comments": 0,
      "since_yesterday": null
@@ -1537,40 +1537,40 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10778,
+     "views": 10780,
      "likes": 191,
      "comments": 3,
-     "since_yesterday": 208
+     "since_yesterday": 210
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 5328,
+     "views": 5330,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 43
+     "since_yesterday": 45
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 38883,
+     "views": 38904,
      "likes": 358,
      "comments": 5,
-     "since_yesterday": 2374
+     "since_yesterday": 2395
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5782,
+     "views": 5783,
      "likes": 67,
      "comments": 5,
-     "since_yesterday": 37
+     "since_yesterday": 38
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1597,20 +1597,20 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5063,
+     "views": 5064,
      "likes": 76,
      "comments": 3,
-     "since_yesterday": 40
+     "since_yesterday": 41
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:37Z",
      "url": "https://www.facebook.com/reel/1204170488741535/",
-     "views": 5113,
+     "views": 5114,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -2206,19 +2206,19 @@
   {
    "date": "2026-12-30",
    "youtube": {
-    "views": 556030,
-    "followers": 353
+    "views": 556146,
+    "followers": 352
    },
    "tiktok": {
-    "views": 56885,
+    "views": 56907,
     "followers": 17
    },
    "instagram": {
-    "views": 325562,
+    "views": 325574,
     "followers": 43
    },
    "facebook": {
-    "views": 266276,
+    "views": 266309,
     "followers": 171
    }
   }
@@ -7650,29 +7650,6 @@
     218014,
     2767,
     152
-   ]
-  },
-  {
-   "t": "2026-12-29T02:56:05Z",
-   "youtube": [
-    454737,
-    7719,
-    314
-   ],
-   "tiktok": [
-    41487,
-    1349,
-    16
-   ],
-   "instagram": [
-    308599,
-    6042,
-    42
-   ],
-   "facebook": [
-    219542,
-    2789,
-    153
    ]
   },
   {
@@ -14249,6 +14226,29 @@
    ],
    "facebook": [
     266276,
+    3247,
+    171
+   ]
+  },
+  {
+   "t": "2026-12-31T03:00:44Z",
+   "youtube": [
+    556146,
+    9183,
+    352
+   ],
+   "tiktok": [
+    56907,
+    1924,
+    17
+   ],
+   "instagram": [
+    325574,
+    6359,
+    43
+   ],
+   "facebook": [
+    266309,
     3247,
     171
    ]
