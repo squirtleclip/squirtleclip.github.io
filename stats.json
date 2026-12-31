@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T14:14:06Z",
+ "checked": "2026-12-31T14:24:05Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 370,
-   "updated": "2026-12-31T14:14:06Z",
+   "updated": "2026-12-31T14:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
      "views": 1145,
-     "likes": 29,
+     "likes": 32,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 11761,
-     "likes": 217,
+     "views": 11841,
+     "likes": 218,
      "comments": 2,
-     "since_yesterday": 11349
+     "since_yesterday": 11429
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 26262,
+     "views": 26330,
      "likes": 134,
      "comments": 0,
-     "since_yesterday": 17126
+     "since_yesterday": 17194
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -53,20 +53,20 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 21717,
+     "views": 21727,
      "likes": 368,
      "comments": 9,
-     "since_yesterday": 903
+     "since_yesterday": 913
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:22Z",
      "url": "https://youtube.com/shorts/-uoily6EvTc",
-     "views": 1784,
+     "views": 1797,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 36
+     "since_yesterday": 49
     },
     {
      "title": "How Many Wolves Does It Take to Kill a Warden in Minecraft?",
@@ -93,20 +93,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 26072,
+     "views": 26061,
      "likes": 471,
      "comments": 5,
-     "since_yesterday": 99
+     "since_yesterday": 88
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 25260,
+     "views": 25261,
      "likes": 291,
      "comments": 19,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
@@ -123,10 +123,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T11:59:07Z",
      "url": "https://youtube.com/shorts/OpJ9qocK5FI",
-     "views": 29819,
+     "views": 29821,
      "likes": 558,
      "comments": 25,
-     "since_yesterday": 7
+     "since_yesterday": 9
     },
     {
      "title": "One TNT vs Every Mob. Who Survives?",
@@ -143,10 +143,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12856,
+     "views": 12860,
      "likes": 231,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 5
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -163,10 +163,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 26070,
+     "views": 26071,
      "likes": 472,
      "comments": 7,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "What Survives One Hit From a Warden?",
@@ -253,10 +253,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1239,
+     "views": 1241,
      "likes": 13,
      "comments": 2,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -513,7 +513,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T14:14:06Z",
+   "updated": "2026-12-31T14:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -521,8 +521,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 182,
-     "likes": 12,
+     "views": 199,
+     "likes": 13,
      "comments": 0,
      "since_yesterday": null
     },
@@ -531,10 +531,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-31T04:28:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725320372022725919",
-     "views": 401,
+     "views": 406,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 306
+     "since_yesterday": 311
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
@@ -681,10 +681,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5331,
+     "views": 5332,
      "likes": 134,
      "comments": 3,
-     "since_yesterday": 28
+     "since_yesterday": 29
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -1021,7 +1021,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-31T14:14:06Z",
+   "updated": "2026-12-31T14:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -1029,7 +1029,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:57Z",
      "url": "https://www.instagram.com/reel/DhnOBSPhijR/",
-     "views": 1944,
+     "views": 1955,
      "likes": 25,
      "comments": 0,
      "since_yesterday": null
@@ -1039,10 +1039,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4353,
+     "views": 4354,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 4230
+     "since_yesterday": 4231
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1099,10 +1099,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6614,
+     "views": 6616,
      "likes": 285,
      "comments": 3,
-     "since_yesterday": 67
+     "since_yesterday": 69
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1129,20 +1129,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41306,
+     "views": 41307,
      "likes": 776,
      "comments": 7,
-     "since_yesterday": 277
+     "since_yesterday": 278
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 22163,
+     "views": 22164,
      "likes": 530,
      "comments": 6,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 28058,
+     "views": 28060,
      "likes": 1066,
      "comments": 6,
-     "since_yesterday": 28
+     "since_yesterday": 30
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1529,7 +1529,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 174,
-   "updated": "2026-12-31T14:14:06Z",
+   "updated": "2026-12-31T14:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -1537,7 +1537,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 939,
+     "views": 1048,
      "likes": 5,
      "comments": 0,
      "since_yesterday": null
@@ -1547,20 +1547,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4837,
+     "views": 4839,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4661
+     "since_yesterday": 4663
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:53:40Z",
      "url": "https://www.facebook.com/reel/2436038593832396/",
-     "views": 4896,
+     "views": 4897,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 82
+     "since_yesterday": 83
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1577,10 +1577,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7195,
+     "views": 7196,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 20
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1637,20 +1637,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 39693,
+     "views": 39706,
      "likes": 366,
      "comments": 5,
-     "since_yesterday": 614
+     "since_yesterday": 627
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5794,
+     "views": 5795,
      "likes": 67,
      "comments": 5,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1707,10 +1707,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:13Z",
      "url": "https://www.facebook.com/reel/1589936206521378/",
-     "views": 8110,
+     "views": 8111,
      "likes": 114,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1727,10 +1727,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11960,
+     "views": 11963,
      "likes": 328,
      "comments": 2,
-     "since_yesterday": 14
+     "since_yesterday": 17
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -2305,19 +2305,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 590793,
+    "views": 590963,
     "followers": 370
    },
    "tiktok": {
-    "views": 58196,
+    "views": 58219,
     "followers": 17
    },
    "instagram": {
-    "views": 332727,
+    "views": 332745,
     "followers": 43
    },
    "facebook": {
-    "views": 273313,
+    "views": 273444,
     "followers": 174
    }
   }
@@ -8024,29 +8024,6 @@
    "facebook": [
     233855,
     2935,
-    158
-   ]
-  },
-  {
-   "t": "2026-12-29T14:19:31Z",
-   "youtube": [
-    486110,
-    8025,
-    310
-   ],
-   "tiktok": [
-    45450,
-    1532,
-    16
-   ],
-   "instagram": [
-    313758,
-    6172,
-    43
-   ],
-   "facebook": [
-    234165,
-    2936,
     158
    ]
   },
@@ -14624,6 +14601,29 @@
    ],
    "facebook": [
     273313,
+    3299,
+    174
+   ]
+  },
+  {
+   "t": "2026-12-31T14:24:05Z",
+   "youtube": [
+    590963,
+    9491,
+    370
+   ],
+   "tiktok": [
+    58219,
+    1977,
+    17
+   ],
+   "instagram": [
+    332745,
+    6445,
+    43
+   ],
+   "facebook": [
+    273444,
     3299,
     174
    ]
