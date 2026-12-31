@@ -5,20 +5,18 @@
   "since": 1798731596,
   "until": 1798733276
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "loudest highland and warden export",
-   "minutes": 10.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "loudest highland and warden export",
+  "until": 1798733709
+ },
+ "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
+  "busy": 86,
+  "peak": 86,
   "mem": 2.7,
   "total": 6.0,
-  "since": 1798733081
+  "since": 1798733102
  },
- "checked": 1798733102
+ "checked": 1798733109
 }
