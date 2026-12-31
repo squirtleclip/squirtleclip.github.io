@@ -10,13 +10,19 @@
   "what": "Short 25 test pictures",
   "until": 1798749730
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "mannequin test",
+   "minutes": 6.0
+  }
+ ],
  "use": {
-  "busy": 62,
-  "peak": 62,
-  "mem": 2.3,
+  "busy": 89,
+  "peak": 99,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798748517
+  "since": 1798748530
  },
- "checked": 1798748530
+ "checked": 1798748681
 }
