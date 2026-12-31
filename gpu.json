@@ -10,13 +10,19 @@
   "what": "short 22 shot p10",
   "until": 1798750811
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "armor previews (alone)",
+   "minutes": 20.0
+  }
+ ],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.5,
+  "busy": 92,
+  "peak": 92,
+  "mem": 2.7,
   "total": 6.0,
-  "since": 1798749616
+  "since": 1798749630
  },
- "checked": 1798749630
+ "checked": 1798749642
 }
