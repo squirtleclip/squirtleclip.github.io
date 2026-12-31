@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 11 test stills 2",
-   "minutes": 12.0
-  }
- ],
- "use": {
-  "busy": 66,
-  "peak": 100,
-  "mem": 2.2,
-  "total": 6.0,
-  "since": 1798694691
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 11 test stills 2",
+  "since": 1798694946,
+  "until": 1798695666
  },
- "checked": 1798694933
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.5,
+  "total": 6.0,
+  "since": 1798694933
+ },
+ "checked": 1798694946
 }
