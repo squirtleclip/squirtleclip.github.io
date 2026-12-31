@@ -10,13 +10,19 @@
   "what": "Short 12 full size (119 parts left)",
   "until": 1798760315
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "armor export line-up",
+   "minutes": 30
+  }
+ ],
  "use": {
-  "busy": 85,
+  "busy": 65,
   "peak": 85,
-  "mem": 5.5,
+  "mem": 4.2,
   "total": 6.0,
   "since": 1798759104
  },
- "checked": 1798759123
+ "checked": 1798759241
 }
