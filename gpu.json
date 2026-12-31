@@ -5,11 +5,7 @@
   "since": 1798751887,
   "until": 1798753387
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 12 test stills (24 shots, 50%)",
-  "until": 1798753367
- },
+ "guest": null,
  "queue": [
   {
    "who": "Iris Explains It",
@@ -23,11 +19,11 @@
   }
  ],
  "use": {
-  "busy": 9,
-  "peak": 12,
-  "mem": 1.0,
+  "busy": 14,
+  "peak": 23,
+  "mem": 2.4,
   "total": 6.0,
-  "since": 1798751921
+  "since": 1798752281
  },
- "checked": 1798752281
+ "checked": 1798752645
 }
