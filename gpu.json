@@ -5,11 +5,7 @@
   "since": 1798755054,
   "until": 1798756734
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "armor previews 3",
-  "until": 1798755750
- },
+ "guest": null,
  "queue": [
   {
    "who": "Now You Have",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 37,
-  "peak": 37,
-  "mem": 1.3,
+  "busy": 100,
+  "peak": 100,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798755054
+  "since": 1798755162
  },
- "checked": 1798755162
+ "checked": 1798755437
 }
