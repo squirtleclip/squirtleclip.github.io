@@ -5,11 +5,7 @@
   "since": 1798694946,
   "until": 1798695666
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "loudest warden test export",
-  "until": 1798695851
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 30,
-  "peak": 30,
-  "mem": 3.1,
+  "busy": 7,
+  "peak": 7,
+  "mem": 1.1,
   "total": 6.0,
-  "since": 1798694951
+  "since": 1798695041
  },
- "checked": 1798695041
+ "checked": 1798695138
 }
