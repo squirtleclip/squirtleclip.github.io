@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "record loudest retakes 2 and previews",
-  "since": 1798726856,
-  "until": 1798727696
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -19,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 5,
-  "peak": 6,
-  "mem": 1.0,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.4,
   "total": 6.0,
-  "since": 1798726961
+  "since": 1798727321
  },
- "checked": 1798727321
+ "checked": 1798727429
 }
