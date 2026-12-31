@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T21:45:40Z",
+ "checked": "2026-12-31T21:55:41Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 372,
-   "updated": "2026-12-31T21:45:40Z",
+   "updated": "2026-12-31T21:55:41Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-31T20:01:12Z",
      "url": "https://youtube.com/shorts/TR08p7EIRKk",
      "views": 726,
-     "likes": 22,
+     "likes": 20,
      "comments": 3,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 814,
-     "likes": 17,
+     "views": 859,
+     "likes": 16,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,20 +43,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 18131,
-     "likes": 247,
+     "views": 18547,
+     "likes": 244,
      "comments": 2,
-     "since_yesterday": 17719
+     "since_yesterday": 18135
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 29458,
+     "views": 29460,
      "likes": 134,
      "comments": 0,
-     "since_yesterday": 20322
+     "since_yesterday": 20324
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -153,10 +153,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:11Z",
      "url": "https://youtube.com/shorts/k48-H6NId9g",
-     "views": 9072,
+     "views": 9091,
      "likes": 172,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 23
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
@@ -333,10 +333,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T00:59:22Z",
      "url": "https://youtube.com/shorts/Y6Ynkc0_lWY",
-     "views": 6945,
+     "views": 6948,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 3
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
@@ -533,7 +533,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T21:45:40Z",
+   "updated": "2026-12-31T21:55:41Z",
    "failing": false,
    "videos": [
     {
@@ -541,7 +541,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:08:53Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725562640075853086",
-     "views": 235,
+     "views": 246,
      "likes": 25,
      "comments": 1,
      "since_yesterday": null
@@ -551,7 +551,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 285,
+     "views": 287,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -561,8 +561,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 1524,
-     "likes": 60,
+     "views": 1592,
+     "likes": 62,
      "comments": 0,
      "since_yesterday": null
     },
@@ -571,10 +571,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-31T04:28:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725320372022725919",
-     "views": 495,
+     "views": 498,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 400
+     "since_yesterday": 403
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
@@ -601,10 +601,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 821,
+     "views": 822,
      "likes": 25,
      "comments": 0,
-     "since_yesterday": 126
+     "since_yesterday": 127
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -661,10 +661,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 20406,
+     "views": 20408,
      "likes": 848,
      "comments": 6,
-     "since_yesterday": 332
+     "since_yesterday": 334
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -931,10 +931,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 362,
+     "views": 363,
      "likes": 15,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -1061,7 +1061,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2026-12-31T21:45:40Z",
+   "updated": "2026-12-31T21:55:41Z",
    "failing": false,
    "videos": [
     {
@@ -1069,7 +1069,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:04:05Z",
      "url": "https://www.instagram.com/reel/DhoCpcvhZKV/",
-     "views": 1706,
+     "views": 1742,
      "likes": 41,
      "comments": 2,
      "since_yesterday": null
@@ -1079,7 +1079,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:22:08Z",
      "url": "https://www.instagram.com/reel/Dhn92QChZLs/",
-     "views": 1960,
+     "views": 1966,
      "likes": 15,
      "comments": 0,
      "since_yesterday": null
@@ -1089,7 +1089,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:57Z",
      "url": "https://www.instagram.com/reel/DhnOBSPhijR/",
-     "views": 2061,
+     "views": 2062,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -1099,10 +1099,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4452,
-     "likes": 46,
+     "views": 4459,
+     "likes": 47,
      "comments": 0,
-     "since_yesterday": 4329
+     "since_yesterday": 4336
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1569,7 +1569,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 176,
-   "updated": "2026-12-31T21:45:40Z",
+   "updated": "2026-12-31T21:55:41Z",
    "failing": false,
    "videos": [
     {
@@ -1577,7 +1577,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 440,
+     "views": 489,
      "likes": 2,
      "comments": 1,
      "since_yesterday": null
@@ -1587,8 +1587,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 734,
-     "likes": 12,
+     "views": 884,
+     "likes": 14,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1597,7 +1597,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 3163,
+     "views": 3181,
      "likes": 29,
      "comments": 0,
      "since_yesterday": null
@@ -1657,10 +1657,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5661,
+     "views": 5662,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 35
+     "since_yesterday": 36
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
@@ -1677,10 +1677,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10870,
+     "views": 10871,
      "likes": 194,
      "comments": 3,
-     "since_yesterday": 83
+     "since_yesterday": 84
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1697,10 +1697,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 40715,
+     "views": 40728,
      "likes": 379,
      "comments": 5,
-     "since_yesterday": 1636
+     "since_yesterday": 1649
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1757,10 +1757,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 7151,
+     "views": 7152,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -2345,19 +2345,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 603000,
+    "views": 603485,
     "followers": 372
    },
    "tiktok": {
-    "views": 60485,
+    "views": 60573,
     "followers": 17
    },
    "instagram": {
-    "views": 310638,
+    "views": 310688,
     "followers": 44
    },
    "facebook": {
-    "views": 272778,
+    "views": 273011,
     "followers": 176
    }
   }
@@ -8225,29 +8225,6 @@
    "facebook": [
     244594,
     3030,
-    164
-   ]
-  },
-  {
-   "t": "2026-12-29T21:51:01Z",
-   "youtube": [
-    494740,
-    8153,
-    315
-   ],
-   "tiktok": [
-    48134,
-    1656,
-    16
-   ],
-   "instagram": [
-    317767,
-    6257,
-    43
-   ],
-   "facebook": [
-    245853,
-    3047,
     164
    ]
   },
@@ -14826,6 +14803,29 @@
    "facebook": [
     272778,
     3332,
+    176
+   ]
+  },
+  {
+   "t": "2026-12-31T21:55:41Z",
+   "youtube": [
+    603485,
+    9557,
+    372
+   ],
+   "tiktok": [
+    60573,
+    2079,
+    17
+   ],
+   "instagram": [
+    310688,
+    6203,
+    44
+   ],
+   "facebook": [
+    273011,
+    3334,
     176
    ]
   }
