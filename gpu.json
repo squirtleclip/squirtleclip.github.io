@@ -10,13 +10,19 @@
   "what": "short 22 shot r3",
   "until": 1798749375
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "armor previews",
+   "minutes": 25.0
+  }
+ ],
  "use": {
-  "busy": 93,
-  "peak": 96,
-  "mem": 2.3,
+  "busy": 91,
+  "peak": 91,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798749034
+  "since": 1798749064
  },
- "checked": 1798749064
+ "checked": 1798749161
 }
