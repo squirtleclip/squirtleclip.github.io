@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "Short 24 full pictures",
-  "since": 1798725128,
-  "until": 1798726808
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 11 full size (185 parts left)",
@@ -20,9 +15,9 @@
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 5.3,
+  "mem": 4.5,
   "total": 6.0,
-  "since": 1798726361
+  "since": 1798726721
  },
- "checked": 1798726721
+ "checked": 1798726744
 }
