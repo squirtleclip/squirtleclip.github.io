@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "live recording sound tests",
-  "since": 1798687650,
-  "until": 1798688550
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 1,
-  "peak": 2,
-  "mem": 0.7,
+  "busy": 7,
+  "peak": 14,
+  "mem": 1.0,
   "total": 6.0,
-  "since": 1798687361
+  "since": 1798687650
  },
- "checked": 1798687650
+ "checked": 1798687855
 }
