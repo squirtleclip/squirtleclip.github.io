@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "s02a split test stills 3",
-  "since": 1798747096,
-  "until": 1798747396
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
-  "mem": 0.3,
+  "busy": 5,
+  "peak": 10,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798747082
+  "since": 1798747096
  },
- "checked": 1798747096
+ "checked": 1798747141
 }
