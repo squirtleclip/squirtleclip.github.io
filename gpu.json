@@ -5,20 +5,18 @@
   "since": 1798748088,
   "until": 1798749768
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "mannequin test",
-   "minutes": 6.0
-  }
- ],
- "use": {
-  "busy": 58,
-  "peak": 58,
-  "mem": 2.3,
-  "total": 6.0,
-  "since": 1798748681
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "mannequin test",
+  "until": 1798749174
  },
- "checked": 1798748809
+ "queue": [],
+ "use": {
+  "busy": 54,
+  "peak": 54,
+  "mem": 1.7,
+  "total": 6.0,
+  "since": 1798748809
+ },
+ "checked": 1798748814
 }
