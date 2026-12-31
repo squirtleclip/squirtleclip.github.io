@@ -5,7 +5,11 @@
   "since": 1798699374,
   "until": 1798701054
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "loudest previews 2",
+  "until": 1798702067
+ },
  "queue": [
   {
    "who": "Now You Have",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 95,
-  "peak": 95,
-  "mem": 2.8,
+  "busy": 94,
+  "peak": 94,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798700499
+  "since": 1798700563
  },
- "checked": 1798700563
+ "checked": 1798700567
 }
