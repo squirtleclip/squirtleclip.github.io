@@ -10,13 +10,19 @@
   "what": "armor previews 4 (ring)",
   "until": 1798757257
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 25 full pictures",
+   "minutes": 28.0
+  }
+ ],
  "use": {
-  "busy": 9,
-  "peak": 9,
-  "mem": 0.8,
+  "busy": 69,
+  "peak": 69,
+  "mem": 3.6,
   "total": 6.0,
-  "since": 1798756636
+  "since": 1798756647
  },
- "checked": 1798756647
+ "checked": 1798756721
 }
