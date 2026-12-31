@@ -5,7 +5,11 @@
   "since": 1798691099,
   "until": 1798692779
  },
- "guest": null,
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "short 21 shot k7",
+  "until": 1798692181
+ },
  "queue": [],
  "use": {
   "busy": 1,
@@ -14,5 +18,5 @@
   "total": 6.0,
   "since": 1798691024
  },
- "checked": 1798691099
+ "checked": 1798691101
 }
