@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T13:14:05Z",
+ "checked": "2026-12-31T13:24:05Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 371,
-   "updated": "2026-12-31T13:14:05Z",
+   "updated": "2026-12-31T13:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
-     "views": 647,
-     "likes": 18,
+     "views": 824,
+     "likes": 24,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 9947,
-     "likes": 212,
+     "views": 10268,
+     "likes": 214,
      "comments": 2,
-     "since_yesterday": 9535
+     "since_yesterday": 9856
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 23108,
-     "likes": 132,
+     "views": 24154,
+     "likes": 133,
      "comments": 0,
-     "since_yesterday": 13972
+     "since_yesterday": 15018
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -53,10 +53,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 21474,
+     "views": 21542,
      "likes": 368,
      "comments": 9,
-     "since_yesterday": 660
+     "since_yesterday": 728
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -73,10 +73,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 3978,
-     "likes": 45,
+     "views": 3979,
+     "likes": 46,
      "comments": 0,
-     "since_yesterday": 120
+     "since_yesterday": 121
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
@@ -93,20 +93,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 26061,
+     "views": 26072,
      "likes": 471,
      "comments": 5,
-     "since_yesterday": 88
+     "since_yesterday": 99
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 25261,
+     "views": 25260,
      "likes": 291,
      "comments": 19,
-     "since_yesterday": 15
+     "since_yesterday": 14
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
@@ -143,10 +143,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12860,
+     "views": 12856,
      "likes": 231,
      "comments": 2,
-     "since_yesterday": 5
+     "since_yesterday": 1
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -163,10 +163,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 26071,
+     "views": 26070,
      "likes": 472,
      "comments": 7,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "What Survives One Hit From a Warden?",
@@ -253,10 +253,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1241,
+     "views": 1239,
      "likes": 13,
      "comments": 2,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -513,7 +513,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T13:14:05Z",
+   "updated": "2026-12-31T13:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -521,8 +521,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 128,
-     "likes": 6,
+     "views": 139,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -531,10 +531,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-31T04:28:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725320372022725919",
-     "views": 381,
+     "views": 385,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 286
+     "since_yesterday": 290
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
@@ -681,10 +681,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5330,
+     "views": 5331,
      "likes": 134,
      "comments": 3,
-     "since_yesterday": 27
+     "since_yesterday": 28
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -801,10 +801,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 970,
+     "views": 972,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 23
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -1021,7 +1021,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-31T13:14:05Z",
+   "updated": "2026-12-31T13:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -1029,8 +1029,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:57Z",
      "url": "https://www.instagram.com/reel/DhnOBSPhijR/",
-     "views": 953,
-     "likes": 8,
+     "views": 1697,
+     "likes": 21,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1039,10 +1039,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4327,
+     "views": 4329,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 4204
+     "since_yesterday": 4206
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1129,10 +1129,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41282,
+     "views": 41283,
      "likes": 776,
      "comments": 7,
-     "since_yesterday": 253
+     "since_yesterday": 254
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1249,10 +1249,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T02:28:08Z",
      "url": "https://www.instagram.com/reel/DhRjeZhhN1e/",
-     "views": 5135,
-     "likes": 61,
+     "views": 5138,
+     "likes": 62,
      "comments": 1,
-     "since_yesterday": 10
+     "since_yesterday": 13
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -1309,10 +1309,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20803,
+     "views": 20806,
      "likes": 492,
      "comments": 0,
-     "since_yesterday": 95
+     "since_yesterday": 98
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1529,7 +1529,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 174,
-   "updated": "2026-12-31T13:14:05Z",
+   "updated": "2026-12-31T13:24:05Z",
    "failing": false,
    "videos": [
     {
@@ -1537,7 +1537,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 252,
+     "views": 356,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -1547,10 +1547,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4823,
+     "views": 4826,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4647
+     "since_yesterday": 4650
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1607,20 +1607,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 8503,
+     "views": 8505,
      "likes": 136,
      "comments": 3,
-     "since_yesterday": 34
+     "since_yesterday": 36
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10824,
+     "views": 10825,
      "likes": 192,
      "comments": 3,
-     "since_yesterday": 37
+     "since_yesterday": 38
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1637,20 +1637,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 39637,
+     "views": 39643,
      "likes": 366,
      "comments": 5,
-     "since_yesterday": 558
+     "since_yesterday": 564
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5792,
+     "views": 5793,
      "likes": 67,
      "comments": 5,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1677,10 +1677,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5085,
+     "views": 5086,
      "likes": 75,
      "comments": 3,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -2305,19 +2305,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 585072,
+    "views": 586688,
     "followers": 371
    },
    "tiktok": {
-    "views": 58095,
+    "views": 58113,
     "followers": 17
    },
    "instagram": {
-    "views": 331643,
+    "views": 332396,
     "followers": 43
    },
    "facebook": {
-    "views": 272526,
+    "views": 272644,
     "followers": 174
    }
   }
@@ -8000,29 +8000,6 @@
    ],
    "facebook": [
     232109,
-    2926,
-    157
-   ]
-  },
-  {
-   "t": "2026-12-29T13:19:32Z",
-   "youtube": [
-    484955,
-    7999,
-    310
-   ],
-   "tiktok": [
-    45030,
-    1510,
-    16
-   ],
-   "instagram": [
-    311744,
-    6138,
-    43
-   ],
-   "facebook": [
-    232320,
     2926,
     157
    ]
@@ -14601,6 +14578,29 @@
    ],
    "facebook": [
     272526,
+    3295,
+    174
+   ]
+  },
+  {
+   "t": "2026-12-31T13:24:05Z",
+   "youtube": [
+    586688,
+    9477,
+    371
+   ],
+   "tiktok": [
+    58113,
+    1970,
+    17
+   ],
+   "instagram": [
+    332396,
+    6441,
+    43
+   ],
+   "facebook": [
+    272644,
     3295,
     174
    ]
