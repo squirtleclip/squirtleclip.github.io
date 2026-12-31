@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 25 rough pictures",
+  "since": 1798750334,
+  "until": 1798752134
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 22 shot l12",
   "until": 1798751818
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 25 rough pictures",
-   "minutes": 30.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 96,
-  "peak": 96,
-  "mem": 2.4,
+  "busy": 52,
+  "peak": 52,
+  "mem": 1.8,
   "total": 6.0,
   "since": 1798750242
  },
- "checked": 1798750331
+ "checked": 1798750334
 }
