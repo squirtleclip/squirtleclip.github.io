@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "record highland and export loudest",
-  "since": 1798729114,
-  "until": 1798730614
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -19,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 17,
-  "peak": 26,
-  "mem": 1.7,
+  "busy": 9,
+  "peak": 19,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798729241
+  "since": 1798729601
  },
- "checked": 1798729601
+ "checked": 1798729892
 }
