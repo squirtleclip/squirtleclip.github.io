@@ -5,20 +5,18 @@
   "since": 1798688366,
   "until": 1798688726
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "export sound test 3",
-   "minutes": 10.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "export sound test 3",
+  "until": 1798688982
+ },
+ "queue": [],
  "use": {
-  "busy": 0,
-  "peak": 0,
+  "busy": 2,
+  "peak": 2,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798688321
+  "since": 1798688366
  },
- "checked": 1798688366
+ "checked": 1798688383
 }
