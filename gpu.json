@@ -15,14 +15,19 @@
    "who": "Squirtle Clips",
    "what": "live recording loudest sound scenes",
    "minutes": 30.0
+  },
+  {
+   "who": "Lantern Legends",
+   "what": "Short 24 full pictures",
+   "minutes": 28.0
   }
  ],
  "use": {
-  "busy": 99,
-  "peak": 100,
-  "mem": 4.1,
+  "busy": 91,
+  "peak": 91,
+  "mem": 3.4,
   "total": 6.0,
-  "since": 1798692401
+  "since": 1798692709
  },
- "checked": 1798692709
+ "checked": 1798692761
 }
