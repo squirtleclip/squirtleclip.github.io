@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "loudest highland export",
+  "since": 1798737043,
+  "until": 1798737403
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 11 full size (95 parts left)",
   "until": 1798737262
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "loudest highland export",
-   "minutes": 6.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 92,
+  "busy": 90,
   "peak": 100,
-  "mem": 4.7,
+  "mem": 4.3,
   "total": 6.0,
   "since": 1798736801
  },
- "checked": 1798737042
+ "checked": 1798737043
 }
