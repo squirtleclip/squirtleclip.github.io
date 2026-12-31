@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T16:44:06Z",
+ "checked": "2026-12-31T16:54:05Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 369,
-   "updated": "2026-12-31T16:44:06Z",
+   "updated": "2026-12-31T16:54:05Z",
    "failing": false,
    "videos": [
     {
@@ -14,7 +14,7 @@
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
      "views": 1145,
-     "likes": 29,
+     "likes": 30,
      "comments": 1,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 12882,
+     "views": 12986,
      "likes": 228,
      "comments": 2,
-     "since_yesterday": 12470
+     "since_yesterday": 12574
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 28090,
+     "views": 28167,
      "likes": 133,
      "comments": 0,
-     "since_yesterday": 18954
+     "since_yesterday": 19031
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 4436,
+     "views": 4437,
      "likes": 105,
      "comments": 4,
-     "since_yesterday": 81
+     "since_yesterday": 82
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
@@ -513,7 +513,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T16:44:06Z",
+   "updated": "2026-12-31T16:54:05Z",
    "failing": false,
    "videos": [
     {
@@ -521,8 +521,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 368,
-     "likes": 23,
+     "views": 393,
+     "likes": 26,
      "comments": 0,
      "since_yesterday": null
     },
@@ -531,30 +531,30 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-31T04:28:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725320372022725919",
-     "views": 444,
+     "views": 448,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 349
+     "since_yesterday": 353
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725173366776237325",
-     "views": 639,
+     "views": 640,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 50
+     "since_yesterday": 51
     },
     {
      "title": "The piglin gets 15 seconds. The snow golem barely gets 1. Which mob should I move next?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 4123,
+     "views": 4124,
      "likes": 108,
      "comments": 1,
-     "since_yesterday": 126
+     "since_yesterday": 127
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
@@ -621,10 +621,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 20273,
+     "views": 20275,
      "likes": 839,
      "comments": 6,
-     "since_yesterday": 199
+     "since_yesterday": 201
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -911,10 +911,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T18:57:30Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721091201121717535",
-     "views": 106,
+     "views": 107,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
@@ -1021,7 +1021,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2026-12-31T16:44:06Z",
+   "updated": "2026-12-31T16:54:05Z",
    "failing": false,
    "videos": [
     {
@@ -1029,7 +1029,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:57Z",
      "url": "https://www.instagram.com/reel/DhnOBSPhijR/",
-     "views": 2026,
+     "views": 2030,
      "likes": 28,
      "comments": 0,
      "since_yesterday": null
@@ -1049,10 +1049,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:55:50Z",
      "url": "https://www.instagram.com/reel/DhlWEvWhtC9/",
-     "views": 3288,
+     "views": 3289,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 88
+     "since_yesterday": 89
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1099,10 +1099,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6647,
+     "views": 6648,
      "likes": 287,
      "comments": 3,
-     "since_yesterday": 100
+     "since_yesterday": 101
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1129,10 +1129,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41394,
+     "views": 41404,
      "likes": 777,
      "comments": 7,
-     "since_yesterday": 365
+     "since_yesterday": 375
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 28066,
+     "views": 28070,
      "likes": 1068,
      "comments": 6,
-     "since_yesterday": 36
+     "since_yesterday": 40
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1389,10 +1389,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 42342,
+     "views": 42343,
      "likes": 559,
      "comments": 0,
-     "since_yesterday": 64
+     "since_yesterday": 65
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1529,7 +1529,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 175,
-   "updated": "2026-12-31T16:44:06Z",
+   "updated": "2026-12-31T16:54:05Z",
    "failing": false,
    "videos": [
     {
@@ -1537,7 +1537,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 2240,
+     "views": 2272,
      "likes": 16,
      "comments": 0,
      "since_yesterday": null
@@ -1547,20 +1547,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4854,
+     "views": 4855,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4678
+     "since_yesterday": 4679
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:53:40Z",
      "url": "https://www.facebook.com/reel/2436038593832396/",
-     "views": 4903,
+     "views": 4904,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 89
+     "since_yesterday": 90
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1637,20 +1637,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 39966,
-     "likes": 369,
+     "views": 39998,
+     "likes": 370,
      "comments": 5,
-     "since_yesterday": 887
+     "since_yesterday": 919
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5802,
+     "views": 5803,
      "likes": 67,
      "comments": 5,
-     "since_yesterday": 19
+     "since_yesterday": 20
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1677,10 +1677,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5092,
+     "views": 5095,
      "likes": 75,
      "comments": 3,
-     "since_yesterday": 24
+     "since_yesterday": 27
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -1747,10 +1747,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 5047,
+     "views": 5048,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -2305,19 +2305,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 593870,
+    "views": 594052,
     "followers": 369
    },
    "tiktok": {
-    "views": 58521,
+    "views": 58555,
     "followers": 17
    },
    "instagram": {
-    "views": 333070,
+    "views": 333091,
     "followers": 44
    },
    "facebook": {
-    "views": 274992,
+    "views": 275063,
     "followers": 175
    }
   }
@@ -8070,29 +8070,6 @@
    "facebook": [
     237204,
     2956,
-    159
-   ]
-  },
-  {
-   "t": "2026-12-29T16:51:00Z",
-   "youtube": [
-    489295,
-    8053,
-    312
-   ],
-   "tiktok": [
-    46528,
-    1578,
-    16
-   ],
-   "instagram": [
-    314916,
-    6210,
-    43
-   ],
-   "facebook": [
-    238163,
-    2960,
     159
    ]
   },
@@ -14671,6 +14648,29 @@
    "facebook": [
     274992,
     3314,
+    175
+   ]
+  },
+  {
+   "t": "2026-12-31T16:54:05Z",
+   "youtube": [
+    594052,
+    9500,
+    369
+   ],
+   "tiktok": [
+    58555,
+    1990,
+    17
+   ],
+   "instagram": [
+    333091,
+    6454,
+    44
+   ],
+   "facebook": [
+    275063,
+    3315,
     175
    ]
   }
