@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "armor previews (slowed)",
+  "since": 1798751887,
+  "until": 1798753387
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 12 test stills (24 shots, 50%)",
   "until": 1798753367
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "armor previews (slowed)",
-   "minutes": 25.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 0,
-  "peak": 0,
+  "busy": 2,
+  "peak": 2,
   "mem": 0.4,
   "total": 6.0,
-  "since": 1798751862
+  "since": 1798751869
  },
- "checked": 1798751869
+ "checked": 1798751887
 }
