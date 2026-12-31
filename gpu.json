@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 11 full size (85 parts left)",
+  "since": 1798700980,
+  "until": 1798702780
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "loudest previews 2",
   "until": 1798702067
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 11 full size (85 parts left)",
-   "minutes": 30.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
-  "mem": 1.5,
+  "busy": 5,
+  "peak": 5,
+  "mem": 1.6,
   "total": 6.0,
-  "since": 1798700921
+  "since": 1798700961
  },
- "checked": 1798700961
+ "checked": 1798700980
 }
