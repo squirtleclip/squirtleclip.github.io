@@ -5,11 +5,7 @@
   "since": 1798756647,
   "until": 1798758447
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "armor previews 4 (ring)",
-  "until": 1798757257
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 69,
-  "peak": 69,
-  "mem": 3.6,
+  "busy": 94,
+  "peak": 95,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798756647
+  "since": 1798756721
  },
- "checked": 1798756721
+ "checked": 1798756893
 }
