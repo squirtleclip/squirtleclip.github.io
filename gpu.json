@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "record highland TNT and export",
-  "since": 1798735132,
-  "until": 1798735732
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -19,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 11,
-  "peak": 11,
-  "mem": 0.9,
+  "busy": 12,
+  "peak": 24,
+  "mem": 1.1,
   "total": 6.0,
-  "since": 1798735132
+  "since": 1798735242
  },
- "checked": 1798735242
+ "checked": 1798735441
 }
