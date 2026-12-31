@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T19:35:40Z",
+ "checked": "2026-12-31T19:45:40Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 370,
-   "updated": "2026-12-31T19:35:40Z",
+   "updated": "2026-12-31T19:45:40Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 219,
-     "likes": 3,
+     "views": 386,
+     "likes": 7,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,8 +23,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
-     "views": 1650,
-     "likes": 31,
+     "views": 1655,
+     "likes": 32,
      "comments": 1,
      "since_yesterday": null
     },
@@ -33,20 +33,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 16685,
-     "likes": 235,
+     "views": 16746,
+     "likes": 237,
      "comments": 2,
-     "since_yesterday": 16273
+     "since_yesterday": 16334
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 29418,
+     "views": 29424,
      "likes": 133,
      "comments": 0,
-     "since_yesterday": 20282
+     "since_yesterday": 20288
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -153,10 +153,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12860,
+     "views": 12862,
      "likes": 231,
      "comments": 2,
-     "since_yesterday": 5
+     "since_yesterday": 7
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -523,7 +523,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T19:35:40Z",
+   "updated": "2026-12-31T19:45:40Z",
    "failing": false,
    "videos": [
     {
@@ -531,8 +531,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 13,
-     "likes": 1,
+     "views": 47,
+     "likes": 2,
      "comments": 0,
      "since_yesterday": null
     },
@@ -541,8 +541,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 935,
-     "likes": 38,
+     "views": 970,
+     "likes": 39,
      "comments": 0,
      "since_yesterday": null
     },
@@ -571,10 +571,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 4147,
+     "views": 4148,
      "likes": 109,
      "comments": 1,
-     "since_yesterday": 150
+     "since_yesterday": 151
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
@@ -641,10 +641,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 20341,
+     "views": 20344,
      "likes": 842,
      "comments": 6,
-     "since_yesterday": 267
+     "since_yesterday": 270
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -821,10 +821,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 982,
+     "views": 983,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 33
+     "since_yesterday": 34
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -981,10 +981,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T22:58:27Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720782212852960542",
-     "views": 273,
+     "views": 274,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
@@ -1041,7 +1041,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2026-12-31T19:35:40Z",
+   "updated": "2026-12-31T19:45:40Z",
    "failing": false,
    "videos": [
     {
@@ -1049,7 +1049,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:22:08Z",
      "url": "https://www.instagram.com/reel/Dhn92QChZLs/",
-     "views": 0,
+     "views": 36,
      "likes": 0,
      "comments": 0,
      "since_yesterday": null
@@ -1069,10 +1069,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4441,
+     "views": 4443,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 4318
+     "since_yesterday": 4320
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1129,10 +1129,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6665,
+     "views": 6669,
      "likes": 289,
      "comments": 3,
-     "since_yesterday": 118
+     "since_yesterday": 122
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1159,10 +1159,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41508,
+     "views": 41510,
      "likes": 777,
      "comments": 7,
-     "since_yesterday": 479
+     "since_yesterday": 481
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1548,8 +1548,8 @@
   },
   "facebook": {
    "account": "Squirtle Clips",
-   "followers": 175,
-   "updated": "2026-12-31T19:35:40Z",
+   "followers": 176,
+   "updated": "2026-12-31T19:45:40Z",
    "failing": false,
    "videos": [
     {
@@ -1557,8 +1557,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 79,
-     "likes": 1,
+     "views": 170,
+     "likes": 4,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1567,8 +1567,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 2826,
-     "likes": 26,
+     "views": 2872,
+     "likes": 27,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1577,10 +1577,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4868,
+     "views": 4869,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4692
+     "since_yesterday": 4693
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1627,10 +1627,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5659,
+     "views": 5660,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 33
+     "since_yesterday": 34
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
@@ -1647,30 +1647,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10849,
+     "views": 10850,
      "likes": 194,
      "comments": 3,
-     "since_yesterday": 62
+     "since_yesterday": 63
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 5360,
+     "views": 5362,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 27
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 40459,
+     "views": 40495,
      "likes": 375,
      "comments": 5,
-     "since_yesterday": 1380
+     "since_yesterday": 1416
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1687,10 +1687,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 5171,
+     "views": 5172,
      "likes": 51,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
@@ -1707,10 +1707,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5110,
+     "views": 5111,
      "likes": 75,
      "comments": 3,
-     "since_yesterday": 42
+     "since_yesterday": 43
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -1747,10 +1747,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T17:16:29Z",
      "url": "https://www.facebook.com/reel/2192475368038446/",
-     "views": 5298,
+     "views": 5299,
      "likes": 120,
      "comments": 5,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
@@ -2325,20 +2325,20 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 600134,
+    "views": 600375,
     "followers": 370
    },
    "tiktok": {
-    "views": 59278,
+    "views": 59353,
     "followers": 17
    },
    "instagram": {
-    "views": 310519,
+    "views": 310563,
     "followers": 44
    },
    "facebook": {
-    "views": 275958,
-    "followers": 175
+    "views": 276139,
+    "followers": 176
    }
   }
  ],
@@ -8159,29 +8159,6 @@
    "facebook": [
     241757,
     2993,
-    162
-   ]
-  },
-  {
-   "t": "2026-12-29T19:41:01Z",
-   "youtube": [
-    492517,
-    8099,
-    314
-   ],
-   "tiktok": [
-    47581,
-    1628,
-    16
-   ],
-   "instagram": [
-    317547,
-    6252,
-    43
-   ],
-   "facebook": [
-    242684,
-    3000,
     162
    ]
   },
@@ -14761,6 +14738,29 @@
     275958,
     3330,
     175
+   ]
+  },
+  {
+   "t": "2026-12-31T19:45:40Z",
+   "youtube": [
+    600375,
+    9520,
+    370
+   ],
+   "tiktok": [
+    59353,
+    2009,
+    17
+   ],
+   "instagram": [
+    310563,
+    6199,
+    44
+   ],
+   "facebook": [
+    276139,
+    3334,
+    176
    ]
   }
  ]
