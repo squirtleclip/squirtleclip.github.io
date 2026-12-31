@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 25 design tests",
+  "since": 1798747551,
+  "until": 1798748151
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 10,
-  "peak": 15,
-  "mem": 0.6,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798747433
+  "since": 1798747524
  },
- "checked": 1798747524
+ "checked": 1798747551
 }
