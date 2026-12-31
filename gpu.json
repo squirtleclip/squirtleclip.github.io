@@ -10,13 +10,24 @@
   "what": "Short 12 test stills (24 shots, 50%)",
   "until": 1798753367
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "short 22 shot a1 redo",
+   "minutes": 8.0
+  },
+  {
+   "who": "Lantern Legends",
+   "what": "Short 25 full pictures",
+   "minutes": 28.0
+  }
+ ],
  "use": {
-  "busy": 2,
-  "peak": 2,
-  "mem": 0.4,
+  "busy": 6,
+  "peak": 6,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798751869
+  "since": 1798751887
  },
- "checked": 1798751887
+ "checked": 1798751921
 }
