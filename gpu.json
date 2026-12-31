@@ -5,11 +5,7 @@
   "since": 1798755054,
   "until": 1798756734
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 12 stills round 3 (5 shots)",
-  "until": 1798755924
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 83,
+  "busy": 100,
   "peak": 100,
-  "mem": 4.0,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798755444
+  "since": 1798755641
  },
- "checked": 1798755641
+ "checked": 1798755739
 }
