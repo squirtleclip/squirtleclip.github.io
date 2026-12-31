@@ -5,20 +5,18 @@
   "since": 1798753323,
   "until": 1798754823
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "armor previews 3",
-   "minutes": 25.0
-  }
- ],
- "use": {
-  "busy": 50,
-  "peak": 100,
-  "mem": 1.5,
-  "total": 6.0,
-  "since": 1798754081
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "armor previews 3",
+  "until": 1798755750
  },
- "checked": 1798754234
+ "queue": [],
+ "use": {
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.3,
+  "total": 6.0,
+  "since": 1798754234
+ },
+ "checked": 1798754251
 }
