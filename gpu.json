@@ -5,24 +5,14 @@
   "since": 1798722863,
   "until": 1798724543
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 11 rework test stills 2/2",
-  "until": 1798723766
- },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "record deep dark retake",
-   "minutes": 12.0
-  }
- ],
+ "guest": null,
+ "queue": [],
  "use": {
-  "busy": 97,
-  "peak": 100,
-  "mem": 3.5,
+  "busy": 99,
+  "peak": 99,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798723166
+  "since": 1798723481
  },
- "checked": 1798723481
+ "checked": 1798723591
 }
