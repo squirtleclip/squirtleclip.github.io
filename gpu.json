@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 12 full size (82 parts left)",
+  "since": 1798760724,
+  "until": 1798762524
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "armor export player",
   "until": 1798762494
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 12 full size (82 parts left)",
-   "minutes": 30.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 6,
-  "peak": 6,
-  "mem": 0.3,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.2,
   "total": 6.0,
-  "since": 1798760694
+  "since": 1798760708
  },
- "checked": 1798760708
+ "checked": 1798760724
 }
