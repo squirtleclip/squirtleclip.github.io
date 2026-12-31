@@ -5,11 +5,7 @@
   "since": 1798748088,
   "until": 1798749768
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 25 test pictures",
-  "until": 1798749730
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 89,
-  "peak": 99,
-  "mem": 2.9,
+  "busy": 58,
+  "peak": 58,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798748530
+  "since": 1798748681
  },
- "checked": 1798748681
+ "checked": 1798748809
 }
