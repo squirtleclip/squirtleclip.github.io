@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 11 full size (111 parts left)",
+  "since": 1798733192,
+  "until": 1798734992
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "loudest highland and warden export",
   "until": 1798733709
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 11 full size (111 parts left)",
-   "minutes": 30.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 24,
-  "peak": 24,
-  "mem": 1.9,
+  "busy": 22,
+  "peak": 22,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798733109
+  "since": 1798733187
  },
- "checked": 1798733187
+ "checked": 1798733192
 }
