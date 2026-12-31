@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T12:54:05Z",
+ "checked": "2026-12-31T13:04:06Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 371,
-   "updated": "2026-12-31T12:54:05Z",
+   "updated": "2026-12-31T13:04:06Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
-     "views": 361,
-     "likes": 12,
+     "views": 498,
+     "likes": 17,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,20 +23,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 9522,
+     "views": 9729,
      "likes": 211,
      "comments": 2,
-     "since_yesterday": 9110
+     "since_yesterday": 9317
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 22438,
+     "views": 22772,
      "likes": 132,
      "comments": 0,
-     "since_yesterday": 13302
+     "since_yesterday": 13636
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -53,10 +53,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 21441,
+     "views": 21461,
      "likes": 368,
      "comments": 9,
-     "since_yesterday": 627
+     "since_yesterday": 647
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -73,10 +73,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 3966,
-     "likes": 44,
+     "views": 3977,
+     "likes": 45,
      "comments": 0,
-     "since_yesterday": 108
+     "since_yesterday": 119
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
@@ -513,7 +513,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T12:54:05Z",
+   "updated": "2026-12-31T13:04:06Z",
    "failing": false,
    "videos": [
     {
@@ -521,7 +521,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 106,
+     "views": 117,
      "likes": 3,
      "comments": 0,
      "since_yesterday": null
@@ -531,10 +531,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-31T04:28:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725320372022725919",
-     "views": 378,
+     "views": 380,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 283
+     "since_yesterday": 285
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
@@ -561,10 +561,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 775,
+     "views": 776,
      "likes": 25,
      "comments": 0,
-     "since_yesterday": 80
+     "since_yesterday": 81
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -1021,7 +1021,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-31T12:54:05Z",
+   "updated": "2026-12-31T13:04:06Z",
    "failing": false,
    "videos": [
     {
@@ -1029,7 +1029,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:57Z",
      "url": "https://www.instagram.com/reel/DhnOBSPhijR/",
-     "views": 120,
+     "views": 219,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -1039,20 +1039,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4322,
+     "views": 4327,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 4199
+     "since_yesterday": 4204
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:55:50Z",
      "url": "https://www.instagram.com/reel/DhlWEvWhtC9/",
-     "views": 3256,
+     "views": 3258,
      "likes": 32,
      "comments": 0,
-     "since_yesterday": 56
+     "since_yesterday": 58
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1129,10 +1129,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41273,
+     "views": 41277,
      "likes": 776,
      "comments": 7,
-     "since_yesterday": 244
+     "since_yesterday": 248
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1309,20 +1309,20 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20801,
+     "views": 20803,
      "likes": 492,
      "comments": 0,
-     "since_yesterday": 93
+     "since_yesterday": 95
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:13:40Z",
      "url": "https://www.instagram.com/reel/DhPKwP2B69-/",
-     "views": 2542,
+     "views": 2543,
      "likes": 59,
      "comments": 1,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "bro's wheat was done and mine was still grass 💀",
@@ -1389,10 +1389,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 42321,
+     "views": 42326,
      "likes": 559,
      "comments": 0,
-     "since_yesterday": 43
+     "since_yesterday": 48
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1529,7 +1529,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 174,
-   "updated": "2026-12-31T12:54:05Z",
+   "updated": "2026-12-31T13:04:06Z",
    "failing": false,
    "videos": [
     {
@@ -1537,7 +1537,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 199,
+     "views": 202,
      "likes": 1,
      "comments": 0,
      "since_yesterday": null
@@ -1547,20 +1547,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4741,
-     "likes": 39,
+     "views": 4815,
+     "likes": 40,
      "comments": 0,
-     "since_yesterday": 4565
+     "since_yesterday": 4639
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:53:40Z",
      "url": "https://www.facebook.com/reel/2436038593832396/",
-     "views": 4890,
+     "views": 4892,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 76
+     "since_yesterday": 78
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1577,10 +1577,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7191,
+     "views": 7192,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 16
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1627,30 +1627,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 5352,
+     "views": 5353,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 17
+     "since_yesterday": 18
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 39616,
+     "views": 39626,
      "likes": 366,
      "comments": 5,
-     "since_yesterday": 537
+     "since_yesterday": 547
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5790,
+     "views": 5791,
      "likes": 67,
      "comments": 5,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1727,10 +1727,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11957,
+     "views": 11959,
      "likes": 328,
      "comments": 2,
-     "since_yesterday": 11
+     "since_yesterday": 13
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -2305,19 +2305,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 583608,
+    "views": 584317,
     "followers": 371
    },
    "tiktok": {
-    "views": 58062,
+    "views": 58076,
     "followers": 17
    },
    "instagram": {
-    "views": 330782,
+    "views": 330900,
     "followers": 43
    },
    "facebook": {
-    "views": 272355,
+    "views": 272449,
     "followers": 174
    }
   }
@@ -7978,29 +7978,6 @@
    "facebook": [
     230935,
     2919,
-    157
-   ]
-  },
-  {
-   "t": "2026-12-29T12:59:31Z",
-   "youtube": [
-    484326,
-    7998,
-    310
-   ],
-   "tiktok": [
-    44938,
-    1507,
-    16
-   ],
-   "instagram": [
-    311613,
-    6131,
-    43
-   ],
-   "facebook": [
-    231900,
-    2926,
     157
    ]
   },
@@ -14579,6 +14556,29 @@
    "facebook": [
     272355,
     3294,
+    174
+   ]
+  },
+  {
+   "t": "2026-12-31T13:04:06Z",
+   "youtube": [
+    584317,
+    9465,
+    371
+   ],
+   "tiktok": [
+    58076,
+    1966,
+    17
+   ],
+   "instagram": [
+    330900,
+    6420,
+    43
+   ],
+   "facebook": [
+    272449,
+    3295,
     174
    ]
   }
