@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 25 test pictures",
+  "since": 1798748888,
+  "until": 1798749968
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "mannequin test",
   "until": 1798749174
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 25 test pictures",
-   "minutes": 18.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 3,
-  "peak": 3,
+  "busy": 7,
+  "peak": 7,
   "mem": 0.7,
   "total": 6.0,
   "since": 1798748814
  },
- "checked": 1798748884
+ "checked": 1798748888
 }
