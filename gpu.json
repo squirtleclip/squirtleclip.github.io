@@ -10,13 +10,19 @@
   "what": "short 22 shot p10",
   "until": 1798750811
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 25 test pictures",
+   "minutes": 8.0
+  }
+ ],
  "use": {
-  "busy": 2,
-  "peak": 2,
-  "mem": 0.4,
+  "busy": 77,
+  "peak": 77,
+  "mem": 2.7,
   "total": 6.0,
-  "since": 1798749161
+  "since": 1798749191
  },
- "checked": 1798749191
+ "checked": 1798749281
 }
