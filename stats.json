@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2026-12-31T04:00:44Z",
+ "checked": "2026-12-31T04:10:44Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 354,
-   "updated": "2026-12-31T04:00:44Z",
+   "updated": "2026-12-31T04:10:44Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 8299,
+     "views": 8589,
      "likes": 93,
      "comments": 0,
      "since_yesterday": null
@@ -493,7 +493,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 17,
-   "updated": "2026-12-31T04:00:44Z",
+   "updated": "2026-12-31T04:10:44Z",
    "failing": false,
    "videos": [
     {
@@ -501,7 +501,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725173366776237325",
-     "views": 577,
+     "views": 581,
      "likes": 19,
      "comments": 0,
      "since_yesterday": null
@@ -511,20 +511,20 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 3978,
-     "likes": 105,
+     "views": 3979,
+     "likes": 106,
      "comments": 1,
-     "since_yesterday": 3561
+     "since_yesterday": 3562
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 684,
-     "likes": 22,
+     "views": 688,
+     "likes": 23,
      "comments": 0,
-     "since_yesterday": 231
+     "since_yesterday": 235
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -571,20 +571,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 1467,
+     "views": 1468,
      "likes": 43,
      "comments": 1,
-     "since_yesterday": 506
+     "since_yesterday": 507
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know not the mansion, ",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 20040,
+     "views": 20047,
      "likes": 830,
      "comments": 6,
-     "since_yesterday": 1654
+     "since_yesterday": 1661
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -981,7 +981,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 43,
-   "updated": "2026-12-31T04:00:44Z",
+   "updated": "2026-12-31T04:10:44Z",
    "failing": false,
    "videos": [
     {
@@ -989,7 +989,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:55:50Z",
      "url": "https://www.instagram.com/reel/DhlWEvWhtC9/",
-     "views": 3182,
+     "views": 3191,
      "likes": 30,
      "comments": 0,
      "since_yesterday": null
@@ -1069,20 +1069,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41002,
+     "views": 41008,
      "likes": 774,
      "comments": 7,
-     "since_yesterday": 597
+     "since_yesterday": 603
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 22136,
+     "views": 22138,
      "likes": 530,
      "comments": 6,
-     "since_yesterday": 69
+     "since_yesterday": 71
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1329,10 +1329,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 42272,
+     "views": 42273,
      "likes": 557,
      "comments": 0,
-     "since_yesterday": 121
+     "since_yesterday": 122
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1429,10 +1429,10 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2446,
+     "views": 2447,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "Never throw snowballs at the Warden ❄️",
@@ -1469,7 +1469,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 171,
-   "updated": "2026-12-31T04:00:44Z",
+   "updated": "2026-12-31T04:10:44Z",
    "failing": false,
    "videos": [
     {
@@ -1477,7 +1477,7 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:53:40Z",
      "url": "https://www.facebook.com/reel/2436038593832396/",
-     "views": 4803,
+     "views": 4807,
      "likes": 41,
      "comments": 0,
      "since_yesterday": null
@@ -1497,10 +1497,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7172,
+     "views": 7176,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 1073
+     "since_yesterday": 1077
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1537,30 +1537,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10781,
+     "views": 10782,
      "likes": 191,
      "comments": 3,
-     "since_yesterday": 211
+     "since_yesterday": 212
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:57:28Z",
      "url": "https://www.facebook.com/reel/1164855556474209/",
-     "views": 5331,
+     "views": 5332,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 46
+     "since_yesterday": 47
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 38985,
+     "views": 39002,
      "likes": 359,
      "comments": 5,
-     "since_yesterday": 2476
+     "since_yesterday": 2493
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1597,10 +1597,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5065,
+     "views": 5066,
      "likes": 76,
      "comments": 3,
-     "since_yesterday": 42
+     "since_yesterday": 43
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -1667,10 +1667,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 5043,
+     "views": 5044,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 17
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -2206,19 +2206,19 @@
   {
    "date": "2026-12-30",
    "youtube": {
-    "views": 558390,
+    "views": 558680,
     "followers": 354
    },
    "tiktok": {
-    "views": 57005,
+    "views": 57022,
     "followers": 17
    },
    "instagram": {
-    "views": 325660,
+    "views": 325679,
     "followers": 43
    },
    "facebook": {
-    "views": 266444,
+    "views": 266473,
     "followers": 171
    }
   }
@@ -14272,6 +14272,29 @@
    ],
    "facebook": [
     266444,
+    3248,
+    171
+   ]
+  },
+  {
+   "t": "2026-12-31T04:10:44Z",
+   "youtube": [
+    558680,
+    9195,
+    354
+   ],
+   "tiktok": [
+    57022,
+    1927,
+    17
+   ],
+   "instagram": [
+    325679,
+    6359,
+    43
+   ],
+   "facebook": [
+    266473,
     3248,
     171
    ]
