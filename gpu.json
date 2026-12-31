@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "record highland TNT and export",
-   "minutes": 10.0
-  }
- ],
- "use": {
-  "busy": 66,
-  "peak": 100,
-  "mem": 2.0,
-  "total": 6.0,
-  "since": 1798734830
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "record highland TNT and export",
+  "since": 1798735132,
+  "until": 1798735732
  },
- "checked": 1798735116
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 2,
+  "peak": 3,
+  "mem": 0.3,
+  "total": 6.0,
+  "since": 1798735116
+ },
+ "checked": 1798735132
 }
