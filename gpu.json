@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "armor previews (alone)",
-  "since": 1798749712,
-  "until": 1798750912
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 22 shot l12",
@@ -20,9 +15,9 @@
  "use": {
   "busy": 96,
   "peak": 96,
-  "mem": 3.1,
+  "mem": 2.4,
   "total": 6.0,
-  "since": 1798750079
+  "since": 1798750242
  },
- "checked": 1798750242
+ "checked": 1798750331
 }
