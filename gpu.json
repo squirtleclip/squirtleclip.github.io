@@ -5,20 +5,18 @@
   "since": 1798755054,
   "until": 1798756734
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 12 stills round 3 (5 shots)",
-   "minutes": 8.0
-  }
- ],
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 12 stills round 3 (5 shots)",
+  "until": 1798755924
+ },
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 3.1,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798755162
+  "since": 1798755437
  },
- "checked": 1798755437
+ "checked": 1798755444
 }
