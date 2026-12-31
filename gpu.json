@@ -10,13 +10,19 @@
   "what": "armor previews 4 (ring)",
   "until": 1798757257
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Now You Have",
+   "what": "Short 12 full size (186 parts left)",
+   "minutes": 30.0
+  }
+ ],
  "use": {
-  "busy": 97,
-  "peak": 97,
-  "mem": 2.6,
+  "busy": 99,
+  "peak": 99,
+  "mem": 3.2,
   "total": 6.0,
-  "since": 1798755739
+  "since": 1798755761
  },
- "checked": 1798755761
+ "checked": 1798755881
 }
