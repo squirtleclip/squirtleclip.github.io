@@ -5,14 +5,18 @@
   "since": 1798702745,
   "until": 1798704425
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "loudest export col+hl",
+  "until": 1798705268
+ },
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 4.1,
+  "busy": 94,
+  "peak": 94,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798703441
+  "since": 1798703752
  },
- "checked": 1798703752
+ "checked": 1798703769
 }
