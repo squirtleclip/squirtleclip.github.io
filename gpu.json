@@ -10,13 +10,19 @@
   "what": "mannequin test",
   "until": 1798749174
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "short 22 shot r3",
+   "minutes": 6.0
+  }
+ ],
  "use": {
-  "busy": 7,
-  "peak": 7,
-  "mem": 0.7,
+  "busy": 38,
+  "peak": 38,
+  "mem": 1.3,
   "total": 6.0,
-  "since": 1798748814
+  "since": 1798748888
  },
- "checked": 1798748888
+ "checked": 1798748922
 }
