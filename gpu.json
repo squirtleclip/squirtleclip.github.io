@@ -5,14 +5,18 @@
   "since": 1798699374,
   "until": 1798701054
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "loudest tnt cams preview",
+  "until": 1798701099
+ },
  "queue": [],
  "use": {
-  "busy": 96,
-  "peak": 96,
-  "mem": 2.7,
+  "busy": 94,
+  "peak": 94,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798700441
+  "since": 1798700490
  },
- "checked": 1798700490
+ "checked": 1798700499
 }
