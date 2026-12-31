@@ -5,20 +5,18 @@
   "since": 1798749712,
   "until": 1798750912
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 25 test picture",
-   "minutes": 5.0
-  }
- ],
- "use": {
-  "busy": 49,
-  "peak": 95,
-  "mem": 1.9,
-  "total": 6.0,
-  "since": 1798749762
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 25 test picture",
+  "until": 1798750322
  },
- "checked": 1798750007
+ "queue": [],
+ "use": {
+  "busy": 12,
+  "peak": 12,
+  "mem": 1.0,
+  "total": 6.0,
+  "since": 1798750007
+ },
+ "checked": 1798750023
 }
