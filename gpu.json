@@ -10,13 +10,19 @@
   "what": "loudest previews 2",
   "until": 1798702067
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Lantern Legends",
+   "what": "Short 24 full pictures",
+   "minutes": 28.0
+  }
+ ],
  "use": {
-  "busy": 5,
-  "peak": 5,
-  "mem": 1.6,
+  "busy": 80,
+  "peak": 80,
+  "mem": 5.2,
   "total": 6.0,
-  "since": 1798700961
+  "since": 1798700980
  },
- "checked": 1798700980
+ "checked": 1798701041
 }
