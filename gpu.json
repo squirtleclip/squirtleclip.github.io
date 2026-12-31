@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 12 test stills round 2",
+  "since": 1798753323,
+  "until": 1798754823
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "Short 25 full pictures",
@@ -7,22 +12,17 @@
  },
  "queue": [
   {
-   "who": "Now You Have",
-   "what": "Short 12 test stills round 2",
-   "minutes": 25.0
-  },
-  {
    "who": "Squirtle Clips",
    "what": "armor previews 3",
    "minutes": 25.0
   }
  ],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.8,
+  "busy": 98,
+  "peak": 98,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798753121
+  "since": 1798753316
  },
- "checked": 1798753316
+ "checked": 1798753323
 }
