@@ -5,11 +5,7 @@
   "since": 1798816547,
   "until": 1798817747
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "26 wolf design fix pictures",
-  "until": 1798817752
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 45,
-  "peak": 75,
-  "mem": 3.8,
+  "busy": 43,
+  "peak": 81,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798816819
+  "since": 1798816912
  },
- "checked": 1798816912
+ "checked": 1798816983
 }
