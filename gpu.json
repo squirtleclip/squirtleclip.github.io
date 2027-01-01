@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal: mega hall + prop fixes",
-  "since": 1798823239,
-  "until": 1798825039
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 84,
-  "peak": 88,
-  "mem": 2.1,
+  "busy": 68,
+  "peak": 97,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798823239
+  "since": 1798823561
  },
- "checked": 1798823561
+ "checked": 1798823926
 }
