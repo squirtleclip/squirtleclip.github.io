@@ -1,18 +1,18 @@
 {
  "holder": {
-  "who": "Lantern Legends",
-  "what": "25 tower test pictures",
-  "since": 1798815646,
-  "until": 1798816246
+  "who": "Now You Have",
+  "what": "Short 12 arm/glove fix stills",
+  "since": 1798815849,
+  "until": 1798816449
  },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 30,
-  "peak": 30,
-  "mem": 2.3,
+  "busy": 24,
+  "peak": 32,
+  "mem": 2.0,
   "total": 6.0,
   "since": 1798815521
  },
- "checked": 1798815647
+ "checked": 1798815850
 }
