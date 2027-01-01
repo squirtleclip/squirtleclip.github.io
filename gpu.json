@@ -12,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 20,
-  "peak": 20,
-  "mem": 1.4,
+  "busy": 12,
+  "peak": 16,
+  "mem": 1.7,
   "total": 6.0,
   "since": 1798781469
  },
- "checked": 1798781565
+ "checked": 1798781681
 }
