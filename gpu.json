@@ -10,13 +10,19 @@
   "what": "Short 13 full size (245 parts left)",
   "until": 1798848270
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "liminal hallway v8 check",
+   "minutes": 5.0
+  }
+ ],
  "use": {
-  "busy": 0,
-  "peak": 0,
-  "mem": 0.6,
+  "busy": 84,
+  "peak": 96,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798847397
+  "since": 1798847430
  },
- "checked": 1798847430
+ "checked": 1798847681
 }
