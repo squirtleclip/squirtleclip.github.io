@@ -5,14 +5,18 @@
   "since": 1798817880,
   "until": 1798819680
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "26 wolf design narrow",
+  "until": 1798818633
+ },
  "queue": [],
  "use": {
-  "busy": 20,
-  "peak": 20,
-  "mem": 2.2,
+  "busy": 22,
+  "peak": 22,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798817874
+  "since": 1798817880
  },
- "checked": 1798817880
+ "checked": 1798817914
 }
