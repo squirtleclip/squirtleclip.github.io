@@ -5,18 +5,14 @@
   "since": 1798816547,
   "until": 1798817747
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "road v3 export",
-  "until": 1798818418
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 12,
-  "peak": 12,
-  "mem": 0.5,
+  "busy": 100,
+  "peak": 100,
+  "mem": 3.7,
   "total": 6.0,
-  "since": 1798816601
+  "since": 1798816619
  },
- "checked": 1798816619
+ "checked": 1798816672
 }
