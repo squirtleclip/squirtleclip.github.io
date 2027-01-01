@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "peek test full render",
-  "since": 1798813926,
-  "until": 1798815726
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 10,
-  "peak": 10,
-  "mem": 1.7,
+  "busy": 42,
+  "peak": 81,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798813909
+  "since": 1798813926
  },
- "checked": 1798813926
+ "checked": 1798814043
 }
