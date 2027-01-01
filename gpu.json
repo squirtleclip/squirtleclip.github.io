@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal v4 hills full",
+  "since": 1798832600,
+  "until": 1798833320
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 fixes chunk 2",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.4,
+  "busy": 92,
+  "peak": 99,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798832504
+  "since": 1798832561
  },
- "checked": 1798832561
+ "checked": 1798832600
 }
