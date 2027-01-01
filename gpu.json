@@ -1,17 +1,16 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 12 glove test",
+  "since": 1798831063,
+  "until": 1798831663
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "26 render chunk 1",
   "until": 1798831481
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 12 glove test",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
@@ -19,5 +18,5 @@
   "total": 6.0,
   "since": 1798831001
  },
- "checked": 1798831060
+ "checked": 1798831063
 }
