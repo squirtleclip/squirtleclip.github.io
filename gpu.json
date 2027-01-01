@@ -5,18 +5,14 @@
   "since": 1798782533,
   "until": 1798784333
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "liminal suburb rd24",
-  "until": 1798785144
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
+  "busy": 97,
   "peak": 100,
-  "mem": 2.8,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798783303
+  "since": 1798783344
  },
- "checked": 1798783344
+ "checked": 1798783413
 }
