@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "shot check bed",
+  "since": 1798821120,
+  "until": 1798821720
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "26 wolf shot tests 2",
@@ -9,9 +14,9 @@
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.0,
+  "mem": 4.2,
   "total": 6.0,
-  "since": 1798821107
+  "since": 1798821120
  },
- "checked": 1798821120
+ "checked": 1798821161
 }
