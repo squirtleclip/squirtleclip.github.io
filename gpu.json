@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "25 tower test pictures",
+  "since": 1798815646,
+  "until": 1798816246
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 65,
-  "peak": 88,
-  "mem": 2.8,
+  "busy": 30,
+  "peak": 30,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798815202
+  "since": 1798815521
  },
- "checked": 1798815521
+ "checked": 1798815647
 }
