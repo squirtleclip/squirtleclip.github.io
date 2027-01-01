@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-01T20:52:53Z",
+ "checked": "2027-01-01T21:02:53Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 388,
-   "updated": "2027-01-01T20:52:53Z",
+   "updated": "2027-01-01T21:02:53Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 6151,
+     "views": 6288,
      "likes": 134,
      "comments": 0,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 10975,
-     "likes": 101,
+     "views": 11105,
+     "likes": 102,
      "comments": 1,
-     "since_yesterday": 9463
+     "since_yesterday": 9593
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 26847,
+     "views": 26866,
      "likes": 282,
      "comments": 2,
-     "since_yesterday": 3272
+     "since_yesterday": 3291
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -93,10 +93,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 23375,
+     "views": 23393,
      "likes": 374,
      "comments": 9,
-     "since_yesterday": 928
+     "since_yesterday": 946
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -123,10 +123,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 4569,
+     "views": 4571,
      "likes": 108,
      "comments": 4,
-     "since_yesterday": 61
+     "since_yesterday": 63
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
@@ -153,10 +153,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 29079,
+     "views": 29080,
      "likes": 654,
      "comments": 4,
-     "since_yesterday": 47
+     "since_yesterday": 48
     },
     {
      "title": "Which Mob Will Most Players Never See?",
@@ -183,10 +183,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12871,
+     "views": 12873,
      "likes": 232,
      "comments": 2,
-     "since_yesterday": 7
+     "since_yesterday": 9
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -203,20 +203,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T23:41:13Z",
      "url": "https://youtube.com/shorts/TRIL0ZJwFNQ",
-     "views": 26083,
+     "views": 26082,
      "likes": 472,
      "comments": 7,
-     "since_yesterday": 5
+     "since_yesterday": 4
     },
     {
      "title": "What Survives One Hit From a Warden?",
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:25Z",
      "url": "https://youtube.com/shorts/_7RfowlAFrc",
-     "views": 25912,
+     "views": 25914,
      "likes": 649,
      "comments": 4,
-     "since_yesterday": 16
+     "since_yesterday": 18
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -243,10 +243,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:13:51Z",
      "url": "https://youtube.com/shorts/dYkB8jEvQ18",
-     "views": 4728,
+     "views": 4729,
      "likes": 142,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -403,10 +403,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T03:45:04Z",
      "url": "https://youtube.com/shorts/q73l9kOLPF0",
-     "views": 1475,
+     "views": 1476,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -553,7 +553,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-01T20:52:53Z",
+   "updated": "2027-01-01T21:02:53Z",
    "failing": false,
    "videos": [
     {
@@ -561,7 +561,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:18:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725858918764711182",
-     "views": 320,
+     "views": 322,
      "likes": 21,
      "comments": 0,
      "since_yesterday": null
@@ -601,10 +601,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 4279,
+     "views": 4281,
      "likes": 169,
      "comments": 3,
-     "since_yesterday": 262
+     "since_yesterday": 264
     },
     {
      "title": "The Warden came second. Which mob did you pick?",
@@ -621,10 +621,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725173366776237325",
-     "views": 677,
+     "views": 678,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 12
     },
     {
      "title": "The piglin gets 15 seconds. The snow golem barely gets 1. Which mob should I move next?",
@@ -701,10 +701,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 22039,
+     "views": 22044,
      "likes": 907,
      "comments": 7,
-     "since_yesterday": 1279
+     "since_yesterday": 1284
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -901,10 +901,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T01:03:25Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721927700683738382",
-     "views": 374,
+     "views": 375,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "bro brought a wither to my obsidian vault... Obsidian, ancient debris, even netherite. One",
@@ -1081,10 +1081,10 @@
      "posted": "2026-12-17",
      "posted_at": "2026-12-18T02:24:21Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7720464207568784670",
-     "views": 792,
+     "views": 793,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -1101,7 +1101,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-01T20:52:53Z",
+   "updated": "2027-01-01T21:02:53Z",
    "failing": false,
    "videos": [
     {
@@ -1109,10 +1109,10 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:41:50Z",
      "url": "https://www.instagram.com/reel/Dho95nIh2lo/",
-     "views": 2652,
+     "views": 2653,
      "likes": 39,
      "comments": 1,
-     "since_yesterday": 2642
+     "since_yesterday": 2643
     },
     {
      "title": "Every Minecraft sound has a limit. Except one. Which one scares you most?",
@@ -1209,20 +1209,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6837,
+     "views": 6839,
      "likes": 294,
      "comments": 3,
-     "since_yesterday": 123
+     "since_yesterday": 125
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:50:11Z",
      "url": "https://www.instagram.com/reel/DhfwXgyBlgr/",
-     "views": 2841,
+     "views": 2842,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 29
+     "since_yesterday": 30
     },
     {
      "title": "someone spent 150 hours just to die 💀",
@@ -1239,10 +1239,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 42072,
+     "views": 42074,
      "likes": 791,
      "comments": 7,
-     "since_yesterday": 389
+     "since_yesterday": 391
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1419,10 +1419,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 21076,
+     "views": 21078,
      "likes": 493,
      "comments": 0,
-     "since_yesterday": 183
+     "since_yesterday": 185
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1609,7 +1609,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-01T20:52:53Z",
+   "updated": "2027-01-01T21:02:53Z",
    "failing": false,
    "videos": [
     {
@@ -1617,8 +1617,8 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:16:22Z",
      "url": "https://www.facebook.com/reel/3048492998845279/",
-     "views": 3582,
-     "likes": 38,
+     "views": 3634,
+     "likes": 39,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1647,10 +1647,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 5037,
+     "views": 5040,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 1420
+     "since_yesterday": 1423
     },
     {
      "title": "One item is in only 1 out of 92 chests, and it's not the enchanted golden apple. What's th",
@@ -1757,10 +1757,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 42408,
+     "views": 42410,
      "likes": 400,
      "comments": 5,
-     "since_yesterday": 1042
+     "since_yesterday": 1044
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1787,10 +1787,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5262,
+     "views": 5264,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 25
+     "since_yesterday": 27
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1847,10 +1847,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:01:17Z",
      "url": "https://www.facebook.com/reel/1187983823686476/",
-     "views": 11976,
+     "views": 11977,
      "likes": 327,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -2404,19 +2404,19 @@
   {
    "date": "2027-01-01",
    "youtube": {
-    "views": 633470,
+    "views": 633782,
     "followers": 388
    },
    "tiktok": {
-    "views": 66762,
+    "views": 66774,
     "followers": 19
    },
    "instagram": {
-    "views": 308058,
+    "views": 308066,
     "followers": 45
    },
    "facebook": {
-    "views": 283491,
+    "views": 283551,
     "followers": 185
    }
   }
@@ -8813,29 +8813,6 @@
    "facebook": [
     261156,
     3202,
-    171
-   ]
-  },
-  {
-   "t": "2026-12-30T20:59:34Z",
-   "youtube": [
-    549677,
-    9115,
-    354
-   ],
-   "tiktok": [
-    55686,
-    1895,
-    17
-   ],
-   "instagram": [
-    324623,
-    6351,
-    44
-   ],
-   "facebook": [
-    261827,
-    3210,
     171
    ]
   },
@@ -15414,6 +15391,29 @@
    "facebook": [
     283491,
     3478,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-01T21:02:53Z",
+   "youtube": [
+    633782,
+    9901,
+    388
+   ],
+   "tiktok": [
+    66774,
+    2323,
+    19
+   ],
+   "instagram": [
+    308066,
+    6231,
+    45
+   ],
+   "facebook": [
+    283551,
+    3479,
     185
    ]
   }
