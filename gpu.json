@@ -5,11 +5,7 @@
   "since": 1798829432,
   "until": 1798830632
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "26 wolf re-test s19 e",
-  "until": 1798830484
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 8,
-  "peak": 8,
-  "mem": 0.8,
+  "busy": 6,
+  "peak": 6,
+  "mem": 1.7,
   "total": 6.0,
-  "since": 1798829984
+  "since": 1798830004
  },
- "checked": 1798830004
+ "checked": 1798830027
 }
