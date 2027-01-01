@@ -10,13 +10,19 @@
   "what": "25 draft 2 chunk 2",
   "until": 1798825784
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "liminal relit test 2",
+   "minutes": 8.0
+  }
+ ],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.2,
+  "busy": 88,
+  "peak": 88,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798825302
+  "since": 1798825340
  },
- "checked": 1798825340
+ "checked": 1798825362
 }
