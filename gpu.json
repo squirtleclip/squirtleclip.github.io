@@ -5,20 +5,18 @@
   "since": 1798819954,
   "until": 1798821494
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "shot check party",
-   "minutes": 10.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "shot check party",
+  "until": 1798821469
+ },
+ "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
+  "busy": 98,
+  "peak": 98,
   "mem": 3.9,
   "total": 6.0,
-  "since": 1798820681
+  "since": 1798820707
  },
- "checked": 1798820707
+ "checked": 1798820870
 }
