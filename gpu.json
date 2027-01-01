@@ -5,7 +5,11 @@
   "since": 1798830064,
   "until": 1798831264
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 13 test stills",
+  "until": 1798831274
+ },
  "queue": [
   {
    "who": "Lantern Legends",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 10,
-  "peak": 10,
-  "mem": 0.8,
+  "busy": 74,
+  "peak": 74,
+  "mem": 2.4,
   "total": 6.0,
-  "since": 1798830053
+  "since": 1798830064
  },
- "checked": 1798830064
+ "checked": 1798830074
 }
