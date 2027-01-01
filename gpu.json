@@ -5,11 +5,7 @@
   "since": 1798824190,
   "until": 1798825390
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "25 draft 2 chunk 1",
-  "until": 1798825099
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 100,
+  "busy": 51,
   "peak": 100,
-  "mem": 5.4,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798824522
+  "since": 1798824641
  },
- "checked": 1798824641
+ "checked": 1798824884
 }
