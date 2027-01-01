@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal v4 tests",
+  "since": 1798832203,
+  "until": 1798832683
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 fixes chunk 2",
   "until": 1798833045
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal v4 tests",
-   "minutes": 8.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 79,
-  "peak": 79,
+  "busy": 96,
+  "peak": 96,
   "mem": 2.1,
   "total": 6.0,
-  "since": 1798832145
+  "since": 1798832194
  },
- "checked": 1798832194
+ "checked": 1798832203
 }
