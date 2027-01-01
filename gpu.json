@@ -5,11 +5,7 @@
   "since": 1798829432,
   "until": 1798830632
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "liminal v3 test stills",
-  "until": 1798830244
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 6,
-  "peak": 6,
+  "busy": 2,
+  "peak": 2,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798829584
+  "since": 1798829644
  },
- "checked": 1798829644
+ "checked": 1798829681
 }
