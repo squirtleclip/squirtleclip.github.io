@@ -1,42 +1,62 @@
 {
  "label": "Lantern Legends",
- "checked": "2026-12-29T12:02:57Z",
+ "checked": "2027-01-01T20:32:57Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
-   "followers": 56,
-   "updated": "2026-12-29T12:02:57Z",
+   "followers": 59,
+   "updated": "2027-01-01T20:32:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Play Rock Paper Scissors After Dark",
+     "posted": "2027-01-01",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/HORvfg6jxGw",
+     "views": 947,
+     "likes": 15,
+     "comments": 1,
+     "since_yesterday": null
+    },
+    {
+     "title": "Never Play Two Truths and a Lie at Night",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://youtube.com/shorts/WDXvIuIm8dI",
+     "views": 1128,
+     "likes": 22,
+     "comments": 1,
+     "since_yesterday": 0
+    },
     {
      "title": "Never Lose at I Spy",
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://youtube.com/shorts/SkXdjkARIsI",
-     "views": 804,
+     "views": 1008,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 603
+     "since_yesterday": 0
     },
     {
      "title": "Never Turn Around in Duck Duck Goose",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jC-WTues3ow",
-     "views": 336,
-     "likes": 8,
+     "views": 986,
+     "likes": 15,
      "comments": 0,
-     "since_yesterday": 104
+     "since_yesterday": 0
     },
     {
      "title": "The Whole Town Plays Hide and Seek",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://youtube.com/shorts/cMr5Qzm_u58",
-     "views": 1220,
+     "views": 1221,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 260
+     "since_yesterday": 0
     },
     {
      "title": "Your Shadow Leaves at Sunset",
@@ -53,17 +73,17 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/XKdHy1cOSPU",
-     "views": 1623,
-     "likes": 21,
+     "views": 1661,
+     "likes": 22,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 15
     },
     {
      "title": "One More Turn",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://youtube.com/shorts/8Fleaza3Pvw",
-     "views": 728,
+     "views": 729,
      "likes": 28,
      "comments": 1,
      "since_yesterday": 0
@@ -73,10 +93,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://youtube.com/shorts/l4L9GvE079A",
-     "views": 1559,
+     "views": 1567,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "You Are Here",
@@ -93,7 +113,7 @@
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://youtube.com/shorts/jxkm8ggRFRo",
-     "views": 1275,
+     "views": 1277,
      "likes": 28,
      "comments": 0,
      "since_yesterday": 0
@@ -103,7 +123,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://youtube.com/shorts/Kk1tOReJuxI",
-     "views": 1334,
+     "views": 1335,
      "likes": 20,
      "comments": 0,
      "since_yesterday": 0
@@ -163,7 +183,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://youtube.com/shorts/c9OkFjCPqSY",
-     "views": 1389,
+     "views": 1391,
      "likes": 20,
      "comments": 1,
      "since_yesterday": 0
@@ -213,7 +233,7 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://youtube.com/shorts/MDSNyHFHH1I",
-     "views": 219,
+     "views": 221,
      "likes": 6,
      "comments": 0,
      "since_yesterday": 0
@@ -222,26 +242,46 @@
   },
   "tiktok": {
    "account": "Lantern Legends",
-   "followers": 7,
-   "updated": "2026-12-29T12:02:57Z",
+   "followers": 9,
+   "updated": "2027-01-01T20:32:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Play Rock Paper Scissors After Dark. It only has two fingers. What would you play?",
+     "posted": "2027-01-01",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7725701201991372045",
+     "views": 62,
+     "likes": 2,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Never Play Two Truths and a Lie at Night. Two are true. One is a lie. Would you guess righ",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://www.tiktok.com/@thelanternlegends/video/7724748333406752013",
+     "views": 92,
+     "likes": 4,
+     "comments": 0,
+     "since_yesterday": 6
+    },
     {
      "title": "Never Lose at I Spy. In this town, when the radio says I spy, you'd better find it fast.",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724560509189606686",
-     "views": 73,
+     "views": 76,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724384406885928206",
-     "views": 81,
+     "views": 89,
      "likes": 2,
      "comments": 0,
      "since_yesterday": 0
@@ -251,7 +291,7 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7724154375597198606",
-     "views": 85,
+     "views": 86,
      "likes": 2,
      "comments": 0,
      "since_yesterday": 0
@@ -261,7 +301,7 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723776011011165454",
-     "views": 923,
+     "views": 924,
      "likes": 33,
      "comments": 0,
      "since_yesterday": 0
@@ -281,27 +321,27 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7723617525036027150",
-     "views": 99,
+     "views": 100,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 4118,
-     "likes": 80,
-     "comments": 0,
-     "since_yesterday": 122
+     "views": 5188,
+     "likes": 102,
+     "comments": 1,
+     "since_yesterday": 242
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722593445453270285",
-     "views": 48,
+     "views": 49,
      "likes": 2,
      "comments": 0,
      "since_yesterday": 0
@@ -331,7 +371,7 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722173936615640333",
-     "views": 88,
+     "views": 89,
      "likes": 1,
      "comments": 0,
      "since_yesterday": 0
@@ -351,10 +391,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721895992911744270",
-     "views": 94,
+     "views": 95,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
@@ -381,7 +421,7 @@
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721359458152107278",
-     "views": 204,
+     "views": 205,
      "likes": 11,
      "comments": 0,
      "since_yesterday": 0
@@ -391,7 +431,7 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721209931235380493",
-     "views": 179,
+     "views": 181,
      "likes": 13,
      "comments": 0,
      "since_yesterday": 0
@@ -401,27 +441,27 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721154826612018446",
-     "views": 296,
+     "views": 299,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Never Get Off at a Station That Isn't on the Map. The last train stopped at Maple Hollow. ",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7721090201157782798",
-     "views": 232,
+     "views": 240,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 3
     },
     {
      "title": "Never Say Her Name Three Times... Legend",
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720803684338158862",
-     "views": 207,
+     "views": 214,
      "likes": 22,
      "comments": 0,
      "since_yesterday": 0
@@ -431,7 +471,7 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7720793002599353613",
-     "views": 221,
+     "views": 222,
      "likes": 8,
      "comments": 0,
      "since_yesterday": 0
@@ -440,187 +480,207 @@
   },
   "instagram": {
    "account": "@thelanternlegends",
-   "followers": 28,
-   "updated": "2026-12-29T12:02:57Z",
+   "followers": 32,
+   "updated": "2027-01-01T20:32:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Play Rock Paper Scissors After Dark. It only has two fingers. What would you play?",
+     "posted": "2027-01-01",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhpBEfJymbB/",
+     "views": 2114,
+     "likes": 61,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Never Play Two Truths and a Lie at Night. Two are true. One is a lie. Would you guess righ",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://www.instagram.com/reel/DhiZ4HWy-HK/",
+     "views": 3013,
+     "likes": 86,
+     "comments": 0,
+     "since_yesterday": 15
+    },
     {
      "title": "Never Lose at I Spy. In this town, when the radio says I spy, you'd better find it fast.",
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhhGdUmSuTa/",
-     "views": 2629,
-     "likes": 28,
+     "views": 2662,
+     "likes": 29,
      "comments": 0,
-     "since_yesterday": 192
+     "since_yesterday": 10
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/Dhf4UzuSoc9/",
-     "views": 1921,
+     "views": 1943,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 10
     },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DheSFBpSXj4/",
-     "views": 1724,
-     "likes": 28,
+     "views": 1737,
+     "likes": 30,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 7
     },
     {
      "title": "Your Shadow Leaves at Sunset. In my town, there's only one rule. When your shadow comes ho",
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhbqLxgysjS/",
-     "views": 2521,
-     "likes": 68,
+     "views": 2529,
+     "likes": 69,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 4
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhajujzSk0a/",
-     "views": 3447,
-     "likes": 75,
+     "views": 3460,
+     "likes": 76,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 3
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhZaFDYy470/",
-     "views": 1818,
-     "likes": 93,
+     "views": 1822,
+     "likes": 94,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhVt8kWyyZT/",
-     "views": 3270,
+     "views": 3281,
      "likes": 105,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 9
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhTczyoSvMI/",
-     "views": 511,
+     "views": 514,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "My Neighbors Are Made of Cardboard. All the neighbors on my new street smile and wave. All",
      "posted": "2026-12-23",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhSlbojyE9K/",
-     "views": 2348,
+     "views": 2352,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "Everyone Stopped at Midnight Except Me. I found a watch in the snow on New Year's Eve. I w",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhRKgwzSBI9/",
-     "views": 881,
+     "views": 886,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "The Doll I Won Was Warm. There's a claw machine at the back of our old arcade. It only too",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhQij7nyi3b/",
-     "views": 1774,
+     "views": 1777,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhPE4kcyKfU/",
-     "views": 2350,
+     "views": 2353,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "There's a man in my class photo. Nobody else can see him. And every year, he's one row clo",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOnGIgyl9u/",
-     "views": 2734,
+     "views": 2739,
      "likes": 66,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "I Found a Well Behind My House. Best echo I ever heard.",
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhOITB4y3K4/",
-     "views": 2009,
+     "views": 2014,
      "likes": 62,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhLeG7WSb9A/",
-     "views": 2317,
+     "views": 2322,
      "likes": 74,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "He Asked for Two Blankets. The first night I babysat Milo, his parents left me a list. It ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhK9x08SxaO/",
-     "views": 2522,
+     "views": 2525,
      "likes": 85,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "Don't Let Them In After Dark. Two kids knocked on my door after dark. They only wanted to ",
      "posted": "2026-12-20",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJ2AXBSFvv/",
-     "views": 3059,
+     "views": 3066,
      "likes": 101,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 3
     },
     {
      "title": "He Only Stands There When It Rains. Everyone in town walks past him. One night, Wren stopp",
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJeCW3SbZY/",
-     "views": 2114,
-     "likes": 130,
+     "views": 2115,
+     "likes": 129,
      "comments": 1,
      "since_yesterday": 0
     },
@@ -629,7 +689,7 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhJBnxVS11a/",
-     "views": 1670,
+     "views": 1671,
      "likes": 51,
      "comments": 0,
      "since_yesterday": 0
@@ -639,8 +699,8 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.instagram.com/reel/DhHB8UryEo2/",
-     "views": 1792,
-     "likes": 124,
+     "views": 1795,
+     "likes": 123,
      "comments": 0,
      "since_yesterday": 0
     },
@@ -658,36 +718,56 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 48,
-   "updated": "2026-12-29T12:02:57Z",
+   "followers": 49,
+   "updated": "2027-01-01T20:32:57Z",
    "failing": false,
    "videos": [
+    {
+     "title": "Never Play Rock Paper Scissors After Dark. It only has two fingers. What would you play?",
+     "posted": "2027-01-01",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/3907964832679244/",
+     "views": 462,
+     "likes": 1,
+     "comments": 0,
+     "since_yesterday": null
+    },
+    {
+     "title": "Never Play Two Truths and a Lie at Night. Two are true. One is a lie. Would you guess righ",
+     "posted": "2026-12-29",
+     "posted_at": null,
+     "url": "https://www.facebook.com/reel/4492659937619967/",
+     "views": 321,
+     "likes": 2,
+     "comments": 0,
+     "since_yesterday": 1
+    },
     {
      "title": "Never Lose at I Spy. In this town, when the radio says I spy, you'd better find it fast.",
      "posted": "2026-12-29",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29826032487007551/",
-     "views": 280,
-     "likes": 1,
+     "views": 312,
+     "likes": 4,
      "comments": 0,
-     "since_yesterday": 100
+     "since_yesterday": 0
     },
     {
      "title": "Never Turn Around in Duck Duck Goose. If something taps your head, don't turn around. Woul",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1909771640073136/",
-     "views": 200,
+     "views": 201,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 1
     },
     {
      "title": "The Whole Town Plays Hide and Seek. In my town, everyone plays hide and seek. Nobody says ",
      "posted": "2026-12-28",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1701960741334971/",
-     "views": 322,
+     "views": 325,
      "likes": 2,
      "comments": 0,
      "since_yesterday": 0
@@ -697,20 +777,20 @@
      "posted": "2026-12-27",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2347563266064331/",
-     "views": 1913,
+     "views": 1915,
      "likes": 31,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Would You Rather. In my town, everyone gets a card at night. Whatever you pick comes true.",
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1201,
+     "views": 1212,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 2
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -720,17 +800,17 @@
      "views": 250,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Marco Polo. We had the whole pool to ourselves. So who kept saying \"Polo\"?",
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/29605563365803927/",
-     "views": 2884,
+     "views": 2892,
      "likes": 48,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 3
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -757,8 +837,8 @@
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1782776736151873/",
-     "views": 5899,
-     "likes": 37,
+     "views": 5901,
+     "likes": 35,
      "comments": 0,
      "since_yesterday": 0
     },
@@ -770,14 +850,14 @@
      "views": 5721,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Don't Open Door 24. I found an advent calendar in our attic. The picture on the front is m",
      "posted": "2026-12-22",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/2149172022707414/",
-     "views": 5284,
+     "views": 5285,
      "likes": 28,
      "comments": 0,
      "since_yesterday": 0
@@ -797,10 +877,10 @@
      "posted": "2026-12-21",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1527172786274089/",
-     "views": 6609,
+     "views": 6610,
      "likes": 76,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "My Friend Saw a Man in My Yard. Theo and I say goodnight by walkie-talkie. Tonight, his wi",
@@ -847,7 +927,7 @@
      "posted": "2026-12-19",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/1877303876742548/",
-     "views": 271,
+     "views": 273,
      "likes": 5,
      "comments": 1,
      "since_yesterday": 0
@@ -867,10 +947,10 @@
      "posted": "2026-12-18",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/3579279795582904/",
-     "views": 344,
+     "views": 347,
      "likes": 4,
      "comments": 0,
-     "since_yesterday": 0
+     "since_yesterday": 2
     }
    ]
   }
@@ -1088,20 +1168,77 @@
   {
    "date": "2026-12-29",
    "youtube": {
-    "views": 25586,
-    "followers": 56
+    "views": 27005,
+    "followers": 59
    },
    "tiktok": {
-    "views": 7690,
+    "views": 7984,
     "followers": 7
    },
    "instagram": {
-    "views": 43411,
-    "followers": 28
+    "views": 46394,
+    "followers": 29
    },
    "facebook": {
-    "views": 36703,
+    "views": 37026,
     "followers": 48
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "youtube": {
+    "views": 27594,
+    "followers": 58
+   },
+   "tiktok": {
+    "views": 8246,
+    "followers": 8
+   },
+   "instagram": {
+    "views": 46483,
+    "followers": 30
+   },
+   "facebook": {
+    "views": 37072,
+    "followers": 48
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "youtube": {
+    "views": 27608,
+    "followers": 58
+   },
+   "tiktok": {
+    "views": 8638,
+    "followers": 8
+   },
+   "instagram": {
+    "views": 46496,
+    "followers": 30
+   },
+   "facebook": {
+    "views": 37081,
+    "followers": 48
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "youtube": {
+    "views": 28570,
+    "followers": 59
+   },
+   "tiktok": {
+    "views": 8953,
+    "followers": 9
+   },
+   "instagram": {
+    "views": 48690,
+    "followers": 32
+   },
+   "facebook": {
+    "views": 37552,
+    "followers": 49
    }
   }
  ],
@@ -5592,52 +5729,6 @@
    ]
   },
   {
-   "t": "2026-12-27T12:22:57Z",
-   "youtube": [
-    23123,
-    341,
-    55
-   ],
-   "tiktok": [
-    6063,
-    224,
-    6
-   ],
-   "instagram": [
-    37029,
-    1217,
-    24
-   ],
-   "facebook": [
-    35577,
-    359,
-    47
-   ]
-  },
-  {
-   "t": "2026-12-27T12:42:57Z",
-   "youtube": [
-    23123,
-    341,
-    55
-   ],
-   "tiktok": [
-    6073,
-    224,
-    6
-   ],
-   "instagram": [
-    37032,
-    1217,
-    24
-   ],
-   "facebook": [
-    35605,
-    359,
-    47
-   ]
-  },
-  {
    "t": "2026-12-27T13:02:57Z",
    "youtube": [
     23123,
@@ -5656,52 +5747,6 @@
    ],
    "facebook": [
     35627,
-    361,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T13:22:57Z",
-   "youtube": [
-    23123,
-    341,
-    55
-   ],
-   "tiktok": [
-    6103,
-    224,
-    6
-   ],
-   "instagram": [
-    37036,
-    1217,
-    24
-   ],
-   "facebook": [
-    35643,
-    361,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T13:42:57Z",
-   "youtube": [
-    23132,
-    342,
-    55
-   ],
-   "tiktok": [
-    6117,
-    224,
-    6
-   ],
-   "instagram": [
-    37036,
-    1217,
-    24
-   ],
-   "facebook": [
-    35661,
     361,
     48
    ]
@@ -5730,52 +5775,6 @@
    ]
   },
   {
-   "t": "2026-12-27T14:22:57Z",
-   "youtube": [
-    23133,
-    343,
-    55
-   ],
-   "tiktok": [
-    6150,
-    224,
-    7
-   ],
-   "instagram": [
-    37037,
-    1217,
-    24
-   ],
-   "facebook": [
-    35701,
-    361,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T14:42:57Z",
-   "youtube": [
-    23133,
-    343,
-    55
-   ],
-   "tiktok": [
-    6163,
-    224,
-    7
-   ],
-   "instagram": [
-    37038,
-    1217,
-    24
-   ],
-   "facebook": [
-    35720,
-    361,
-    48
-   ]
-  },
-  {
    "t": "2026-12-27T15:02:57Z",
    "youtube": [
     23126,
@@ -5794,52 +5793,6 @@
    ],
    "facebook": [
     35749,
-    361,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T15:22:57Z",
-   "youtube": [
-    23121,
-    343,
-    55
-   ],
-   "tiktok": [
-    6202,
-    224,
-    7
-   ],
-   "instagram": [
-    37043,
-    1217,
-    24
-   ],
-   "facebook": [
-    35772,
-    361,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T15:42:57Z",
-   "youtube": [
-    23121,
-    343,
-    55
-   ],
-   "tiktok": [
-    6214,
-    224,
-    7
-   ],
-   "instagram": [
-    37043,
-    1217,
-    24
-   ],
-   "facebook": [
-    35785,
     361,
     48
    ]
@@ -5868,52 +5821,6 @@
    ]
   },
   {
-   "t": "2026-12-27T16:22:57Z",
-   "youtube": [
-    23135,
-    344,
-    55
-   ],
-   "tiktok": [
-    6234,
-    224,
-    7
-   ],
-   "instagram": [
-    37043,
-    1217,
-    24
-   ],
-   "facebook": [
-    35802,
-    361,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T16:42:57Z",
-   "youtube": [
-    23135,
-    344,
-    55
-   ],
-   "tiktok": [
-    6245,
-    224,
-    7
-   ],
-   "instagram": [
-    37043,
-    1217,
-    24
-   ],
-   "facebook": [
-    35807,
-    361,
-    48
-   ]
-  },
-  {
    "t": "2026-12-27T17:02:57Z",
    "youtube": [
     23139,
@@ -5937,52 +5844,6 @@
    ]
   },
   {
-   "t": "2026-12-27T17:22:57Z",
-   "youtube": [
-    23139,
-    344,
-    55
-   ],
-   "tiktok": [
-    6257,
-    224,
-    7
-   ],
-   "instagram": [
-    37043,
-    1217,
-    25
-   ],
-   "facebook": [
-    35816,
-    362,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T17:42:57Z",
-   "youtube": [
-    23139,
-    344,
-    55
-   ],
-   "tiktok": [
-    6264,
-    224,
-    7
-   ],
-   "instagram": [
-    37043,
-    1217,
-    25
-   ],
-   "facebook": [
-    35825,
-    362,
-    48
-   ]
-  },
-  {
    "t": "2026-12-27T18:02:57Z",
    "youtube": [
     23141,
@@ -6001,52 +5862,6 @@
    ],
    "facebook": [
     35832,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T18:22:57Z",
-   "youtube": [
-    23141,
-    344,
-    55
-   ],
-   "tiktok": [
-    6281,
-    224,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35839,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T18:42:57Z",
-   "youtube": [
-    23141,
-    344,
-    55
-   ],
-   "tiktok": [
-    6293,
-    225,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35844,
     363,
     48
    ]
@@ -6075,52 +5890,6 @@
    ]
   },
   {
-   "t": "2026-12-27T19:22:57Z",
-   "youtube": [
-    23149,
-    344,
-    55
-   ],
-   "tiktok": [
-    6310,
-    225,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T19:42:57Z",
-   "youtube": [
-    23149,
-    344,
-    55
-   ],
-   "tiktok": [
-    6316,
-    225,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
    "t": "2026-12-27T20:02:57Z",
    "youtube": [
     23150,
@@ -6129,52 +5898,6 @@
    ],
    "tiktok": [
     6328,
-    225,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T20:22:57Z",
-   "youtube": [
-    23161,
-    344,
-    55
-   ],
-   "tiktok": [
-    6336,
-    225,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T20:42:57Z",
-   "youtube": [
-    23161,
-    344,
-    55
-   ],
-   "tiktok": [
-    6344,
     225,
     7
    ],
@@ -6213,52 +5936,6 @@
    ]
   },
   {
-   "t": "2026-12-27T21:22:57Z",
-   "youtube": [
-    23165,
-    344,
-    55
-   ],
-   "tiktok": [
-    6356,
-    226,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T21:42:57Z",
-   "youtube": [
-    23166,
-    344,
-    55
-   ],
-   "tiktok": [
-    6360,
-    226,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
    "t": "2026-12-27T22:02:58Z",
    "youtube": [
     23166,
@@ -6267,52 +5944,6 @@
    ],
    "tiktok": [
     6364,
-    226,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T22:22:58Z",
-   "youtube": [
-    23167,
-    344,
-    55
-   ],
-   "tiktok": [
-    6369,
-    226,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35847,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T22:42:58Z",
-   "youtube": [
-    23167,
-    344,
-    55
-   ],
-   "tiktok": [
-    6377,
     226,
     7
    ],
@@ -6351,52 +5982,6 @@
    ]
   },
   {
-   "t": "2026-12-27T23:22:58Z",
-   "youtube": [
-    23168,
-    344,
-    55
-   ],
-   "tiktok": [
-    6386,
-    226,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35849,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-27T23:42:57Z",
-   "youtube": [
-    23168,
-    344,
-    55
-   ],
-   "tiktok": [
-    6387,
-    226,
-    7
-   ],
-   "instagram": [
-    37044,
-    1217,
-    25
-   ],
-   "facebook": [
-    35849,
-    363,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T00:02:57Z",
    "youtube": [
     23171,
@@ -6415,52 +6000,6 @@
    ],
    "facebook": [
     35850,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T00:22:57Z",
-   "youtube": [
-    23171,
-    344,
-    55
-   ],
-   "tiktok": [
-    6406,
-    226,
-    7
-   ],
-   "instagram": [
-    37045,
-    1217,
-    25
-   ],
-   "facebook": [
-    35852,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T00:42:57Z",
-   "youtube": [
-    23171,
-    344,
-    55
-   ],
-   "tiktok": [
-    6423,
-    226,
-    7
-   ],
-   "instagram": [
-    37045,
-    1217,
-    25
-   ],
-   "facebook": [
-    35854,
     363,
     48
    ]
@@ -6489,52 +6028,6 @@
    ]
   },
   {
-   "t": "2026-12-28T01:22:57Z",
-   "youtube": [
-    23393,
-    349,
-    56
-   ],
-   "tiktok": [
-    6452,
-    226,
-    7
-   ],
-   "instagram": [
-    37050,
-    1217,
-    25
-   ],
-   "facebook": [
-    35857,
-    363,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T01:42:57Z",
-   "youtube": [
-    23670,
-    355,
-    57
-   ],
-   "tiktok": [
-    6472,
-    228,
-    7
-   ],
-   "instagram": [
-    37185,
-    1219,
-    25
-   ],
-   "facebook": [
-    35871,
-    363,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T02:02:57Z",
    "youtube": [
     23842,
@@ -6553,52 +6046,6 @@
    ],
    "facebook": [
     36003,
-    364,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T02:22:58Z",
-   "youtube": [
-    23905,
-    363,
-    57
-   ],
-   "tiktok": [
-    6533,
-    229,
-    7
-   ],
-   "instagram": [
-    37419,
-    1223,
-    25
-   ],
-   "facebook": [
-    36090,
-    364,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T02:42:57Z",
-   "youtube": [
-    23905,
-    362,
-    57
-   ],
-   "tiktok": [
-    6543,
-    229,
-    7
-   ],
-   "instagram": [
-    37508,
-    1225,
-    25
-   ],
-   "facebook": [
-    36105,
     364,
     48
    ]
@@ -6627,52 +6074,6 @@
    ]
   },
   {
-   "t": "2026-12-28T03:22:57Z",
-   "youtube": [
-    23921,
-    363,
-    56
-   ],
-   "tiktok": [
-    6563,
-    229,
-    7
-   ],
-   "instagram": [
-    37692,
-    1235,
-    25
-   ],
-   "facebook": [
-    36115,
-    364,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T03:42:57Z",
-   "youtube": [
-    23991,
-    363,
-    56
-   ],
-   "tiktok": [
-    6572,
-    229,
-    7
-   ],
-   "instagram": [
-    37823,
-    1238,
-    25
-   ],
-   "facebook": [
-    36117,
-    364,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T04:02:57Z",
    "youtube": [
     24121,
@@ -6696,52 +6097,6 @@
    ]
   },
   {
-   "t": "2026-12-28T04:22:57Z",
-   "youtube": [
-    24143,
-    363,
-    56
-   ],
-   "tiktok": [
-    6599,
-    230,
-    7
-   ],
-   "instagram": [
-    38137,
-    1242,
-    25
-   ],
-   "facebook": [
-    36123,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T04:42:57Z",
-   "youtube": [
-    24151,
-    363,
-    56
-   ],
-   "tiktok": [
-    6620,
-    230,
-    7
-   ],
-   "instagram": [
-    38311,
-    1244,
-    25
-   ],
-   "facebook": [
-    36124,
-    365,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T05:02:57Z",
    "youtube": [
     24168,
@@ -6760,52 +6115,6 @@
    ],
    "facebook": [
     36125,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T05:22:57Z",
-   "youtube": [
-    24166,
-    362,
-    56
-   ],
-   "tiktok": [
-    6657,
-    230,
-    7
-   ],
-   "instagram": [
-    38668,
-    1248,
-    25
-   ],
-   "facebook": [
-    36130,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T05:37:57Z",
-   "youtube": [
-    24168,
-    362,
-    56
-   ],
-   "tiktok": [
-    6671,
-    230,
-    7
-   ],
-   "instagram": [
-    38746,
-    1251,
-    25
-   ],
-   "facebook": [
-    36131,
     365,
     48
    ]
@@ -6857,52 +6166,6 @@
    ]
   },
   {
-   "t": "2026-12-28T07:22:57Z",
-   "youtube": [
-    24182,
-    361,
-    55
-   ],
-   "tiktok": [
-    6797,
-    231,
-    7
-   ],
-   "instagram": [
-    38775,
-    1251,
-    25
-   ],
-   "facebook": [
-    36135,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T07:42:57Z",
-   "youtube": [
-    24182,
-    361,
-    55
-   ],
-   "tiktok": [
-    6813,
-    232,
-    7
-   ],
-   "instagram": [
-    38777,
-    1251,
-    25
-   ],
-   "facebook": [
-    36136,
-    365,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T10:22:57Z",
    "youtube": [
     24185,
@@ -6921,29 +6184,6 @@
    ],
    "facebook": [
     36156,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T10:42:57Z",
-   "youtube": [
-    24185,
-    361,
-    55
-   ],
-   "tiktok": [
-    6950,
-    235,
-    7
-   ],
-   "instagram": [
-    38801,
-    1253,
-    25
-   ],
-   "facebook": [
-    36159,
     365,
     48
    ]
@@ -6995,29 +6235,6 @@
    ]
   },
   {
-   "t": "2026-12-28T12:42:57Z",
-   "youtube": [
-    24185,
-    361,
-    55
-   ],
-   "tiktok": [
-    7054,
-    235,
-    7
-   ],
-   "instagram": [
-    38814,
-    1253,
-    25
-   ],
-   "facebook": [
-    36164,
-    365,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T13:02:57Z",
    "youtube": [
     24186,
@@ -7026,29 +6243,6 @@
    ],
    "tiktok": [
     7069,
-    235,
-    7
-   ],
-   "instagram": [
-    38814,
-    1253,
-    25
-   ],
-   "facebook": [
-    36167,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T13:07:57Z",
-   "youtube": [
-    24186,
-    361,
-    55
-   ],
-   "tiktok": [
-    7070,
     235,
     7
    ],
@@ -7087,29 +6281,6 @@
    ]
   },
   {
-   "t": "2026-12-28T14:42:57Z",
-   "youtube": [
-    24186,
-    361,
-    55
-   ],
-   "tiktok": [
-    7140,
-    236,
-    7
-   ],
-   "instagram": [
-    38830,
-    1253,
-    25
-   ],
-   "facebook": [
-    36178,
-    365,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T15:02:57Z",
    "youtube": [
     24186,
@@ -7123,52 +6294,6 @@
    ],
    "instagram": [
     38831,
-    1253,
-    25
-   ],
-   "facebook": [
-    36178,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T15:07:57Z",
-   "youtube": [
-    24186,
-    361,
-    55
-   ],
-   "tiktok": [
-    7164,
-    236,
-    7
-   ],
-   "instagram": [
-    38832,
-    1253,
-    25
-   ],
-   "facebook": [
-    36178,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T15:42:55Z",
-   "youtube": [
-    24186,
-    361,
-    55
-   ],
-   "tiktok": [
-    7175,
-    236,
-    7
-   ],
-   "instagram": [
-    38840,
     1253,
     25
    ],
@@ -7202,52 +6327,6 @@
    ]
   },
   {
-   "t": "2026-12-28T16:22:57Z",
-   "youtube": [
-    24258,
-    362,
-    55
-   ],
-   "tiktok": [
-    7272,
-    238,
-    7
-   ],
-   "instagram": [
-    38853,
-    1253,
-    25
-   ],
-   "facebook": [
-    36184,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T16:42:57Z",
-   "youtube": [
-    24265,
-    362,
-    55
-   ],
-   "tiktok": [
-    7285,
-    238,
-    7
-   ],
-   "instagram": [
-    39015,
-    1255,
-    25
-   ],
-   "facebook": [
-    36192,
-    365,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T17:02:57Z",
    "youtube": [
     24273,
@@ -7266,52 +6345,6 @@
    ],
    "facebook": [
     36195,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T17:22:57Z",
-   "youtube": [
-    24275,
-    362,
-    55
-   ],
-   "tiktok": [
-    7301,
-    238,
-    7
-   ],
-   "instagram": [
-    40139,
-    1263,
-    25
-   ],
-   "facebook": [
-    36198,
-    365,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T17:42:57Z",
-   "youtube": [
-    24285,
-    362,
-    55
-   ],
-   "tiktok": [
-    7305,
-    238,
-    7
-   ],
-   "instagram": [
-    40546,
-    1268,
-    25
-   ],
-   "facebook": [
-    36204,
     365,
     48
    ]
@@ -7340,52 +6373,6 @@
    ]
   },
   {
-   "t": "2026-12-28T18:22:57Z",
-   "youtube": [
-    24300,
-    366,
-    55
-   ],
-   "tiktok": [
-    7315,
-    239,
-    7
-   ],
-   "instagram": [
-    40700,
-    1270,
-    26
-   ],
-   "facebook": [
-    36336,
-    366,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T18:42:57Z",
-   "youtube": [
-    24306,
-    366,
-    55
-   ],
-   "tiktok": [
-    7320,
-    239,
-    7
-   ],
-   "instagram": [
-    40721,
-    1271,
-    26
-   ],
-   "facebook": [
-    36348,
-    366,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T19:02:58Z",
    "youtube": [
     24312,
@@ -7404,52 +6391,6 @@
    ],
    "facebook": [
     36355,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T19:22:58Z",
-   "youtube": [
-    24310,
-    366,
-    55
-   ],
-   "tiktok": [
-    7326,
-    239,
-    7
-   ],
-   "instagram": [
-    40751,
-    1273,
-    26
-   ],
-   "facebook": [
-    36360,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T19:42:58Z",
-   "youtube": [
-    24312,
-    366,
-    55
-   ],
-   "tiktok": [
-    7332,
-    239,
-    7
-   ],
-   "instagram": [
-    40751,
-    1273,
-    26
-   ],
-   "facebook": [
-    36361,
     367,
     48
    ]
@@ -7478,52 +6419,6 @@
    ]
   },
   {
-   "t": "2026-12-28T20:22:58Z",
-   "youtube": [
-    24312,
-    366,
-    55
-   ],
-   "tiktok": [
-    7338,
-    239,
-    7
-   ],
-   "instagram": [
-    40753,
-    1273,
-    26
-   ],
-   "facebook": [
-    36369,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T20:42:57Z",
-   "youtube": [
-    24312,
-    366,
-    55
-   ],
-   "tiktok": [
-    7342,
-    239,
-    7
-   ],
-   "instagram": [
-    40754,
-    1273,
-    26
-   ],
-   "facebook": [
-    36373,
-    367,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T21:02:57Z",
    "youtube": [
     24312,
@@ -7547,52 +6442,6 @@
    ]
   },
   {
-   "t": "2026-12-28T21:22:57Z",
-   "youtube": [
-    24312,
-    366,
-    55
-   ],
-   "tiktok": [
-    7350,
-    239,
-    7
-   ],
-   "instagram": [
-    40755,
-    1273,
-    26
-   ],
-   "facebook": [
-    36379,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T21:42:57Z",
-   "youtube": [
-    24312,
-    366,
-    55
-   ],
-   "tiktok": [
-    7357,
-    239,
-    7
-   ],
-   "instagram": [
-    40755,
-    1273,
-    26
-   ],
-   "facebook": [
-    36390,
-    367,
-    48
-   ]
-  },
-  {
    "t": "2026-12-28T22:02:57Z",
    "youtube": [
     24312,
@@ -7608,52 +6457,6 @@
     40756,
     1273,
     26
-   ],
-   "facebook": [
-    36392,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T22:22:57Z",
-   "youtube": [
-    24383,
-    367,
-    55
-   ],
-   "tiktok": [
-    7362,
-    239,
-    7
-   ],
-   "instagram": [
-    40758,
-    1273,
-    27
-   ],
-   "facebook": [
-    36392,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T22:42:57Z",
-   "youtube": [
-    24388,
-    367,
-    55
-   ],
-   "tiktok": [
-    7368,
-    239,
-    7
-   ],
-   "instagram": [
-    40759,
-    1273,
-    27
    ],
    "facebook": [
     36392,
@@ -7685,52 +6488,6 @@
    ]
   },
   {
-   "t": "2026-12-28T23:22:57Z",
-   "youtube": [
-    24389,
-    367,
-    55
-   ],
-   "tiktok": [
-    7381,
-    239,
-    7
-   ],
-   "instagram": [
-    40759,
-    1273,
-    27
-   ],
-   "facebook": [
-    36394,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-28T23:42:57Z",
-   "youtube": [
-    24389,
-    367,
-    55
-   ],
-   "tiktok": [
-    7386,
-    240,
-    7
-   ],
-   "instagram": [
-    40759,
-    1273,
-    27
-   ],
-   "facebook": [
-    36394,
-    367,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T00:02:57Z",
    "youtube": [
     24389,
@@ -7754,52 +6511,6 @@
    ]
   },
   {
-   "t": "2026-12-29T00:22:58Z",
-   "youtube": [
-    24389,
-    367,
-    55
-   ],
-   "tiktok": [
-    7393,
-    240,
-    7
-   ],
-   "instagram": [
-    40760,
-    1273,
-    27
-   ],
-   "facebook": [
-    36394,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T00:42:57Z",
-   "youtube": [
-    24389,
-    367,
-    55
-   ],
-   "tiktok": [
-    7404,
-    240,
-    7
-   ],
-   "instagram": [
-    40760,
-    1273,
-    27
-   ],
-   "facebook": [
-    36395,
-    367,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T01:02:57Z",
    "youtube": [
     24403,
@@ -7813,52 +6524,6 @@
    ],
    "instagram": [
     40762,
-    1273,
-    27
-   ],
-   "facebook": [
-    36396,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T01:22:57Z",
-   "youtube": [
-    24389,
-    367,
-    55
-   ],
-   "tiktok": [
-    7416,
-    240,
-    7
-   ],
-   "instagram": [
-    40763,
-    1273,
-    27
-   ],
-   "facebook": [
-    36396,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T01:42:57Z",
-   "youtube": [
-    24389,
-    367,
-    55
-   ],
-   "tiktok": [
-    7422,
-    240,
-    7
-   ],
-   "instagram": [
-    40765,
     1273,
     27
    ],
@@ -7892,52 +6557,6 @@
    ]
   },
   {
-   "t": "2026-12-29T02:22:57Z",
-   "youtube": [
-    24410,
-    367,
-    55
-   ],
-   "tiktok": [
-    7436,
-    240,
-    7
-   ],
-   "instagram": [
-    40768,
-    1273,
-    27
-   ],
-   "facebook": [
-    36398,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T02:42:57Z",
-   "youtube": [
-    24415,
-    368,
-    55
-   ],
-   "tiktok": [
-    7445,
-    240,
-    7
-   ],
-   "instagram": [
-    40769,
-    1273,
-    27
-   ],
-   "facebook": [
-    36398,
-    367,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T03:02:58Z",
    "youtube": [
     24419,
@@ -7961,52 +6580,6 @@
    ]
   },
   {
-   "t": "2026-12-29T03:22:57Z",
-   "youtube": [
-    24419,
-    368,
-    55
-   ],
-   "tiktok": [
-    7461,
-    240,
-    7
-   ],
-   "instagram": [
-    40769,
-    1273,
-    27
-   ],
-   "facebook": [
-    36403,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T03:42:57Z",
-   "youtube": [
-    24453,
-    369,
-    55
-   ],
-   "tiktok": [
-    7500,
-    240,
-    7
-   ],
-   "instagram": [
-    40769,
-    1273,
-    27
-   ],
-   "facebook": [
-    36412,
-    367,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T04:02:57Z",
    "youtube": [
     24473,
@@ -8025,52 +6598,6 @@
    ],
    "facebook": [
     36453,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T04:22:57Z",
-   "youtube": [
-    24512,
-    375,
-    55
-   ],
-   "tiktok": [
-    7542,
-    240,
-    7
-   ],
-   "instagram": [
-    42256,
-    1286,
-    27
-   ],
-   "facebook": [
-    36504,
-    367,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T04:42:57Z",
-   "youtube": [
-    24578,
-    377,
-    55
-   ],
-   "tiktok": [
-    7556,
-    240,
-    7
-   ],
-   "instagram": [
-    42906,
-    1293,
-    27
-   ],
-   "facebook": [
-    36558,
     367,
     48
    ]
@@ -8122,29 +6649,6 @@
    ]
   },
   {
-   "t": "2026-12-29T06:42:58Z",
-   "youtube": [
-    25160,
-    383,
-    56
-   ],
-   "tiktok": [
-    7604,
-    241,
-    7
-   ],
-   "instagram": [
-    43391,
-    1301,
-    28
-   ],
-   "facebook": [
-    36634,
-    368,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T07:02:58Z",
    "youtube": [
     25208,
@@ -8191,29 +6695,6 @@
    ]
   },
   {
-   "t": "2026-12-29T09:42:57Z",
-   "youtube": [
-    25510,
-    383,
-    56
-   ],
-   "tiktok": [
-    7649,
-    243,
-    7
-   ],
-   "instagram": [
-    43402,
-    1301,
-    28
-   ],
-   "facebook": [
-    36676,
-    368,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T10:02:57Z",
    "youtube": [
     25568,
@@ -8232,29 +6713,6 @@
    ],
    "facebook": [
     36680,
-    368,
-    48
-   ]
-  },
-  {
-   "t": "2026-12-29T10:07:57Z",
-   "youtube": [
-    25582,
-    383,
-    56
-   ],
-   "tiktok": [
-    7653,
-    243,
-    7
-   ],
-   "instagram": [
-    43404,
-    1301,
-    28
-   ],
-   "facebook": [
-    36681,
     368,
     48
    ]
@@ -8283,29 +6741,6 @@
    ]
   },
   {
-   "t": "2026-12-29T11:42:57Z",
-   "youtube": [
-    25586,
-    384,
-    56
-   ],
-   "tiktok": [
-    7683,
-    243,
-    7
-   ],
-   "instagram": [
-    43411,
-    1301,
-    28
-   ],
-   "facebook": [
-    36701,
-    368,
-    48
-   ]
-  },
-  {
    "t": "2026-12-29T12:02:57Z",
    "youtube": [
     25586,
@@ -8326,6 +6761,3433 @@
     36703,
     368,
     48
+   ]
+  },
+  {
+   "t": "2026-12-29T14:22:57Z",
+   "youtube": [
+    25757,
+    385,
+    56
+   ],
+   "tiktok": [
+    7737,
+    243,
+    7
+   ],
+   "instagram": [
+    43421,
+    1301,
+    28
+   ],
+   "facebook": [
+    36711,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T15:02:57Z",
+   "youtube": [
+    25757,
+    385,
+    56
+   ],
+   "tiktok": [
+    7749,
+    243,
+    7
+   ],
+   "instagram": [
+    43422,
+    1301,
+    28
+   ],
+   "facebook": [
+    36711,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T16:02:57Z",
+   "youtube": [
+    26214,
+    397,
+    57
+   ],
+   "tiktok": [
+    7833,
+    248,
+    7
+   ],
+   "instagram": [
+    43506,
+    1301,
+    28
+   ],
+   "facebook": [
+    36716,
+    368,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T17:02:58Z",
+   "youtube": [
+    26566,
+    406,
+    57
+   ],
+   "tiktok": [
+    7847,
+    249,
+    7
+   ],
+   "instagram": [
+    45623,
+    1364,
+    28
+   ],
+   "facebook": [
+    36935,
+    369,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T18:02:58Z",
+   "youtube": [
+    26625,
+    407,
+    57
+   ],
+   "tiktok": [
+    7859,
+    249,
+    7
+   ],
+   "instagram": [
+    45992,
+    1374,
+    28
+   ],
+   "facebook": [
+    36946,
+    370,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T19:02:58Z",
+   "youtube": [
+    26881,
+    409,
+    57
+   ],
+   "tiktok": [
+    7872,
+    249,
+    7
+   ],
+   "instagram": [
+    46215,
+    1380,
+    29
+   ],
+   "facebook": [
+    36960,
+    370,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T20:02:57Z",
+   "youtube": [
+    26885,
+    409,
+    57
+   ],
+   "tiktok": [
+    7881,
+    249,
+    7
+   ],
+   "instagram": [
+    46251,
+    1381,
+    29
+   ],
+   "facebook": [
+    36967,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T21:02:57Z",
+   "youtube": [
+    26909,
+    410,
+    57
+   ],
+   "tiktok": [
+    7892,
+    249,
+    7
+   ],
+   "instagram": [
+    46295,
+    1382,
+    29
+   ],
+   "facebook": [
+    36981,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T22:02:57Z",
+   "youtube": [
+    26907,
+    410,
+    57
+   ],
+   "tiktok": [
+    7899,
+    249,
+    7
+   ],
+   "instagram": [
+    46316,
+    1382,
+    29
+   ],
+   "facebook": [
+    36995,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-29T23:02:57Z",
+   "youtube": [
+    26931,
+    410,
+    57
+   ],
+   "tiktok": [
+    7909,
+    249,
+    7
+   ],
+   "instagram": [
+    46328,
+    1382,
+    29
+   ],
+   "facebook": [
+    37001,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T00:02:57Z",
+   "youtube": [
+    26932,
+    410,
+    57
+   ],
+   "tiktok": [
+    7921,
+    250,
+    7
+   ],
+   "instagram": [
+    46344,
+    1383,
+    29
+   ],
+   "facebook": [
+    37005,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T01:02:58Z",
+   "youtube": [
+    26967,
+    410,
+    57
+   ],
+   "tiktok": [
+    7934,
+    250,
+    7
+   ],
+   "instagram": [
+    46360,
+    1384,
+    29
+   ],
+   "facebook": [
+    37010,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T02:02:58Z",
+   "youtube": [
+    26983,
+    410,
+    57
+   ],
+   "tiktok": [
+    7946,
+    250,
+    7
+   ],
+   "instagram": [
+    46369,
+    1386,
+    29
+   ],
+   "facebook": [
+    37015,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T03:02:58Z",
+   "youtube": [
+    26983,
+    410,
+    57
+   ],
+   "tiktok": [
+    7956,
+    250,
+    7
+   ],
+   "instagram": [
+    46378,
+    1386,
+    29
+   ],
+   "facebook": [
+    37020,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T04:02:58Z",
+   "youtube": [
+    27003,
+    411,
+    58
+   ],
+   "tiktok": [
+    7975,
+    250,
+    7
+   ],
+   "instagram": [
+    46384,
+    1387,
+    29
+   ],
+   "facebook": [
+    37025,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T05:02:57Z",
+   "youtube": [
+    27008,
+    412,
+    59
+   ],
+   "tiktok": [
+    7989,
+    250,
+    7
+   ],
+   "instagram": [
+    46398,
+    1388,
+    30
+   ],
+   "facebook": [
+    37026,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T06:22:57Z",
+   "youtube": [
+    27018,
+    412,
+    59
+   ],
+   "tiktok": [
+    8008,
+    252,
+    7
+   ],
+   "instagram": [
+    46409,
+    1387,
+    30
+   ],
+   "facebook": [
+    37034,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T07:02:57Z",
+   "youtube": [
+    27068,
+    412,
+    59
+   ],
+   "tiktok": [
+    8018,
+    252,
+    7
+   ],
+   "instagram": [
+    46410,
+    1387,
+    30
+   ],
+   "facebook": [
+    37040,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T08:02:57Z",
+   "youtube": [
+    27068,
+    412,
+    59
+   ],
+   "tiktok": [
+    8026,
+    252,
+    7
+   ],
+   "instagram": [
+    46411,
+    1387,
+    30
+   ],
+   "facebook": [
+    37047,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T09:02:57Z",
+   "youtube": [
+    27227,
+    412,
+    59
+   ],
+   "tiktok": [
+    8039,
+    252,
+    7
+   ],
+   "instagram": [
+    46416,
+    1387,
+    30
+   ],
+   "facebook": [
+    37056,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T10:02:57Z",
+   "youtube": [
+    27227,
+    412,
+    59
+   ],
+   "tiktok": [
+    8047,
+    252,
+    7
+   ],
+   "instagram": [
+    46417,
+    1387,
+    30
+   ],
+   "facebook": [
+    37062,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T11:02:57Z",
+   "youtube": [
+    27227,
+    412,
+    59
+   ],
+   "tiktok": [
+    8062,
+    253,
+    7
+   ],
+   "instagram": [
+    46417,
+    1387,
+    30
+   ],
+   "facebook": [
+    37063,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T12:02:57Z",
+   "youtube": [
+    27406,
+    413,
+    59
+   ],
+   "tiktok": [
+    8074,
+    253,
+    7
+   ],
+   "instagram": [
+    46420,
+    1387,
+    30
+   ],
+   "facebook": [
+    37063,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T13:02:57Z",
+   "youtube": [
+    27432,
+    413,
+    59
+   ],
+   "tiktok": [
+    8087,
+    253,
+    7
+   ],
+   "instagram": [
+    46421,
+    1387,
+    30
+   ],
+   "facebook": [
+    37064,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T14:02:58Z",
+   "youtube": [
+    27431,
+    413,
+    59
+   ],
+   "tiktok": [
+    8101,
+    253,
+    7
+   ],
+   "instagram": [
+    46427,
+    1388,
+    30
+   ],
+   "facebook": [
+    37065,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T15:02:57Z",
+   "youtube": [
+    27432,
+    413,
+    59
+   ],
+   "tiktok": [
+    8116,
+    253,
+    7
+   ],
+   "instagram": [
+    46431,
+    1388,
+    30
+   ],
+   "facebook": [
+    37065,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T16:02:57Z",
+   "youtube": [
+    27552,
+    413,
+    59
+   ],
+   "tiktok": [
+    8131,
+    254,
+    7
+   ],
+   "instagram": [
+    46445,
+    1388,
+    31
+   ],
+   "facebook": [
+    37066,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T17:02:57Z",
+   "youtube": [
+    27552,
+    413,
+    59
+   ],
+   "tiktok": [
+    8151,
+    254,
+    7
+   ],
+   "instagram": [
+    46455,
+    1389,
+    31
+   ],
+   "facebook": [
+    37066,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T18:02:59Z",
+   "youtube": [
+    27552,
+    413,
+    59
+   ],
+   "tiktok": [
+    8156,
+    254,
+    7
+   ],
+   "instagram": [
+    46461,
+    1389,
+    30
+   ],
+   "facebook": [
+    37066,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T19:03:04Z",
+   "youtube": [
+    27576,
+    413,
+    59
+   ],
+   "tiktok": [
+    8167,
+    255,
+    7
+   ],
+   "instagram": [
+    46468,
+    1389,
+    30
+   ],
+   "facebook": [
+    37066,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T20:02:58Z",
+   "youtube": [
+    27573,
+    413,
+    59
+   ],
+   "tiktok": [
+    8172,
+    256,
+    7
+   ],
+   "instagram": [
+    46469,
+    1389,
+    30
+   ],
+   "facebook": [
+    37066,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T20:42:57Z",
+   "youtube": [
+    27576,
+    413,
+    58
+   ],
+   "tiktok": [
+    8177,
+    256,
+    7
+   ],
+   "instagram": [
+    46469,
+    1389,
+    30
+   ],
+   "facebook": [
+    37066,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T21:02:57Z",
+   "youtube": [
+    27576,
+    413,
+    58
+   ],
+   "tiktok": [
+    8178,
+    256,
+    7
+   ],
+   "instagram": [
+    46469,
+    1389,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T21:22:57Z",
+   "youtube": [
+    27584,
+    413,
+    58
+   ],
+   "tiktok": [
+    8179,
+    256,
+    7
+   ],
+   "instagram": [
+    46471,
+    1389,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T21:42:57Z",
+   "youtube": [
+    27579,
+    413,
+    58
+   ],
+   "tiktok": [
+    8180,
+    256,
+    7
+   ],
+   "instagram": [
+    46473,
+    1390,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T22:02:57Z",
+   "youtube": [
+    27579,
+    413,
+    58
+   ],
+   "tiktok": [
+    8184,
+    256,
+    7
+   ],
+   "instagram": [
+    46473,
+    1390,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T22:22:58Z",
+   "youtube": [
+    27580,
+    413,
+    58
+   ],
+   "tiktok": [
+    8185,
+    256,
+    7
+   ],
+   "instagram": [
+    46476,
+    1390,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T22:42:58Z",
+   "youtube": [
+    27579,
+    413,
+    58
+   ],
+   "tiktok": [
+    8191,
+    256,
+    7
+   ],
+   "instagram": [
+    46479,
+    1390,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T23:02:57Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8193,
+    256,
+    7
+   ],
+   "instagram": [
+    46479,
+    1390,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T23:22:58Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8195,
+    257,
+    8
+   ],
+   "instagram": [
+    46479,
+    1390,
+    30
+   ],
+   "facebook": [
+    37067,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-30T23:42:58Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8197,
+    257,
+    8
+   ],
+   "instagram": [
+    46480,
+    1390,
+    30
+   ],
+   "facebook": [
+    37068,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T00:02:57Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8197,
+    257,
+    8
+   ],
+   "instagram": [
+    46480,
+    1390,
+    30
+   ],
+   "facebook": [
+    37069,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T00:22:57Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8199,
+    257,
+    8
+   ],
+   "instagram": [
+    46480,
+    1390,
+    30
+   ],
+   "facebook": [
+    37069,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T00:42:57Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8201,
+    257,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37069,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T01:02:58Z",
+   "youtube": [
+    27585,
+    413,
+    58
+   ],
+   "tiktok": [
+    8201,
+    257,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37070,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T01:22:58Z",
+   "youtube": [
+    27588,
+    413,
+    58
+   ],
+   "tiktok": [
+    8205,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37070,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T01:42:58Z",
+   "youtube": [
+    27591,
+    413,
+    58
+   ],
+   "tiktok": [
+    8205,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37070,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T02:02:58Z",
+   "youtube": [
+    27589,
+    413,
+    58
+   ],
+   "tiktok": [
+    8205,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37071,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T02:22:58Z",
+   "youtube": [
+    27589,
+    413,
+    58
+   ],
+   "tiktok": [
+    8208,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37071,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T02:42:57Z",
+   "youtube": [
+    27591,
+    413,
+    58
+   ],
+   "tiktok": [
+    8210,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37071,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T03:02:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8212,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T03:22:57Z",
+   "youtube": [
+    27591,
+    413,
+    58
+   ],
+   "tiktok": [
+    8221,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T03:42:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8225,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T04:02:57Z",
+   "youtube": [
+    27589,
+    413,
+    58
+   ],
+   "tiktok": [
+    8228,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T04:22:57Z",
+   "youtube": [
+    27592,
+    413,
+    58
+   ],
+   "tiktok": [
+    8233,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T04:42:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8237,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T05:02:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8248,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T05:22:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8258,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T05:42:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8262,
+    258,
+    8
+   ],
+   "instagram": [
+    46483,
+    1390,
+    30
+   ],
+   "facebook": [
+    37072,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T06:02:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8269,
+    258,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37073,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T06:22:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8277,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37073,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T06:27:57Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8279,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37073,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T07:02:58Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8296,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37073,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T07:22:58Z",
+   "youtube": [
+    27594,
+    413,
+    58
+   ],
+   "tiktok": [
+    8302,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37073,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T07:42:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8314,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37074,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T08:02:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8321,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37074,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T08:22:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8330,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37074,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T08:42:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8335,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37074,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T09:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8342,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T09:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8345,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T09:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8346,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T10:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8357,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T10:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8363,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T10:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8375,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T11:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8384,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T11:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8395,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T11:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8401,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T12:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8409,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T12:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8415,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T12:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8425,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T13:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8429,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T13:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8432,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T13:42:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8437,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37075,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T14:02:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8442,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T14:22:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8457,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T14:42:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8464,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T15:02:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8471,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T15:22:58Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8475,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T15:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8478,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T16:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8482,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T16:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8486,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37076,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T16:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8493,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37077,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T17:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8502,
+    259,
+    8
+   ],
+   "instagram": [
+    46486,
+    1390,
+    30
+   ],
+   "facebook": [
+    37078,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T17:22:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8510,
+    259,
+    8
+   ],
+   "instagram": [
+    46487,
+    1390,
+    30
+   ],
+   "facebook": [
+    37078,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T17:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8520,
+    259,
+    8
+   ],
+   "instagram": [
+    46488,
+    1390,
+    30
+   ],
+   "facebook": [
+    37078,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T18:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8526,
+    259,
+    8
+   ],
+   "instagram": [
+    46489,
+    1390,
+    30
+   ],
+   "facebook": [
+    37078,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T18:22:57Z",
+   "youtube": [
+    27598,
+    413,
+    58
+   ],
+   "tiktok": [
+    8532,
+    259,
+    8
+   ],
+   "instagram": [
+    46489,
+    1390,
+    30
+   ],
+   "facebook": [
+    37078,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T18:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8537,
+    259,
+    8
+   ],
+   "instagram": [
+    46489,
+    1390,
+    30
+   ],
+   "facebook": [
+    37078,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T19:02:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8537,
+    259,
+    8
+   ],
+   "instagram": [
+    46491,
+    1390,
+    30
+   ],
+   "facebook": [
+    37079,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T19:22:57Z",
+   "youtube": [
+    27598,
+    413,
+    58
+   ],
+   "tiktok": [
+    8541,
+    259,
+    8
+   ],
+   "instagram": [
+    46491,
+    1390,
+    30
+   ],
+   "facebook": [
+    37079,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T19:42:57Z",
+   "youtube": [
+    27596,
+    413,
+    58
+   ],
+   "tiktok": [
+    8545,
+    259,
+    8
+   ],
+   "instagram": [
+    46491,
+    1390,
+    30
+   ],
+   "facebook": [
+    37079,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T20:02:57Z",
+   "youtube": [
+    27598,
+    413,
+    58
+   ],
+   "tiktok": [
+    8546,
+    259,
+    8
+   ],
+   "instagram": [
+    46491,
+    1389,
+    30
+   ],
+   "facebook": [
+    37079,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T20:22:57Z",
+   "youtube": [
+    27598,
+    413,
+    58
+   ],
+   "tiktok": [
+    8549,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37079,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T20:42:57Z",
+   "youtube": [
+    27598,
+    413,
+    58
+   ],
+   "tiktok": [
+    8553,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37079,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T21:22:57Z",
+   "youtube": [
+    27598,
+    413,
+    58
+   ],
+   "tiktok": [
+    8558,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37080,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T21:42:57Z",
+   "youtube": [
+    27599,
+    413,
+    58
+   ],
+   "tiktok": [
+    8561,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37080,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T22:02:57Z",
+   "youtube": [
+    27599,
+    413,
+    58
+   ],
+   "tiktok": [
+    8565,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37080,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T22:22:57Z",
+   "youtube": [
+    27599,
+    413,
+    58
+   ],
+   "tiktok": [
+    8566,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37080,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T22:42:57Z",
+   "youtube": [
+    27600,
+    413,
+    58
+   ],
+   "tiktok": [
+    8567,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37080,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T23:02:57Z",
+   "youtube": [
+    27600,
+    413,
+    58
+   ],
+   "tiktok": [
+    8568,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T23:22:57Z",
+   "youtube": [
+    27599,
+    413,
+    58
+   ],
+   "tiktok": [
+    8570,
+    259,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2026-12-31T23:42:57Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8575,
+    260,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T00:02:57Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8576,
+    260,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T00:22:58Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8578,
+    260,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T00:42:58Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8580,
+    261,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T01:02:58Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8585,
+    261,
+    8
+   ],
+   "instagram": [
+    46492,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T01:22:58Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8587,
+    261,
+    8
+   ],
+   "instagram": [
+    46494,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T01:42:57Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8589,
+    261,
+    8
+   ],
+   "instagram": [
+    46494,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T02:02:57Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8594,
+    262,
+    8
+   ],
+   "instagram": [
+    46494,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T02:22:57Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8598,
+    262,
+    8
+   ],
+   "instagram": [
+    46494,
+    1389,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T02:42:57Z",
+   "youtube": [
+    27607,
+    413,
+    58
+   ],
+   "tiktok": [
+    8602,
+    263,
+    8
+   ],
+   "instagram": [
+    46496,
+    1390,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T02:57:57Z",
+   "youtube": [
+    27608,
+    413,
+    58
+   ],
+   "tiktok": [
+    8607,
+    263,
+    8
+   ],
+   "instagram": [
+    46496,
+    1390,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T03:37:57Z",
+   "youtube": [
+    27608,
+    413,
+    58
+   ],
+   "tiktok": [
+    8615,
+    263,
+    8
+   ],
+   "instagram": [
+    46496,
+    1390,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T04:32:57Z",
+   "youtube": [
+    27608,
+    413,
+    58
+   ],
+   "tiktok": [
+    8638,
+    263,
+    8
+   ],
+   "instagram": [
+    46496,
+    1390,
+    30
+   ],
+   "facebook": [
+    37081,
+    371,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T11:22:58Z",
+   "youtube": [
+    28547,
+    430,
+    60
+   ],
+   "tiktok": [
+    8848,
+    268,
+    9
+   ],
+   "instagram": [
+    48673,
+    1452,
+    32
+   ],
+   "facebook": [
+    37299,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T11:42:58Z",
+   "youtube": [
+    28547,
+    430,
+    60
+   ],
+   "tiktok": [
+    8853,
+    268,
+    9
+   ],
+   "instagram": [
+    48674,
+    1452,
+    32
+   ],
+   "facebook": [
+    37301,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T12:02:58Z",
+   "youtube": [
+    28547,
+    430,
+    60
+   ],
+   "tiktok": [
+    8860,
+    268,
+    9
+   ],
+   "instagram": [
+    48675,
+    1452,
+    32
+   ],
+   "facebook": [
+    37302,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T12:22:57Z",
+   "youtube": [
+    28550,
+    430,
+    60
+   ],
+   "tiktok": [
+    8865,
+    269,
+    9
+   ],
+   "instagram": [
+    48675,
+    1452,
+    32
+   ],
+   "facebook": [
+    37302,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T12:42:57Z",
+   "youtube": [
+    28556,
+    430,
+    60
+   ],
+   "tiktok": [
+    8879,
+    269,
+    9
+   ],
+   "instagram": [
+    48679,
+    1452,
+    32
+   ],
+   "facebook": [
+    37302,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T13:02:57Z",
+   "youtube": [
+    28556,
+    430,
+    60
+   ],
+   "tiktok": [
+    8885,
+    269,
+    9
+   ],
+   "instagram": [
+    48680,
+    1452,
+    32
+   ],
+   "facebook": [
+    37303,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T13:17:57Z",
+   "youtube": [
+    28556,
+    430,
+    60
+   ],
+   "tiktok": [
+    8888,
+    270,
+    9
+   ],
+   "instagram": [
+    48680,
+    1452,
+    32
+   ],
+   "facebook": [
+    37304,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T15:02:57Z",
+   "youtube": [
+    28553,
+    429,
+    59
+   ],
+   "tiktok": [
+    8910,
+    270,
+    9
+   ],
+   "instagram": [
+    48680,
+    1452,
+    32
+   ],
+   "facebook": [
+    37424,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T15:22:57Z",
+   "youtube": [
+    28559,
+    429,
+    59
+   ],
+   "tiktok": [
+    8915,
+    271,
+    9
+   ],
+   "instagram": [
+    48681,
+    1452,
+    32
+   ],
+   "facebook": [
+    37434,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T15:42:57Z",
+   "youtube": [
+    28559,
+    429,
+    59
+   ],
+   "tiktok": [
+    8918,
+    271,
+    9
+   ],
+   "instagram": [
+    48682,
+    1452,
+    32
+   ],
+   "facebook": [
+    37439,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T16:02:58Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8921,
+    271,
+    9
+   ],
+   "instagram": [
+    48682,
+    1452,
+    32
+   ],
+   "facebook": [
+    37447,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T16:22:58Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8923,
+    271,
+    9
+   ],
+   "instagram": [
+    48682,
+    1452,
+    32
+   ],
+   "facebook": [
+    37464,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T16:42:57Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8926,
+    271,
+    9
+   ],
+   "instagram": [
+    48685,
+    1452,
+    32
+   ],
+   "facebook": [
+    37475,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T17:02:57Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8929,
+    271,
+    9
+   ],
+   "instagram": [
+    48685,
+    1452,
+    32
+   ],
+   "facebook": [
+    37485,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T17:22:57Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8932,
+    271,
+    9
+   ],
+   "instagram": [
+    48685,
+    1452,
+    32
+   ],
+   "facebook": [
+    37493,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T17:42:57Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8933,
+    271,
+    9
+   ],
+   "instagram": [
+    48685,
+    1452,
+    32
+   ],
+   "facebook": [
+    37510,
+    372,
+    48
+   ]
+  },
+  {
+   "t": "2027-01-01T18:02:57Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8934,
+    271,
+    9
+   ],
+   "instagram": [
+    48687,
+    1452,
+    32
+   ],
+   "facebook": [
+    37518,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T18:22:57Z",
+   "youtube": [
+    28563,
+    429,
+    59
+   ],
+   "tiktok": [
+    8936,
+    271,
+    9
+   ],
+   "instagram": [
+    48687,
+    1452,
+    32
+   ],
+   "facebook": [
+    37528,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T18:42:57Z",
+   "youtube": [
+    28570,
+    429,
+    59
+   ],
+   "tiktok": [
+    8937,
+    271,
+    9
+   ],
+   "instagram": [
+    48687,
+    1452,
+    32
+   ],
+   "facebook": [
+    37535,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T19:02:57Z",
+   "youtube": [
+    28564,
+    429,
+    59
+   ],
+   "tiktok": [
+    8939,
+    271,
+    9
+   ],
+   "instagram": [
+    48688,
+    1452,
+    32
+   ],
+   "facebook": [
+    37537,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T19:22:57Z",
+   "youtube": [
+    28576,
+    429,
+    59
+   ],
+   "tiktok": [
+    8944,
+    271,
+    9
+   ],
+   "instagram": [
+    48688,
+    1452,
+    32
+   ],
+   "facebook": [
+    37542,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T19:42:57Z",
+   "youtube": [
+    28576,
+    429,
+    59
+   ],
+   "tiktok": [
+    8949,
+    271,
+    9
+   ],
+   "instagram": [
+    48688,
+    1452,
+    32
+   ],
+   "facebook": [
+    37545,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T20:02:57Z",
+   "youtube": [
+    28576,
+    429,
+    59
+   ],
+   "tiktok": [
+    8950,
+    271,
+    9
+   ],
+   "instagram": [
+    48690,
+    1452,
+    32
+   ],
+   "facebook": [
+    37549,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T20:22:57Z",
+   "youtube": [
+    28576,
+    429,
+    59
+   ],
+   "tiktok": [
+    8952,
+    271,
+    9
+   ],
+   "instagram": [
+    48690,
+    1452,
+    32
+   ],
+   "facebook": [
+    37552,
+    372,
+    49
+   ]
+  },
+  {
+   "t": "2027-01-01T20:32:57Z",
+   "youtube": [
+    28570,
+    429,
+    59
+   ],
+   "tiktok": [
+    8953,
+    271,
+    9
+   ],
+   "instagram": [
+    48690,
+    1452,
+    32
+   ],
+   "facebook": [
+    37552,
+    372,
+    49
    ]
   }
  ]
