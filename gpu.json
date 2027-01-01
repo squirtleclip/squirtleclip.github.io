@@ -5,14 +5,18 @@
   "since": 1798819565,
   "until": 1798820045
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "board room",
+  "until": 1798820216
+ },
  "queue": [],
  "use": {
-  "busy": 3,
-  "peak": 3,
-  "mem": 0.8,
+  "busy": 36,
+  "peak": 36,
+  "mem": 1.6,
   "total": 6.0,
-  "since": 1798819601
+  "since": 1798819609
  },
- "checked": 1798819609
+ "checked": 1798819616
 }
