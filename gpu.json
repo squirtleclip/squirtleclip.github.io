@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal suburb rd32",
-  "since": 1798786533,
-  "until": 1798788333
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 2.8,
+  "mem": 4.5,
   "total": 6.0,
-  "since": 1798786524
+  "since": 1798786533
  },
- "checked": 1798786533
+ "checked": 1798786654
 }
