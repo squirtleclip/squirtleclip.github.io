@@ -5,14 +5,18 @@
   "since": 1798831177,
   "until": 1798832377
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "25 fixes chunk 1",
+  "until": 1798832357
+ },
  "queue": [],
  "use": {
-  "busy": 24,
-  "peak": 42,
-  "mem": 1.7,
+  "busy": 5,
+  "peak": 5,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798831271
+  "since": 1798831434
  },
- "checked": 1798831434
+ "checked": 1798831457
 }
