@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-01T13:49:50Z",
+ "checked": "2027-01-01T13:59:50Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 381,
-   "updated": "2027-01-01T13:49:50Z",
+   "updated": "2027-01-01T13:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:39:21Z",
      "url": "https://youtube.com/shorts/bXNxJetvUwY",
-     "views": 1368,
-     "likes": 38,
+     "views": 1415,
+     "likes": 39,
      "comments": 4,
-     "since_yesterday": 1188
+     "since_yesterday": 1235
     },
     {
      "title": "Which Minecraft Sound Can You Hear From Farthest Away?",
@@ -33,10 +33,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 5333,
-     "likes": 83,
+     "views": 5463,
+     "likes": 86,
      "comments": 1,
-     "since_yesterday": 3821
+     "since_yesterday": 3951
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -53,10 +53,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 25652,
+     "views": 25686,
      "likes": 283,
      "comments": 2,
-     "since_yesterday": 2077
+     "since_yesterday": 2111
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -73,20 +73,20 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:39:08Z",
      "url": "https://youtube.com/shorts/Jr_WXCloFaM",
-     "views": 29981,
+     "views": 29980,
      "likes": 631,
      "comments": 3,
-     "since_yesterday": 36
+     "since_yesterday": 35
     },
     {
      "title": "What Can the Warden Actually Hear in Minecraft?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 22841,
+     "views": 22840,
      "likes": 374,
      "comments": 9,
-     "since_yesterday": 394
+     "since_yesterday": 393
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -123,30 +123,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 26222,
+     "views": 26225,
      "likes": 476,
      "comments": 5,
-     "since_yesterday": 48
+     "since_yesterday": 51
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 25325,
+     "views": 25324,
      "likes": 291,
      "comments": 19,
-     "since_yesterday": 20
+     "since_yesterday": 19
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 29066,
+     "views": 29065,
      "likes": 652,
      "comments": 4,
-     "since_yesterday": 34
+     "since_yesterday": 33
     },
     {
      "title": "Which Mob Will Most Players Never See?",
@@ -173,10 +173,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12866,
+     "views": 12868,
      "likes": 232,
      "comments": 2,
-     "since_yesterday": 2
+     "since_yesterday": 4
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -283,10 +283,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T20:01:03Z",
      "url": "https://youtube.com/shorts/CVK8PYhWdMc",
-     "views": 1241,
+     "views": 1242,
      "likes": 13,
      "comments": 2,
-     "since_yesterday": 0
+     "since_yesterday": 1
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -453,10 +453,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-19T14:13:59Z",
      "url": "https://youtube.com/shorts/3Z7tDiKXyx8",
-     "views": 3533,
+     "views": 3532,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -543,7 +543,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-01T13:49:50Z",
+   "updated": "2027-01-01T13:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -561,20 +561,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:08:53Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725562640075853086",
-     "views": 587,
+     "views": 588,
      "likes": 38,
      "comments": 1,
-     "since_yesterday": 71
+     "since_yesterday": 72
     },
     {
      "title": "The Warden did ZERO damage. Which mob did you pick?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 758,
+     "views": 759,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 152
+     "since_yesterday": 153
     },
     {
      "title": "It's not the enchanted golden apple. What's the rarest thing you've ever found in a chest?",
@@ -671,20 +671,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-28T00:56:50Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724152505398988046",
-     "views": 1488,
+     "views": 1489,
      "likes": 43,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know not the mansion, ",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 21397,
-     "likes": 886,
+     "views": 21420,
+     "likes": 889,
      "comments": 6,
-     "since_yesterday": 637
+     "since_yesterday": 660
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -1081,7 +1081,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-01T13:49:50Z",
+   "updated": "2027-01-01T13:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -1089,20 +1089,20 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:41:50Z",
      "url": "https://www.instagram.com/reel/Dho95nIh2lo/",
-     "views": 2623,
+     "views": 2624,
      "likes": 39,
      "comments": 1,
-     "since_yesterday": 2613
+     "since_yesterday": 2614
     },
     {
      "title": "Every Minecraft sound has a limit. Except one. Which one scares you most?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:04:05Z",
      "url": "https://www.instagram.com/reel/DhoCpcvhZKV/",
-     "views": 2502,
+     "views": 2503,
      "likes": 60,
      "comments": 3,
-     "since_yesterday": 104
+     "since_yesterday": 105
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41877,
+     "views": 41878,
      "likes": 788,
      "comments": 7,
-     "since_yesterday": 194
+     "since_yesterday": 195
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1399,10 +1399,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 20970,
+     "views": 20973,
      "likes": 493,
      "comments": 0,
-     "since_yesterday": 77
+     "since_yesterday": 80
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1589,7 +1589,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 184,
-   "updated": "2027-01-01T13:49:50Z",
+   "updated": "2027-01-01T13:59:50Z",
    "failing": false,
    "videos": [
     {
@@ -1597,30 +1597,30 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:42:35Z",
      "url": "https://www.facebook.com/reel/1135841869497621/",
-     "views": 4772,
+     "views": 4773,
      "likes": 53,
      "comments": 2,
-     "since_yesterday": 4720
+     "since_yesterday": 4721
     },
     {
      "title": "Every sound in Minecraft fades out at a set distance, from 16 blocks for a zombie to 256 f",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 4901,
+     "views": 4908,
      "likes": 50,
      "comments": 4,
-     "since_yesterday": 2034
+     "since_yesterday": 2041
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 4941,
+     "views": 4946,
      "likes": 49,
      "comments": 1,
-     "since_yesterday": 1324
+     "since_yesterday": 1329
     },
     {
      "title": "One item is in only 1 out of 92 chests, and it's not the enchanted golden apple. What's th",
@@ -1667,10 +1667,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7245,
+     "views": 7246,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1707,10 +1707,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10925,
+     "views": 10926,
      "likes": 195,
      "comments": 3,
-     "since_yesterday": 23
+     "since_yesterday": 24
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1727,20 +1727,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 42182,
+     "views": 42203,
      "likes": 399,
      "comments": 5,
-     "since_yesterday": 816
+     "since_yesterday": 837
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5833,
+     "views": 5835,
      "likes": 67,
      "comments": 5,
-     "since_yesterday": 12
+     "since_yesterday": 14
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1837,10 +1837,10 @@
      "posted": "2026-12-23",
      "posted_at": "2026-12-23T11:14:02Z",
      "url": "https://www.facebook.com/reel/3868652413288934/",
-     "views": 5054,
+     "views": 5055,
      "likes": 67,
      "comments": 0,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -2384,19 +2384,19 @@
   {
    "date": "2027-01-01",
    "youtube": {
-    "views": 619228,
+    "views": 619440,
     "followers": 381
    },
    "tiktok": {
-    "views": 65561,
+    "views": 65587,
     "followers": 19
    },
    "instagram": {
-    "views": 307435,
+    "views": 307441,
     "followers": 45
    },
    "facebook": {
-    "views": 284334,
+    "views": 284373,
     "followers": 184
    }
   }
@@ -8632,29 +8632,6 @@
    "facebook": [
     259140,
     3184,
-    171
-   ]
-  },
-  {
-   "t": "2026-12-30T13:55:55Z",
-   "youtube": [
-    537267,
-    9079,
-    355
-   ],
-   "tiktok": [
-    53661,
-    1832,
-    17
-   ],
-   "instagram": [
-    321576,
-    6323,
-    44
-   ],
-   "facebook": [
-    259382,
-    3186,
     171
    ]
   },
@@ -15232,6 +15209,29 @@
    ],
    "facebook": [
     284334,
+    3479,
+    184
+   ]
+  },
+  {
+   "t": "2027-01-01T13:59:50Z",
+   "youtube": [
+    619440,
+    9739,
+    381
+   ],
+   "tiktok": [
+    65587,
+    2280,
+    19
+   ],
+   "instagram": [
+    307441,
+    6224,
+    45
+   ],
+   "facebook": [
+    284373,
     3479,
     184
    ]
