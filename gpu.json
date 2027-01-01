@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal dream take 2",
-  "since": 1798786275,
-  "until": 1798788075
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 85,
-  "peak": 85,
-  "mem": 2.8,
+  "busy": 98,
+  "peak": 100,
+  "mem": 3.7,
   "total": 6.0,
-  "since": 1798786250
+  "since": 1798786275
  },
- "checked": 1798786275
+ "checked": 1798786524
 }
