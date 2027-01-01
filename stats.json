@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-01T01:17:03Z",
+ "checked": "2027-01-01T01:27:02Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 373,
-   "updated": "2027-01-01T01:17:03Z",
+   "updated": "2027-01-01T01:27:02Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:01:12Z",
      "url": "https://youtube.com/shorts/TR08p7EIRKk",
-     "views": 1009,
+     "views": 1017,
      "likes": 22,
      "comments": 3,
      "since_yesterday": null
@@ -23,7 +23,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 1297,
+     "views": 1303,
      "likes": 17,
      "comments": 0,
      "since_yesterday": null
@@ -33,7 +33,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
-     "views": 2022,
+     "views": 2006,
      "likes": 32,
      "comments": 1,
      "since_yesterday": null
@@ -43,20 +43,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 21578,
+     "views": 21831,
      "likes": 274,
      "comments": 2,
-     "since_yesterday": 21166
+     "since_yesterday": 21419
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:58:16Z",
      "url": "https://youtube.com/shorts/SzUQEqPIZJM",
-     "views": 29460,
+     "views": 29486,
      "likes": 134,
      "comments": 0,
-     "since_yesterday": 20324
+     "since_yesterday": 20350
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -73,30 +73,30 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:09:29Z",
      "url": "https://youtube.com/shorts/6cMq_7x620E",
-     "views": 22419,
+     "views": 22432,
      "likes": 372,
      "comments": 9,
-     "since_yesterday": 1605
+     "since_yesterday": 1618
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:22Z",
      "url": "https://youtube.com/shorts/-uoily6EvTc",
-     "views": 1815,
+     "views": 1819,
      "likes": 17,
      "comments": 2,
-     "since_yesterday": 67
+     "since_yesterday": 71
     },
     {
      "title": "How Many Wolves Does It Take to Kill a Warden in Minecraft?",
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 4026,
+     "views": 4053,
      "likes": 45,
      "comments": 0,
-     "since_yesterday": 168
+     "since_yesterday": 195
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
@@ -113,30 +113,30 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:48:45Z",
      "url": "https://youtube.com/shorts/320mPNIv1Os",
-     "views": 26165,
+     "views": 26163,
      "likes": 472,
      "comments": 5,
-     "since_yesterday": 192
+     "since_yesterday": 190
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 25301,
+     "views": 25289,
      "likes": 291,
      "comments": 19,
-     "since_yesterday": 55
+     "since_yesterday": 43
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 29023,
+     "views": 29021,
      "likes": 652,
      "comments": 4,
-     "since_yesterday": 87
+     "since_yesterday": 85
     },
     {
      "title": "Which Mob Will Most Players Never See?",
@@ -163,10 +163,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12864,
+     "views": 12863,
      "likes": 231,
      "comments": 2,
-     "since_yesterday": 9
+     "since_yesterday": 8
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -203,10 +203,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:54Z",
      "url": "https://youtube.com/shorts/mtC89gIibNo",
-     "views": 43770,
+     "views": 43771,
      "likes": 918,
      "comments": 3,
-     "since_yesterday": 13
+     "since_yesterday": 14
     },
     {
      "title": "Which Minecraft Villager Makes You Rich First?",
@@ -533,7 +533,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 20,
-   "updated": "2027-01-01T01:17:03Z",
+   "updated": "2027-01-01T01:27:02Z",
    "failing": false,
    "videos": [
     {
@@ -541,7 +541,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:08:53Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725562640075853086",
-     "views": 405,
+     "views": 411,
      "likes": 31,
      "comments": 1,
      "since_yesterday": null
@@ -551,7 +551,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 469,
+     "views": 475,
      "likes": 25,
      "comments": 0,
      "since_yesterday": null
@@ -561,8 +561,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 2626,
-     "likes": 107,
+     "views": 2685,
+     "likes": 112,
      "comments": 1,
      "since_yesterday": null
     },
@@ -571,10 +571,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-31T04:28:41Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725320372022725919",
-     "views": 529,
+     "views": 530,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 434
+     "since_yesterday": 435
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
@@ -601,10 +601,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 827,
+     "views": 828,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 132
+     "since_yesterday": 133
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -661,10 +661,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 20565,
-     "likes": 851,
+     "views": 20578,
+     "likes": 852,
      "comments": 6,
-     "since_yesterday": 491
+     "since_yesterday": 504
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -1061,7 +1061,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2027-01-01T01:17:03Z",
+   "updated": "2027-01-01T01:27:02Z",
    "failing": false,
    "videos": [
     {
@@ -1069,8 +1069,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:04:05Z",
      "url": "https://www.instagram.com/reel/DhoCpcvhZKV/",
-     "views": 2289,
-     "likes": 54,
+     "views": 2312,
+     "likes": 56,
      "comments": 3,
      "since_yesterday": null
     },
@@ -1079,7 +1079,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:22:08Z",
      "url": "https://www.instagram.com/reel/Dhn92QChZLs/",
-     "views": 2012,
+     "views": 2014,
      "likes": 16,
      "comments": 0,
      "since_yesterday": null
@@ -1099,10 +1099,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4486,
+     "views": 4487,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 4363
+     "since_yesterday": 4364
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1159,20 +1159,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6701,
+     "views": 6702,
      "likes": 289,
      "comments": 3,
-     "since_yesterday": 154
+     "since_yesterday": 155
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:50:11Z",
      "url": "https://www.instagram.com/reel/DhfwXgyBlgr/",
-     "views": 2804,
+     "views": 2805,
      "likes": 67,
      "comments": 1,
-     "since_yesterday": 38
+     "since_yesterday": 39
     },
     {
      "title": "someone spent 150 hours just to die 💀",
@@ -1189,20 +1189,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41611,
+     "views": 41619,
      "likes": 779,
      "comments": 7,
-     "since_yesterday": 582
+     "since_yesterday": 590
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:25Z",
      "url": "https://www.instagram.com/reel/Dhc4HVHhXbD/",
-     "views": 22175,
+     "views": 22177,
      "likes": 530,
      "comments": 6,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1449,10 +1449,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 42375,
+     "views": 42376,
      "likes": 559,
      "comments": 0,
-     "since_yesterday": 97
+     "since_yesterday": 98
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1569,7 +1569,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 178,
-   "updated": "2027-01-01T01:17:03Z",
+   "updated": "2027-01-01T01:27:02Z",
    "failing": false,
    "videos": [
     {
@@ -1577,7 +1577,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 1570,
+     "views": 1675,
      "likes": 14,
      "comments": 4,
      "since_yesterday": null
@@ -1587,7 +1587,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 2957,
+     "views": 2994,
      "likes": 24,
      "comments": 0,
      "since_yesterday": null
@@ -1597,8 +1597,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 3645,
-     "likes": 35,
+     "views": 3675,
+     "likes": 36,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1607,20 +1607,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4907,
+     "views": 4909,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 4731
+     "since_yesterday": 4733
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T18:53:40Z",
      "url": "https://www.facebook.com/reel/2436038593832396/",
-     "views": 4919,
+     "views": 4920,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 105
+     "since_yesterday": 106
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1677,10 +1677,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10885,
+     "views": 10886,
      "likes": 195,
      "comments": 3,
-     "since_yesterday": 98
+     "since_yesterday": 99
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1697,10 +1697,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 41039,
+     "views": 41058,
      "likes": 383,
      "comments": 5,
-     "since_yesterday": 1960
+     "since_yesterday": 1979
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1737,10 +1737,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T14:43:06Z",
      "url": "https://www.facebook.com/reel/30082738681343615/",
-     "views": 5128,
+     "views": 5129,
      "likes": 75,
      "comments": 3,
-     "since_yesterday": 60
+     "since_yesterday": 61
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -2345,19 +2345,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 608066,
+    "views": 608371,
     "followers": 373
    },
    "tiktok": {
-    "views": 62191,
+    "views": 62277,
     "followers": 20
    },
    "instagram": {
-    "views": 311439,
+    "views": 311478,
     "followers": 44
    },
    "facebook": {
-    "views": 277052,
+    "views": 277248,
     "followers": 178
    }
   }
@@ -8317,29 +8317,6 @@
    "facebook": [
     249559,
     3078,
-    167
-   ]
-  },
-  {
-   "t": "2026-12-30T01:23:03Z",
-   "youtube": [
-    501214,
-    8371,
-    321
-   ],
-   "tiktok": [
-    49066,
-    1688,
-    16
-   ],
-   "instagram": [
-    319965,
-    6288,
-    43
-   ],
-   "facebook": [
-    249969,
-    3085,
     167
    ]
   },
@@ -14918,6 +14895,29 @@
    "facebook": [
     277052,
     3367,
+    178
+   ]
+  },
+  {
+   "t": "2027-01-01T01:27:02Z",
+   "youtube": [
+    608371,
+    9594,
+    373
+   ],
+   "tiktok": [
+    62277,
+    2151,
+    20
+   ],
+   "instagram": [
+    311478,
+    6220,
+    44
+   ],
+   "facebook": [
+    277248,
+    3368,
     178
    ]
   }
