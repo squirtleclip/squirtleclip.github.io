@@ -5,18 +5,14 @@
   "since": 1798782533,
   "until": 1798784333
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "liminal dream preview",
-  "until": 1798784854
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.2,
+  "busy": 94,
+  "peak": 96,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798783054
+  "since": 1798783121
  },
- "checked": 1798783121
+ "checked": 1798783303
 }
