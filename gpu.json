@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "jump test 3",
-  "since": 1798779939,
-  "until": 1798781139
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 27,
-  "peak": 28,
-  "mem": 1.0,
+  "busy": 1,
+  "peak": 1,
+  "mem": 0.9,
   "total": 6.0,
-  "since": 1798779940
+  "since": 1798780241
  },
- "checked": 1798780241
+ "checked": 1798780325
 }
