@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "shot check doorway",
+  "since": 1798821039,
+  "until": 1798821639
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "25 draft 2 render chunk 2",
-   "minutes": 18.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 8,
+  "peak": 8,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798821007
+  "since": 1798821018
  },
- "checked": 1798821018
+ "checked": 1798821039
 }
