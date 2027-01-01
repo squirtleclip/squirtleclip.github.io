@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "25 fixes chunk 3",
-  "since": 1798832876,
-  "until": 1798833776
- },
+ "holder": null,
  "guest": {
   "who": "Now You Have",
   "what": "Short 13 full size (384 parts left)",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 98,
+  "busy": 69,
   "peak": 100,
-  "mem": 4.8,
+  "mem": 3.6,
   "total": 6.0,
-  "since": 1798832921
+  "since": 1798833281
  },
- "checked": 1798833281
+ "checked": 1798833561
 }
