@@ -5,18 +5,14 @@
   "since": 1798828294,
   "until": 1798829494
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "26 wolf shot tests 2",
-  "until": 1798829225
- },
+ "guest": null,
  "queue": [],
  "use": {
   "busy": 6,
   "peak": 6,
-  "mem": 0.8,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798828481
+  "since": 1798828505
  },
- "checked": 1798828505
+ "checked": 1798828595
 }
