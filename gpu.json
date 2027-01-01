@@ -5,20 +5,18 @@
   "since": 1798819565,
   "until": 1798820045
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "board hills",
-   "minutes": 10.0
-  }
- ],
- "use": {
-  "busy": 5,
-  "peak": 5,
-  "mem": 0.9,
-  "total": 6.0,
-  "since": 1798819565
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "board hills",
+  "until": 1798820201
  },
- "checked": 1798819592
+ "queue": [],
+ "use": {
+  "busy": 39,
+  "peak": 39,
+  "mem": 1.5,
+  "total": 6.0,
+  "since": 1798819592
+ },
+ "checked": 1798819601
 }
