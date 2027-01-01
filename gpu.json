@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "board hills test",
+  "since": 1798819414,
+  "until": 1798820014
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "board hills test",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 12,
-  "peak": 12,
+  "busy": 11,
+  "peak": 11,
   "mem": 0.7,
   "total": 6.0,
-  "since": 1798819398
+  "since": 1798819409
  },
- "checked": 1798819409
+ "checked": 1798819414
 }
