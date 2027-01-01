@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 25 one shot redo, rest",
+  "since": 1798775624,
+  "until": 1798776524
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 12 full size (19 parts left)",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 96,
-  "peak": 96,
-  "mem": 4.0,
+  "busy": 97,
+  "peak": 97,
+  "mem": 4.3,
   "total": 6.0,
-  "since": 1798775169
+  "since": 1798775609
  },
- "checked": 1798775609
+ "checked": 1798775624
 }
