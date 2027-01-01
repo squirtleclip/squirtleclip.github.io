@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "shot check bed",
-  "since": 1798821007,
-  "until": 1798821607
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 48,
-  "peak": 48,
-  "mem": 2.0,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798820921
+  "since": 1798821007
  },
- "checked": 1798821007
+ "checked": 1798821018
 }
