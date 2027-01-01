@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "library v7 book",
-  "since": 1798841464,
-  "until": 1798842964
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "25 rework chunk 3",
@@ -14,9 +9,9 @@
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.7,
+  "mem": 3.4,
   "total": 6.0,
-  "since": 1798841464
+  "since": 1798841801
  },
- "checked": 1798841801
+ "checked": 1798841876
 }
