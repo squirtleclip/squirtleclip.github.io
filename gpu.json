@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal road export",
-  "since": 1798786133,
-  "until": 1798787933
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 98,
+  "busy": 100,
   "peak": 100,
-  "mem": 3.9,
+  "mem": 4.4,
   "total": 6.0,
-  "since": 1798786001
+  "since": 1798786133
  },
- "checked": 1798786133
+ "checked": 1798786250
 }
