@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "hills sky test",
-  "since": 1798836947,
-  "until": 1798837187
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "26 render chunk 5",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 38,
-  "peak": 38,
-  "mem": 2.7,
+  "busy": 1,
+  "peak": 1,
+  "mem": 0.9,
   "total": 6.0,
   "since": 1798836947
  },
- "checked": 1798836966
+ "checked": 1798836970
 }
