@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "board doorway",
+  "since": 1798819682,
+  "until": 1798820282
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 27,
-  "peak": 27,
-  "mem": 3.2,
+  "busy": 14,
+  "peak": 14,
+  "mem": 5.0,
   "total": 6.0,
-  "since": 1798819668
+  "since": 1798819676
  },
- "checked": 1798819676
+ "checked": 1798819682
 }
