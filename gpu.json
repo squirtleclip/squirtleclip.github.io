@@ -5,18 +5,14 @@
   "since": 1798819823,
   "until": 1798820183
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "board hills",
-  "until": 1798820486
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 7,
-  "peak": 7,
-  "mem": 0.8,
+  "busy": 24,
+  "peak": 24,
+  "mem": 1.6,
   "total": 6.0,
-  "since": 1798819877
+  "since": 1798819887
  },
- "checked": 1798819887
+ "checked": 1798819895
 }
