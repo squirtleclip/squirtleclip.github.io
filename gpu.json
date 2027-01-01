@@ -5,18 +5,14 @@
   "since": 1798826198,
   "until": 1798827698
  },
- "guest": {
-  "who": "Lantern Legends",
-  "what": "25 draft 2 chunk 3",
-  "until": 1798826582
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
+  "busy": 97,
   "peak": 100,
-  "mem": 3.9,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798826178
+  "since": 1798826201
  },
- "checked": 1798826201
+ "checked": 1798826365
 }
