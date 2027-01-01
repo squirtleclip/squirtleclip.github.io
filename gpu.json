@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "26 wolf shot tests",
-  "since": 1798819954,
-  "until": 1798821494
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 4.4,
+  "busy": 8,
+  "peak": 8,
+  "mem": 1.9,
   "total": 6.0,
-  "since": 1798820887
+  "since": 1798820921
  },
- "checked": 1798820921
+ "checked": 1798821005
 }
