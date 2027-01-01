@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Lantern Legends",
-  "what": "Short 25 full pictures",
-  "until": 1798763090
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -13,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 98,
-  "peak": 100,
-  "mem": 2.5,
+  "busy": 50,
+  "peak": 99,
+  "mem": 1.3,
   "total": 6.0,
-  "since": 1798762436
+  "since": 1798762841
  },
- "checked": 1798762841
+ "checked": 1798762993
 }
