@@ -11,14 +11,19 @@
    "who": "Now You Have",
    "what": "Short 12 full size (23 parts left)",
    "minutes": 30.0
+  },
+  {
+   "who": "Lantern Legends",
+   "what": "Short 25 full pictures",
+   "minutes": 28.0
   }
  ],
  "use": {
-  "busy": 2,
-  "peak": 2,
-  "mem": 0.2,
+  "busy": 10,
+  "peak": 10,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798767582
+  "since": 1798767589
  },
- "checked": 1798767589
+ "checked": 1798767641
 }
