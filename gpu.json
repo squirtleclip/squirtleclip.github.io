@@ -5,7 +5,11 @@
   "since": 1798829432,
   "until": 1798830632
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "liminal hills test",
+  "until": 1798830042
+ },
  "queue": [
   {
    "who": "Lantern Legends",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 15,
-  "peak": 15,
-  "mem": 4.2,
+  "busy": 6,
+  "peak": 6,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798829713
+  "since": 1798829762
  },
- "checked": 1798829762
+ "checked": 1798829802
 }
