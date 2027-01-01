@@ -5,20 +5,18 @@
   "since": 1798815849,
   "until": 1798816449
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "road v2 preview",
-   "minutes": 30.0
-  }
- ],
- "use": {
-  "busy": 14,
-  "peak": 14,
-  "mem": 1.8,
-  "total": 6.0,
-  "since": 1798815922
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "road v2 preview",
+  "until": 1798817777
  },
- "checked": 1798815970
+ "queue": [],
+ "use": {
+  "busy": 38,
+  "peak": 38,
+  "mem": 1.2,
+  "total": 6.0,
+  "since": 1798815970
+ },
+ "checked": 1798815977
 }
