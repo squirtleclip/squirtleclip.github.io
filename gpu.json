@@ -5,11 +5,7 @@
   "since": 1798819954,
   "until": 1798821494
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 12 full size (15 parts left)",
-  "until": 1798822481
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 90,
-  "peak": 90,
-  "mem": 2.9,
+  "busy": 100,
+  "peak": 100,
+  "mem": 3.9,
   "total": 6.0,
-  "since": 1798820609
+  "since": 1798820681
  },
- "checked": 1798820681
+ "checked": 1798820707
 }
