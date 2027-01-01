@@ -5,20 +5,18 @@
   "since": 1798829432,
   "until": 1798830632
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "26 wolf re-test s19 b",
-   "minutes": 8.0
-  }
- ],
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "26 wolf re-test s19 b",
+  "until": 1798830170
+ },
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 6,
+  "peak": 6,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798829644
+  "since": 1798829681
  },
- "checked": 1798829681
+ "checked": 1798829690
 }
