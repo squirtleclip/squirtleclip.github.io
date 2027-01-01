@@ -5,11 +5,7 @@
   "since": 1798825339,
   "until": 1798826539
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "liminal relit test 2",
-  "until": 1798826121
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 12,
-  "peak": 12,
-  "mem": 0.6,
+  "busy": 3,
+  "peak": 3,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798825602
+  "since": 1798825641
  },
- "checked": 1798825641
+ "checked": 1798825681
 }
