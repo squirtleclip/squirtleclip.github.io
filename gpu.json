@@ -5,18 +5,14 @@
   "since": 1798782533,
   "until": 1798784333
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "liminal road preview",
-  "until": 1798784675
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
+  "busy": 98,
   "peak": 100,
   "mem": 2.8,
   "total": 6.0,
-  "since": 1798782846
+  "since": 1798782875
  },
- "checked": 1798782875
+ "checked": 1798782942
 }
