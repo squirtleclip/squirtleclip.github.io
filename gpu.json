@@ -5,14 +5,18 @@
   "since": 1798770522,
   "until": 1798772202
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 12 s10b 3 stills",
+  "until": 1798772336
+ },
  "queue": [],
  "use": {
   "busy": 90,
   "peak": 90,
   "mem": 2.7,
   "total": 6.0,
-  "since": 1798771602
+  "since": 1798771834
  },
- "checked": 1798771834
+ "checked": 1798771856
 }
