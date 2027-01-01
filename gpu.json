@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 12 grip stills 4",
-  "since": 1798816372,
-  "until": 1798816852
- },
+ "holder": null,
  "guest": {
   "who": "Squirtle Clips",
   "what": "road v3 export",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 14,
-  "peak": 14,
-  "mem": 1.1,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.5,
   "total": 6.0,
-  "since": 1798816373
+  "since": 1798816402
  },
- "checked": 1798816402
+ "checked": 1798816428
 }
