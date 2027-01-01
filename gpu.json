@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "26 new wolf design pictures",
+  "since": 1798816239,
+  "until": 1798816959
+ },
  "guest": {
   "who": "Squirtle Clips",
   "what": "road v2 export",
   "until": 1798818032
  },
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "26 new wolf design pictures",
-   "minutes": 12.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 0,
-  "peak": 0,
+  "busy": 2,
+  "peak": 2,
   "mem": 0.5,
   "total": 6.0,
-  "since": 1798816186
+  "since": 1798816232
  },
- "checked": 1798816236
+ "checked": 1798816239
 }
