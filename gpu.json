@@ -5,18 +5,14 @@
   "since": 1798770522,
   "until": 1798772202
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 12 s10 stills (smaller line)",
-  "until": 1798772081
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 2.5,
+  "busy": 90,
+  "peak": 90,
+  "mem": 2.7,
   "total": 6.0,
-  "since": 1798771566
+  "since": 1798771602
  },
- "checked": 1798771602
+ "checked": 1798771834
 }
