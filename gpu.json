@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 12 hold test 2",
+  "since": 1798835688,
+  "until": 1798836288
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "26 render chunk 3",
   "until": 1798836475
  },
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 12 hold test 2",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
   "mem": 3.2,
   "total": 6.0,
-  "since": 1798835575
+  "since": 1798835677
  },
- "checked": 1798835677
+ "checked": 1798835688
 }
