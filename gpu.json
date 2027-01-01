@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Lantern Legends",
-  "what": "26 wolf design sheet",
-  "until": 1798818372
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 29,
-  "peak": 29,
-  "mem": 1.1,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.8,
   "total": 6.0,
-  "since": 1798817550
+  "since": 1798817561
  },
- "checked": 1798817561
+ "checked": 1798817625
 }
