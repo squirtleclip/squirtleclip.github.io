@@ -1,17 +1,13 @@
 {
  "holder": null,
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "board bed",
-  "until": 1798820502
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 8,
-  "peak": 8,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.8,
   "total": 6.0,
   "since": 1798819902
  },
- "checked": 1798819907
+ "checked": 1798819909
 }
