@@ -1,12 +1,12 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "armor ring re-record",
+  "since": 1798767589,
+  "until": 1798769389
+ },
  "guest": null,
  "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "armor ring re-record",
-   "minutes": 30.0
-  },
   {
    "who": "Now You Have",
    "what": "Short 12 full size (23 parts left)",
@@ -14,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 0,
-  "peak": 0,
-  "mem": 0.1,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.2,
   "total": 6.0,
-  "since": 1798767521
+  "since": 1798767582
  },
- "checked": 1798767582
+ "checked": 1798767589
 }
