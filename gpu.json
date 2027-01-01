@@ -1,17 +1,16 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "library book test",
+  "since": 1798841411,
+  "until": 1798841771
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 rework chunk 3",
   "until": 1798842176
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "library book test",
-   "minutes": 6.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
@@ -19,5 +18,5 @@
   "total": 6.0,
   "since": 1798841322
  },
- "checked": 1798841408
+ "checked": 1798841411
 }
