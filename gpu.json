@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "25 rework tests 4",
-  "since": 1798838076,
-  "until": 1798838556
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 97,
+  "busy": 81,
   "peak": 97,
-  "mem": 3.4,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798838069
+  "since": 1798838076
  },
- "checked": 1798838076
+ "checked": 1798838340
 }
