@@ -1,24 +1,22 @@
 {
  "holder": {
   "who": "Squirtle Clips",
-  "what": "liminal v6 library box",
+  "what": "liminal v6 hills+Alex",
   "since": 1798838344,
-  "until": 1798839244
+  "until": 1798839554
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "26 render chunk 7",
-   "minutes": 15.0
-  }
- ],
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "26 render chunk 7",
+  "until": 1798839260
+ },
+ "queue": [],
  "use": {
-  "busy": 80,
-  "peak": 97,
-  "mem": 3.0,
+  "busy": 99,
+  "peak": 99,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798838076
+  "since": 1798838345
  },
- "checked": 1798838345
+ "checked": 1798838360
 }
