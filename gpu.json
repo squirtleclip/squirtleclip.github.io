@@ -5,20 +5,18 @@
   "since": 1798833561,
   "until": 1798834461
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal v5 tests",
-   "minutes": 10.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "liminal v5 tests",
+  "until": 1798834204
+ },
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 6,
+  "peak": 6,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798833561
+  "since": 1798833594
  },
- "checked": 1798833594
+ "checked": 1798833604
 }
