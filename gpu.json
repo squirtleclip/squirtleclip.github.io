@@ -5,13 +5,12 @@
   "since": 1798763833,
   "until": 1798765513
  },
- "guest": null,
+ "guest": {
+  "who": "Now You Have",
+  "what": "Short 12 full size (79 parts left)",
+  "until": 1798765649
+ },
  "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 12 full size (79 parts left)",
-   "minutes": 30.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "armor re-record player",
@@ -23,7 +22,7 @@
   "peak": 0,
   "mem": 0.1,
   "total": 6.0,
-  "since": 1798763825
+  "since": 1798763833
  },
- "checked": 1798763833
+ "checked": 1798763849
 }
