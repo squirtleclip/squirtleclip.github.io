@@ -6,19 +6,13 @@
   "until": 1798821034
  },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "shot check switch",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 3.5,
+  "mem": 2.8,
   "total": 6.0,
-  "since": 1798820491
+  "since": 1798820562
  },
- "checked": 1798820562
+ "checked": 1798820588
 }
