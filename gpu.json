@@ -5,20 +5,24 @@
   "since": 1798829432,
   "until": 1798830632
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "26 wolf re-test s19 d",
+  "until": 1798830441
+ },
  "queue": [
   {
-   "who": "Lantern Legends",
-   "what": "26 wolf re-test s19 d",
-   "minutes": 8.0
+   "who": "Squirtle Clips",
+   "what": "liminal v3 full renders",
+   "minutes": 20.0
   }
  ],
  "use": {
-  "busy": 12,
-  "peak": 12,
-  "mem": 4.7,
+  "busy": 29,
+  "peak": 51,
+  "mem": 2.9,
   "total": 6.0,
-  "since": 1798829881
+  "since": 1798829900
  },
- "checked": 1798829900
+ "checked": 1798829961
 }
