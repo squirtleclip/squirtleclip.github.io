@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 13 still s05a",
-  "since": 1798832562,
-  "until": 1798833042
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "25 fixes chunk 2",
@@ -18,5 +13,5 @@
   "total": 6.0,
   "since": 1798832504
  },
- "checked": 1798832563
+ "checked": 1798832561
 }
