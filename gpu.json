@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 12 full size (14 parts left)",
-  "since": 1798824190,
-  "until": 1798825390
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "25 draft 2 chunk 2",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 78,
+  "busy": 100,
   "peak": 100,
-  "mem": 4.0,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798824641
+  "since": 1798825002
  },
- "checked": 1798825002
+ "checked": 1798825209
 }
