@@ -5,13 +5,12 @@
   "since": 1798768421,
   "until": 1798770221
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "Short 25 full pictures",
+  "until": 1798770102
+ },
  "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 25 full pictures",
-   "minutes": 28.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "armor player re-record",
@@ -21,9 +20,9 @@
  "use": {
   "busy": 0,
   "peak": 0,
-  "mem": 0.2,
+  "mem": 0.1,
   "total": 6.0,
-  "since": 1798768416
+  "since": 1798768421
  },
- "checked": 1798768421
+ "checked": 1798768481
 }
