@@ -5,7 +5,11 @@
   "since": 1798816088,
   "until": 1798816568
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "road v2 preview",
+  "until": 1798817777
+ },
  "queue": [
   {
    "who": "Lantern Legends",
@@ -14,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 27,
-  "peak": 27,
+  "busy": 23,
+  "peak": 23,
   "mem": 1.4,
   "total": 6.0,
   "since": 1798816088
  },
- "checked": 1798816126
+ "checked": 1798816121
 }
