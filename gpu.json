@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 12 glove test",
-  "since": 1798831145,
-  "until": 1798831745
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "26 render chunk 1",
@@ -16,7 +11,7 @@
   "peak": 100,
   "mem": 3.2,
   "total": 6.0,
-  "since": 1798831084
+  "since": 1798831145
  },
- "checked": 1798831145
+ "checked": 1798831166
 }
