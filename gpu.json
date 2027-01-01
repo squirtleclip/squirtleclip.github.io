@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "board party",
-  "since": 1798819937,
-  "until": 1798820537
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 7,
-  "peak": 11,
+  "busy": 2,
+  "peak": 2,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798819909
+  "since": 1798819937
  },
- "checked": 1798819937
+ "checked": 1798819943
 }
