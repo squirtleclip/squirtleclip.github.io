@@ -1,12 +1,12 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "Short 25 full pictures",
+  "since": 1798765998,
+  "until": 1798767678
+ },
  "guest": null,
  "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "Short 25 full pictures",
-   "minutes": 28.0
-  },
   {
    "who": "Now You Have",
    "what": "Short 12 full size (51 parts left)",
@@ -14,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 13,
-  "peak": 24,
-  "mem": 1.2,
+  "busy": 1,
+  "peak": 1,
+  "mem": 0.2,
   "total": 6.0,
-  "since": 1798765842
+  "since": 1798765991
  },
- "checked": 1798765991
+ "checked": 1798765998
 }
