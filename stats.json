@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-01T17:41:19Z",
+ "checked": "2027-01-01T17:51:19Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
-   "followers": 392,
-   "updated": "2027-01-01T17:41:19Z",
+   "followers": 391,
+   "updated": "2027-01-01T17:51:19Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 2610,
-     "likes": 87,
+     "views": 2735,
+     "likes": 89,
      "comments": 0,
      "since_yesterday": null
     },
@@ -43,10 +43,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 8772,
+     "views": 8853,
      "likes": 97,
      "comments": 1,
-     "since_yesterday": 7260
+     "since_yesterday": 7341
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 26354,
+     "views": 26379,
      "likes": 282,
      "comments": 2,
-     "since_yesterday": 2779
+     "since_yesterday": 2804
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -553,7 +553,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-01T17:41:19Z",
+   "updated": "2027-01-01T17:51:19Z",
    "failing": false,
    "videos": [
     {
@@ -561,7 +561,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:18:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725858918764711182",
-     "views": 268,
+     "views": 272,
      "likes": 21,
      "comments": 0,
      "since_yesterday": null
@@ -591,20 +591,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 792,
+     "views": 793,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 186
+     "since_yesterday": 187
     },
     {
      "title": "It's not the enchanted golden apple. What's the rarest thing you've ever found in a chest?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 4252,
+     "views": 4256,
      "likes": 168,
      "comments": 3,
-     "since_yesterday": 235
+     "since_yesterday": 239
     },
     {
      "title": "The Warden came second. Which mob did you pick?",
@@ -641,10 +641,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:16:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724760671757307166",
-     "views": 851,
+     "views": 852,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -701,10 +701,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 21840,
+     "views": 21844,
      "likes": 901,
      "comments": 6,
-     "since_yesterday": 1080
+     "since_yesterday": 1084
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -971,10 +971,10 @@
      "posted": "2026-12-19",
      "posted_at": "2026-12-20T01:53:35Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721198450003479822",
-     "views": 374,
+     "views": 375,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -1101,7 +1101,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-01T17:41:19Z",
+   "updated": "2027-01-01T17:51:19Z",
    "failing": false,
    "videos": [
     {
@@ -1119,10 +1119,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:04:05Z",
      "url": "https://www.instagram.com/reel/DhoCpcvhZKV/",
-     "views": 2546,
+     "views": 2547,
      "likes": 61,
      "comments": 3,
-     "since_yesterday": 148
+     "since_yesterday": 149
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1149,10 +1149,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:22:37Z",
      "url": "https://www.instagram.com/reel/DhmW704Bcug/",
-     "views": 4511,
+     "views": 4512,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1239,10 +1239,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41992,
+     "views": 41996,
      "likes": 789,
      "comments": 7,
-     "since_yesterday": 309
+     "since_yesterday": 313
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1419,10 +1419,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 21035,
+     "views": 21041,
      "likes": 493,
      "comments": 0,
-     "since_yesterday": 142
+     "since_yesterday": 148
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1499,10 +1499,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 42418,
+     "views": 42419,
      "likes": 559,
      "comments": 0,
-     "since_yesterday": 37
+     "since_yesterday": 38
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1599,17 +1599,17 @@
      "posted": "2026-12-18",
      "posted_at": "2026-12-18T21:00:21Z",
      "url": "https://www.instagram.com/reel/DhGqyGnhUUT/",
-     "views": 2456,
+     "views": 2457,
      "likes": 28,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 5
     }
    ]
   },
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-01T17:41:19Z",
+   "updated": "2027-01-01T17:51:19Z",
    "failing": false,
    "videos": [
     {
@@ -1617,8 +1617,8 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:16:22Z",
      "url": "https://www.facebook.com/reel/3048492998845279/",
-     "views": 1348,
-     "likes": 10,
+     "views": 1478,
+     "likes": 11,
      "comments": 0,
      "since_yesterday": null
     },
@@ -1637,10 +1637,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 5016,
+     "views": 5021,
      "likes": 52,
      "comments": 4,
-     "since_yesterday": 2149
+     "since_yesterday": 2154
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1667,10 +1667,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4921,
+     "views": 4922,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1697,10 +1697,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7253,
+     "views": 7254,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 22
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1727,10 +1727,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 8567,
+     "views": 8568,
      "likes": 138,
      "comments": 3,
-     "since_yesterday": 25
+     "since_yesterday": 26
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
@@ -2404,19 +2404,19 @@
   {
    "date": "2027-01-01",
    "youtube": {
-    "views": 626790,
-    "followers": 392
+    "views": 627021,
+    "followers": 391
    },
    "tiktok": {
-    "views": 66413,
+    "views": 66428,
     "followers": 19
    },
    "instagram": {
-    "views": 307805,
+    "views": 307819,
     "followers": 45
    },
    "facebook": {
-    "views": 281101,
+    "views": 281239,
     "followers": 185
    }
   }
@@ -8743,29 +8743,6 @@
    ],
    "facebook": [
     260068,
-    3191,
-    171
-   ]
-  },
-  {
-   "t": "2026-12-30T17:48:13Z",
-   "youtube": [
-    545502,
-    9078,
-    354
-   ],
-   "tiktok": [
-    54422,
-    1856,
-    17
-   ],
-   "instagram": [
-    321936,
-    6325,
-    44
-   ],
-   "facebook": [
-    260175,
     3191,
     171
    ]
@@ -15345,6 +15322,29 @@
    "facebook": [
     281101,
     3448,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-01T17:51:19Z",
+   "youtube": [
+    627021,
+    9842,
+    391
+   ],
+   "tiktok": [
+    66428,
+    2315,
+    19
+   ],
+   "instagram": [
+    307819,
+    6228,
+    45
+   ],
+   "facebook": [
+    281239,
+    3449,
     185
    ]
   }
