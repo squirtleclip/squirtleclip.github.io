@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal relit test stills",
+  "since": 1798825225,
+  "until": 1798825825
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 draft 2 chunk 2",
   "until": 1798825784
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal relit test stills",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 100,
-  "peak": 100,
+  "busy": 82,
+  "peak": 82,
   "mem": 3.1,
   "total": 6.0,
-  "since": 1798825002
+  "since": 1798825209
  },
- "checked": 1798825209
+ "checked": 1798825225
 }
