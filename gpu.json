@@ -1,13 +1,12 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "26 wolf mane test",
+  "since": 1798819359,
+  "until": 1798819959
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "26 wolf mane test",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 12,
   "peak": 12,
@@ -15,5 +14,5 @@
   "total": 6.0,
   "since": 1798819330
  },
- "checked": 1798819355
+ "checked": 1798819360
 }
