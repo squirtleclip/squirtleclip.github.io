@@ -5,14 +5,18 @@
   "since": 1798782533,
   "until": 1798784333
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "liminal megahall preview",
+  "until": 1798784742
+ },
  "queue": [],
  "use": {
-  "busy": 98,
-  "peak": 100,
-  "mem": 2.8,
+  "busy": 96,
+  "peak": 96,
+  "mem": 3.3,
   "total": 6.0,
-  "since": 1798782875
+  "since": 1798782942
  },
- "checked": 1798782942
+ "checked": 1798783001
 }
