@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "armor re-record player",
-  "since": 1798765506,
-  "until": 1798767306
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -19,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 12,
-  "peak": 22,
-  "mem": 1.0,
+  "busy": 13,
+  "peak": 24,
+  "mem": 1.2,
   "total": 6.0,
-  "since": 1798765506
+  "since": 1798765842
  },
- "checked": 1798765842
+ "checked": 1798765991
 }
