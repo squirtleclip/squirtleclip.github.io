@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "26 test pictures 4",
+  "since": 1798781898,
+  "until": 1798782498
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 0,
-  "peak": 0,
+  "busy": 1,
+  "peak": 1,
   "mem": 0.5,
   "total": 6.0,
-  "since": 1798781833
+  "since": 1798781872
  },
- "checked": 1798781872
+ "checked": 1798781898
 }
