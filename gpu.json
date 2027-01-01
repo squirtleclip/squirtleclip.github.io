@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Now You Have",
-   "what": "Short 12 full size (22 parts left)",
-   "minutes": 30.0
-  }
- ],
- "use": {
-  "busy": 32,
-  "peak": 45,
-  "mem": 1.7,
-  "total": 6.0,
-  "since": 1798817635
+ "holder": {
+  "who": "Now You Have",
+  "what": "Short 12 full size (22 parts left)",
+  "since": 1798817880,
+  "until": 1798819680
  },
- "checked": 1798817874
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 20,
+  "peak": 20,
+  "mem": 2.2,
+  "total": 6.0,
+  "since": 1798817874
+ },
+ "checked": 1798817880
 }
