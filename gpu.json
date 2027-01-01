@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "board party",
+  "since": 1798819770,
+  "until": 1798820370
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 12 full size (15 parts left)",
   "until": 1798821544
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "board party",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 11,
+  "peak": 11,
   "mem": 0.8,
   "total": 6.0,
-  "since": 1798819744
+  "since": 1798819755
  },
- "checked": 1798819755
+ "checked": 1798819770
 }
