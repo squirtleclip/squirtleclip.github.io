@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal dream export",
-  "since": 1798786676,
-  "until": 1798788476
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 86,
-  "peak": 86,
-  "mem": 2.8,
+  "busy": 96,
+  "peak": 100,
+  "mem": 4.8,
   "total": 6.0,
-  "since": 1798786654
+  "since": 1798786677
  },
- "checked": 1798786677
+ "checked": 1798786854
 }
