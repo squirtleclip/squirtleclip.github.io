@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-01T04:08:39Z",
+ "checked": "2027-01-01T04:18:38Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 375,
-   "updated": "2027-01-01T04:08:39Z",
+   "updated": "2027-01-01T04:18:38Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:01:12Z",
      "url": "https://youtube.com/shorts/TR08p7EIRKk",
-     "views": 1123,
+     "views": 1129,
      "likes": 25,
      "comments": 3,
      "since_yesterday": null
@@ -23,7 +23,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 1395,
+     "views": 1403,
      "likes": 18,
      "comments": 0,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 23225,
+     "views": 23275,
      "likes": 280,
      "comments": 2,
-     "since_yesterday": 22813
+     "since_yesterday": 22863
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -533,7 +533,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-01T04:08:39Z",
+   "updated": "2027-01-01T04:18:38Z",
    "failing": false,
    "videos": [
     {
@@ -541,7 +541,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:08:53Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725562640075853086",
-     "views": 507,
+     "views": 508,
      "likes": 37,
      "comments": 1,
      "since_yesterday": null
@@ -551,7 +551,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 575,
+     "views": 581,
      "likes": 28,
      "comments": 0,
      "since_yesterday": null
@@ -561,7 +561,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 3996,
+     "views": 4000,
      "likes": 160,
      "comments": 2,
      "since_yesterday": null
@@ -661,10 +661,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 20738,
+     "views": 20740,
      "likes": 860,
      "comments": 6,
-     "since_yesterday": 664
+     "since_yesterday": 666
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -721,10 +721,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5347,
+     "views": 5348,
      "likes": 136,
      "comments": 3,
-     "since_yesterday": 44
+     "since_yesterday": 45
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -841,10 +841,10 @@
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 1005,
+     "views": 1006,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 56
+     "since_yesterday": 57
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -1061,7 +1061,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 44,
-   "updated": "2027-01-01T04:08:39Z",
+   "updated": "2027-01-01T04:18:38Z",
    "failing": false,
    "videos": [
     {
@@ -1069,7 +1069,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:04:05Z",
      "url": "https://www.instagram.com/reel/DhoCpcvhZKV/",
-     "views": 2389,
+     "views": 2392,
      "likes": 58,
      "comments": 3,
      "since_yesterday": null
@@ -1189,10 +1189,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 41671,
+     "views": 41673,
      "likes": 781,
      "comments": 7,
-     "since_yesterday": 642
+     "since_yesterday": 644
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1279,10 +1279,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 28119,
+     "views": 28120,
      "likes": 1070,
      "comments": 6,
-     "since_yesterday": 89
+     "since_yesterday": 90
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1569,7 +1569,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 179,
-   "updated": "2027-01-01T04:08:39Z",
+   "updated": "2027-01-01T04:18:38Z",
    "failing": false,
    "videos": [
     {
@@ -1577,8 +1577,8 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 2547,
-     "likes": 26,
+     "views": 2630,
+     "likes": 27,
      "comments": 4,
      "since_yesterday": null
     },
@@ -1587,7 +1587,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 3454,
+     "views": 3483,
      "likes": 30,
      "comments": 0,
      "since_yesterday": null
@@ -1597,7 +1597,7 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 3950,
+     "views": 3967,
      "likes": 41,
      "comments": 0,
      "since_yesterday": null
@@ -1647,10 +1647,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:55Z",
      "url": "https://www.facebook.com/reel/1514552134155381/",
-     "views": 3275,
+     "views": 3276,
      "likes": 21,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 13
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
@@ -1667,20 +1667,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 8539,
+     "views": 8540,
      "likes": 137,
      "comments": 3,
-     "since_yesterday": 70
+     "since_yesterday": 71
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:51:34Z",
      "url": "https://www.facebook.com/reel/1673394958162095/",
-     "views": 10898,
+     "views": 10900,
      "likes": 195,
      "comments": 3,
-     "since_yesterday": 111
+     "since_yesterday": 113
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1697,10 +1697,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 41299,
+     "views": 41308,
      "likes": 388,
      "comments": 5,
-     "since_yesterday": 2220
+     "since_yesterday": 2229
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1727,10 +1727,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5234,
+     "views": 5235,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 15
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1957,10 +1957,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:35:27Z",
      "url": "https://www.facebook.com/reel/1200961835836197/",
-     "views": 5206,
+     "views": 5207,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 4
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -2345,19 +2345,19 @@
   {
    "date": "2026-12-31",
    "youtube": {
-    "views": 610217,
+    "views": 610281,
     "followers": 375
    },
    "tiktok": {
-    "views": 63989,
+    "views": 64004,
     "followers": 19
    },
    "instagram": {
-    "views": 311682,
+    "views": 311688,
     "followers": 44
    },
    "facebook": {
-    "views": 279189,
+    "views": 279333,
     "followers": 179
    }
   }
@@ -8386,29 +8386,6 @@
    "facebook": [
     253711,
     3131,
-    169
-   ]
-  },
-  {
-   "t": "2026-12-30T04:14:24Z",
-   "youtube": [
-    508264,
-    8432,
-    321
-   ],
-   "tiktok": [
-    49962,
-    1730,
-    16
-   ],
-   "instagram": [
-    320656,
-    6306,
-    43
-   ],
-   "facebook": [
-    253912,
-    3132,
     169
    ]
   },
@@ -14987,6 +14964,29 @@
    "facebook": [
     279189,
     3396,
+    179
+   ]
+  },
+  {
+   "t": "2027-01-01T04:18:38Z",
+   "youtube": [
+    610281,
+    9608,
+    375
+   ],
+   "tiktok": [
+    64004,
+    2220,
+    19
+   ],
+   "instagram": [
+    311688,
+    6224,
+    44
+   ],
+   "facebook": [
+    279333,
+    3397,
     179
    ]
   }
