@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal basement v6 stills",
-  "since": 1798900813,
-  "until": 1798901713
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 5,
-  "peak": 5,
-  "mem": 0.6,
+  "busy": 41,
+  "peak": 80,
+  "mem": 1.3,
   "total": 6.0,
-  "since": 1798900786
+  "since": 1798900813
  },
- "checked": 1798900813
+ "checked": 1798900855
 }
