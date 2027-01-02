@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "record mob-jump lanes",
-  "since": 1798872640,
-  "until": 1798873840
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 26,
-  "peak": 31,
-  "mem": 1.2,
+  "busy": 23,
+  "peak": 23,
+  "mem": 1.1,
   "total": 6.0,
-  "since": 1798872641
+  "since": 1798873001
  },
- "checked": 1798873001
+ "checked": 1798873074
 }
