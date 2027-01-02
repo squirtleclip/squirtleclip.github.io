@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Lantern Legends",
-  "what": "25 rework chunk",
-  "until": 1798861377
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -13,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 18,
-  "peak": 35,
-  "mem": 1.0,
+  "busy": 5,
+  "peak": 5,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798860477
+  "since": 1798860617
  },
- "checked": 1798860617
+ "checked": 1798860702
 }
