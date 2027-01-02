@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "first-world test stills",
-  "since": 1798868218,
-  "until": 1798870244
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 89,
-  "peak": 89,
-  "mem": 2.6,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798869041
+  "since": 1798869161
  },
- "checked": 1798869161
+ "checked": 1798869270
 }
