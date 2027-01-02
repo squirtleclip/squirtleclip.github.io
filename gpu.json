@@ -6,13 +6,19 @@
   "until": 1798865232
  },
  "guest": null,
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "film liminal dream face",
+   "minutes": 8.0
+  }
+ ],
  "use": {
   "busy": 16,
   "peak": 16,
-  "mem": 0.7,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798864314
+  "since": 1798864332
  },
- "checked": 1798864332
+ "checked": 1798864361
 }
