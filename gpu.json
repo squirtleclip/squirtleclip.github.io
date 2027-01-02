@@ -10,13 +10,19 @@
   "what": "25 rework chunk",
   "until": 1798852264
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "liminal v9 Alex + door",
+   "minutes": 25.0
+  }
+ ],
  "use": {
-  "busy": 87,
-  "peak": 87,
-  "mem": 2.6,
+  "busy": 98,
+  "peak": 99,
+  "mem": 4.9,
   "total": 6.0,
-  "since": 1798851363
+  "since": 1798851401
  },
- "checked": 1798851401
+ "checked": 1798851641
 }
