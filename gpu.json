@@ -5,13 +5,12 @@
   "since": 1798852214,
   "until": 1798853114
  },
- "guest": null,
+ "guest": {
+  "who": "Iris Explains It",
+  "what": "short 23 shot t4",
+  "until": 1798853423
+ },
  "queue": [
-  {
-   "who": "Iris Explains It",
-   "what": "short 23 shot t4",
-   "minutes": 9.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "film liminal opening",
@@ -19,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 96,
-  "peak": 98,
-  "mem": 3.2,
+  "busy": 97,
+  "peak": 97,
+  "mem": 2.0,
   "total": 6.0,
-  "since": 1798852513
+  "since": 1798852841
  },
- "checked": 1798852841
+ "checked": 1798852883
 }
