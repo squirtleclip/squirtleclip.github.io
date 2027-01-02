@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "film dragon test",
+  "since": 1798860717,
+  "until": 1798861317
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "film dragon test",
-   "minutes": 10.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 5,
-  "peak": 5,
+  "busy": 2,
+  "peak": 2,
   "mem": 0.7,
   "total": 6.0,
-  "since": 1798860617
+  "since": 1798860702
  },
- "checked": 1798860702
+ "checked": 1798860717
 }
