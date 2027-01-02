@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "film liminal hook and dream",
+  "since": 1798861641,
+  "until": 1798862541
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "film liminal hook and dream",
-   "minutes": 15.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 23,
-  "peak": 23,
+  "busy": 22,
+  "peak": 22,
   "mem": 1.2,
   "total": 6.0,
-  "since": 1798861481
+  "since": 1798861629
  },
- "checked": 1798861629
+ "checked": 1798861641
 }
