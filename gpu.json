@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal v9 Alex + door",
+  "since": 1798851727,
+  "until": 1798853227
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 rework chunk",
   "until": 1798852264
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal v9 Alex + door",
-   "minutes": 25.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
   "mem": 3.1,
   "total": 6.0,
-  "since": 1798851641
+  "since": 1798851720
  },
- "checked": 1798851720
+ "checked": 1798851727
 }
