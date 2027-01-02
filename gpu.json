@@ -5,20 +5,18 @@
   "since": 1798869682,
   "until": 1798870582
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "first-world test stills",
-   "minutes": 20.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "first-world test stills",
+  "until": 1798870998
+ },
+ "queue": [],
  "use": {
-  "busy": 6,
-  "peak": 6,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798869682
+  "since": 1798869788
  },
- "checked": 1798869788
+ "checked": 1798869799
 }
