@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-02T13:17:54Z",
+ "checked": "2027-01-02T13:27:53Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 389,
-   "updated": "2027-01-02T13:17:54Z",
+   "updated": "2027-01-02T13:27:53Z",
    "failing": false,
    "videos": [
     {
@@ -13,20 +13,20 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 20811,
+     "views": 20831,
      "likes": 239,
      "comments": 1,
-     "since_yesterday": 4897
+     "since_yesterday": 4917
     },
     {
      "title": "Which Armor Survives a Creeper? Iron + Blast Protection Beats Netherite",
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:39:21Z",
      "url": "https://youtube.com/shorts/bXNxJetvUwY",
-     "views": 1755,
+     "views": 1753,
      "likes": 45,
      "comments": 4,
-     "since_yesterday": 74
+     "since_yesterday": 72
     },
     {
      "title": "Which Minecraft Sound Can You Hear From Farthest Away?",
@@ -43,30 +43,30 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 15778,
+     "views": 15830,
      "likes": 110,
      "comments": 1,
-     "since_yesterday": 1969
+     "since_yesterday": 2021
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:23:03Z",
      "url": "https://youtube.com/shorts/6Bx-v-hvfcc",
-     "views": 2699,
-     "likes": 42,
+     "views": 2709,
+     "likes": 43,
      "comments": 1,
-     "since_yesterday": 33
+     "since_yesterday": 43
     },
     {
      "title": "Which Mob Kills You Fastest in Full Netherite?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 27893,
+     "views": 27900,
      "likes": 285,
      "comments": 2,
-     "since_yesterday": 437
+     "since_yesterday": 444
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -83,10 +83,10 @@
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:39:08Z",
      "url": "https://youtube.com/shorts/Jr_WXCloFaM",
-     "views": 30019,
+     "views": 30021,
      "likes": 631,
      "comments": 3,
-     "since_yesterday": 0
+     "since_yesterday": 2
     },
     {
      "title": "What Can the Warden Actually Hear in Minecraft?",
@@ -103,10 +103,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T13:07:22Z",
      "url": "https://youtube.com/shorts/-uoily6EvTc",
-     "views": 1962,
+     "views": 1960,
      "likes": 19,
      "comments": 2,
-     "since_yesterday": 22
+     "since_yesterday": 20
     },
     {
      "title": "How Many Wolves Does It Take to Kill a Warden in Minecraft?",
@@ -123,10 +123,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 4582,
+     "views": 4583,
      "likes": 110,
      "comments": 4,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
@@ -143,20 +143,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:53:33Z",
      "url": "https://youtube.com/shorts/TRmdGpunETk",
-     "views": 25347,
+     "views": 25352,
      "likes": 291,
      "comments": 19,
-     "since_yesterday": 3
+     "since_yesterday": 8
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:23:04Z",
      "url": "https://youtube.com/shorts/uyV5qovwtAA",
-     "views": 29142,
+     "views": 29137,
      "likes": 656,
      "comments": 4,
-     "since_yesterday": 48
+     "since_yesterday": 43
     },
     {
      "title": "Which Mob Will Most Players Never See?",
@@ -183,10 +183,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:39:56Z",
      "url": "https://youtube.com/shorts/rJJvjNcYlig",
-     "views": 12879,
+     "views": 12880,
      "likes": 232,
      "comments": 2,
-     "since_yesterday": 4
+     "since_yesterday": 5
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -553,7 +553,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-02T13:17:54Z",
+   "updated": "2027-01-02T13:27:53Z",
    "failing": false,
    "videos": [
     {
@@ -701,10 +701,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 22545,
+     "views": 22551,
      "likes": 924,
      "comments": 7,
-     "since_yesterday": 194
+     "since_yesterday": 200
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -731,10 +731,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 4452,
+     "views": 4453,
      "likes": 78,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 2
     },
     {
      "title": "The rarest mob drops in Minecraft, and how many kills each one takes",
@@ -761,10 +761,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-25T01:26:04Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723046779301809439",
-     "views": 5428,
+     "views": 5429,
      "likes": 141,
      "comments": 3,
-     "since_yesterday": 22
+     "since_yesterday": 23
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -1101,7 +1101,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-02T13:17:54Z",
+   "updated": "2027-01-02T13:27:53Z",
    "failing": false,
    "videos": [
     {
@@ -1219,20 +1219,20 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6948,
+     "views": 6949,
      "likes": 296,
      "comments": 3,
-     "since_yesterday": 58
+     "since_yesterday": 59
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T14:50:11Z",
      "url": "https://www.instagram.com/reel/DhfwXgyBlgr/",
-     "views": 2860,
+     "views": 2861,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 10
+     "since_yesterday": 11
     },
     {
      "title": "someone spent 150 hours just to die 💀",
@@ -1309,20 +1309,20 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:38Z",
      "url": "https://www.instagram.com/reel/DhWlpwHhwhW/",
-     "views": 12645,
+     "views": 12646,
      "likes": 330,
      "comments": 3,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "that ghast saw you way before you saw it 👀",
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T20:30:17Z",
      "url": "https://www.instagram.com/reel/DhWEG0jB4OP/",
-     "views": 11599,
+     "views": 11600,
      "likes": 376,
      "comments": 4,
-     "since_yesterday": 38
+     "since_yesterday": 39
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -1429,10 +1429,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 21178,
+     "views": 21180,
      "likes": 494,
      "comments": 0,
-     "since_yesterday": 53
+     "since_yesterday": 55
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1609,7 +1609,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-02T13:17:54Z",
+   "updated": "2027-01-02T13:27:53Z",
    "failing": false,
    "videos": [
     {
@@ -1617,10 +1617,10 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:16:22Z",
      "url": "https://www.facebook.com/reel/3048492998845279/",
-     "views": 5038,
+     "views": 5039,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": 62
+     "since_yesterday": 63
     },
     {
      "title": "Creeper vs every armor in Minecraft: which one survives?",
@@ -1637,10 +1637,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 5079,
+     "views": 5081,
      "likes": 53,
      "comments": 4,
-     "since_yesterday": 13
+     "since_yesterday": 15
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1657,10 +1657,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:22:01Z",
      "url": "https://www.facebook.com/reel/1665600948672328/",
-     "views": 4366,
+     "views": 4367,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "I let Minecraft's most dangerous mobs hit me in full netherite, and the Warden only came s",
@@ -1697,10 +1697,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7279,
+     "views": 7280,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1777,20 +1777,20 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T01:20:46Z",
      "url": "https://www.facebook.com/reel/1017152801043187/",
-     "views": 5212,
+     "views": 5213,
      "likes": 51,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 7
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5284,
+     "views": 5285,
      "likes": 31,
      "comments": 1,
-     "since_yesterday": 8
+     "since_yesterday": 9
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -2423,19 +2423,19 @@
   {
    "date": "2027-01-02",
    "youtube": {
-    "views": 654772,
+    "views": 654861,
     "followers": 389
    },
    "tiktok": {
-    "views": 67693,
+    "views": 67701,
     "followers": 19
    },
    "instagram": {
-    "views": 308283,
+    "views": 308289,
     "followers": 45
    },
    "facebook": {
-    "views": 285407,
+    "views": 285414,
     "followers": 185
    }
   }
@@ -9227,29 +9227,6 @@
    ]
   },
   {
-   "t": "2026-12-31T13:24:05Z",
-   "youtube": [
-    586688,
-    9477,
-    371
-   ],
-   "tiktok": [
-    58113,
-    1970,
-    17
-   ],
-   "instagram": [
-    332396,
-    6441,
-    43
-   ],
-   "facebook": [
-    272644,
-    3295,
-    174
-   ]
-  },
-  {
    "t": "2026-12-31T13:34:06Z",
    "youtube": [
     587957,
@@ -15823,6 +15800,29 @@
    ],
    "facebook": [
     285407,
+    3499,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-02T13:27:53Z",
+   "youtube": [
+    654861,
+    10028,
+    389
+   ],
+   "tiktok": [
+    67701,
+    2348,
+    19
+   ],
+   "instagram": [
+    308289,
+    6227,
+    45
+   ],
+   "facebook": [
+    285414,
     3499,
     185
    ]
