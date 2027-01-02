@@ -5,14 +5,18 @@
   "since": 1798850416,
   "until": 1798851676
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "25 rework chunk",
+  "until": 1798851563
+ },
  "queue": [],
  "use": {
-  "busy": 86,
-  "peak": 100,
-  "mem": 3.8,
+  "busy": 80,
+  "peak": 80,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798850441
+  "since": 1798850663
  },
- "checked": 1798850663
+ "checked": 1798850681
 }
