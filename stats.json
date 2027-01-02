@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-02T04:54:09Z",
+ "checked": "2027-01-02T05:04:08Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 389,
-   "updated": "2027-01-02T04:54:09Z",
+   "updated": "2027-01-02T05:04:08Z",
    "failing": false,
    "videos": [
     {
@@ -13,20 +13,20 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 15914,
+     "views": 15991,
      "likes": 223,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 77
     },
     {
      "title": "Which Armor Survives a Creeper? Iron + Blast Protection Beats Netherite",
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:39:21Z",
      "url": "https://youtube.com/shorts/bXNxJetvUwY",
-     "views": 1681,
-     "likes": 43,
+     "views": 1682,
+     "likes": 44,
      "comments": 4,
-     "since_yesterday": 1501
+     "since_yesterday": 1
     },
     {
      "title": "Which Minecraft Sound Can You Hear From Farthest Away?",
@@ -36,17 +36,17 @@
      "views": 1526,
      "likes": 33,
      "comments": 3,
-     "since_yesterday": 375
+     "since_yesterday": 0
     },
     {
      "title": "Which Mob Can Actually Kill the Ender Dragon?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 13809,
+     "views": 13836,
      "likes": 107,
      "comments": 1,
-     "since_yesterday": 12297
+     "since_yesterday": 27
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -56,7 +56,7 @@
      "views": 2666,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 495
+     "since_yesterday": 0
     },
     {
      "title": "Which Mob Kills You Fastest in Full Netherite?",
@@ -66,7 +66,7 @@
      "views": 27456,
      "likes": 284,
      "comments": 2,
-     "since_yesterday": 3881
+     "since_yesterday": 0
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -76,7 +76,7 @@
      "views": 29509,
      "likes": 134,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 0
     },
     {
      "title": "How Long Can Mobs Survive in the Wrong Dimension?",
@@ -86,7 +86,7 @@
      "views": 30019,
      "likes": 631,
      "comments": 3,
-     "since_yesterday": 74
+     "since_yesterday": 0
     },
     {
      "title": "What Can the Warden Actually Hear in Minecraft?",
@@ -96,7 +96,7 @@
      "views": 23476,
      "likes": 374,
      "comments": 9,
-     "since_yesterday": 1029
+     "since_yesterday": 0
     },
     {
      "title": "The Fastest Way to Travel 1,000 Blocks in Minecraft",
@@ -106,7 +106,7 @@
      "views": 1940,
      "likes": 19,
      "comments": 2,
-     "since_yesterday": 117
+     "since_yesterday": 0
     },
     {
      "title": "How Many Wolves Does It Take to Kill a Warden in Minecraft?",
@@ -116,7 +116,7 @@
      "views": 4202,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 138
+     "since_yesterday": 0
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
@@ -126,7 +126,7 @@
      "views": 4574,
      "likes": 109,
      "comments": 4,
-     "since_yesterday": 66
+     "since_yesterday": 0
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
@@ -136,7 +136,7 @@
      "views": 26341,
      "likes": 477,
      "comments": 5,
-     "since_yesterday": 167
+     "since_yesterday": 0
     },
     {
      "title": "What's the Rarest Death Message in Minecraft?",
@@ -146,7 +146,7 @@
      "views": 25344,
      "likes": 291,
      "comments": 19,
-     "since_yesterday": 39
+     "since_yesterday": 0
     },
     {
      "title": "What's The Rarest Structure In Minecraft?",
@@ -156,7 +156,7 @@
      "views": 29094,
      "likes": 654,
      "comments": 4,
-     "since_yesterday": 62
+     "since_yesterday": 0
     },
     {
      "title": "Which Mob Will Most Players Never See?",
@@ -166,7 +166,7 @@
      "views": 29834,
      "likes": 558,
      "comments": 25,
-     "since_yesterday": 10
+     "since_yesterday": 0
     },
     {
      "title": "One TNT vs Every Mob. Who Survives?",
@@ -176,7 +176,7 @@
      "views": 9105,
      "likes": 173,
      "comments": 2,
-     "since_yesterday": 11
+     "since_yesterday": 0
     },
     {
      "title": "Which Minecraft Mobs Can Hit You Through a Shield?",
@@ -186,7 +186,7 @@
      "views": 12875,
      "likes": 232,
      "comments": 2,
-     "since_yesterday": 11
+     "since_yesterday": 0
     },
     {
      "title": "The Rarest Mob Drops in Minecraft, and How Many Kills They Take",
@@ -206,7 +206,7 @@
      "views": 26085,
      "likes": 472,
      "comments": 7,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "What Survives One Hit From a Warden?",
@@ -216,7 +216,7 @@
      "views": 25916,
      "likes": 649,
      "comments": 4,
-     "since_yesterday": 20
+     "since_yesterday": 0
     },
     {
      "title": "Which Minecraft Mob Can See You From Farthest Away?",
@@ -226,7 +226,7 @@
      "views": 43776,
      "likes": 918,
      "comments": 3,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Which Minecraft Villager Makes You Rich First?",
@@ -236,7 +236,7 @@
      "views": 1961,
      "likes": 46,
      "comments": 1,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Every Minecraft Pet Has a Secret Power",
@@ -246,7 +246,7 @@
      "views": 4729,
      "likes": 142,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Which Minecraft Crop Feeds You Best?",
@@ -296,7 +296,7 @@
      "views": 1242,
      "likes": 13,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Invisibility Does Something Different to These Minecraft Mobs",
@@ -316,7 +316,7 @@
      "views": 28294,
      "likes": 366,
      "comments": 3,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Which Mob Survives a 100-Block Fall?",
@@ -326,7 +326,7 @@
      "views": 31450,
      "likes": 315,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Water Does Something Different to Every Minecraft Mob",
@@ -356,7 +356,7 @@
      "views": 6949,
      "likes": 173,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "What Block Can Survive a Wither in Minecraft?",
@@ -366,7 +366,7 @@
      "views": 1661,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "The Christmas Trapped Chest Trick Nobody Checks in Minecraft",
@@ -376,7 +376,7 @@
      "views": 1222,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Which Block Saves You From a 100 Block Fall? (Minecraft Tier List)",
@@ -406,7 +406,7 @@
      "views": 1476,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Lightning Does Something Different to Every Minecraft Mob",
@@ -456,7 +456,7 @@
      "views": 15528,
      "likes": 135,
      "comments": 1,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "Your Items Stop Despawning If You Run 250 Blocks Away",
@@ -466,7 +466,7 @@
      "views": 3533,
      "likes": 24,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "I Trapped My Friend… But He's a Wizard",
@@ -546,14 +546,14 @@
      "views": 2929,
      "likes": 12,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 0
     }
    ]
   },
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-02T04:54:09Z",
+   "updated": "2027-01-02T05:04:08Z",
    "failing": false,
    "videos": [
     {
@@ -564,7 +564,7 @@
      "views": 401,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "cheap iron really just beat netherite... Every armor vs one creeper, one block away. Only ",
@@ -574,7 +574,7 @@
      "views": 262,
      "likes": 18,
      "comments": 1,
-     "since_yesterday": 214
+     "since_yesterday": 0
     },
     {
      "title": "The one Minecraft sound every player hears",
@@ -584,7 +584,7 @@
      "views": 594,
      "likes": 38,
      "comments": 1,
-     "since_yesterday": 78
+     "since_yesterday": 0
     },
     {
      "title": "The Warden did ZERO damage. Which mob did you pick?",
@@ -594,7 +594,7 @@
      "views": 829,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 223
+     "since_yesterday": 0
     },
     {
      "title": "It's not the enchanted golden apple. What's the rarest thing you've ever found in a chest?",
@@ -604,7 +604,7 @@
      "views": 4306,
      "likes": 172,
      "comments": 3,
-     "since_yesterday": 289
+     "since_yesterday": 0
     },
     {
      "title": "The Warden came second. Which mob did you pick?",
@@ -614,7 +614,7 @@
      "views": 555,
      "likes": 27,
      "comments": 1,
-     "since_yesterday": 13
+     "since_yesterday": 0
     },
     {
      "title": "The Warden needed 13 anvils. The winner took zero damage. Which mob did you pick?",
@@ -624,7 +624,7 @@
      "views": 679,
      "likes": 20,
      "comments": 0,
-     "since_yesterday": 13
+     "since_yesterday": 0
     },
     {
      "title": "The piglin gets 15 seconds. The snow golem barely gets 1. Which mob should I move next?",
@@ -634,7 +634,7 @@
      "views": 4258,
      "likes": 110,
      "comments": 1,
-     "since_yesterday": 85
+     "since_yesterday": 0
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
@@ -644,7 +644,7 @@
      "views": 862,
      "likes": 27,
      "comments": 0,
-     "since_yesterday": 25
+     "since_yesterday": 0
     },
     {
      "title": "The fastest way to travel 1,000 blocks isn't an elytra",
@@ -654,7 +654,7 @@
      "views": 283,
      "likes": 10,
      "comments": 3,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "32 wolves lost to the Warden, so I brought more. Which mob should fight them next?",
@@ -664,7 +664,7 @@
      "views": 1498,
      "likes": 44,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "spending a golden apple on a guy who will never work a day in his life The swamp nitwit is",
@@ -674,7 +674,7 @@
      "views": 561,
      "likes": 27,
      "comments": 2,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 1 in 3.5 million, and ",
@@ -684,7 +684,7 @@
      "views": 489,
      "likes": 28,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "the game has a death message you can't get A minecart breaks one of them. The world border",
@@ -694,17 +694,17 @@
      "views": 1505,
      "likes": 43,
      "comments": 1,
-     "since_yesterday": 20
+     "since_yesterday": 0
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know not the mansion, ",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 22351,
+     "views": 22352,
      "likes": 913,
      "comments": 7,
-     "since_yesterday": 1591
+     "since_yesterday": 1
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -734,7 +734,7 @@
      "views": 4451,
      "likes": 78,
      "comments": 1,
-     "since_yesterday": 10
+     "since_yesterday": 0
     },
     {
      "title": "The rarest mob drops in Minecraft, and how many kills each one takes",
@@ -764,7 +764,7 @@
      "views": 5406,
      "likes": 140,
      "comments": 3,
-     "since_yesterday": 56
+     "since_yesterday": 0
     },
     {
      "title": "that ghast saw you way before you saw it we tested how far mobs can see, and how to get ri",
@@ -774,7 +774,7 @@
      "views": 473,
      "likes": 26,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds i've been selling to the wrong guy who ",
@@ -784,7 +784,7 @@
      "views": 341,
      "likes": 12,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "gave my fox a sword and now i have no chickens every pet in minecraft has its own power an",
@@ -824,7 +824,7 @@
      "views": 13,
      "likes": 0,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "My friend shrank the hole until only a pearl could fit. How would you get in?",
@@ -864,7 +864,7 @@
      "views": 276,
      "likes": 9,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -874,17 +874,17 @@
      "views": 4903,
      "likes": 119,
      "comments": 3,
-     "since_yesterday": 9
+     "since_yesterday": 0
     },
     {
      "title": "flooded my base for protection and lost my best friend... Water does something different t",
      "posted": "2026-12-21",
      "posted_at": "2026-12-22T04:39:49Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7721983449778638093",
-     "views": 1118,
+     "views": 1121,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 110
+     "since_yesterday": 3
     },
     {
      "title": "They died to their own water bucket 💀 Blue ice freezes water instantly in the new update. ",
@@ -894,7 +894,7 @@
      "views": 253,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "bro's wheat was done and mine was still grass... A checkerboard doesn't fix it. Bees barel",
@@ -904,7 +904,7 @@
      "views": 376,
      "likes": 21,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "bro brought a wither to my obsidian vault... Obsidian, ancient debris, even netherite. One",
@@ -934,7 +934,7 @@
      "views": 165,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "bro followed my dot all the way to my bedroom... A creeper head takes you off the locator ",
@@ -944,7 +944,7 @@
      "views": 382,
      "likes": 22,
      "comments": 2,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "This Golem Robs Your Friend While They Guard The Door. A copper golem never checks whose c",
@@ -954,7 +954,7 @@
      "views": 17,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Lightning does something different to every Minecraft mob, and turtles get the worst deal.",
@@ -974,7 +974,7 @@
      "views": 378,
      "likes": 17,
      "comments": 0,
-     "since_yesterday": 11
+     "since_yesterday": 0
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Don't look away. Minecraft Java 26.3 + Hollow",
@@ -984,7 +984,7 @@
      "views": 250,
      "likes": 3,
      "comments": 0,
-     "since_yesterday": 19
+     "since_yesterday": 0
     },
     {
      "title": "How to Find Your Friend's Secret Base. Every good base has a Nether portal. That's how you",
@@ -994,7 +994,7 @@
      "views": 116,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 8
+     "since_yesterday": 0
     },
     {
      "title": "It takes 1,000 shots to kill a Warden with this gun 🔫 Tested in Minecraft Java 26.4 with t",
@@ -1004,7 +1004,7 @@
      "views": 96,
      "likes": 1,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "Your items stop despawning if you run 250 blocks away 💎 Tested in Minecraft Java 26.4",
@@ -1014,7 +1014,7 @@
      "views": 352,
      "likes": 12,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "he escaped every trap… until I emptied his rune chest 🪄 (Wizards mod, Java 26.3)",
@@ -1024,7 +1024,7 @@
      "views": 149,
      "likes": 2,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "I gave piglins 1,000 gold... they gave me 925 gravel. Only 90 ender pearls (about 1 per 11",
@@ -1034,7 +1034,7 @@
      "views": 48,
      "likes": 0,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "I crashed a plane into the Ender Dragon. The scarier the mob, the less it cares. (Immersiv",
@@ -1044,7 +1044,7 @@
      "views": 282,
      "likes": 11,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "Your friend can't hide from these game rules. Name tags, subtitles, invisibility... and ph",
@@ -1084,7 +1084,7 @@
      "views": 794,
      "likes": 22,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "Die at level 50 and you only get level 7 back. Minecraft drops 7 XP points per level, but ",
@@ -1094,14 +1094,14 @@
      "views": 3871,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     }
    ]
   },
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-02T04:54:09Z",
+   "updated": "2027-01-02T05:04:08Z",
    "failing": false,
    "videos": [
     {
@@ -1112,7 +1112,7 @@
      "views": 2024,
      "likes": 13,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 0
     },
     {
      "title": "cheap iron really just beat netherite 💀",
@@ -1122,7 +1122,7 @@
      "views": 2658,
      "likes": 39,
      "comments": 1,
-     "since_yesterday": 2648
+     "since_yesterday": 0
     },
     {
      "title": "Every Minecraft sound has a limit. Except one. Which one scares you most?",
@@ -1132,7 +1132,7 @@
      "views": 2576,
      "likes": 61,
      "comments": 3,
-     "since_yesterday": 178
+     "since_yesterday": 0
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1142,7 +1142,7 @@
      "views": 2056,
      "likes": 16,
      "comments": 0,
-     "since_yesterday": 21
+     "since_yesterday": 0
     },
     {
      "title": "One item is in only 1 out of 92 chests, and it's not the enchanted golden apple. What's th",
@@ -1152,7 +1152,7 @@
      "views": 2093,
      "likes": 30,
      "comments": 0,
-     "since_yesterday": 15
+     "since_yesterday": 0
     },
     {
      "title": "I let Minecraft's most dangerous mobs hit me in full netherite, and the Warden only came s",
@@ -1162,7 +1162,7 @@
      "views": 4513,
      "likes": 47,
      "comments": 0,
-     "since_yesterday": 16
+     "since_yesterday": 0
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1172,7 +1172,7 @@
      "views": 3322,
      "likes": 33,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 0
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
@@ -1182,7 +1182,7 @@
      "views": 2632,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "I hid from the Warden behind a wool wall. It didn't need to hear me. Tested in Java 26.4.",
@@ -1192,7 +1192,7 @@
      "views": 2333,
      "likes": 23,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "1,000 blocks. Three minutes on foot, three seconds for the winner. Which one do you use?",
@@ -1202,7 +1202,7 @@
      "views": 1923,
      "likes": 22,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
@@ -1212,17 +1212,17 @@
      "views": 1981,
      "likes": 26,
      "comments": 0,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "spending a golden apple on a guy who will never work a day in his life",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6890,
+     "views": 6892,
      "likes": 295,
      "comments": 3,
-     "since_yesterday": 176
+     "since_yesterday": 2
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1232,27 +1232,27 @@
      "views": 2850,
      "likes": 71,
      "comments": 1,
-     "since_yesterday": 38
+     "since_yesterday": 0
     },
     {
      "title": "someone spent 150 hours just to die 💀",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T00:54:07Z",
      "url": "https://www.instagram.com/reel/DheQpmvhaXe/",
-     "views": 4648,
+     "views": 4649,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 7
+     "since_yesterday": 1
     },
     {
      "title": "you've been inside the rarest structure in the game and didn't even know 👁️",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:22Z",
      "url": "https://www.instagram.com/reel/DhdrELYhPNF/",
-     "views": 42197,
+     "views": 42199,
      "likes": 792,
      "comments": 7,
-     "since_yesterday": 514
+     "since_yesterday": 2
     },
     {
      "title": "four and a half years of waiting for one chicken 🐔",
@@ -1262,7 +1262,7 @@
      "views": 22247,
      "likes": 530,
      "comments": 6,
-     "since_yesterday": 68
+     "since_yesterday": 0
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1282,7 +1282,7 @@
      "views": 3642,
      "likes": 53,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1292,7 +1292,7 @@
      "views": 3851,
      "likes": 75,
      "comments": 2,
-     "since_yesterday": 3
+     "since_yesterday": 0
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which on",
@@ -1312,7 +1312,7 @@
      "views": 12643,
      "likes": 330,
      "comments": 3,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "that ghast saw you way before you saw it 👀",
@@ -1322,7 +1322,7 @@
      "views": 11561,
      "likes": 374,
      "comments": 4,
-     "since_yesterday": 36
+     "since_yesterday": 0
     },
     {
      "title": "500 zombies or 40 blocks of clay. same 16 emeralds 💚",
@@ -1339,10 +1339,10 @@
      "posted": "2026-12-24",
      "posted_at": "2026-12-24T15:00:39Z",
      "url": "https://www.instagram.com/reel/DhVeW5xhnwd/",
-     "views": 28216,
+     "views": 28218,
      "likes": 1071,
      "comments": 6,
-     "since_yesterday": 95
+     "since_yesterday": 2
     },
     {
      "title": "been making bread this whole time for nothing 🍞",
@@ -1372,7 +1372,7 @@
      "views": 5146,
      "likes": 62,
      "comments": 1,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "He left a one pixel gap in his base. I should've asked why. Tested in Java 26.4.",
@@ -1412,7 +1412,7 @@
      "views": 13130,
      "likes": 195,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Which mob survives a 100-block fall? I dropped about 50 kinds. One of them takes 44 second",
@@ -1429,10 +1429,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 21125,
+     "views": 21126,
      "likes": 493,
      "comments": 0,
-     "since_yesterday": 232
+     "since_yesterday": 1
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1452,7 +1452,7 @@
      "views": 2398,
      "likes": 34,
      "comments": 0,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "bro brought a wither to my obsidian vault 💀",
@@ -1472,7 +1472,7 @@
      "views": 4542,
      "likes": 60,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Which block saves you from a 100 block fall? 🧱 Hay = half a heart, bed = dead, dripstone =",
@@ -1482,7 +1482,7 @@
      "views": 2471,
      "likes": 37,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "bro followed my dot all the way to my bedroom 💀",
@@ -1512,7 +1512,7 @@
      "views": 42441,
      "likes": 559,
      "comments": 0,
-     "since_yesterday": 60
+     "since_yesterday": 0
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1522,7 +1522,7 @@
      "views": 3837,
      "likes": 79,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "Something was watching me in Minecraft... 👁️ Would you have looked back? Minecraft Java 26",
@@ -1592,7 +1592,7 @@
      "views": 1658,
      "likes": 21,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Your friend can't hide from these game rules 👀",
@@ -1609,7 +1609,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-02T04:54:09Z",
+   "updated": "2027-01-02T05:04:08Z",
    "failing": false,
    "videos": [
     {
@@ -1617,10 +1617,10 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:16:22Z",
      "url": "https://www.facebook.com/reel/3048492998845279/",
-     "views": 4976,
+     "views": 4979,
      "likes": 56,
      "comments": 0,
-     "since_yesterday": null
+     "since_yesterday": 3
     },
     {
      "title": "Creeper vs every armor in Minecraft: which one survives?",
@@ -1630,7 +1630,7 @@
      "views": 4823,
      "likes": 53,
      "comments": 2,
-     "since_yesterday": 4771
+     "since_yesterday": 0
     },
     {
      "title": "Every sound in Minecraft fades out at a set distance, from 16 blocks for a zombie to 256 f",
@@ -1640,7 +1640,7 @@
      "views": 5066,
      "likes": 53,
      "comments": 4,
-     "since_yesterday": 2199
+     "since_yesterday": 0
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1650,7 +1650,7 @@
      "views": 5068,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 1451
+     "since_yesterday": 0
     },
     {
      "title": "One item is in only 1 out of 92 chests, and it's not the enchanted golden apple. What's th",
@@ -1660,17 +1660,17 @@
      "views": 4357,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 322
+     "since_yesterday": 0
     },
     {
      "title": "I let Minecraft's most dangerous mobs hit me in full netherite, and the Warden only came s",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:19:09Z",
      "url": "https://www.facebook.com/reel/1493833712293003/",
-     "views": 4936,
+     "views": 4937,
      "likes": 41,
      "comments": 0,
-     "since_yesterday": 25
+     "since_yesterday": 1
     },
     {
      "title": "I dropped an anvil on every mob, and the winner is the last one I expected. Which one did ",
@@ -1680,17 +1680,17 @@
      "views": 4936,
      "likes": 40,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 0
     },
     {
      "title": "You have 15 seconds after you take a piglin home. Which mob should I move to the wrong dim",
      "posted": "2026-12-30",
      "posted_at": "2026-12-30T00:28:08Z",
      "url": "https://www.facebook.com/reel/29413186454974529/",
-     "views": 5760,
+     "views": 5761,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 37
+     "since_yesterday": 1
     },
     {
      "title": "I hid from the Warden behind a wool wall. It didn't need to hear me. Tested in Java 26.4.",
@@ -1700,7 +1700,7 @@
      "views": 7272,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 40
+     "since_yesterday": 0
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1710,7 +1710,7 @@
      "views": 3285,
      "likes": 21,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 0
     },
     {
      "title": "It took a lot more wolves than I expected to beat the Warden. Which mob should they fight ",
@@ -1720,7 +1720,7 @@
      "views": 5699,
      "likes": 57,
      "comments": 0,
-     "since_yesterday": 27
+     "since_yesterday": 0
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
@@ -1730,7 +1730,7 @@
      "views": 8582,
      "likes": 138,
      "comments": 3,
-     "since_yesterday": 40
+     "since_yesterday": 0
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
@@ -1740,7 +1740,7 @@
      "views": 10953,
      "likes": 196,
      "comments": 3,
-     "since_yesterday": 51
+     "since_yesterday": 0
     },
     {
      "title": "The rarest death message in Minecraft is impossible to get in survival.",
@@ -1750,27 +1750,27 @@
      "views": 5393,
      "likes": 42,
      "comments": 1,
-     "since_yesterday": 16
+     "since_yesterday": 0
     },
     {
      "title": "Everybody guesses the woodland mansion, but a Minecraft world has about 46 million of them",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 42488,
-     "likes": 400,
+     "views": 42491,
+     "likes": 401,
      "comments": 5,
-     "since_yesterday": 1122
+     "since_yesterday": 3
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T12:00:05Z",
      "url": "https://www.facebook.com/reel/2194977524723765/",
-     "views": 5849,
+     "views": 5850,
      "likes": 68,
      "comments": 5,
-     "since_yesterday": 28
+     "since_yesterday": 1
     },
     {
      "title": "One TNT for every mob. Did you guess who walks away without a scratch?",
@@ -1780,7 +1780,7 @@
      "views": 5206,
      "likes": 51,
      "comments": 1,
-     "since_yesterday": 14
+     "since_yesterday": 0
     },
     {
      "title": "Your shield stops a creeper at point blank. The last thing in this video goes straight thr",
@@ -1790,7 +1790,7 @@
      "views": 5276,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 39
+     "since_yesterday": 0
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1800,7 +1800,7 @@
      "views": 5168,
      "likes": 75,
      "comments": 3,
-     "since_yesterday": 23
+     "since_yesterday": 0
     },
     {
      "title": "i got an iron door to keep them out 💀 then i put a pressure plate in front of it. Which mo",
@@ -1810,7 +1810,7 @@
      "views": 5141,
      "likes": 58,
      "comments": 1,
-     "since_yesterday": 12
+     "since_yesterday": 0
     },
     {
      "title": "We lined up Minecraft mobs and let the warden hit each one once. 💀",
@@ -1820,7 +1820,7 @@
      "views": 7178,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 20
+     "since_yesterday": 0
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -1830,7 +1830,7 @@
      "views": 8132,
      "likes": 113,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Five Minecraft villagers, 16 emeralds each. One wants 500 zombies' worth of flesh and one ",
@@ -1840,7 +1840,7 @@
      "views": 5303,
      "likes": 119,
      "comments": 5,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Every Minecraft pet has its own power, from wolves that scare off skeletons to a nautilus ",
@@ -1850,7 +1850,7 @@
      "views": 11978,
      "likes": 327,
      "comments": 2,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "We planted 80 of every Minecraft crop to see which one really fills you up. 🥔",
@@ -1860,7 +1860,7 @@
      "views": 5689,
      "likes": 73,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Your friend can sneak, but your chest still counts every time it opens. Tested in Java 26.",
@@ -1870,7 +1870,7 @@
      "views": 5057,
      "likes": 68,
      "comments": 0,
-     "since_yesterday": 7
+     "since_yesterday": 0
     },
     {
      "title": "Never light a zombie on fire in Minecraft. One punch from its empty hands can set you on f",
@@ -1890,7 +1890,7 @@
      "views": 5202,
      "likes": 65,
      "comments": 1,
-     "since_yesterday": 4
+     "since_yesterday": 0
     },
     {
      "title": "You can outrun the Warden. You can't outrun this one. Tested in Java 26.4.",
@@ -1910,7 +1910,7 @@
      "views": 5427,
      "likes": 84,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "Shears take the diamond armor right off your friend's horse in Minecraft.",
@@ -1930,7 +1930,7 @@
      "views": 7456,
      "likes": 75,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "One bucket of water does something different to every Minecraft mob.",
@@ -1940,7 +1940,7 @@
      "views": 8323,
      "likes": 69,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 0
     },
     {
      "title": "Someone is coming down your chimney tonight, and it's not Santa. Blue ice turns their wate",
@@ -1950,7 +1950,7 @@
      "views": 5364,
      "likes": 85,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     },
     {
      "title": "Your wheat farm in Minecraft is probably growing at half speed, and a checkerboard won't f",
@@ -2020,7 +2020,7 @@
      "views": 5212,
      "likes": 42,
      "comments": 0,
-     "since_yesterday": 5
+     "since_yesterday": 0
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -2030,7 +2030,7 @@
      "views": 5032,
      "likes": 48,
      "comments": 1,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "I heard breathing behind me while I was building in Minecraft. Then I saw him at the edge ",
@@ -2070,7 +2070,7 @@
      "views": 4892,
      "likes": 46,
      "comments": 0,
-     "since_yesterday": 1
+     "since_yesterday": 0
     },
     {
      "title": "I trapped my friend… but he's a wizard 🪄 Every trap failed until I emptied his rune chest.",
@@ -2080,7 +2080,7 @@
      "views": 4344,
      "likes": 54,
      "comments": 0,
-     "since_yesterday": 6
+     "since_yesterday": 0
     },
     {
      "title": "I gave piglins 1,000 gold to see how many ender pearls I'd get: 90 pearls, about one per 1",
@@ -2110,7 +2110,7 @@
      "views": 5675,
      "likes": 60,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 0
     }
    ]
   }
@@ -2417,6 +2417,25 @@
    },
    "facebook": {
     "views": 285145,
+    "followers": 185
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "youtube": {
+    "views": 647271,
+    "followers": 389
+   },
+   "tiktok": {
+    "views": 67361,
+    "followers": 19
+   },
+   "instagram": {
+    "views": 307962,
+    "followers": 45
+   },
+   "facebook": {
+    "views": 285154,
     "followers": 185
    }
   }
@@ -15598,6 +15617,29 @@
    "facebook": [
     285145,
     3498,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-02T05:04:08Z",
+   "youtube": [
+    647271,
+    10002,
+    389
+   ],
+   "tiktok": [
+    67361,
+    2336,
+    19
+   ],
+   "instagram": [
+    307962,
+    6220,
+    45
+   ],
+   "facebook": [
+    285154,
+    3499,
     185
    ]
   }
