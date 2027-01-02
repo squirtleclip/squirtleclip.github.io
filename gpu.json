@@ -10,13 +10,19 @@
   "what": "25 rework chunk",
   "until": 1798858017
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "film liminal dream retake",
+   "minutes": 20.0
+  }
+ ],
  "use": {
-  "busy": 6,
-  "peak": 6,
-  "mem": 0.6,
+  "busy": 79,
+  "peak": 81,
+  "mem": 2.5,
   "total": 6.0,
-  "since": 1798857103
+  "since": 1798857118
  },
- "checked": 1798857118
+ "checked": 1798857281
 }
