@@ -10,13 +10,19 @@
   "what": "25 rework chunk",
   "until": 1798857185
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Iris Explains It",
+   "what": "short 23 shot l12",
+   "minutes": 27.0
+  }
+ ],
  "use": {
-  "busy": 1,
-  "peak": 1,
-  "mem": 0.6,
+  "busy": 4,
+  "peak": 4,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798856260
+  "since": 1798856285
  },
- "checked": 1798856285
+ "checked": 1798856321
 }
