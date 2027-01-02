@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "opening camera previews",
-  "since": 1798854018,
-  "until": 1798854918
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 52,
-  "peak": 90,
-  "mem": 2.2,
+  "busy": 12,
+  "peak": 12,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798854018
+  "since": 1798854112
  },
- "checked": 1798854112
+ "checked": 1798854127
 }
