@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "25 rework chunk",
-  "since": 1798865321,
-  "until": 1798866221
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -18,7 +13,7 @@
   "peak": 0,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798865322
+  "since": 1798865442
  },
- "checked": 1798865442
+ "checked": 1798865537
 }
