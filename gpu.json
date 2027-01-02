@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "film mob-jump test3 cameras preview",
-  "since": 1798871827,
-  "until": 1798873027
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 6,
-  "peak": 6,
-  "mem": 0.6,
+  "busy": 35,
+  "peak": 35,
+  "mem": 1.0,
   "total": 6.0,
-  "since": 1798871820
+  "since": 1798871827
  },
- "checked": 1798871827
+ "checked": 1798871874
 }
