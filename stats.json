@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-02T00:02:54Z",
+ "checked": "2027-01-02T00:12:53Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 389,
-   "updated": "2027-01-02T00:02:54Z",
+   "updated": "2027-01-02T00:12:53Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 9952,
-     "likes": 189,
+     "views": 10315,
+     "likes": 192,
      "comments": 0,
      "since_yesterday": null
     },
@@ -23,10 +23,10 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T04:39:21Z",
      "url": "https://youtube.com/shorts/bXNxJetvUwY",
-     "views": 1632,
+     "views": 1629,
      "likes": 42,
      "comments": 4,
-     "since_yesterday": 1452
+     "since_yesterday": 1449
     },
     {
      "title": "Which Minecraft Sound Can You Hear From Farthest Away?",
@@ -43,10 +43,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 12062,
+     "views": 12144,
      "likes": 104,
      "comments": 1,
-     "since_yesterday": 10550
+     "since_yesterday": 10632
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -63,10 +63,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T04:21:58Z",
      "url": "https://youtube.com/shorts/p_BiOZistCk",
-     "views": 27133,
+     "views": 27145,
      "likes": 282,
      "comments": 2,
-     "since_yesterday": 3558
+     "since_yesterday": 3570
     },
     {
      "title": "Which Mob Can Survive a Falling Anvil in Minecraft?",
@@ -113,20 +113,20 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:56:56Z",
      "url": "https://youtube.com/shorts/DpZg1ZHtolo",
-     "views": 4182,
+     "views": 4201,
      "likes": 50,
      "comments": 0,
-     "since_yesterday": 118
+     "since_yesterday": 137
     },
     {
      "title": "Minecraft's Rarest Villager Is Completely Useless",
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:50Z",
      "url": "https://youtube.com/shorts/XgiSbG-PpBU",
-     "views": 4572,
+     "views": 4573,
      "likes": 108,
      "comments": 4,
-     "since_yesterday": 64
+     "since_yesterday": 65
     },
     {
      "title": "How Rare Is a Perfect Minecraft Horse?",
@@ -553,7 +553,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-02T00:02:54Z",
+   "updated": "2027-01-02T00:12:53Z",
    "failing": false,
    "videos": [
     {
@@ -701,10 +701,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 22180,
+     "views": 22188,
      "likes": 911,
      "comments": 7,
-     "since_yesterday": 1420
+     "since_yesterday": 1428
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -1101,7 +1101,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-02T00:02:54Z",
+   "updated": "2027-01-02T00:12:53Z",
    "failing": false,
    "videos": [
     {
@@ -1109,7 +1109,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T22:23:47Z",
      "url": "https://www.instagram.com/reel/Dhq3dAuhm0v/",
-     "views": 1906,
+     "views": 1911,
      "likes": 11,
      "comments": 0,
      "since_yesterday": null
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6855,
+     "views": 6856,
      "likes": 294,
      "comments": 3,
-     "since_yesterday": 141
+     "since_yesterday": 142
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1429,10 +1429,10 @@
      "posted": "2026-12-22",
      "posted_at": "2026-12-22T04:38:41Z",
      "url": "https://www.instagram.com/reel/DhPNnYQBejD/",
-     "views": 21095,
+     "views": 21096,
      "likes": 493,
      "comments": 0,
-     "since_yesterday": 202
+     "since_yesterday": 203
     },
     {
      "title": "Santa-proof your chimney 🎅 Send this to the friend who steals your loot.",
@@ -1509,10 +1509,10 @@
      "posted": "2026-12-20",
      "posted_at": "2026-12-20T02:34:50Z",
      "url": "https://www.instagram.com/reel/DhJ12oQBjj-/",
-     "views": 42436,
+     "views": 42437,
      "likes": 559,
      "comments": 0,
-     "since_yesterday": 55
+     "since_yesterday": 56
     },
     {
      "title": "This Minecraft Trap Kills The Same Friend Twice. The first death is bait. It teaches them ",
@@ -1609,7 +1609,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-02T00:02:54Z",
+   "updated": "2027-01-02T00:12:53Z",
    "failing": false,
    "videos": [
     {
@@ -1617,7 +1617,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:16:22Z",
      "url": "https://www.facebook.com/reel/3048492998845279/",
-     "views": 4813,
+     "views": 4815,
      "likes": 56,
      "comments": 0,
      "since_yesterday": null
@@ -1647,10 +1647,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 5051,
+     "views": 5052,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 1434
+     "since_yesterday": 1435
     },
     {
      "title": "One item is in only 1 out of 92 chests, and it's not the enchanted golden apple. What's th",
@@ -1697,10 +1697,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T16:06:52Z",
      "url": "https://www.facebook.com/reel/1174579005163398/",
-     "views": 7265,
+     "views": 7266,
      "likes": 64,
      "comments": 0,
-     "since_yesterday": 33
+     "since_yesterday": 34
     },
     {
      "title": "Every way to cross 1,000 blocks in Minecraft, raced side by side. The elytra comes fifth.",
@@ -1727,10 +1727,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:17:19Z",
      "url": "https://www.facebook.com/reel/5750412325184769/",
-     "views": 8579,
+     "views": 8581,
      "likes": 138,
      "comments": 3,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "Only 1 in 3.5 million wild Minecraft horses is perfect, and the game never tells you which",
@@ -1757,10 +1757,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 42440,
+     "views": 42444,
      "likes": 400,
      "comments": 5,
-     "since_yesterday": 1074
+     "since_yesterday": 1078
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -2404,19 +2404,19 @@
   {
    "date": "2027-01-01",
    "youtube": {
-    "views": 638875,
+    "views": 639349,
     "followers": 389
    },
    "tiktok": {
-    "views": 67039,
+    "views": 67047,
     "followers": 19
    },
    "instagram": {
-    "views": 307667,
+    "views": 307675,
     "followers": 45
    },
    "facebook": {
-    "views": 284837,
+    "views": 284847,
     "followers": 185
    }
   }
@@ -15482,6 +15482,29 @@
    ],
    "facebook": [
     284837,
+    3498,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-02T00:12:53Z",
+   "youtube": [
+    639349,
+    9960,
+    389
+   ],
+   "tiktok": [
+    67047,
+    2330,
+    19
+   ],
+   "instagram": [
+    307675,
+    6216,
+    45
+   ],
+   "facebook": [
+    284847,
     3498,
     185
    ]
