@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-02T10:06:15Z",
+ "checked": "2027-01-02T10:16:15Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 388,
-   "updated": "2027-01-02T10:06:15Z",
+   "updated": "2027-01-02T10:16:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 20105,
+     "views": 20167,
      "likes": 238,
      "comments": 1,
-     "since_yesterday": 4191
+     "since_yesterday": 4253
     },
     {
      "title": "Which Armor Survives a Creeper? Iron + Blast Protection Beats Netherite",
@@ -33,20 +33,20 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:01:12Z",
      "url": "https://youtube.com/shorts/TR08p7EIRKk",
-     "views": 1549,
+     "views": 1555,
      "likes": 33,
      "comments": 3,
-     "since_yesterday": 23
+     "since_yesterday": 29
     },
     {
      "title": "Which Mob Can Actually Kill the Ender Dragon?",
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 15064,
+     "views": 15117,
      "likes": 109,
      "comments": 1,
-     "since_yesterday": 1255
+     "since_yesterday": 1308
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -553,7 +553,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-02T10:06:15Z",
+   "updated": "2027-01-02T10:16:15Z",
    "failing": false,
    "videos": [
     {
@@ -601,10 +601,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T12:28:16Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725443782363204894",
-     "views": 4315,
+     "views": 4316,
      "likes": 172,
      "comments": 3,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "The Warden came second. Which mob did you pick?",
@@ -701,10 +701,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 22453,
+     "views": 22461,
      "likes": 917,
      "comments": 7,
-     "since_yesterday": 102
+     "since_yesterday": 110
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -1101,7 +1101,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-02T10:06:15Z",
+   "updated": "2027-01-02T10:16:15Z",
    "failing": false,
    "videos": [
     {
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6920,
+     "views": 6922,
      "likes": 295,
      "comments": 3,
-     "since_yesterday": 30
+     "since_yesterday": 32
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1609,7 +1609,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-02T10:06:15Z",
+   "updated": "2027-01-02T10:16:15Z",
    "failing": false,
    "videos": [
     {
@@ -1637,10 +1637,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T20:05:35Z",
      "url": "https://www.facebook.com/reel/1884632189447927/",
-     "views": 5073,
+     "views": 5074,
      "likes": 53,
      "comments": 4,
-     "since_yesterday": 7
+     "since_yesterday": 8
     },
     {
      "title": "I made Minecraft's strongest mobs fight the Ender Dragon, and the Warden did zero damage. ",
@@ -1717,10 +1717,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-29T01:55:28Z",
      "url": "https://www.facebook.com/reel/1738420314305365/",
-     "views": 5708,
+     "views": 5709,
      "likes": 57,
      "comments": 0,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "Minecraft's rarest villager is the swamp nitwit, and he's completely useless.",
@@ -1757,10 +1757,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 42525,
+     "views": 42527,
      "likes": 402,
      "comments": 5,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -2423,19 +2423,19 @@
   {
    "date": "2027-01-02",
    "youtube": {
-    "views": 652951,
+    "views": 653072,
     "followers": 388
    },
    "tiktok": {
-    "views": 67566,
+    "views": 67575,
     "followers": 19
    },
    "instagram": {
-    "views": 308147,
+    "views": 308149,
     "followers": 45
    },
    "facebook": {
-    "views": 285329,
+    "views": 285333,
     "followers": 185
    }
   }
@@ -9158,29 +9158,6 @@
    ]
   },
   {
-   "t": "2026-12-31T10:12:11Z",
-   "youtube": [
-    574675,
-    9376,
-    368
-   ],
-   "tiktok": [
-    57837,
-    1963,
-    17
-   ],
-   "instagram": [
-    330375,
-    6413,
-    43
-   ],
-   "facebook": [
-    270220,
-    3279,
-    173
-   ]
-  },
-  {
    "t": "2026-12-31T10:22:11Z",
    "youtube": [
     575157,
@@ -15754,6 +15731,29 @@
    ],
    "facebook": [
     285329,
+    3499,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-02T10:16:15Z",
+   "youtube": [
+    653072,
+    10022,
+    388
+   ],
+   "tiktok": [
+    67575,
+    2341,
+    19
+   ],
+   "instagram": [
+    308149,
+    6224,
+    45
+   ],
+   "facebook": [
+    285333,
     3499,
     185
    ]
