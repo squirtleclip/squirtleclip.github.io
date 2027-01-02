@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal basement half b",
+  "since": 1798864640,
+  "until": 1798866140
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 rework chunk",
   "until": 1798865470
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal basement half b",
-   "minutes": 25.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 3,
-  "peak": 3,
+  "busy": 5,
+  "peak": 5,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798864602
+  "since": 1798864628
  },
- "checked": 1798864628
+ "checked": 1798864640
 }
