@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "26 render chunk",
-  "since": 1798873783,
-  "until": 1798874683
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 93,
+  "busy": 64,
   "peak": 100,
-  "mem": 3.4,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798873882
+  "since": 1798874201
  },
- "checked": 1798874201
+ "checked": 1798874469
 }
