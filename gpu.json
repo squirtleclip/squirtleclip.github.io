@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "film liminal opening v3",
-  "since": 1798863921,
-  "until": 1798865721
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 11,
-  "peak": 25,
-  "mem": 1.0,
+  "busy": 13,
+  "peak": 13,
+  "mem": 0.7,
   "total": 6.0,
-  "since": 1798863921
+  "since": 1798864241
  },
- "checked": 1798864241
+ "checked": 1798864314
 }
