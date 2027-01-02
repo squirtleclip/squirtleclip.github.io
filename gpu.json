@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Now You Have",
-  "what": "Short 13 dig still",
-  "since": 1798900781,
-  "until": 1798901081
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 8,
-  "peak": 8,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798900728
+  "since": 1798900781
  },
- "checked": 1798900781
+ "checked": 1798900786
 }
