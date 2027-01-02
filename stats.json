@@ -1,11 +1,11 @@
 {
  "label": "",
- "checked": "2027-01-02T04:34:09Z",
+ "checked": "2027-01-02T04:44:09Z",
  "platforms": {
   "youtube": {
    "account": "Squirtle Clips",
    "followers": 389,
-   "updated": "2027-01-02T04:34:09Z",
+   "updated": "2027-01-02T04:44:09Z",
    "failing": false,
    "videos": [
     {
@@ -13,7 +13,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:17:19Z",
      "url": "https://youtube.com/shorts/OdAmJqLv7dg",
-     "views": 15738,
+     "views": 15820,
      "likes": 222,
      "comments": 0,
      "since_yesterday": null
@@ -43,10 +43,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:16:35Z",
      "url": "https://youtube.com/shorts/zVbotBiGmD0",
-     "views": 13758,
+     "views": 13786,
      "likes": 107,
      "comments": 1,
-     "since_yesterday": 12246
+     "since_yesterday": 12274
     },
     {
      "title": "What's the Rarest Item in Any Minecraft Chest?",
@@ -553,7 +553,7 @@
   "tiktok": {
    "account": "Squirtle Clips",
    "followers": 19,
-   "updated": "2027-01-02T04:34:09Z",
+   "updated": "2027-01-02T04:44:09Z",
    "failing": false,
    "videos": [
     {
@@ -561,7 +561,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:18:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725858918764711182",
-     "views": 398,
+     "views": 400,
      "likes": 22,
      "comments": 0,
      "since_yesterday": null
@@ -591,10 +591,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:21:52Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7725550524451278110",
-     "views": 825,
+     "views": 827,
      "likes": 29,
      "comments": 0,
-     "since_yesterday": 219
+     "since_yesterday": 221
     },
     {
      "title": "It's not the enchanted golden apple. What's the rarest thing you've ever found in a chest?",
@@ -631,10 +631,10 @@
      "posted": "2026-12-29",
      "posted_at": "2026-12-30T00:39:10Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724890111237688606",
-     "views": 4256,
+     "views": 4257,
      "likes": 110,
      "comments": 1,
-     "since_yesterday": 83
+     "since_yesterday": 84
     },
     {
      "title": "It heard me chewing. How close would you get to a Warden?",
@@ -701,10 +701,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:27:20Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7724067567601536286",
-     "views": 22338,
+     "views": 22344,
      "likes": 913,
      "comments": 7,
-     "since_yesterday": 1578
+     "since_yesterday": 1584
     },
     {
      "title": "four and a half years of waiting for one chicken and if you walk too far away, he's gone w",
@@ -731,10 +731,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:46:51Z",
      "url": "https://www.tiktok.com/@squirtle.clip/video/7723732451226324254",
-     "views": 4450,
+     "views": 4451,
      "likes": 78,
      "comments": 1,
-     "since_yesterday": 9
+     "since_yesterday": 10
     },
     {
      "title": "The rarest mob drops in Minecraft, and how many kills each one takes",
@@ -1101,7 +1101,7 @@
   "instagram": {
    "account": "@squirtleclip",
    "followers": 45,
-   "updated": "2027-01-02T04:34:09Z",
+   "updated": "2027-01-02T04:44:09Z",
    "failing": false,
    "videos": [
     {
@@ -1219,10 +1219,10 @@
      "posted": "2026-12-28",
      "posted_at": "2026-12-28T18:16:13Z",
      "url": "https://www.instagram.com/reel/DhgH64wBt4a/",
-     "views": 6889,
+     "views": 6890,
      "likes": 295,
      "comments": 3,
-     "since_yesterday": 175
+     "since_yesterday": 176
     },
     {
      "title": "you've probably left a perfect horse in a field because it was ugly 🐴",
@@ -1609,7 +1609,7 @@
   "facebook": {
    "account": "Squirtle Clips",
    "followers": 185,
-   "updated": "2027-01-02T04:34:09Z",
+   "updated": "2027-01-02T04:44:09Z",
    "failing": false,
    "videos": [
     {
@@ -1617,7 +1617,7 @@
      "posted": "2027-01-01",
      "posted_at": "2027-01-01T15:16:22Z",
      "url": "https://www.facebook.com/reel/3048492998845279/",
-     "views": 4971,
+     "views": 4974,
      "likes": 56,
      "comments": 0,
      "since_yesterday": null
@@ -1647,10 +1647,10 @@
      "posted": "2026-12-31",
      "posted_at": "2026-12-31T19:14:14Z",
      "url": "https://www.facebook.com/reel/2380742246077108/",
-     "views": 5067,
+     "views": 5068,
      "likes": 50,
      "comments": 1,
-     "since_yesterday": 1450
+     "since_yesterday": 1451
     },
     {
      "title": "One item is in only 1 out of 92 chests, and it's not the enchanted golden apple. What's th",
@@ -1757,10 +1757,10 @@
      "posted": "2026-12-27",
      "posted_at": "2026-12-27T19:25:21Z",
      "url": "https://www.facebook.com/reel/1806243253767906/",
-     "views": 42484,
+     "views": 42487,
      "likes": 400,
      "comments": 5,
-     "since_yesterday": 1118
+     "since_yesterday": 1121
     },
     {
      "title": "You could play Minecraft for years and never see this mob. 🐔",
@@ -1787,10 +1787,10 @@
      "posted": "2026-12-26",
      "posted_at": "2026-12-26T21:40:16Z",
      "url": "https://www.facebook.com/reel/3698280653683217/",
-     "views": 5274,
+     "views": 5276,
      "likes": 32,
      "comments": 1,
-     "since_yesterday": 37
+     "since_yesterday": 39
     },
     {
      "title": "How many zombies would you fight for one pair of diamond boots? A skull takes about 40 kil",
@@ -1817,10 +1817,10 @@
      "posted": "2026-12-25",
      "posted_at": "2026-12-25T01:23:52Z",
      "url": "https://www.facebook.com/reel/1014143028021618/",
-     "views": 7177,
+     "views": 7178,
      "likes": 74,
      "comments": 1,
-     "since_yesterday": 19
+     "since_yesterday": 20
     },
     {
      "title": "We tested how far away Minecraft mobs notice you, and what really hides you from them. 👀",
@@ -2404,19 +2404,19 @@
   {
    "date": "2027-01-01",
    "youtube": {
-    "views": 646917,
+    "views": 647027,
     "followers": 389
    },
    "tiktok": {
-    "views": 67330,
+    "views": 67342,
     "followers": 19
    },
    "instagram": {
-    "views": 307947,
+    "views": 307948,
     "followers": 45
    },
    "facebook": {
-    "views": 285130,
+    "views": 285140,
     "followers": 185
    }
   }
@@ -9001,29 +9001,6 @@
    ]
   },
   {
-   "t": "2026-12-31T04:40:45Z",
-   "youtube": [
-    559315,
-    9202,
-    354
-   ],
-   "tiktok": [
-    57136,
-    1935,
-    17
-   ],
-   "instagram": [
-    325727,
-    6360,
-    43
-   ],
-   "facebook": [
-    266612,
-    3248,
-    171
-   ]
-  },
-  {
    "t": "2026-12-31T04:50:45Z",
    "youtube": [
     559792,
@@ -15597,6 +15574,29 @@
    ],
    "facebook": [
     285130,
+    3498,
+    185
+   ]
+  },
+  {
+   "t": "2027-01-02T04:44:09Z",
+   "youtube": [
+    647027,
+    9998,
+    389
+   ],
+   "tiktok": [
+    67342,
+    2336,
+    19
+   ],
+   "instagram": [
+    307948,
+    6220,
+    45
+   ],
+   "facebook": [
+    285140,
     3498,
     185
    ]
