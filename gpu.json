@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "film liminal dream v3",
-  "since": 1798865555,
-  "until": 1798866455
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 5,
-  "peak": 5,
-  "mem": 0.6,
+  "busy": 16,
+  "peak": 40,
+  "mem": 1.1,
   "total": 6.0,
-  "since": 1798865537
+  "since": 1798865555
  },
- "checked": 1798865555
+ "checked": 1798865699
 }
