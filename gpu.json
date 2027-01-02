@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "film liminal dream retake",
+  "since": 1798857872,
+  "until": 1798859072
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "film liminal dream retake",
-   "minutes": 20.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 6,
+  "peak": 6,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798857822
+  "since": 1798857863
  },
- "checked": 1798857863
+ "checked": 1798857872
 }
