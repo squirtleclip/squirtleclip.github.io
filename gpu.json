@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "25 reveal shot",
+  "since": 1798871791,
+  "until": 1798872691
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 13 full size (73 parts left)",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 4,
-  "peak": 4,
-  "mem": 0.6,
+  "busy": 77,
+  "peak": 77,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798871782
+  "since": 1798871791
  },
- "checked": 1798871791
+ "checked": 1798871801
 }
