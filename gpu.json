@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "mob-jump full export",
-  "since": 1798875487,
-  "until": 1798877287
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 50,
-  "peak": 95,
-  "mem": 1.9,
+  "busy": 4,
+  "peak": 6,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798875488
+  "since": 1798875615
  },
- "checked": 1798875615
+ "checked": 1798875700
 }
