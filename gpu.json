@@ -10,13 +10,19 @@
   "what": "25 rework chunk",
   "until": 1798868976
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "liminal basement v5 half b",
+   "minutes": 30
+  }
+ ],
  "use": {
-  "busy": 4,
-  "peak": 4,
-  "mem": 0.6,
+  "busy": 75,
+  "peak": 75,
+  "mem": 3.0,
   "total": 6.0,
-  "since": 1798868161
+  "since": 1798868178
  },
- "checked": 1798868178
+ "checked": 1798868201
 }
