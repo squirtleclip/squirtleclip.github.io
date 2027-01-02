@@ -10,13 +10,19 @@
   "what": "short 23 shot p11",
   "until": 1798854917
  },
- "queue": [],
+ "queue": [
+  {
+   "who": "Squirtle Clips",
+   "what": "opening camera previews",
+   "minutes": 15.0
+  }
+ ],
  "use": {
-  "busy": 25,
-  "peak": 25,
-  "mem": 1.3,
+  "busy": 60,
+  "peak": 60,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798853293
+  "since": 1798853298
  },
- "checked": 1798853298
+ "checked": 1798853321
 }
