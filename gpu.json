@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "25 rework chunk",
+  "since": 1798863662,
+  "until": 1798864562
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 13 full size (119 parts left)",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 17,
-  "peak": 34,
-  "mem": 1.0,
+  "busy": 0,
+  "peak": 0,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798863521
+  "since": 1798863661
  },
- "checked": 1798863661
+ "checked": 1798863761
 }
