@@ -1,19 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "mob-jump horse preview 2",
+  "since": 1798876410,
+  "until": 1798877310
+ },
  "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "mob-jump horse preview 2",
-   "minutes": 15.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 8,
-  "peak": 8,
+  "busy": 34,
+  "peak": 34,
   "mem": 1.1,
   "total": 6.0,
-  "since": 1798876361
+  "since": 1798876392
  },
- "checked": 1798876392
+ "checked": 1798876410
 }
