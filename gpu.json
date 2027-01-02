@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 13 full size (73 parts left)",
-  "until": 1798872681
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -13,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 3.2,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.6,
   "total": 6.0,
   "since": 1798871801
  },
- "checked": 1798871816
+ "checked": 1798871820
 }
