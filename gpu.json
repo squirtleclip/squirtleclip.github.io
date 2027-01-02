@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "mob-jump lane preview",
-  "since": 1798875102,
-  "until": 1798876002
- },
+ "holder": null,
  "guest": {
   "who": "Lantern Legends",
   "what": "26 render chunk",
@@ -12,11 +7,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 100,
+  "busy": 96,
   "peak": 100,
-  "mem": 3.5,
+  "mem": 4.3,
   "total": 6.0,
-  "since": 1798875089
+  "since": 1798875102
  },
- "checked": 1798875102
+ "checked": 1798875314
 }
