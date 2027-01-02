@@ -5,20 +5,18 @@
   "since": 1798871955,
   "until": 1798872855
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "mob-jump preview 2",
-   "minutes": 15.0
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "mob-jump preview 2",
+  "until": 1798872979
+ },
+ "queue": [],
  "use": {
-  "busy": 11,
-  "peak": 11,
+  "busy": 25,
+  "peak": 25,
   "mem": 1.0,
   "total": 6.0,
-  "since": 1798871955
+  "since": 1798872072
  },
- "checked": 1798872072
+ "checked": 1798872079
 }
