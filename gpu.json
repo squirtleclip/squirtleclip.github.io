@@ -5,20 +5,18 @@
   "since": 1798870561,
   "until": 1798871461
  },
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "first-world render pc",
-   "minutes": 30
-  }
- ],
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "first-world render pc",
+  "until": 1798872440
+ },
+ "queue": [],
  "use": {
   "busy": 98,
   "peak": 98,
   "mem": 1.8,
   "total": 6.0,
-  "since": 1798870601
+  "since": 1798870628
  },
- "checked": 1798870628
+ "checked": 1798870640
 }
