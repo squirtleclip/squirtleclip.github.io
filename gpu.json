@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "25 rework chunk",
-  "since": 1798853293,
-  "until": 1798854193
- },
+ "holder": null,
  "guest": {
   "who": "Iris Explains It",
   "what": "short 23 shot p11",
@@ -18,11 +13,11 @@
   }
  ],
  "use": {
-  "busy": 94,
+  "busy": 100,
   "peak": 100,
-  "mem": 4.8,
+  "mem": 4.6,
   "total": 6.0,
-  "since": 1798853321
+  "since": 1798853681
  },
- "checked": 1798853681
+ "checked": 1798854000
 }
