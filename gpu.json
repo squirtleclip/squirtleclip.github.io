@@ -5,18 +5,14 @@
   "since": 1798876513,
   "until": 1798877413
  },
- "guest": {
-  "who": "Squirtle Clips",
-  "what": "mob-jump lane export",
-  "until": 1798877442
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 4,
-  "peak": 4,
-  "mem": 0.6,
+  "busy": 63,
+  "peak": 98,
+  "mem": 2.3,
   "total": 6.0,
-  "since": 1798876513
+  "since": 1798876542
  },
- "checked": 1798876542
+ "checked": 1798876685
 }
