@@ -5,18 +5,14 @@
   "since": 1798900932,
   "until": 1798902732
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 13 fix stills",
-  "until": 1798901477
- },
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 83,
+  "busy": 88,
   "peak": 88,
-  "mem": 2.4,
+  "mem": 2.6,
   "total": 6.0,
-  "since": 1798900932
+  "since": 1798901117
  },
- "checked": 1798901117
+ "checked": 1798901159
 }
