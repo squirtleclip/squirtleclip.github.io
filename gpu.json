@@ -5,11 +5,7 @@
   "since": 1798858705,
   "until": 1798859485
  },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 13 full size (178 parts left)",
-  "until": 1798858879
- },
+ "guest": null,
  "queue": [
   {
    "who": "Lantern Legends",
@@ -18,11 +14,11 @@
   }
  ],
  "use": {
-  "busy": 99,
+  "busy": 66,
   "peak": 99,
-  "mem": 1.8,
+  "mem": 2.2,
   "total": 6.0,
-  "since": 1798858698
+  "since": 1798858705
  },
- "checked": 1798858705
+ "checked": 1798858790
 }
