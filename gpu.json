@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal hair re-render",
-  "since": 1798862178,
-  "until": 1798863978
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 93,
-  "peak": 99,
-  "mem": 2.6,
+  "busy": 43,
+  "peak": 85,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798862178
+  "since": 1798862338
  },
- "checked": 1798862338
+ "checked": 1798862563
 }
