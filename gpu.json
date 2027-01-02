@@ -1,10 +1,6 @@
 {
  "holder": null,
- "guest": {
-  "who": "Iris Explains It",
-  "what": "short 23 shot t4",
-  "until": 1798853423
- },
+ "guest": null,
  "queue": [
   {
    "who": "Squirtle Clips",
@@ -13,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 0,
-  "peak": 0,
-  "mem": 0.8,
+  "busy": 49,
+  "peak": 99,
+  "mem": 1.4,
   "total": 6.0,
-  "since": 1798852883
+  "since": 1798852899
  },
- "checked": 1798852899
+ "checked": 1798853056
 }
