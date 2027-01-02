@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "opening camera previews",
+  "since": 1798854018,
+  "until": 1798854918
+ },
  "guest": {
   "who": "Iris Explains It",
   "what": "short 23 shot p11",
   "until": 1798854917
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "opening camera previews",
-   "minutes": 15.0
-  }
- ],
+ "queue": [],
  "use": {
   "busy": 100,
   "peak": 100,
-  "mem": 4.6,
+  "mem": 3.1,
   "total": 6.0,
-  "since": 1798853681
+  "since": 1798854000
  },
- "checked": 1798854000
+ "checked": 1798854018
 }
