@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal basement v6 + hall door",
+  "since": 1798900932,
+  "until": 1798902732
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 41,
-  "peak": 80,
-  "mem": 1.3,
+  "busy": 4,
+  "peak": 4,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798900813
+  "since": 1798900855
  },
- "checked": 1798900855
+ "checked": 1798900932
 }
