@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Iris Explains It",
-  "what": "short 23 shot l12",
-  "since": 1798857103,
-  "until": 1798858723
- },
+ "holder": null,
  "guest": null,
  "queue": [
   {
@@ -14,11 +9,11 @@
   }
  ],
  "use": {
-  "busy": 100,
-  "peak": 100,
-  "mem": 3.6,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798857641
+  "since": 1798857822
  },
- "checked": 1798857822
+ "checked": 1798857863
 }
