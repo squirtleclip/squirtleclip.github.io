@@ -1,13 +1,18 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "25 reveal shot",
+  "since": 1798870561,
+  "until": 1798871461
+ },
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798870481
+  "since": 1798870556
  },
- "checked": 1798870556
+ "checked": 1798870561
 }
