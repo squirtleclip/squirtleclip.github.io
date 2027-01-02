@@ -1,10 +1,5 @@
 {
- "holder": {
-  "who": "Lantern Legends",
-  "what": "26 s17 fix",
-  "since": 1798880559,
-  "until": 1798881459
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
@@ -12,7 +7,7 @@
   "peak": 1,
   "mem": 0.5,
   "total": 6.0,
-  "since": 1798880546
+  "since": 1798880559
  },
- "checked": 1798880561
+ "checked": 1798880571
 }
