@@ -1,5 +1,10 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Lantern Legends",
+  "what": "26 render chunk",
+  "since": 1798877047,
+  "until": 1798877947
+ },
  "guest": {
   "who": "Now You Have",
   "what": "Short 13 full size (49 parts left)",
@@ -7,11 +12,11 @@
  },
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.3,
+  "busy": 82,
+  "peak": 82,
+  "mem": 2.1,
   "total": 6.0,
-  "since": 1798876961
+  "since": 1798877047
  },
- "checked": 1798877047
+ "checked": 1798877081
 }
