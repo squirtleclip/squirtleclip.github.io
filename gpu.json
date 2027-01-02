@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal v8 hallway + hills",
-  "since": 1798848866,
-  "until": 1798850366
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 93,
-  "peak": 100,
-  "mem": 4.1,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798848866
+  "since": 1798849134
  },
- "checked": 1798849134
+ "checked": 1798849164
 }
