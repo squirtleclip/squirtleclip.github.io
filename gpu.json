@@ -1,18 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal basement half b fix",
-  "since": 1798865080,
-  "until": 1798866280
- },
+ "holder": null,
  "guest": null,
  "queue": [],
  "use": {
-  "busy": 87,
-  "peak": 87,
-  "mem": 2.6,
+  "busy": 46,
+  "peak": 91,
+  "mem": 1.6,
   "total": 6.0,
-  "since": 1798865082
+  "since": 1798865140
  },
- "checked": 1798865140
+ "checked": 1798865305
 }
