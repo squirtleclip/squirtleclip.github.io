@@ -1,23 +1,22 @@
 {
- "holder": null,
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "liminal hair re-render",
+  "since": 1798862178,
+  "until": 1798863978
+ },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 rework chunk",
   "until": 1798863013
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal hair re-render",
-   "minutes": 30.0
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.6,
   "total": 6.0,
-  "since": 1798862113
+  "since": 1798862159
  },
- "checked": 1798862159
+ "checked": 1798862178
 }
