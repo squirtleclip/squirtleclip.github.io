@@ -1,22 +1,13 @@
 {
- "holder": {
-  "who": "Squirtle Clips",
-  "what": "liminal v9 Alex + door",
-  "since": 1798851727,
-  "until": 1798853227
- },
- "guest": {
-  "who": "Now You Have",
-  "what": "Short 13 full size (204 parts left)",
-  "until": 1798853224
- },
+ "holder": null,
+ "guest": null,
  "queue": [],
  "use": {
-  "busy": 99,
-  "peak": 99,
-  "mem": 2.6,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798852194
+  "since": 1798852205
  },
- "checked": 1798852205
+ "checked": 1798852210
 }
