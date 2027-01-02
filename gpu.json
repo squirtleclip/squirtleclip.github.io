@@ -1,19 +1,18 @@
 {
- "holder": null,
- "guest": null,
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "record mob-jump lanes 2",
-   "minutes": 20.0
-  }
- ],
- "use": {
-  "busy": 64,
-  "peak": 100,
-  "mem": 2.6,
-  "total": 6.0,
-  "since": 1798874201
+ "holder": {
+  "who": "Squirtle Clips",
+  "what": "record mob-jump lanes 2",
+  "since": 1798874486,
+  "until": 1798875686
  },
- "checked": 1798874469
+ "guest": null,
+ "queue": [],
+ "use": {
+  "busy": 12,
+  "peak": 12,
+  "mem": 0.7,
+  "total": 6.0,
+  "since": 1798874469
+ },
+ "checked": 1798874486
 }
