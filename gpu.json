@@ -1,28 +1,22 @@
 {
  "holder": {
-  "who": "Now You Have",
-  "what": "Short 13 full size (83 parts left)",
-  "since": 1798868178,
-  "until": 1798869378
+  "who": "Squirtle Clips",
+  "what": "liminal basement v5 half b",
+  "since": 1798868218,
+  "until": 1798870018
  },
  "guest": {
   "who": "Lantern Legends",
   "what": "25 rework chunk",
   "until": 1798868976
  },
- "queue": [
-  {
-   "who": "Squirtle Clips",
-   "what": "liminal basement v5 half b",
-   "minutes": 30
-  }
- ],
+ "queue": [],
  "use": {
-  "busy": 75,
-  "peak": 75,
-  "mem": 3.0,
+  "busy": 2,
+  "peak": 2,
+  "mem": 0.6,
   "total": 6.0,
-  "since": 1798868178
+  "since": 1798868201
  },
- "checked": 1798868201
+ "checked": 1798868218
 }
