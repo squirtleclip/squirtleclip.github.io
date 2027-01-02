@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2027-01-02T03:03:14Z",
+ "checked": "2027-01-02T03:23:16Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 59,
-   "updated": "2027-01-02T03:03:14Z",
+   "updated": "2027-01-02T03:23:16Z",
    "failing": false,
    "videos": [
     {
@@ -13,8 +13,8 @@
      "posted": "2027-01-01",
      "posted_at": null,
      "url": "https://youtube.com/shorts/HORvfg6jxGw",
-     "views": 956,
-     "likes": 15,
+     "views": 958,
+     "likes": 17,
      "comments": 1,
      "since_yesterday": null
     },
@@ -243,7 +243,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 9,
-   "updated": "2027-01-02T03:03:14Z",
+   "updated": "2027-01-02T03:23:16Z",
    "failing": false,
    "videos": [
     {
@@ -331,10 +331,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 5213,
+     "views": 5214,
      "likes": 103,
      "comments": 1,
-     "since_yesterday": 267
+     "since_yesterday": 268
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -481,7 +481,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 32,
-   "updated": "2027-01-02T03:03:14Z",
+   "updated": "2027-01-02T03:23:16Z",
    "failing": false,
    "videos": [
     {
@@ -718,8 +718,8 @@
   },
   "facebook": {
    "account": "Lantern Legends",
-   "followers": 53,
-   "updated": "2027-01-02T03:03:14Z",
+   "followers": 54,
+   "updated": "2027-01-02T03:23:16Z",
    "failing": false,
    "videos": [
     {
@@ -727,8 +727,8 @@
      "posted": "2027-01-01",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/3907964832679244/",
-     "views": 647,
-     "likes": 4,
+     "views": 700,
+     "likes": 5,
      "comments": 0,
      "since_yesterday": null
     },
@@ -787,10 +787,10 @@
      "posted": "2026-12-26",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/4200505383576325/",
-     "views": 1212,
+     "views": 1213,
      "likes": 20,
      "comments": 1,
-     "since_yesterday": 2
+     "since_yesterday": 3
     },
     {
      "title": "One More Turn. She only wanted to see the fireworks. 🎆",
@@ -1225,11 +1225,11 @@
   {
    "date": "2027-01-01",
    "youtube": {
-    "views": 28584,
+    "views": 28586,
     "followers": 59
    },
    "tiktok": {
-    "views": 8983,
+    "views": 8984,
     "followers": 9
    },
    "instagram": {
@@ -1237,8 +1237,8 @@
     "followers": 32
    },
    "facebook": {
-    "views": 37738,
-    "followers": 53
+    "views": 37792,
+    "followers": 54
    }
   }
  ],
@@ -7638,29 +7638,6 @@
    ]
   },
   {
-   "t": "2026-12-31T03:22:57Z",
-   "youtube": [
-    27591,
-    413,
-    58
-   ],
-   "tiktok": [
-    8221,
-    258,
-    8
-   ],
-   "instagram": [
-    46483,
-    1390,
-    30
-   ],
-   "facebook": [
-    37072,
-    371,
-    48
-   ]
-  },
-  {
    "t": "2026-12-31T03:42:57Z",
    "youtube": [
     27594,
@@ -10326,6 +10303,29 @@
     37738,
     375,
     53
+   ]
+  },
+  {
+   "t": "2027-01-02T03:23:16Z",
+   "youtube": [
+    28586,
+    431,
+    59
+   ],
+   "tiktok": [
+    8984,
+    272,
+    9
+   ],
+   "instagram": [
+    48696,
+    1452,
+    32
+   ],
+   "facebook": [
+    37792,
+    376,
+    54
    ]
   }
  ]
