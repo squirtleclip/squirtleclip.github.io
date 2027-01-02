@@ -5,14 +5,18 @@
   "since": 1798867459,
   "until": 1798868359
  },
- "guest": null,
+ "guest": {
+  "who": "Squirtle Clips",
+  "what": "liminal basement v4 stills",
+  "until": 1798868068
+ },
  "queue": [],
  "use": {
-  "busy": 2,
-  "peak": 2,
+  "busy": 4,
+  "peak": 4,
   "mem": 0.5,
   "total": 6.0,
-  "since": 1798867549
+  "since": 1798867560
  },
- "checked": 1798867560
+ "checked": 1798867588
 }
