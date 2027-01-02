@@ -1,11 +1,11 @@
 {
  "label": "Lantern Legends",
- "checked": "2027-01-02T12:03:15Z",
+ "checked": "2027-01-02T12:23:15Z",
  "platforms": {
   "youtube": {
    "account": "Lantern Legends",
    "followers": 59,
-   "updated": "2027-01-02T12:03:15Z",
+   "updated": "2027-01-02T12:23:15Z",
    "failing": false,
    "videos": [
     {
@@ -13,10 +13,10 @@
      "posted": "2027-01-01",
      "posted_at": null,
      "url": "https://youtube.com/shorts/HORvfg6jxGw",
-     "views": 1103,
+     "views": 1105,
      "likes": 17,
      "comments": 1,
-     "since_yesterday": 102
+     "since_yesterday": 104
     },
     {
      "title": "Never Play Two Truths and a Lie at Night",
@@ -243,7 +243,7 @@
   "tiktok": {
    "account": "Lantern Legends",
    "followers": 10,
-   "updated": "2027-01-02T12:03:15Z",
+   "updated": "2027-01-02T12:23:15Z",
    "failing": false,
    "videos": [
     {
@@ -331,10 +331,10 @@
      "posted": "2026-12-24",
      "posted_at": null,
      "url": "https://www.tiktok.com/@thelanternlegends/video/7722920260319317262",
-     "views": 5294,
+     "views": 5297,
      "likes": 103,
      "comments": 1,
-     "since_yesterday": 63
+     "since_yesterday": 66
     },
     {
      "title": "You Are Here. I got locked in the mall overnight. The map says it knows the way out.",
@@ -481,7 +481,7 @@
   "instagram": {
    "account": "@thelanternlegends",
    "followers": 32,
-   "updated": "2027-01-02T12:03:15Z",
+   "updated": "2027-01-02T12:23:15Z",
    "failing": false,
    "videos": [
     {
@@ -719,7 +719,7 @@
   "facebook": {
    "account": "Lantern Legends",
    "followers": 61,
-   "updated": "2027-01-02T12:03:15Z",
+   "updated": "2027-01-02T12:23:15Z",
    "failing": false,
    "videos": [
     {
@@ -727,10 +727,10 @@
      "posted": "2027-01-01",
      "posted_at": null,
      "url": "https://www.facebook.com/reel/3907964832679244/",
-     "views": 1413,
+     "views": 1414,
      "likes": 8,
      "comments": 0,
-     "since_yesterday": 309
+     "since_yesterday": 310
     },
     {
      "title": "Never Play Two Truths and a Lie at Night. Two are true. One is a lie. Would you guess righ",
@@ -1244,11 +1244,11 @@
   {
    "date": "2027-01-02",
    "youtube": {
-    "views": 28734,
+    "views": 28736,
     "followers": 59
    },
    "tiktok": {
-    "views": 9069,
+    "views": 9072,
     "followers": 10
    },
    "instagram": {
@@ -1256,7 +1256,7 @@
     "followers": 32
    },
    "facebook": {
-    "views": 38511,
+    "views": 38512,
     "followers": 61
    }
   }
@@ -7864,29 +7864,6 @@
    ]
   },
   {
-   "t": "2026-12-31T12:22:57Z",
-   "youtube": [
-    27596,
-    413,
-    58
-   ],
-   "tiktok": [
-    8415,
-    259,
-    8
-   ],
-   "instagram": [
-    46486,
-    1390,
-    30
-   ],
-   "facebook": [
-    37075,
-    371,
-    48
-   ]
-  },
-  {
    "t": "2026-12-31T12:42:57Z",
    "youtube": [
     27596,
@@ -10550,6 +10527,29 @@
    ],
    "facebook": [
     38511,
+    380,
+    61
+   ]
+  },
+  {
+   "t": "2027-01-02T12:23:15Z",
+   "youtube": [
+    28736,
+    431,
+    59
+   ],
+   "tiktok": [
+    9072,
+    272,
+    10
+   ],
+   "instagram": [
+    48701,
+    1452,
+    32
+   ],
+   "facebook": [
+    38512,
     380,
     61
    ]
