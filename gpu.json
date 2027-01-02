@@ -5,13 +5,12 @@
   "since": 1798848118,
   "until": 1798849738
  },
- "guest": null,
+ "guest": {
+  "who": "Lantern Legends",
+  "what": "25 rework chunk",
+  "until": 1798849336
+ },
  "queue": [
-  {
-   "who": "Lantern Legends",
-   "what": "25 rework chunk",
-   "minutes": 15.0
-  },
   {
    "who": "Squirtle Clips",
    "what": "liminal v8 hallway + hills",
@@ -19,11 +18,11 @@
   }
  ],
  "use": {
-  "busy": 82,
-  "peak": 82,
-  "mem": 1.8,
+  "busy": 86,
+  "peak": 86,
+  "mem": 2.6,
   "total": 6.0,
   "since": 1798848402
  },
- "checked": 1798848433
+ "checked": 1798848437
 }
